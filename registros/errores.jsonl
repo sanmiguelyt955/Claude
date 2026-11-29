@@ -7,3 +7,4 @@
 {"t": "2026-11-29T08:07", "tipo": "aprendizaje", "herramienta": "vidIQ", "texto": "en videos de 2 h pone mal los minutos: corregir con el SRT de YTAPI", "arreglo": ""}
 {"t": "2026-11-29T08:07", "tipo": "aprendizaje", "herramienta": "solutions.py", "texto": "sin Gemini acierta ~50%: siempre revisar con --save/--review", "arreglo": ""}
 {"t": "2026-11-29T08:07", "tipo": "resuelto", "herramienta": "Kubo", "texto": "Faltan: partículas/íconos flotantes", "arreglo": "partículas/signos (tarea 15), barrido y cámara lenta (29 nov)"}
+{"t": "2026-11-29T09:20", "tipo": "aprendizaje", "herramienta": "ponytail-audit", "texto": "auditoría: tope R2 de 10 GB compartido entre notas y buzón es el riesgo n.1", "arreglo": ""}
