@@ -1,5 +1,7 @@
 # Instrucciones permanentes
 
+- **Al empezar una sesión nueva:** corre `bash herramientas/arranque.sh` (ligero, ~20 s; `--completo` para lo pesado de video).
+- **IA con respaldo:** `herramientas/ia_respaldo.py` (Gemini → Workers AI gratis) en vez de llamar a Gemini directo.
 - **Mapa del repo:** lee `INDICE.md` para encontrar cualquier cosa; regéneralo con `python3 herramientas/indice.py` después de cambios grandes.
 
 ## Guardar todo en GitHub
