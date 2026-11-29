@@ -24,4 +24,6 @@ if [ "${1:-}" = "--completo" ]; then
   python3 -m venv /tmp/claude-0/kk >/dev/null 2>&1 && /tmp/claude-0/kk/bin/pip install -q kokoro-onnx soundfile >/dev/null 2>&1 \
     && ok "Kokoro (voz ES/PT): modelos en herramientas/kokoro-prueba/LEEME.md" || no "Kokoro"
 fi
+echo "== 💡 Recomendaciones de hoy (sin que las pidas)"
+(cd ../skillsommelier && python3 improve.py --top 3 --no-check 2>/dev/null | grep "^- " | cut -c1-300)
 df -h / | awk 'NR==2{print "== Disco libre: "$4}'

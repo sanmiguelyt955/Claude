@@ -402,8 +402,11 @@ async function api(request: Request, env: Env, accion: string, url: URL): Promis
 // ---------- entrada ----------
 
 export default {
-  async scheduled(_evento: ScheduledController, env: Env, ctx: ExecutionContext): Promise<void> {
+  async scheduled(evento: ScheduledController, env: Env, ctx: ExecutionContext): Promise<void> {
     ctx.waitUntil(vigia(env));
+    // Una vez al día (8:00 de Monterrey = 14:00 UTC): recordatorio de recados olvidados.
+    const t = new Date(evento.scheduledTime);
+    if (t.getUTCHours() === 14 && t.getUTCMinutes() < 30) ctx.waitUntil(recordatorio(env));
   },
 
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
@@ -461,6 +464,7 @@ async function atender(request: Request, env: Env): Promise<Response> {
       return json(await preguntarIA(env, pregunta, max_palabras ?? 400));
     }
     if (p === `${prefijoApi}vigia` && request.method === "POST") return json(await vigia(env));
+    if (p === `${prefijoApi}recordatorio` && request.method === "POST") return json(await recordatorio(env));
     if (p.startsWith(prefijoApi)) return api(request, env, p.slice(prefijoApi.length), url);
 
     return new Response("No encontrado", { status: 404 });
@@ -688,4 +692,39 @@ async function vigia(env: Env): Promise<{ revisadas: number; cambios: string[]; 
   }
   await env.NOTAS.put("vigia/.estado.json", JSON.stringify(estado), { httpMetadata: { contentType: "application/json" } });
   return out;
+}
+
+
+// =====================================================================================================
+// RECORDATORIO DIARIO (proactivo): recados abiertos o esperando que llevan más de 2 días sin moverse.
+// Los anota en buzon/pendientes.md (se reescribe cada día) y manda UN solo aviso con la lista.
+// =====================================================================================================
+async function recordatorio(env: Env): Promise<{ olvidados: string[] }> {
+  const lista = (await listarTodo(env, "buzon/recados/")).filter((o) => o.key.endsWith(".md"));
+  const ahora = Date.now();
+  const olvidados: { titulo: string; dias: number; para: string; estado: string }[] = [];
+  for (const o of lista) {
+    const dias = Math.floor((ahora - o.uploaded.getTime()) / 86400000);
+    if (dias < 2) continue;
+    const obj = await env.NOTAS.get(o.key);
+    if (!obj) continue;
+    const nota = await obj.text();
+    const estado = campoDe(nota, "Estado") || "abierto";
+    if (/cerrado|respondido/i.test(estado)) continue;
+    olvidados.push({ titulo: o.key.slice("buzon/recados/".length).replace(/\.md$/, ""), dias, para: campoDe(nota, "Para") || "?", estado });
+  }
+  olvidados.sort((a, b) => b.dias - a.dias);
+  const cuerpo = [
+    `# Recados olvidados (${fechaMx()})`, "",
+    "Recados que llevan 2 días o más sin moverse y no están cerrados ni respondidos. Se actualiza solo cada mañana.", "",
+    ...(olvidados.length ? olvidados.map((x) => `- **${x.titulo}** · para ${x.para} · ${x.estado} · ${x.dias} días sin moverse`) : ["- Ninguno: todo al día. 🎉"]),
+    "", "💡 Si ya no sirve, ciérralo (Estado: cerrado). Si sigue, dile a la IA: «revisa el buzón».",
+  ].join("\n");
+  await env.NOTAS.put("buzon/pendientes.md", cuerpo, { httpMetadata: { contentType: "text/markdown; charset=utf-8" },
+                                                       customMetadata: { autor: GUARDIAN_NOMBRE, fecha: fechaMx(), modo: "reescribió" } });
+  if (olvidados.length) {
+    await avisar(env, `Buzon: ${olvidados.length} recados olvidados`,
+      olvidados.slice(0, 6).map((x) => `${x.titulo} (${x.dias} d, para ${x.para})`).join("\n") + "\n\nLista completa: buzon/pendientes.md");
+  }
+  return { olvidados: olvidados.map((x) => x.titulo) };
 }
