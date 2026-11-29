@@ -1,0 +1,9 @@
+{"t": "2026-11-29T08:07", "tipo": "error", "herramienta": "Workers AI", "texto": "modelo @cf/meta/llama-3.1-8b-instruct retirado el 2026-05", "arreglo": "lista de modelos MODELOS_CF que salta los retirados"}
+{"t": "2026-11-29T08:07", "tipo": "error", "herramienta": "Gemini", "texto": "429 cuota agotada", "arreglo": "ia_respaldo.py: Gemini → Workers AI"}
+{"t": "2026-11-29T08:07", "tipo": "error", "herramienta": "Gemini", "texto": "429 cuota agotada en youtube_gemini.py", "arreglo": ""}
+{"t": "2026-11-29T08:07", "tipo": "error", "herramienta": "kit.py", "texto": "File name too long con --plan largo", "arreglo": "si empieza con { es JSON"}
+{"t": "2026-11-29T08:07", "tipo": "error", "herramienta": "permisos", "texto": "auto mode bloqueó npx rea-agents", "arreglo": "regla allow en .claude/settings.json"}
+{"t": "2026-11-29T08:07", "tipo": "error", "herramienta": "permisos", "texto": "auto mode bloqueó agregar hook PostToolUseFailure", "arreglo": ""}
+{"t": "2026-11-29T08:07", "tipo": "aprendizaje", "herramienta": "vidIQ", "texto": "en videos de 2 h pone mal los minutos: corregir con el SRT de YTAPI", "arreglo": ""}
+{"t": "2026-11-29T08:07", "tipo": "aprendizaje", "herramienta": "solutions.py", "texto": "sin Gemini acierta ~50%: siempre revisar con --save/--review", "arreglo": ""}
+{"t": "2026-11-29T08:07", "tipo": "resuelto", "herramienta": "Kubo", "texto": "Faltan: partículas/íconos flotantes", "arreglo": "partículas/signos (tarea 15), barrido y cámara lenta (29 nov)"}
