@@ -38,3 +38,4 @@ datos/
 # Paquetes generados que sí se versionan (para descargarlos desde GitHub)
 !dist/
 __pycache__/
+.wrangler/
