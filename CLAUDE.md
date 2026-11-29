@@ -5,7 +5,7 @@
 - **Al empezar una sesión nueva:** corre `bash herramientas/arranque.sh` (ligero, ~20 s; `--completo` para lo pesado de video).
 - **Cola de trabajos:** al empezar, revisa en Obsidian 2.0 `trabajos/pendientes/` (formato en `trabajos/LEEME.md`); haz los que no necesitan el «sí» de Sanmi y muévelos a `trabajos/hechos/`.
 - **Diagramas:** úsalos (Mermaid) cuando ayuden a entender; pesan muy poco (~1-2 KB).
-- **IA con respaldo:** `herramientas/ia_respaldo.py` (Gemini → Workers AI gratis) en vez de llamar a Gemini directo.
+- **IA con respaldo:** `herramientas/ia_respaldo.py` (10 IAs gratis de la mejor a la peor: Gemini → NVIDIA → OpenRouter → GitHub → Groq → Mistral → Cohere → OVH → Workers AI → Kilo; `--lista`) en vez de llamar a Gemini directo.
 - **Recomienda sin que te pregunten:** al terminar cada tarea, cierra con 1-3 recomendaciones proactivas («El otro día… lo podemos mejorar», «Te recomiendo… por si lo ocupamos», o una idea nueva de la nada). Para buscarlas usa `python3 ../skillsommelier/improve.py`.
 - **Mejora continua (docs/sistema-mejora-continua.md):** usa las skills de método en cada tarea (brainstorming antes de crear, systematic-debugging ante errores, test-driven-development, executing-plans). Anota cada error y su arreglo con `python3 herramientas/bitacora.py`. Antes de construir algo nuevo, mira si alguien ya lo hizo: `python3 ../skillsommelier/reverse.py <repo|url|nombre>` y haz NUESTRA versión. No repitas siempre lo mismo: prueba cada semana una idea nueva de `improve.py`.
 - **Mapa del repo:** lee `INDICE.md` para encontrar cualquier cosa; regéneralo con `python3 herramientas/indice.py` después de cambios grandes.
