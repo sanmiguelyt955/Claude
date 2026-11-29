@@ -25,6 +25,12 @@ Flujo (cada paso guarda su resultado en el proyecto; se puede repetir cualquiera
 
 Proyecto: proyectos/kubo/NOMBRE/ (guion, voz, palabras.json, plan.json: va al repo)
 Pesado:   datos/kubo/NOMBRE/ (cuadros, video final: no va al repo)
+
+Efectos de montaje (en el plan, por toma; se aplican al exportar, sin volver a renderizar):
+  "transicion": "barrido" | "barrido_izq" | "barrido_der"   la toma entra barriendo a la anterior, con franja de luz (0.35 s)
+  "camara_lenta": {"en": 0.6, "dur": 0.8, "factor": 3}       rampa de velocidad: ese tramo va 3 veces más lento y el resto
+                                                             de la toma más rápido, sin cambiar la duración (voz y
+                                                             subtítulos siguen sincronizados). Mejor en tomas sin voz.
 """
 import argparse
 import json
@@ -529,6 +535,92 @@ def _codificar(cuadros, paso, ass, audio, total, ancho, alto, salida):
     return salida
 
 
+# ------------------------------------------------------------------ efectos de montaje (sobre los cuadros ya renderizados)
+def _rampa(n, a, largo, factor):
+    """Rampa de velocidad: dentro de [a, a+largo) el tiempo corre 1/factor (cámara lenta) y fuera corre más rápido para
+    que la toma DURE LO MISMO (la voz y los subtítulos siguen sincronizados). Devuelve, por cada cuadro de salida, la
+    posición (con decimales) del cuadro de origen."""
+    a, largo = max(0, min(a, n - 1)), max(1, min(largo, n - a))
+    lento = largo / factor                              # cuánto del origen cubre el tramo lento
+    resto_sal, resto_org = n - largo, n - lento
+    v = resto_org / resto_sal if resto_sal > 0 else 1.0  # velocidad fuera del tramo lento
+    pos, out = 0.0, []
+    for j in range(n):
+        out.append(min(n - 1, pos))
+        pos += (1 / factor) if a <= j < a + largo else v
+    return out
+
+
+def _mezcla(im_a, im_b, w):
+    from PIL import Image
+    return Image.blend(im_a, im_b, w) if w > 0 else im_a
+
+
+def efectos_de_montaje(plan, cuadros, paso, destino):
+    """«transicion»: «barrido» / «barrido_izq» / «barrido_der» (la toma nueva entra barriendo a la anterior, con una
+    franja de luz) y «camara_lenta»: {"en": s, "dur": s, "factor": 2} (rampa de velocidad, sin cambiar la duración).
+    Si ninguna toma los usa, devuelve los cuadros tal cual. No toca los originales: escribe en «destino»."""
+    usa = any(str(t.get("transicion", "")).startswith("barrido") or t.get("camara_lenta") for t in plan["tomas"])
+    if not usa:
+        return cuadros
+    from PIL import Image, ImageDraw
+    if destino.exists():
+        shutil.rmtree(destino)
+    destino.mkdir(parents=True)
+    fps_paso = FPS / paso
+    anterior = None                                         # último cuadro de la toma anterior (ya procesado)
+    for i, toma in enumerate(plan["tomas"]):
+        archivos = sorted(cuadros.glob(f"t{i:02d}_*.png"))
+        if not archivos:
+            continue
+        n = len(archivos)
+        cl = toma.get("camara_lenta")
+        if cl:
+            mapa = _rampa(n, round(cl.get("en", 0) * fps_paso), round(cl.get("dur", 1.0) * fps_paso), float(cl.get("factor", 2)))
+            if toma.get("habla") or any(ac.get("habla") for ac in toma.get("actores", [])):
+                print(f"  ⚠️ toma {i + 1}: cámara lenta con alguien hablando: la boca se desfasa en ese tramo", file=sys.stderr)
+        else:
+            mapa = list(range(n))
+        tipo = str(toma.get("transicion", ""))
+        m = round(0.35 * fps_paso) if (tipo.startswith("barrido") and anterior is not None) else 0
+        cache = {}
+        def cuadro(k):
+            if k not in cache:
+                cache[k] = Image.open(archivos[k]).convert("RGB")
+            return cache[k]
+        for j, src in enumerate(mapa):
+            k0 = int(src)
+            fr = src - k0
+            im = cuadro(k0) if fr < 0.05 or k0 + 1 >= n else _mezcla(cuadro(k0), cuadro(k0 + 1), fr)
+            if j < m:                                       # barrido: la toma nueva entra empujando a la anterior
+                w, h = im.size
+                p = (j + 1) / (m + 1)
+                p = 1 - (1 - p) ** 3                        # entra rápido y frena (suave al final)
+                inclin = int(0.18 * w)
+                borde = int(p * (w + inclin))
+                izq = tipo != "barrido_der"
+                mascara = Image.new("L", (w, h), 0)
+                dib = ImageDraw.Draw(mascara)
+                if izq:      # la nueva entra desde la izquierda
+                    dib.polygon([(0, 0), (borde, 0), (borde - inclin, h), (0, h)], fill=255)
+                else:
+                    dib.polygon([(w, 0), (w - borde, 0), (w - borde + inclin, h), (w, h)], fill=255)
+                base = anterior.copy()
+                base.paste(im, (0, 0), mascara)
+                franja = Image.new("L", (w, h), 0)
+                df = ImageDraw.Draw(franja)
+                g = max(6, w // 60)
+                x = borde if izq else w - borde
+                d = -inclin if izq else inclin
+                df.polygon([(x - g, 0), (x + g, 0), (x + g + d, h), (x - g + d, h)], fill=170)
+                base.paste(Image.new("RGB", (w, h), (255, 255, 245)), (0, 0), franja)
+                im = base
+            im.save(destino / archivos[j].name)
+            if j == n - 1:
+                anterior = im
+    return destino
+
+
 def _preparar_export(nombre):
     info = json.loads((pesado(nombre) / "render.json").read_text()) if (pesado(nombre) / "render.json").exists() else None
     if not info:
@@ -555,6 +647,7 @@ def cmd_exportar(a):
     ass = subtitulos_ass(plan, w / "subtitulos.ass", ancho, alto, not a.sin_subtitulos)
     idioma = plan.get("idioma", "en")
     audio = _mezclar(voz, banda, total, w / f"audio_{idioma}.wav", a.lufs)
+    cuadros = efectos_de_montaje(plan, cuadros, paso, w / "cuadros_montaje")
     salida = _codificar(cuadros, paso, ass, audio, total, ancho, alto, w / f"{a.nombre}.mp4")
     escribir_srt([{"dur": t["dur"], "palabras": t.get("palabras", [])} for t in plan["tomas"]], w / f"subtitulos_{idioma}.srt")
     shutil.copy(ass, p / "subtitulos.ass")

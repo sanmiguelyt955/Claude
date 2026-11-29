@@ -1,4 +1,10 @@
 {
+  "permissions": {
+    "allow": [
+      "Bash(npx -y rea-agents@6.10.1 *)",
+      "Bash(npx -y rea-agents *)"
+    ]
+  },
   "env": {
     "MCP_TIMEOUT": "120000",
     "MCP_TOOL_TIMEOUT": "900000"
