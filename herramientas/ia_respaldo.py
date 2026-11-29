@@ -26,7 +26,7 @@ CACHE = Path.home() / ".cache" / "ia_respaldo.json"
 # (nombre, base OpenAI-compatible, variable de la llave o None si no pide, modelos preferidos en orden: trozos del id)
 PROVEEDORES = [
     ("NVIDIA NIM", "https://integrate.api.nvidia.com/v1", "NVIDIA_API_KEY",
-     ["deepseek-v4", "qwen3.5-397b", "deepseek", "qwen3", "llama-3.3-70b"]),
+     ["kimi-k3", "mistral-large-4", "nemotron-3-ultra", "glm-5", "deepseek", "qwen3"]),
     ("OpenRouter", "https://openrouter.ai/api/v1", "OPENROUTER_API_KEY",
      ["deepseek-v4:free", "qwen3.5:free", "deepseek", ":free"]),
     ("GitHub Models", "https://models.github.ai/inference", "GITHUB_MODELS_TOKEN",
