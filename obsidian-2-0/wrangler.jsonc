@@ -7,5 +7,9 @@
   "compatibility_flags": ["nodejs_compat"],
   "keep_vars": true,
   "r2_buckets": [{ "binding": "NOTAS", "bucket_name": "obsidian-2-0" }],
+  // Workers AI (gratis): cerebro del guardián del buzón y respaldo de IA (herramienta preguntar_ia)
+  "ai": { "binding": "AI" },
+  // Vigía de cambios: cada 30 minutos revisa las páginas de vigia/urls.md
+  "triggers": { "crons": ["*/30 * * * *"] },
   "rules": [{ "type": "Text", "globs": ["**/*.html"], "fallthrough": true }]
 }

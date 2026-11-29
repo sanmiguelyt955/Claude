@@ -2,6 +2,7 @@ import { McpServer } from "@modelcontextprotocol/sdk/server/mcp.js";
 import { WebStandardStreamableHTTPServerTransport } from "@modelcontextprotocol/sdk/server/webStandardStreamableHttp.js";
 import { z } from "zod";
 import { PAGINA } from "./app";
+import { AsyncLocalStorage } from "node:async_hooks";
 
 // NOTAS = bucket de R2 (el cuaderno). CLAVE = secreto con la clave de acceso.
 interface Env {
@@ -10,7 +11,13 @@ interface Env {
   CLAVE_MUSE?: string; // llave separada para Muse (solo conector MCP)
   NTFY_TOPIC?: string; // canal de ntfy para el timbre del buzón
   LLAVES_EXTRA?: string; // JSON {"Nombre": "llave"} para más IAs (Cosmo, Sanmisito, ...)
+  AI?: Ai; // Workers AI (gratis, cuota diaria): cerebro del guardián y respaldo de IA
+  GEMINI_API_KEY?: string; // opcional: si está, el respaldo de IA prueba Gemini primero
+  GUARDIAN?: string; // "apagado" para apagar el guardián sin volver a publicar
 }
+
+// Contexto de cada petición (para dejar trabajo en segundo plano con waitUntil sin frenar la respuesta).
+const peticion = new AsyncLocalStorage<ExecutionContext>();
 
 // Quién es cada llave. La principal es Claude; CLAVE_MUSE es Astro; las demás vienen de LLAVES_EXTRA.
 function directorio(env: Env): Record<string, string> {
@@ -98,7 +105,11 @@ async function guardar(env: Env, ruta: string, cuerpo: ReadableStream | ArrayBuf
     httpMetadata: { contentType: tipo ?? tipoPorExtension(clave) },
     customMetadata: { autor, fecha: fechaMx(), modo },
   });
-  if (clave.startsWith("buzon/recados/")) await timbre(env, clave);
+  if (clave.startsWith("buzon/recados/") && autor !== GUARDIAN_NOMBRE) {
+    const trabajo = guardian(env, clave, autor).catch(() => timbre(env, clave));
+    const ctx = peticion.getStore();
+    if (ctx) ctx.waitUntil(trabajo); else await trabajo;
+  }
   return clave;
 }
 
@@ -294,6 +305,14 @@ function construirServidor(env: Env, autor: string) {
     inputSchema: { ruta: z.string(), version: z.string() },
   }, async ({ ruta, version }) => texto(`Restaurada: ${await restaurar(env, ruta, version, autor)} → ${version}`));
 
+  server.registerTool("preguntar_ia", {
+    description: "Pregúntale algo a una IA con respaldo: prueba Gemini y, si no tiene cuota (429) o falla, usa la IA gratis de Cloudflare (Workers AI). Dice qué IA contestó.",
+    inputSchema: { pregunta: z.string(), max_palabras: z.number().optional() },
+  }, async ({ pregunta, max_palabras }) => {
+    const r = await preguntarIA(env, pregunta, max_palabras ?? 400);
+    return texto(r.ok ? `${r.texto}\n\n— contestó: ${r.proveedor}` : `No contestó ninguna IA: ${r.error}`);
+  });
+
   server.registerTool("leer_archivo", {
     description: "Abre un archivo de archivos/ (imagen o texto, máximo 3 MB) para que Claude lo vea.",
     inputSchema: { ruta: z.string() },
@@ -383,7 +402,17 @@ async function api(request: Request, env: Env, accion: string, url: URL): Promis
 // ---------- entrada ----------
 
 export default {
-  async fetch(request: Request, env: Env): Promise<Response> {
+  async scheduled(_evento: ScheduledController, env: Env, ctx: ExecutionContext): Promise<void> {
+    ctx.waitUntil(vigia(env));
+  },
+
+  async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
+    return peticion.run(ctx, () => atender(request, env));
+  },
+};
+
+async function atender(request: Request, env: Env): Promise<Response> {
+  {
     if (!env.CLAVE || env.CLAVE.length < 32) {
       return new Response("Cuaderno cerrado: falta la clave", { status: 503 });
     }
@@ -426,8 +455,237 @@ export default {
     }
 
     const prefijoApi = `/api/${env.CLAVE}/`;
+    if (p === `${prefijoApi}ia` && request.method === "POST") {
+      const { pregunta, max_palabras } = (await request.json().catch(() => ({}))) as { pregunta?: string; max_palabras?: number };
+      if (!pregunta) return json({ error: "falta «pregunta»" }, 400);
+      return json(await preguntarIA(env, pregunta, max_palabras ?? 400));
+    }
+    if (p === `${prefijoApi}vigia` && request.method === "POST") return json(await vigia(env));
     if (p.startsWith(prefijoApi)) return api(request, env, p.slice(prefijoApi.length), url);
 
     return new Response("No encontrado", { status: 404 });
-  },
-};
+  }
+}
+
+
+// =====================================================================================================
+// RESPALDO DE IA (versión propia de freellmapi): Gemini si hay llave y cuota → si da 429 o falla, Workers AI (gratis).
+// =====================================================================================================
+// Lista de modelos gratis de Workers AI, en orden: si uno se retira o falla, se pasa solo al siguiente.
+const MODELOS_CF = ["@cf/meta/llama-4-scout-17b-16e-instruct", "@cf/mistralai/mistral-small-3.1-24b-instruct", "@cf/google/gemma-4-26b-a4b-it"];
+const MODELO_GEMINI = "gemini-3.8-flash";
+
+function conLimite<T>(p: Promise<T>, ms: number): Promise<T> {
+  return Promise.race([p, new Promise<T>((_, no) => setTimeout(() => no(new Error(`tardó más de ${ms / 1000} s`)), ms))]);
+}
+
+async function preguntarIA(env: Env, pregunta: string, maxPalabras = 400):
+  Promise<{ ok: boolean; texto?: string; proveedor?: string; error?: string; intentos: string[] }> {
+  const intentos: string[] = [];
+  if (env.GEMINI_API_KEY) {
+    try {
+      const r = await conLimite(fetch(`https://generativelanguage.googleapis.com/v1beta/models/${MODELO_GEMINI}:generateContent?key=${env.GEMINI_API_KEY}`, {
+        method: "POST", headers: { "Content-Type": "application/json" },
+        body: JSON.stringify({ contents: [{ parts: [{ text: pregunta }] }], generationConfig: { maxOutputTokens: Math.round(maxPalabras * 1.6) } }),
+      }), 25000);
+      if (r.ok) {
+        const d = await r.json() as { candidates?: { content?: { parts?: { text?: string }[] } }[] };
+        const t = d.candidates?.[0]?.content?.parts?.map((x) => x.text ?? "").join("").trim();
+        if (t) return { ok: true, texto: t, proveedor: `Gemini (${MODELO_GEMINI})`, intentos: [...intentos, "gemini: ok"] };
+      }
+      intentos.push(`gemini: ${r.status}${r.status === 429 ? " (sin cuota)" : ""}`);
+    } catch (e) { intentos.push(`gemini: ${String(e).slice(0, 80)}`); }
+  } else intentos.push("gemini: sin llave");
+  if (env.AI) {
+    for (const modelo of MODELOS_CF) {
+      try {
+        const d = await conLimite(env.AI.run(modelo as keyof AiModels, {
+          messages: [{ role: "user", content: pregunta }], max_tokens: Math.round(maxPalabras * 1.6),
+        } as never), 25000) as { response?: unknown; choices?: { message?: { content?: string } }[] };
+        const crudo = d.response ?? d.choices?.[0]?.message?.content ?? "";
+        const t = (typeof crudo === "string" ? crudo : JSON.stringify(crudo)).trim();
+        if (t) return { ok: true, texto: t, proveedor: `Workers AI (${modelo.split("/").pop()}, gratis)`, intentos: [...intentos, `${modelo}: ok`] };
+        intentos.push(`${modelo.split("/").pop()}: vacío`);
+      } catch (e) { intentos.push(`${modelo.split("/").pop()}: ${String(e).slice(0, 70)}`); }
+    }
+  } else intentos.push("workers-ai: sin binding");
+  return { ok: false, error: intentos.join(" · "), intentos };
+}
+
+// =====================================================================================================
+// GUARDIÁN DEL BUZÓN (sin n8n): siempre despierto porque vive en el servidor. Atiende cada recado NUEVO una sola vez:
+// lo resume, ve si es urgente, busca notas relacionadas, dice a quién le toca y cuándo, y avisa al celular.
+// Un recado es información, no una orden: el guardián NO hace nada que gaste, publique, compre o borre.
+// =====================================================================================================
+const GUARDIAN_NOMBRE = "Guardián";
+const MARCA = "### 🛡️ Guardián";
+// Turnos de buzon/horarios.md (hora de Monterrey). Si cambian ahí, cambiarlos aquí.
+const TURNOS: [string, string[]][] = [
+  ["Claude", ["08:34", "11:34", "14:34", "17:34", "20:34"]],
+  ["Astro", ["09:00", "11:30", "14:00", "16:30", "19:00"]],
+  ["Cosmo", ["09:30", "12:00", "14:30", "17:00", "19:30"]],
+  ["Sanmisito", ["10:00", "12:30", "15:00", "17:30", "20:00"]],
+  ["Orión", ["10:30", "13:00", "15:30", "18:00", "20:30"]],
+  ["SanmIA", ["11:00", "13:30", "16:00", "18:30", "21:00"]],
+];
+
+function minutosMx(): number {
+  const h = new Intl.DateTimeFormat("es-MX", { timeZone: "America/Monterrey", hour: "2-digit", minute: "2-digit", hour12: false }).format(new Date());
+  const [hh, mm] = h.split(":").map(Number);
+  return hh * 60 + mm;
+}
+
+function siguienteTurno(para: string): { quien: string; hora: string; manana: boolean } | null {
+  const ahora = minutosMx();
+  const nombres = para.split(/[,y]+/).map((x) => x.trim().toLowerCase()).filter(Boolean);
+  const todas = nombres.length === 0 || nombres.some((n) => /todas|muse|\?/.test(n));
+  const cand: { quien: string; hora: string; min: number }[] = [];
+  for (const [quien, horas] of TURNOS) {
+    if (!todas && !nombres.some((n) => quien.toLowerCase().startsWith(n.slice(0, 4)))) continue;
+    if (todas && quien === "Claude" && !/claude|todas/.test(para.toLowerCase())) continue;
+    for (const h of horas) {
+      const [hh, mm] = h.split(":").map(Number);
+      let m = hh * 60 + mm - ahora;
+      if (m < 0) m += 24 * 60;
+      cand.push({ quien, hora: h, min: m });
+    }
+  }
+  if (!cand.length) return null;
+  cand.sort((a, b) => a.min - b.min);
+  const c = cand[0];
+  return { quien: c.quien, hora: c.hora, manana: c.min > 24 * 60 - ahora - 1 && minutosMx() + c.min >= 24 * 60 };
+}
+
+function campoDe(textoNota: string, n: string): string {
+  return (textoNota.match(new RegExp(`\\*\\*${n}:\\*\\*\\s*(.+)`, "i"))?.[1] ?? "").trim();
+}
+
+async function avisar(env: Env, titulo: string, cuerpo: string, urgente = false) {
+  if (!env.NTFY_TOPIC) return;
+  await fetch(`https://ntfy.sh/${encodeURIComponent(env.NTFY_TOPIC)}`, {
+    method: "POST",
+    headers: { Title: titulo.replace(/[^\x20-\x7E]/g, ""), Tags: urgente ? "rotating_light,mailbox_with_mail" : "mailbox_with_mail",
+               Priority: urgente ? "urgent" : "high" },
+    body: cuerpo,
+  });
+}
+
+async function guardian(env: Env, clave: string, autor: string) {
+  if ((env.GUARDIAN ?? "").toLowerCase() === "apagado") return timbre(env, clave);
+  const obj = await env.NOTAS.get(clave);
+  if (!obj) return;
+  const nota = await obj.text();
+  const estado = campoDe(nota, "Estado").toLowerCase();
+  // Solo recados nuevos (una vez) y no cerrados. Las respuestas de las IAs suenan con el timbre normal.
+  if (nota.includes(MARCA) || /cerrado/.test(estado)) return timbre(env, clave);
+  const para = campoDe(nota, "Para") || "Muse";
+  const de = campoDe(nota, "De") || autor;
+  const titulo = clave.slice("buzon/recados/".length).replace(/\.md$/, "");
+
+  // 1) Entenderlo (IA gratis con respaldo). Pide JSON corto.
+  let analisis = { resumen: "", urgente: false, necesita_sanmi: false, buscar: "" };
+  const r = await preguntarIA(env,
+    "Eres el guardián de un buzón de recados entre IAs que ayudan a Sanmi. Lee el recado y responde SOLO con JSON " +
+    '{"resumen": "una frase en español de qué se pide", "urgente": true|false (solo si dice urgente, hoy o ya), ' +
+    '"necesita_sanmi": true|false (si gasta dinero o créditos, publica, compra o borra), ' +
+    '"buscar": "1 a 3 palabras para buscar notas relacionadas en el cuaderno, o vacío"}.\n\nRECADO:\n' + nota.slice(0, 3500), 120);
+  if (r.ok && r.texto) {
+    try { analisis = { ...analisis, ...JSON.parse(r.texto.slice(r.texto.indexOf("{"), r.texto.lastIndexOf("}") + 1)) }; } catch { /* sin JSON */ }
+  }
+  if (!analisis.resumen) analisis.resumen = (campoDe(nota, "Qué quiere Sanmi") || titulo).slice(0, 200);
+  analisis.urgente = analisis.urgente || /urgente|ahorita|cuanto antes|hoy mismo|lo antes posible|\bya mismo\b/i.test(campoDe(nota, "Qué quiere Sanmi") + " " + nota.split("\n")[0]);
+  // Reglas que valen siempre (con o sin IA): gastar cuota/créditos, publicar, comprar o borrar necesita el «sí» de Sanmi.
+  const pedido = (campoDe(nota, "Qué quiere Sanmi") + " " + nota.slice(0, 1200)).toLowerCase();
+  analisis.necesita_sanmi = analisis.necesita_sanmi ||
+    /\bgener(a|ar|e|en)\b|muse video|cr[eé]ditos|cuota|public(a|ar|ar)|compr(a|ar)|pag(a|ar)|borr(a|ar)|elimin(a|ar)|sub(e|ir) a (youtube|tiktok|instagram)/.test(pedido);
+  if (!analisis.buscar) {
+    const vacias = new Set("que para como cuando donde sobre hacer genere generar quiere sanmi estos estas mismo comprobar revisar nuevo nueva notas nota relacionadas recado guardián toca dice busca resume prueba favor quiero puedes".split(" "));
+    analisis.buscar = (campoDe(nota, "Qué quiere Sanmi") || titulo).toLowerCase().split(/[^a-záéíóúñü0-9]+/)
+      .filter((w) => w.length >= 4 && !vacias.has(w)).sort((a, b) => b.length - a.length).slice(0, 3).join(" ");
+  }
+
+  // 2) Notas relacionadas (búsqueda en el cuaderno, sin IA).
+  let relacionadas: string[] = [];
+  try { relacionadas = await notasRelacionadas(env, (analisis.buscar || "").split(/\s+/), clave); } catch { /* nada */ }
+
+  // 3) A quién le toca y cuándo.
+  const turno = siguienteTurno(para);
+  const cuando = turno ? `${turno.quien} a las ${turno.hora}` : `${para} en su próximo turno`;
+
+  // 4) Dejarlo escrito en el recado (firmado como Guardián) y avisar.
+  const lineas = [
+    MARCA + " (automático)",
+    `- **Qué se pide:** ${analisis.resumen}`,
+    `- **Le toca a:** ${cuando}. Si es urgente, dile a ${turno?.quien ?? para}: «revisa el buzón».`,
+    analisis.urgente ? "- **⚡ Urgente:** sí" : "",
+    analisis.necesita_sanmi ? "- **🔒 Necesita el «sí» de Sanmi** (gasta, publica, compra o borra)." : "",
+    relacionadas.length ? `- **Notas relacionadas:** ${relacionadas.join(", ")}` : "",
+    `- _Cerebro: ${r.ok ? r.proveedor : `sin IA, solo reglas (${(r.error ?? "").slice(0, 160)})`}_`,
+  ].filter(Boolean);
+  await agregar(env, clave, lineas.join("\n"), GUARDIAN_NOMBRE);
+  await avisar(env, `Buzon: ${de} -> ${para}${analisis.urgente ? " (URGENTE)" : ""}`,
+    `${titulo}\n${analisis.resumen}\nLe toca a: ${cuando}${analisis.necesita_sanmi ? "\nNecesita tu si" : ""}`, analisis.urgente);
+}
+
+// Notas relacionadas: lee las notas UNA vez y usa la palabra más específica (la que sale en menos notas, pero en alguna).
+async function notasRelacionadas(env: Env, palabras: string[], excluir: string): Promise<string[]> {
+  const ps = [...new Set(palabras.map((w) => w.toLowerCase()).filter((w) => w.length >= 4))].slice(0, 5);
+  if (!ps.length) return [];
+  const lista = (await listarTodo(env)).filter((o) => o.key.endsWith(".md") && !o.key.startsWith(VERSIONES) &&
+    !o.key.startsWith(PAPELERA) && !o.key.startsWith("buzon/recados/") && o.key !== excluir).slice(0, 300);
+  const hits: Record<string, string[]> = Object.fromEntries(ps.map((w) => [w, []]));
+  for (const o of lista) {
+    const obj = await env.NOTAS.get(o.key);
+    if (!obj) continue;
+    const t = (o.key + " " + (await obj.text())).toLowerCase();
+    for (const w of ps) if (t.includes(w)) hits[w].push(o.key);
+  }
+  const mejor = ps.filter((w) => hits[w].length).sort((a, b) => hits[a].length - hits[b].length)[0];
+  return mejor ? hits[mejor].slice(0, 4) : [];
+}
+
+// =====================================================================================================
+// VIGÍA DE CAMBIOS (versión propia de changedetection.io): cada 30 min revisa las páginas de vigia/urls.md y avisa si
+// cambian. Formato de vigia/urls.md: una línea por página «- https://... | nombre opcional». Máximo 15 páginas.
+// =====================================================================================================
+async function huella(txt: string): Promise<string> {
+  const b = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(txt));
+  return [...new Uint8Array(b)].map((x) => x.toString(16).padStart(2, "0")).join("");
+}
+
+function textoVisible(html: string): string {
+  return html.replace(/<script[\s\S]*?<\/script>|<style[\s\S]*?<\/style>|<!--[\s\S]*?-->/gi, " ")
+    .replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
+}
+
+async function vigia(env: Env): Promise<{ revisadas: number; cambios: string[]; errores: string[] }> {
+  const lista = await env.NOTAS.get("vigia/urls.md");
+  const out = { revisadas: 0, cambios: [] as string[], errores: [] as string[] };
+  if (!lista) return out;
+  const paginas = (await lista.text()).split("\n")
+    .map((l) => l.match(/^\s*[-*]\s*(https?:\/\/\S+)(?:\s*\|\s*(.+))?/))
+    .filter(Boolean).slice(0, 15) as RegExpMatchArray[];
+  const estadoObj = await env.NOTAS.get("vigia/.estado.json");
+  const estado = (estadoObj ? JSON.parse(await estadoObj.text()) : {}) as Record<string, { h: string; t: string; f: string }>;
+  for (const m of paginas) {
+    const url = m[1], nombre = (m[2] ?? url).trim();
+    try {
+      const r = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (vigia de Obsidian 2.0)" }, redirect: "follow" });
+      if (!r.ok) { out.errores.push(`${nombre}: ${r.status}`); continue; }
+      const txt = textoVisible(await r.text()).slice(0, 60000);
+      const h = await huella(txt);
+      out.revisadas++;
+      const antes = estado[url];
+      if (antes && antes.h !== h) {
+        let i = 0; while (i < antes.t.length && i < txt.length && antes.t[i] === txt[i]) i++;
+        const nuevo = txt.slice(Math.max(0, i - 60), i + 240);
+        out.cambios.push(nombre);
+        await agregar(env, "vigia/cambios.md", `## ${fechaMx()} · ${nombre}\n${url}\n> …${nuevo}…`, "Vigía");
+        await avisar(env, `Vigia: cambio en ${nombre}`, `${url}\n…${nuevo.slice(0, 200)}…`);
+      }
+      estado[url] = { h, t: txt.slice(0, 4000), f: fechaMx() };
+    } catch (e) { out.errores.push(`${nombre}: ${String(e).slice(0, 60)}`); }
+  }
+  await env.NOTAS.put("vigia/.estado.json", JSON.stringify(estado), { httpMetadata: { contentType: "application/json" } });
+  return out;
+}
