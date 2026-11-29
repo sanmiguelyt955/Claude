@@ -95,6 +95,20 @@ async function respaldar(env: Env, ruta: string): Promise<void> {
     httpMetadata: actual.httpMetadata,
     customMetadata: actual.customMetadata, // conserva quién escribió esa versión
   });
+  // Tope de versiones por nota: R2 gratis son 10 GB para notas Y videos juntos.
+  const vs = await listarTodo(env, `${VERSIONES}${ruta}/`);
+  if (vs.length > MAX_VERSIONES) {
+    const viejas = vs.map((o) => o.key).sort().slice(0, vs.length - MAX_VERSIONES);
+    await env.NOTAS.delete(viejas);
+  }
+}
+const MAX_VERSIONES = 30;
+
+function iguales(a: string, b: string): boolean { // comparación en tiempo constante
+  if (a.length !== b.length) return false;
+  let d = 0;
+  for (let i = 0; i < a.length; i++) d |= a.charCodeAt(i) ^ b.charCodeAt(i);
+  return d === 0;
 }
 
 // AUTOR: lo pone el servidor según la llave con la que se entró (no se puede escribir a mano dentro de la nota).
@@ -429,7 +443,7 @@ async function atender(request: Request, env: Env): Promise<Response> {
     const xkey = (request.headers.get("X-API-Key") ?? "").trim();
     const enRuta = p.startsWith("/mcp/") ? decodeURIComponent(p.slice(5)).trim() : "";
     const esMcp = p === "/mcp" || p === "/mcp/" || p.startsWith("/mcp/");
-    const llaveUsada = [enRuta, auth, xkey].find((k) => k && llaves.includes(k));
+    const llaveUsada = [enRuta, auth, xkey].find((k) => k && llaves.some((l) => iguales(k, l)));
     const llaveOk = Boolean(llaveUsada);
     if (esMcp && !llaveOk) {
       return new Response(JSON.stringify({ error: "Llave incorrecta o faltante" }), {
@@ -636,7 +650,7 @@ async function notasRelacionadas(env: Env, palabras: string[], excluir: string):
   const ps = [...new Set(palabras.map((w) => w.toLowerCase()).filter((w) => w.length >= 4))].slice(0, 5);
   if (!ps.length) return [];
   const lista = (await listarTodo(env)).filter((o) => o.key.endsWith(".md") && !o.key.startsWith(VERSIONES) &&
-    !o.key.startsWith(PAPELERA) && !o.key.startsWith("buzon/recados/") && o.key !== excluir).slice(0, 300);
+    !o.key.startsWith(PAPELERA) && !o.key.startsWith("buzon/recados/") && o.key !== excluir).slice(0, 40); // pocas: el plan gratis da 10 ms de CPU
   const hits: Record<string, string[]> = Object.fromEntries(ps.map((w) => [w, []]));
   for (const o of lista) {
     const obj = await env.NOTAS.get(o.key);

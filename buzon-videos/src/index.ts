@@ -12,7 +12,7 @@
 // 9 GB (se borran los más viejos para no salir del plan gratis de 10 GB).
 interface Env { VIDEOS: R2Bucket; CLAVE: string }
 
-const TOPE_BYTES = 9e9;
+const TOPE_BYTES = 8e9; // R2 gratis: 10 GB por CUENTA, compartidos con las notas de Obsidian 2.0
 const json = (d: unknown, status = 200) =>
   new Response(JSON.stringify(d, null, 1), { status, headers: { "content-type": "application/json; charset=utf-8" } });
 
@@ -92,11 +92,18 @@ export default {
       const clave = decodeURIComponent(url.pathname.slice("/video/".length));
       if (!clave.startsWith("videos/")) return json({ error: "clave inválida" }, 400);
       if (req.method === "GET") {
-        const obj = await env.VIDEOS.get(clave);
+        const obj = await env.VIDEOS.get(clave, { range: req.headers });   // Range: para reanudar descargas cortadas
         if (!obj) return json({ error: "no existe" }, 404);
-        return new Response(obj.body, {
-          headers: { "content-type": obj.httpMetadata?.contentType || "video/mp4", "content-length": String(obj.size) },
-        });
+        const h = new Headers({ "content-type": obj.httpMetadata?.contentType || "video/mp4", "accept-ranges": "bytes" });
+        const r = obj.range as { offset?: number; length?: number } | undefined;
+        if (req.headers.has("range") && r && r.offset !== undefined) {
+          const len = r.length ?? obj.size - r.offset;
+          h.set("content-range", `bytes ${r.offset}-${r.offset + len - 1}/${obj.size}`);
+          h.set("content-length", String(len));
+          return new Response(obj.body, { status: 206, headers: h });
+        }
+        h.set("content-length", String(obj.size));
+        return new Response(obj.body, { headers: h });
       }
       if (req.method === "DELETE") {
         await env.VIDEOS.delete(clave);

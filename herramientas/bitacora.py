@@ -25,7 +25,7 @@ def limpia(t):
 
 
 def firma(e):
-    """Lo esencial del error, para agrupar los que son el mismo aunque cambien detalles: la herramienta y las 3
+    """Lo esencial del error, para agrupar los que son el mismo aunque cambien detalles: la herramienta y las 2
     primeras palabras con sentido del texto (los números se vuelven N)."""
     pal = [w for w in re.findall(r"[a-záéíóúñ0-9]+", re.sub(r"\d+", "n", e.get("texto", "").lower()))
            if w not in ("el", "la", "de", "en", "con", "y", "a", "un", "una", "del", "los", "las")][:2]
@@ -42,8 +42,12 @@ def main():
     a = sys.argv[1:]
     if not a or a[0] in ("-h", "--help"):
         sys.exit(__doc__)
+    arreglo = ""
+    if "--arreglo" in a:                      # se saca primero, vaya donde vaya
+        i = a.index("--arreglo")
+        arreglo = a[i + 1] if i + 1 < len(a) else ""
+        a = a[:i] + a[i + 2:]
     if a[0] in ("error", "aprendizaje", "resuelto") and len(a) >= 3:
-        arreglo = a[a.index("--arreglo") + 1] if "--arreglo" in a else ""
         e = {"t": dt.datetime.now().isoformat(timespec="minutes"), "tipo": a[0], "herramienta": limpia(a[1]),
              "texto": limpia(a[2]), "arreglo": limpia(arreglo)}
         ARCH.parent.mkdir(parents=True, exist_ok=True)

@@ -51,4 +51,4 @@ flowchart LR
 ```
 
 **Cómo leerlo:** lo de la izquierda eres tú. Cloudflare es lo que trabaja aunque Claude esté apagado. La nube de Claude solo existe mientras hay una sesión abierta, por eso todo se sube a GitHub y a Obsidian.
-**Punto débil (auditoría n.º 1):** R2 tiene 10 GB para notas **y** videos juntos.
+**Arreglado (auditoría n.º 1):** R2 tiene 10 GB para notas y videos juntos; ahora el buzón topa en 8 GB y cada nota guarda máx. 30 versiones.

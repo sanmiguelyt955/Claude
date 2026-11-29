@@ -33,6 +33,8 @@
 6. **La clave de Obsidian se compara con `includes`, no en tiempo constante** (`obsidian-2-0/src/index.ts:433`). Los otros dos Workers ya usan `iguales()`; copiarla aquí son 6 líneas. El riesgo real es bajo porque la clave es larga.
 7. **El comentario de `firma()` dice «3 palabras» y el código usa 2** (`herramientas/bitacora.py:28-31`). Corregir el comentario.
 
+**Estado 29 nov:** los 7 puntos ya están arreglados y publicados (Obsidian d52b59e5, buzón 4b36ec97).
+
 **Veredicto:** está sano. Lo primero es el n.º 1 (tope de 10 GB compartido), y después las pruebas de los SRT.
 **Código que sobra:** casi nada; la función `iguales()` repetida en 2 Workers está bien así, porque cada uno se publica por separado.
 **No se revisó:** `sonido.py`, `motion.py`, `kubo.py` línea por línea (solo lo nuevo de montaje), la app web de Obsidian (`PAGINA`), `video-analyzer/`. No se corrió nada en Cloudflare.
