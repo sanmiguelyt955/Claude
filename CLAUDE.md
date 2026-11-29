@@ -1,5 +1,7 @@
 # Instrucciones permanentes
 
+- **NUNCA TE LIMITES CON NADA (cómo pensar, regla de Sanmi):** no te quedes con lo que te pidieron ni con 2-3 herramientas. Busca TODOS los repos, skills, conectores, APIs y páginas que ayuden directa o indirectamente, combínalos entre sí (repo×repo, repo×skill, repo×conector, skill×API, todos con todos) y propón la mejora más grande posible. Si crees que ya no hay más ideas, piensa otras: siempre hay. Lo único que no se rompe: las reglas de seguridad (no saltarse bloqueos, no gastar/publicar/borrar sin el sí de Sanmi, leer antes de instalar, no copiar código cerrado).
+
 - **Al empezar una sesión nueva:** corre `bash herramientas/arranque.sh` (ligero, ~20 s; `--completo` para lo pesado de video).
 - **IA con respaldo:** `herramientas/ia_respaldo.py` (Gemini → Workers AI gratis) en vez de llamar a Gemini directo.
 - **Recomienda sin que te pregunten:** al terminar cada tarea, cierra con 1-3 recomendaciones proactivas («El otro día… lo podemos mejorar», «Te recomiendo… por si lo ocupamos», o una idea nueva de la nada). Para buscarlas usa `python3 ../skillsommelier/improve.py`.

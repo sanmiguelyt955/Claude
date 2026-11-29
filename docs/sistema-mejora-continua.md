@@ -49,3 +49,39 @@ La idea de Sanmi: si siempre haces lo mismo, siempre tienes los mismos resultado
 - Saltarse logins, pagos o bloqueos.
 - Instalar cosas sin leerlas: SkillSommelier y REA las revisan primero.
 - Gastar dinero o créditos sin preguntar.
+
+## Segunda ronda «nunca te limites» (29 nov 2026)
+
+**Instaladas (17 más; 37 skills en total), todas revisadas por el filtro de seguridad:**
+- **mattpocock/skills (MIT):** grill-me, writing-for-agents, handoff, teach, wait-what, research, retro, triage, diagnosing-bugs, improve-codebase-architecture, to-spec, prototype, chief-of-staff.
+- **diagram-design (MIT):** 52 tipos de diagrama para notas y documentos.
+- **ponytail (MIT):** ponytail, ponytail-review y ponytail-audit. Es «el cambio más pequeño que resuelve todo» y una auditoría de repos.
+
+**No instaladas (y por qué):**
+- **last30days-skill:** 207 archivos y 20 MB que no se pudieron leer completos; el filtro marcó envío de llaves a APIs. Se hará nuestra versión con YTAPI + Firecrawl + Hacker News.
+- **Claude-BugHunter:** es para ataques de «red team»; no nos sirve y es riesgoso.
+- **El modo stealth de browser-use:** sirve para pasar bloqueos, lo cual va contra la regla.
+- **ECC continuous-learning-v2:** deja un observador en segundo plano que gasta tokens.
+
+**Para tu laptop o el VPS (no corren en la nube de Claude):**
+| Herramienta | Para qué | Dónde |
+|---|---|---|
+| t3code (MIT) | Controlar Claude Code desde el celular | Laptop |
+| orca (MIT) | Flota de agentes con tus suscripciones | Laptop o VPS |
+| Craft Anything (Apache-2.0) | Ver cómo funciona cualquier web, app o juego y hacer tu versión «en limpio» | Laptop |
+| CLI-Anything (Apache-2.0) | Volver cualquier programa (Blender, por ejemplo) un comando para agentes | Laptop o VPS |
+| Coolify (Apache-2.0) | Publicar servicios con un clic | VPS |
+| freellmapi (MIT) | Respaldo de IA con 87 proveedores gratis (solo para experimentar) | Laptop o VPS |
+| changedetection.io (Apache-2.0) | Vigía completo con navegador | VPS |
+| crawl4ai (Apache-2.0) | Respaldo de Firecrawl para leer páginas | Nube de Claude (pip) |
+| iFixAi (Apache-2.0) | Auditar si un agente hace lo que debe | Laptop |
+
+**Lección de Craft Anything para nuestro `reverse.py`:** el ciclo completo es estudiar → construir → **comparar con el original → refinar**. Lo siguiente es agregar a `reverse.py` un paso de comparación, con capturas de REA y de Playwright del original contra las de lo nuestro.
+
+**Nuevas combinaciones:**
+- **ponytail-audit + security-scan + REA:** auditoría completa de código, configuración y paquetes publicados.
+- **research / deep-research + last30days (versión propia) + improve.py:** tendencias de los últimos 30 días sobre tus temas, cada semana.
+- **diagram-design + Obsidian 2.0:** cada sistema documentado con su diagrama.
+- **to-spec + reverse.py + prototype + test-driven-development:** de la ficha a la especificación, luego a un prototipo y luego a la versión probada.
+- **chief-of-staff + improve.py + bitácora:** un resumen diario de prioridades.
+- **handoff + Obsidian 2.0:** traspaso entre sesiones y entre IAs sin perder contexto.
