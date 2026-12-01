@@ -627,14 +627,15 @@ async function guardian(env: Env, clave: string, autor: string) {
   try { relacionadas = await notasRelacionadas(env, (analisis.buscar || "").split(/\s+/), clave); } catch { /* nada */ }
 
   // 3) A quién le toca y cuándo.
-  const turno = siguienteTurno(para);
-  const cuando = turno ? `${turno.quien} a las ${turno.hora}` : `${para} en su próximo turno`;
+  const paraSanmi = /^sanmi$/i.test(para.trim()); // «Sanmi» NO es Sanmisito ni SanmIA (esas son IAs)
+  const turno = paraSanmi ? null : siguienteTurno(para);
+  const cuando = paraSanmi ? "Sanmi (necesita tu respuesta)" : turno ? `${turno.quien} a las ${turno.hora}` : `${para} en su próximo turno`;
 
   // 4) Dejarlo escrito en el recado (firmado como Guardián) y avisar.
   const lineas = [
     MARCA + " (automático)",
     `- **Qué se pide:** ${analisis.resumen}`,
-    `- **Le toca a:** ${cuando}. Si es urgente, dile a ${turno?.quien ?? para}: «revisa el buzón».`,
+    paraSanmi ? `- **Le toca a:** ${cuando}.` : `- **Le toca a:** ${cuando}. Si es urgente, dile a ${turno?.quien ?? para}: «revisa el buzón».`,
     analisis.urgente ? "- **⚡ Urgente:** sí" : "",
     analisis.necesita_sanmi ? "- **🔒 Necesita el «sí» de Sanmi** (gasta, publica, compra o borra)." : "",
     relacionadas.length ? `- **Notas relacionadas:** ${relacionadas.join(", ")}` : "",
@@ -679,6 +680,8 @@ function textoVisible(html: string): string {
 // Modos extra de una línea de vigia/urls.md (tercer campo, separado por «|»):
 //   enlaces=/model/   → avisa por NOMBRE de los enlaces que aparecen o desaparecen (modelos nuevos, lanzamientos)
 //   precios           → avisa cuando cambia el precio de un modelo (páginas con <h3 title="modelo"> y «$0.01/pic»)
+//   pregunta          → si hay enlaces NUEVOS, en vez de solo avisar deja un recado para Sanmi preguntando si se prueban
+//   urgente           → el aviso al celular sale con prioridad máxima
 function enlacesDe(crudo: string, parte: string): string[] {
   const s = new Set<string>();
   for (const m of crudo.matchAll(/(?:href="|<loc>)([^"<]+)/g)) {
@@ -698,6 +701,23 @@ function preciosDe(crudo: string): Record<string, string> {
   return out;
 }
 
+// El vigía te PREGUNTA: deja un recado para Sanmi (suena el timbre y el guardián lo ordena). No gasta nada: solo pide el «sí».
+async function preguntarASanmi(env: Env, nombre: string, url: string, avisos: string[], nuevos: string[], urgente: boolean) {
+  const modelos = nuevos.slice(0, 6).map((x) => x.split("/").pop());
+  const ruta = `buzon/recados/${fechaMx().replace(":", "")} - ${nombre} ${modelos[0]}.md`.replace(/[^\w .áéíóúñÁÉÍÓÚÑ/-]/g, "");
+  const cuerpo = [
+    `# ${urgente ? "🚨 URGENTE · " : ""}🆕 ¿Probamos lo nuevo de ${nombre}?`,
+    "- **De:** Vigía", "- **Para:** Sanmi", "- **Estado:** abierto", `- **Fecha:** ${fechaMx()}`,
+    `- **Qué quiere Sanmi:** decidir si se prueba(n) ${modelos.join(", ")}. Una prueba gasta créditos: no se hace sin tu «sí».`, "",
+    "## Lo que vio el vigía", ...avisos.map((a) => `- ${a}`), `- Página: ${url}`, "",
+    "## Lo que necesito de ti",
+    "- Dime **sí** o **no** (en el chat con Claude o escribiéndolo en «Respuestas»).",
+    "- Si dices sí: Claude te dice primero cuántos créditos gastará, hace UNA prueba a 1K y la compara con el modelo que usamos hoy.", "",
+    "## Respuestas", "",
+  ].join("\n");
+  await guardar(env, ruta, cuerpo, undefined, "Vigía", "creó");
+}
+
 type EstadoVigia = Record<string, { h: string; t: string; f: string; l?: string[]; p?: Record<string, string> }>;
 
 async function vigia(env: Env): Promise<{ revisadas: number; cambios: string[]; errores: string[] }> {
@@ -715,6 +735,7 @@ async function vigia(env: Env): Promise<{ revisadas: number; cambios: string[]; 
     const nombre = nombre0 || url;
     const parteEnlaces = opciones.find((o) => o.startsWith("enlaces="))?.slice(8);
     const vigilaPrecios = opciones.includes("precios");
+    const preguntar = opciones.includes("pregunta"), urgente = opciones.includes("urgente");
     try {
       const r = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (vigia de Obsidian 2.0)" }, redirect: "follow" });
       if (!r.ok) { out.errores.push(`${nombre}: ${r.status}`); continue; }
@@ -724,10 +745,11 @@ async function vigia(env: Env): Promise<{ revisadas: number; cambios: string[]; 
         const antes = estado[url];
         const ahora: EstadoVigia[string] = { h: "", t: "", f: fechaMx() };
         const avisos: string[] = [];
+        let nuevosEnlaces: string[] = [];
         if (parteEnlaces) {
           ahora.l = enlacesDe(crudo, parteEnlaces);
           if (antes?.l) {
-            const nuevos = ahora.l.filter((x) => !antes.l!.includes(x));
+            const nuevos = nuevosEnlaces = ahora.l.filter((x) => !antes.l!.includes(x));
             const quitados = antes.l.filter((x) => !ahora.l!.includes(x));
             if (nuevos.length) avisos.push(`🆕 Nuevos (${nuevos.length}): ${nuevos.slice(0, 25).map((x) => x.split("/").pop()).join(", ")}`);
             if (quitados.length) avisos.push(`🗑️ Quitados (${quitados.length}): ${quitados.slice(0, 25).map((x) => x.split("/").pop()).join(", ")}`);
@@ -746,7 +768,8 @@ async function vigia(env: Env): Promise<{ revisadas: number; cambios: string[]; 
         if (avisos.length) {
           out.cambios.push(nombre);
           await agregar(env, "vigia/cambios.md", `## ${fechaMx()} · ${nombre}\n${url}\n${avisos.map((x) => `- ${x}`).join("\n")}`, "Vigía");
-          await avisar(env, `Vigia: ${nombre}`, `${url}\n${avisos.join("\n").slice(0, 400)}`);
+          if (preguntar && nuevosEnlaces.length) await preguntarASanmi(env, nombre, url, avisos, nuevosEnlaces, urgente);
+          else await avisar(env, `Vigia: ${nombre}`, `${url}\n${avisos.join("\n").slice(0, 400)}`, urgente);
         }
         estado[url] = ahora;
         continue;
