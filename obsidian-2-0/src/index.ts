@@ -676,6 +676,30 @@ function textoVisible(html: string): string {
     .replace(/<[^>]+>/g, " ").replace(/&nbsp;/g, " ").replace(/\s+/g, " ").trim();
 }
 
+// Modos extra de una línea de vigia/urls.md (tercer campo, separado por «|»):
+//   enlaces=/model/   → avisa por NOMBRE de los enlaces que aparecen o desaparecen (modelos nuevos, lanzamientos)
+//   precios           → avisa cuando cambia el precio de un modelo (páginas con <h3 title="modelo"> y «$0.01/pic»)
+function enlacesDe(crudo: string, parte: string): string[] {
+  const s = new Set<string>();
+  for (const m of crudo.matchAll(/(?:href="|<loc>)([^"<]+)/g)) {
+    const ruta = m[1].replace(/&amp;/g, "&").replace(/^https?:\/\/[^/]+/, "").replace(/[?#].*$/, "").replace(/\/$/, "");
+    if (ruta.startsWith(parte)) s.add(ruta);
+  }
+  return [...s].sort();
+}
+
+function preciosDe(crudo: string): Record<string, string> {
+  const out: Record<string, string> = {};
+  const trozos = crudo.split(/<h3[^>]*\btitle="([^"]+)"/);
+  for (let i = 1; i < trozos.length; i += 2) {
+    const m = trozos[i + 1].slice(0, 6000).replace(/<[^>]+>/g, " ").match(/\$\s*([0-9]*\.?[0-9]+)\s*\/\s*([A-Za-z]+)/);
+    if (m) out[trozos[i]] = `$${m[1]}/${m[2]}`;
+  }
+  return out;
+}
+
+type EstadoVigia = Record<string, { h: string; t: string; f: string; l?: string[]; p?: Record<string, string> }>;
+
 async function vigia(env: Env): Promise<{ revisadas: number; cambios: string[]; errores: string[] }> {
   const lista = await env.NOTAS.get("vigia/urls.md");
   const out = { revisadas: 0, cambios: [] as string[], errores: [] as string[] };
@@ -684,15 +708,51 @@ async function vigia(env: Env): Promise<{ revisadas: number; cambios: string[]; 
     .map((l) => l.match(/^\s*[-*]\s*(https?:\/\/\S+)(?:\s*\|\s*(.+))?/))
     .filter(Boolean).slice(0, 15) as RegExpMatchArray[];
   const estadoObj = await env.NOTAS.get("vigia/.estado.json");
-  const estado = (estadoObj ? JSON.parse(await estadoObj.text()) : {}) as Record<string, { h: string; t: string; f: string }>;
+  const estado = (estadoObj ? JSON.parse(await estadoObj.text()) : {}) as EstadoVigia;
   for (const m of paginas) {
-    const url = m[1], nombre = (m[2] ?? url).trim();
+    const url = m[1];
+    const [nombre0, ...opciones] = (m[2] ?? url).split("|").map((x) => x.trim());
+    const nombre = nombre0 || url;
+    const parteEnlaces = opciones.find((o) => o.startsWith("enlaces="))?.slice(8);
+    const vigilaPrecios = opciones.includes("precios");
     try {
       const r = await fetch(url, { headers: { "User-Agent": "Mozilla/5.0 (vigia de Obsidian 2.0)" }, redirect: "follow" });
       if (!r.ok) { out.errores.push(`${nombre}: ${r.status}`); continue; }
-      const txt = textoVisible(await r.text()).slice(0, 60000);
-      const h = await huella(txt);
+      const crudo = await r.text();
       out.revisadas++;
+      if (parteEnlaces || vigilaPrecios) {
+        const antes = estado[url];
+        const ahora: EstadoVigia[string] = { h: "", t: "", f: fechaMx() };
+        const avisos: string[] = [];
+        if (parteEnlaces) {
+          ahora.l = enlacesDe(crudo, parteEnlaces);
+          if (antes?.l) {
+            const nuevos = ahora.l.filter((x) => !antes.l!.includes(x));
+            const quitados = antes.l.filter((x) => !ahora.l!.includes(x));
+            if (nuevos.length) avisos.push(`🆕 Nuevos (${nuevos.length}): ${nuevos.slice(0, 25).map((x) => x.split("/").pop()).join(", ")}`);
+            if (quitados.length) avisos.push(`🗑️ Quitados (${quitados.length}): ${quitados.slice(0, 25).map((x) => x.split("/").pop()).join(", ")}`);
+          }
+        }
+        if (vigilaPrecios) {
+          ahora.p = preciosDe(crudo);
+          if (antes?.p) {
+            const cambian = Object.entries(ahora.p).filter(([k, v]) => antes.p![k] !== undefined && antes.p![k] !== v)
+              .map(([k, v]) => `${k}: ${antes.p![k]} → ${v}`);
+            const conPrecioNuevo = Object.keys(ahora.p).filter((k) => antes.p![k] === undefined);
+            if (cambian.length) avisos.push(`💲 Precio cambió: ${cambian.slice(0, 20).join("; ")}`);
+            if (conPrecioNuevo.length) avisos.push(`🆕 Con precio nuevo: ${conPrecioNuevo.slice(0, 25).map((k) => `${k} ${ahora.p![k]}`).join(", ")}`);
+          }
+        }
+        if (avisos.length) {
+          out.cambios.push(nombre);
+          await agregar(env, "vigia/cambios.md", `## ${fechaMx()} · ${nombre}\n${url}\n${avisos.map((x) => `- ${x}`).join("\n")}`, "Vigía");
+          await avisar(env, `Vigia: ${nombre}`, `${url}\n${avisos.join("\n").slice(0, 400)}`);
+        }
+        estado[url] = ahora;
+        continue;
+      }
+      const txt = textoVisible(crudo).slice(0, 60000);
+      const h = await huella(txt);
       const antes = estado[url];
       if (antes && antes.h !== h) {
         let i = 0; while (i < antes.t.length && i < txt.length && antes.t[i] === txt[i]) i++;

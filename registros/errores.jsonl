@@ -9,3 +9,4 @@
 {"t": "2026-11-29T08:07", "tipo": "resuelto", "herramienta": "Kubo", "texto": "Faltan: partículas/íconos flotantes", "arreglo": "partículas/signos (tarea 15), barrido y cámara lenta (29 nov)"}
 {"t": "2026-11-29T09:20", "tipo": "aprendizaje", "herramienta": "ponytail-audit", "texto": "auditoría: tope R2 de 10 GB compartido entre notas y buzón es el riesgo n.1", "arreglo": ""}
 {"t": "2026-11-29T09:31", "tipo": "resuelto", "herramienta": "ponytail-audit", "texto": "7 hallazgos arreglados: tope R2, versiones máx 30, guardián 40 notas, bitácora args, Range, iguales(), comentario", "arreglo": ""}
+{"t": "2026-12-01T04:17", "tipo": "aprendizaje", "herramienta": "APIMart", "texto": "gpt-image-2-ext, 2.5-ext y 2.6-ext cuestan igual a 1K (0.085) pero a 2K/4K el 2.0 es más barato (0.15/0.22 vs 0.30/0.40)", "arreglo": ""}
