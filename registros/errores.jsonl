@@ -11,3 +11,4 @@
 {"t": "2026-11-29T09:31", "tipo": "resuelto", "herramienta": "ponytail-audit", "texto": "7 hallazgos arreglados: tope R2, versiones máx 30, guardián 40 notas, bitácora args, Range, iguales(), comentario", "arreglo": ""}
 {"t": "2026-12-01T04:17", "tipo": "aprendizaje", "herramienta": "APIMart", "texto": "gpt-image-2-ext, 2.5-ext y 2.6-ext cuestan igual a 1K (0.085) pero a 2K/4K el 2.0 es más barato (0.15/0.22 vs 0.30/0.40)", "arreglo": ""}
 {"t": "2026-12-01T04:33", "tipo": "aprendizaje", "herramienta": "vigía", "texto": "Sanmi vs Sanmisito: el turno se confundía por empezar igual (sanm); ahora Para: Sanmi se trata aparte", "arreglo": ""}
+{"t": "2026-12-03T23:34", "tipo": "aprendizaje", "herramienta": "vigía", "texto": "Nuevo detallesFaltantes(): revisa diario notas recientes y marca líneas con 'el modelo/la herramienta/el campo' sin nombre exacto; escribe buzon/detalles-faltantes.md (Worker abf76af2)", "arreglo": ""}
