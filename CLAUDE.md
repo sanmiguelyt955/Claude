@@ -4,6 +4,7 @@
 
 - **Al empezar una sesión nueva:** corre `bash herramientas/arranque.sh` (ligero, ~20 s; `--completo` para lo pesado de video).
 - **Cola de trabajos:** al empezar, revisa en Obsidian 2.0 `trabajos/pendientes/` (formato en `trabajos/LEEME.md`); haz los que no necesitan el «sí» de Sanmi y muévelos a `trabajos/hechos/`.
+- **Cada detalle especificado (regla de Sanmi):** al guardar en Obsidian o en el repo, escribe nombres exactos tal como se teclean (ids de modelo, campos, comandos, rutas), valores con unidad, qué NO está confirmado, dónde/cuándo se comprobó y qué hacer si falla; que no queden dudas. Detalle en Obsidian `memoria/LEEME-para-IAs.md` regla 11.
 - **Imágenes (APIMart):** usa `gpt-image-2.6-ext` a 1K (no 2K ni 4K; cuestan igual que los anteriores a 1K). Elige la variante por uso: **flare** (rápida: borradores, muchas ideas) o **sunburst** (detalle, producto, logos, editar la misma imagen varias veces). Si el vigía deja un recado «¿probamos el modelo nuevo?», no gastes créditos hasta que Sanmi diga sí. **Nombre exacto en el conector APIMART (`crear_imagen`, campo `model`):** `gpt-image-2.6-sunburst` o `gpt-image-2.6-flare`; sin `model` usa flux-schnell (el base). Si falla, prueba con `-ext` y anótalo en Obsidian `buzon/capacidades.md`.
 - **Diagramas:** úsalos (Mermaid) cuando ayuden a entender; pesan muy poco (~1-2 KB).
 - **IA con respaldo:** `herramientas/ia_respaldo.py` (10 IAs gratis de la mejor a la peor: Gemini → NVIDIA → OpenRouter → GitHub → Groq → Mistral → Cohere → OVH → Workers AI → Kilo; `--lista`) en vez de llamar a Gemini directo.
