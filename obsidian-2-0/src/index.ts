@@ -420,7 +420,7 @@ export default {
     ctx.waitUntil(vigia(env));
     // Una vez al día (8:00 de Monterrey = 14:00 UTC): recordatorio de recados olvidados.
     const t = new Date(evento.scheduledTime);
-    if (t.getUTCHours() === 14 && t.getUTCMinutes() < 30) ctx.waitUntil(recordatorio(env));
+    if (t.getUTCHours() === 14 && t.getUTCMinutes() < 30) { ctx.waitUntil(recordatorio(env)); ctx.waitUntil(detallesFaltantes(env)); }
   },
 
   async fetch(request: Request, env: Env, ctx: ExecutionContext): Promise<Response> {
@@ -478,6 +478,7 @@ async function atender(request: Request, env: Env): Promise<Response> {
       return json(await preguntarIA(env, pregunta, max_palabras ?? 400));
     }
     if (p === `${prefijoApi}vigia` && request.method === "POST") return json(await vigia(env));
+    if (p === `${prefijoApi}detalles` && request.method === "POST") return json(await detallesFaltantes(env));
     if (p === `${prefijoApi}recordatorio` && request.method === "POST") return json(await recordatorio(env));
     if (p.startsWith(prefijoApi)) return api(request, env, p.slice(prefijoApi.length), url);
 
@@ -791,6 +792,37 @@ async function vigia(env: Env): Promise<{ revisadas: number; cambios: string[]; 
   return out;
 }
 
+
+// =====================================================================================================
+// DETALLES FALTANTES (regla 11 de memoria/LEEME-para-IAs.md): una vez al día revisa las notas tocadas en las últimas 25 h
+// y marca las líneas que hablan de «el modelo», «la herramienta», «el campo»… sin ningún nombre exacto (sin `código`,
+// «comillas» ni "comillas" en la misma línea). Solo señala: la nota se completa a mano. Resultado: buzon/detalles-faltantes.md
+// =====================================================================================================
+const VAGO = /\b(el|la|los|las|este|esta|ese|esa)\s+(modelo|herramienta|conector|comando|campo|variante|script|archivo)s?\b/i;
+const SIN_REVISAR = [VERSIONES, PAPELERA, "vigia/", "buzon/recados/", "buzon/detalles-faltantes.md", "buzon/pendientes.md", "transcripciones/", "2do cerebro", "archivos/", "memoria/LEEME-para-IAs.md"];
+
+async function detallesFaltantes(env: Env): Promise<{ notas: number; lineas: number }> {
+  const desde = Date.now() - 25 * 3600 * 1000;
+  const recientes = (await listarTodo(env)).filter((o) => o.key.endsWith(".md") && o.uploaded.getTime() >= desde
+    && !SIN_REVISAR.some((x) => o.key.startsWith(x))).slice(0, 40);
+  const hallazgos: string[] = [];
+  let lineas = 0;
+  for (const o of recientes) {
+    const obj = await env.NOTAS.get(o.key);
+    if (!obj) continue;
+    const malas = (await obj.text()).split("\n").filter((l) => !l.startsWith("#") && VAGO.test(l) && !/[`«»"]/.test(l));
+    if (!malas.length) continue;
+    lineas += malas.length;
+    hallazgos.push(`- **${o.key}** (${malas.length}): ${malas.slice(0, 3).map((l) => `«${l.trim().slice(0, 110)}»`).join(" · ")}`);
+  }
+  const cuerpo = [`# Detalles que faltan (${fechaMx()})`, "",
+    "Líneas de notas recientes que hablan de un modelo, herramienta, conector, campo o comando **sin su nombre exacto** (regla 11 de `memoria/LEEME-para-IAs.md`). Se reescribe cada día. Completa la nota con el nombre tal como se teclea, o escribe «falta confirmar: …».", "",
+    ...(hallazgos.length ? hallazgos : ["- Ninguna: todo con su nombre exacto. ✅"])].join("\n");
+  await env.NOTAS.put("buzon/detalles-faltantes.md", cuerpo, { httpMetadata: { contentType: "text/markdown; charset=utf-8" },
+    customMetadata: { autor: GUARDIAN_NOMBRE, fecha: fechaMx(), modo: "reescribió" } });
+  if (hallazgos.length) await avisar(env, `Notas: ${lineas} detalles sin nombre exacto`, hallazgos.slice(0, 5).join("\n").slice(0, 400) + "\n\nLista: buzon/detalles-faltantes.md");
+  return { notas: hallazgos.length, lineas };
+}
 
 // =====================================================================================================
 // RECORDATORIO DIARIO (proactivo): recados abiertos o esperando que llevan más de 2 días sin moverse.
