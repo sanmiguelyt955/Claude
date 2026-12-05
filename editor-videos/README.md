@@ -7,7 +7,7 @@ añadir a la pantalla de inicio como una app. Código propio, hecho desde cero.
 flowchart LR
   Cel["📱 App en el iPhone<br/>(GitHub Pages)"] -- "moldes y textos" --> Con["☁️ Conector<br/>(Cloudflare Worker + KV)"]
   Claude["🤖 Claude Desktop / claude.ai"] -- "MCP: crear y cambiar moldes" --> Con
-  Cel -- "enlace de canción (opcional)" --> Srv["🎵 Servidor de canciones<br/>(yt-dlp, sin publicar)"]
+  Cel -- "enlace de canción (opcional)" --> Srv["🎵 Servidor de canciones<br/>(yt-dlp en Render)"]
   Cel -- "1.ª vez: modelo de IA (67 MB)" --> HF["Hugging Face"]
 ```
 
@@ -43,9 +43,11 @@ en la ruta (la clave NO está en el repositorio):
 Fusión: gana la versión más nueva de cada molde; lo borrado no revive.
 
 ## Servidor de canciones (`servidor-canciones/`)
-Python + yt-dlp con Dockerfile. **No está publicado.** Para usarlo hay que subirlo a un
-hosting (Render, Fly, etc.) con la variable `CLAVE`, y pegar `https://servidor/<CLAVE>`
-en **Moldes → Conexiones → Servidor de canciones**. Descarga solo audio que tengas
+Python + yt-dlp con Dockerfile. Publicado en Render (plan gratis) como
+`servidor-canciones-editor`, con la variable secreta `CLAVE`. En la app se pega
+`https://servidor-canciones-editor.onrender.com/<CLAVE>` en **Moldes → Conexiones →
+Servidor de canciones**. El plan gratis se duerme tras 15 min sin uso (la primera
+descarga tarda ~1 min). YouTube bloquea servidores en la nube. Descarga solo audio que tengas
 derecho a usar.
 
 ## Privacidad
