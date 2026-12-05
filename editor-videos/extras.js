@@ -198,7 +198,8 @@ const VERSIONES = /\b(cover|remix|sped|slowed|8d|karaoke|instrumental|nightcore|
 /** Busca en SoundCloud y Audius la misma canción que un resultado de YouTube (YouTube no deja bajar su audio desde la nube). */
 async function buscarEquivalente(x) {
   const base = limpiarTitulo(x.titulo), autor = String(x.artista || '').replace(/\s*-\s*Topic$|VEVO$/i, '').trim();
-  const q = !autor || normalizar(base).includes(normalizar(autor)) ? base : `${autor} ${base}`;
+  // «Artista – Canción» ya trae el artista: el canal suele ser de letras o de fans, no se añade
+  const q = !autor || /\s[-–—]\s/.test(base) || normalizar(base).includes(normalizar(autor)) ? base : `${autor} ${base}`;
   const quiere = palabrasDe(q), versionOriginal = VERSIONES.test(x.titulo);
   const fuentes = await Promise.allSettled([servidor() ? buscarMusica(q, 'soundcloud') : Promise.resolve([]), buscarMusica(q, 'audius')]);
   const cands = fuentes.flatMap((f) => f.value || []).map((c) => {
@@ -211,24 +212,30 @@ async function buscarEquivalente(x) {
   }).sort((a, b) => b.puntos - a.puntos);
   return { q, cands };
 }
+async function bajarUno(x, avance) {
+  if (x.url) return bajarConAvance(x.url, avance);
+  const blob = await x.bajar(); const ext = (blob.type.split('/')[1] || 'mp3').replace('mpeg', 'mp3').split(';')[0];
+  return { blob, nombre: `${x.titulo}${x.artista ? ' – ' + x.artista : ''}${x.licencia ? ' (' + x.licencia + ')' : ''}.${ext}` };
+}
 async function guardarResultado(x, b, barra) {
   const avance = (v) => { barra.hidden = false; barra.value = v; };
-  let blob, nombre, aviso = '';
+  let res, aviso = '';
   if (x.yt) {
     b.textContent = 'Buscando…';
     const { q, cands } = await buscarEquivalente(x);
-    const mejor = cands[0];
-    if (!mejor || mejor.puntos < 0.6) {
-      const e = new Error(`YouTube no deja bajar su audio desde la nube, y no encontré «${q}» igual en SoundCloud ni Audius. Abajo tienes lo más parecido.`);
+    const buenos = cands.filter((c) => c.puntos >= 0.6).slice(0, 5); const fallos = [];
+    b.textContent = 'Descargando…';
+    for (const c of buenos) {
+      try { res = await bajarUno(c, avance); aviso = ` YouTube no deja bajarla desde la nube: es la misma canción desde ${c.fuente} («${c.titulo}${c.artista ? ' – ' + c.artista : ''}»).`; break; }
+      catch (e) { fallos.push(e.message); }
+    }
+    if (!res) {
+      const e = new Error(`YouTube no deja bajar su audio desde la nube, y no pude bajar «${q}» igual de SoundCloud ni Audius${fallos.some((f) => /DRM/i.test(f)) ? ' (la copia de SoundCloud está protegida)' : ''}. Abajo tienes lo más parecido.`);
       e.cands = cands.slice(0, 6); throw e;
     }
-    x = mejor; aviso = ` YouTube no deja bajarla desde la nube: es la misma canción desde ${mejor.fuente}.`;
-  }
-  b.textContent = 'Descargando…';
-  if (x.url) ({ blob, nombre } = await bajarConAvance(x.url, avance));
-  else { blob = await x.bajar(); const ext = (blob.type.split('/')[1] || 'mp3').replace('mpeg', 'mp3').split(';')[0]; nombre = `${x.titulo}${x.artista ? ' – ' + x.artista : ''}${x.licencia ? ' (' + x.licencia + ')' : ''}.${ext}`; }
+  } else { b.textContent = 'Descargando…'; res = await bajarUno(x, avance); }
   avance(1);
-  await guardarCancionEnLib(blob, nombre, await duracionDe(blob), null); dibujarCanciones();
+  await guardarCancionEnLib(res.blob, res.nombre, await duracionDe(res.blob), null); dibujarCanciones();
   return 'Canción guardada. Márcale el drop en Drop Editor.' + aviso;
 }
 function pintarResultados(cont, xs, conFuente = true) {
