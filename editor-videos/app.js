@@ -1286,7 +1286,21 @@ $('#btn-sincronizar').onclick = () => sincronizar(false);
 $('#conexion-claude').value = leer('ev_conexion', '');
 $('#conexion-claude').onchange = (e) => { guardar('ev_conexion', e.target.value.trim()); sincronizar(false); };
 $('#servidor-canciones').value = leer('ev_srv_canciones', '');
-$('#servidor-canciones').onchange = (e) => guardar('ev_srv_canciones', e.target.value.trim());
+$('#servidor-canciones').oninput = $('#servidor-canciones').onchange = (e) => guardar('ev_srv_canciones', e.target.value.trim());
+$('#conexion-claude').oninput = (e) => guardar('ev_conexion', e.target.value.trim());
+$('#btn-probar-srv').onclick = async () => {
+  const est = $('#estado-srv'), b = $('#btn-probar-srv'); guardar('ev_srv_canciones', $('#servidor-canciones').value.trim());
+  const srv = servidor(); if (!srv) { est.textContent = 'Pega primero la dirección del servidor.'; return; }
+  if (!/^https:\/\/[^/]+\/.+/.test(srv)) { est.textContent = 'Falta la clave: la dirección debe terminar en onrender.com/ + tu clave.'; return; }
+  b.disabled = true; est.textContent = 'Guardado. Probando… (si el servidor dormía, tarda hasta 1 minuto)';
+  try {
+    const r = await fetch(`${srv}/buscar?q=${encodeURIComponent('lofi')}`);
+    if (r.status === 404 || r.status === 403) throw new Error('la clave no es correcta (revisa que esté completa)');
+    if (!r.ok) throw new Error('respondió ' + r.status);
+    const xs = await r.json(); est.textContent = `✓ Funciona: encontró ${xs.length} canciones de prueba. Ya puedes buscar en SoundCloud.`;
+  } catch (e) { est.textContent = 'No funcionó: ' + (e.message === 'Failed to fetch' || e.message === 'Load failed' ? 'no hay respuesta (revisa la dirección o inténtalo en un minuto)' : e.message); }
+  finally { b.disabled = false; }
+};
 
 /* ---------- exportación ---------- */
 const TAMANOS = { 480: [480, 854, 2.5e6], 720: [720, 1280, 5e6], 1080: [1080, 1920, 10e6], 1440: [1440, 2560, 20e6], 2160: [2160, 3840, 35e6] };

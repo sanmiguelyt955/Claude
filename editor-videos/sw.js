@@ -1,5 +1,5 @@
 /* Service worker: deja la app disponible sin conexión (solo guarda los archivos de la app, nunca tus videos). */
-const VERSION = 'editor-v5';
+const VERSION = 'editor-v5.1';
 const ARCHIVOS = ['./', './index.html', './style.css', './app.js', './extras.js', './separador.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
