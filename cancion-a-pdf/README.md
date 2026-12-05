@@ -51,9 +51,25 @@ Luego: elige el video, escribe el título, opcionalmente pega la letra, y pulsa 
 
 ## Usar desde el celular
 
-**En casa (misma red Wi-Fi):** en el computador ejecuta
-`CANCION_HOST=0.0.0.0 python app_web.py` (en Windows: `set CANCION_HOST=0.0.0.0` y luego `python app_web.py`)
-y abre en el celular `http://IP_DEL_COMPUTADOR:5057`. Desde el menú del navegador puedes "Añadir a pantalla de inicio".
+**En casa (misma red Wi-Fi), lo más fácil:**
+
+1. Instala una sola vez **Python** (en Windows marca "Add python.exe to PATH") y **ffmpeg**
+   (Windows: `winget install ffmpeg`; Mac: `brew install ffmpeg`).
+2. Abre el lanzador con doble clic:
+   - Windows: `iniciar.bat`
+   - Mac: `iniciar.command` (si no abre: clic derecho → Abrir)
+3. La primera vez instala todo (tarda unos minutos). Luego muestra la dirección y un **código QR**.
+4. Escanea el QR con la cámara del celular, conectado a la **misma Wi-Fi**.
+5. Deja la ventana abierta mientras uses la app.
+
+Si el celular no abre la página:
+- Windows: cuando aparezca el aviso del Firewall, permite el acceso en **Redes privadas**, y revisa que
+  tu Wi-Fi esté marcada como red privada (Configuración → Red e Internet → Wi-Fi → Propiedades).
+- Comprueba que el celular no esté usando datos móviles ni una red de invitados.
+- La primera transcripción descarga el modelo de Whisper (unos 500 MB con "Buena"); después ya no.
+
+Opcional: para pedir contraseña, define `CANCION_CLAVE` antes de iniciar
+(Windows: `set CANCION_CLAVE=tu_clave`; Mac: `export CANCION_CLAVE=tu_clave`).
 
 **En la nube:** usa el `Dockerfile` incluido (trae ffmpeg y los modelos ya descargados). Define siempre
 `CANCION_CLAVE` con una contraseña para que nadie más pueda usarla. El navegador la pide una vez.
@@ -79,6 +95,7 @@ python -m pytest -q tests
 | `convertidor.py` | Núcleo: ffmpeg, transcripción y generación de PDF |
 | `app_web.py` | Servidor web (Flask) |
 | `app_escritorio.py` | Ventana de escritorio (pywebview) |
+| `iniciar_red.py`, `iniciar.bat`, `iniciar.command` | Lanzadores para usarla desde el celular en casa |
 | `templates/index.html` | Interfaz |
 | `tests/` | Pruebas del núcleo |
 
