@@ -37,10 +37,10 @@ const FUENTES = {
 const DB = (() => {
   let p = null;
   const abrir = () => p || (p = new Promise((res, rej) => {
-    const r = indexedDB.open('editor-videos', 2);
+    const r = indexedDB.open('editor-videos', 3);
     r.onupgradeneeded = () => {
       const db = r.result;
-      for (const t of ['clips', 'canciones', 'avatares']) if (!db.objectStoreNames.contains(t)) db.createObjectStore(t, { keyPath: 'id' });
+      for (const t of ['clips', 'canciones', 'avatares', 'videos', 'medios']) if (!db.objectStoreNames.contains(t)) db.createObjectStore(t, { keyPath: 'id' });
     };
     r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
   }));
@@ -56,6 +56,7 @@ const DB = (() => {
     uno: (t, id) => op(t, 'readonly', (s) => s.get(id)),
     poner: (t, v) => op(t, 'readwrite', (s) => s.put(v)),
     quitar: (t, id) => op(t, 'readwrite', (s) => s.delete(id)),
+    claves: (t) => op(t, 'readonly', (s) => s.getAllKeys()),
   };
 })();
 
@@ -68,6 +69,8 @@ const R = {
   musica: null, // { libId, buffer, drop, nombre }
   sep: new Map(), // clipId → { voz, musica } (AudioBuffers)
   variante: 0, avatares: [], sel: -1, tapaSel: -1, ultimo: null,
+  sobre: new Map(), // id de capa encima → { el, gain } (clips) o { img } (imágenes)
+  sobreSel: -1, pistasBuf: new Map(), // id de pista → AudioBuffer
 };
 
 /* ---------- navegación ---------- */
@@ -83,6 +86,8 @@ function mostrar(v) {
   if (v === 'drop') dibujarSelectDrop();
   if (v === 'fotos') dibujarFotos();
   if (v === 'ajustes') dibujarMoldes();
+  if (v === 'publicar' && typeof dibujarPublicar === 'function') dibujarPublicar();
+  if (v === 'rayos' && typeof dibujarRayos === 'function') dibujarRayos();
 }
 document.addEventListener('click', (e) => { const b = e.target.closest('[data-ir]'); if (b) mostrar(b.dataset.ir); });
 
@@ -220,6 +225,7 @@ function conectar(i) {
 function calentar() {
   asegurarAudio();
   R.els.forEach((v, i) => { if (!v.src) return; conectar(i).gain.value = 0; const p = v.play(); if (p) p.then(() => { if (!R.playing || i !== R.activo) v.pause(); }).catch(() => {}); });
+  for (const o of R.sobre.values()) { if (!o.el) continue; o.gain.gain.value = 0; const p = o.el.play(); if (p) p.then(() => { if (!R.playing) o.el.pause(); }).catch(() => {}); }
 }
 function esperarEvento(el, ok, ms = 4000) {
   return new Promise((res) => {
@@ -274,6 +280,7 @@ async function irA(t) {
   t = clamp(t, 0, Math.max(0, R.total - 0.001)); const i = segEn(t), s = P.segs[i];
   await buscarEl(R.els[i], s.ini + (t - R.starts[i]) * s.vel);
   R.activo = i; R.t = t;
+  await Promise.all((P.sobre || []).map((z) => { const o = R.sobre.get(z.id); return o?.el && activaEn(z, t) ? buscarEl(o.el, localSobre(z, o.el, t)) : null; }));
 }
 function iniciarAudio(tSalida) {
   pararFuentes(); asegurarAudio();
@@ -299,6 +306,14 @@ function iniciarAudio(tSalida) {
     const g = actx.createGain(); g.gain.value = (P.origVol / 100) * (s.vol / 100); src.connect(g); g.connect(bus);
     src.start(t0 + (desde - tSalida), s.ini + (desde - ini) * s.vel); src.stop(t0 + (fin - tSalida)); fuentes.push(src);
   });
+  for (const pz of P.pistas || []) {
+    const buf = R.pistasBuf.get(pz.id); if (!buf) continue;
+    const largo = buf.duration - (pz.desde || 0); if (pz.start + largo <= tSalida || pz.start >= R.total) continue;
+    const src = actx.createBufferSource(); src.buffer = buf;
+    const g = actx.createGain(); g.gain.value = (pz.vol ?? 100) / 100; src.connect(g); g.connect(bus);
+    const espera = Math.max(0, pz.start - tSalida), dentro = Math.max(0, tSalida - pz.start);
+    src.start(t0 + espera, (pz.desde || 0) + dentro); src.stop(t0 + resta + 0.05); fuentes.push(src);
+  }
 }
 async function reproducir() {
   if (!P || !P.segs.length || R.playing) return;
@@ -316,10 +331,12 @@ async function reproducir() {
 function pausar() {
   R.playing = false; pararFuentes();
   for (const v of R.els) v.pause();
+  for (const o of R.sobre.values()) o.el?.pause();
 }
 /** Avanza el tiempo de salida y cambia de clip al llegar al final de cada uno. */
 function avanzar() {
   if (!R.playing || !P) return;
+  sincronizarSobre();
   const i = R.activo, s = P.segs[i], el = R.els[i]; if (!s) { pausar(); return; }
   R.t = R.starts[i] + (el.currentTime - s.ini) / s.vel;
   if (el.currentTime >= s.fin - 0.035 || el.ended) {
@@ -335,6 +352,94 @@ function avanzar() {
   }
 }
 setInterval(avanzar, 15);
+
+/* ---------- capas encima del video (clips e imágenes) ---------- */
+const activaEn = (z, t) => t >= z.start && (z.end == null || t < z.end);
+function localSobre(z, el, t) { const d = el.duration || 0; const l = (t - z.start) + (z.desde || 0); return d > 0.1 ? l % d : l; }
+async function prepararSobre() {
+  const ids = new Set((P.sobre || []).map((z) => z.id));
+  for (const [id, o] of R.sobre) if (!ids.has(id)) { o.el?.pause(); if (o.el) { o.el.removeAttribute('src'); o.el.load(); } R.sobre.delete(id); }
+  for (const z of P.sobre || []) {
+    if (R.sobre.has(z.id)) continue;
+    if (z.tipo === 'clip') {
+      const c = await infoClip(z.ref); if (!c) continue;
+      const el = document.createElement('video'); el.playsInline = true; el.setAttribute('playsinline', ''); el.preload = 'auto'; el.loop = true; el.src = c.url;
+      contVideos.appendChild(el); await esperarEvento(el, 'loadedmetadata', 8000);
+      asegurarAudio(); const src = actx.createMediaElementSource(el), g = actx.createGain(); g.gain.value = 0; src.connect(g); g.connect(bus);
+      R.sobre.set(z.id, { el, gain: g });
+    } else {
+      const m = await DB.uno('medios', z.ref); if (!m) continue;
+      const img = new Image(); img.src = URL.createObjectURL(m.blob); await img.decode().catch(() => {});
+      R.sobre.set(z.id, { img });
+    }
+  }
+}
+function sincronizarSobre() {
+  for (const z of P.sobre || []) {
+    const o = R.sobre.get(z.id); if (!o?.el) continue;
+    if (!activaEn(z, R.t)) { if (!o.el.paused) o.el.pause(); o.gain.gain.value = 0; continue; }
+    const quiere = localSobre(z, o.el, R.t);
+    if (Math.abs(o.el.currentTime - quiere) > 0.3) o.el.currentTime = quiere;
+    o.gain.gain.value = (z.vol ?? 0) / 100;
+    if (o.el.paused) o.el.play().catch(() => {});
+  }
+}
+function rectSobre(z, o) {
+  const fw = o.el ? o.el.videoWidth : o.img.naturalWidth, fh = o.el ? o.el.videoHeight : o.img.naturalHeight;
+  const w = (z.w / 100) * W, h = fw && fh ? w * fh / fw : w;
+  return { x: (z.x / 100) * W, y: (z.y / 100) * H, w, h };
+}
+function dibujarSobre(t) {
+  for (const z of P.sobre || []) {
+    const o = R.sobre.get(z.id); if (!o || !activaEn(z, t)) continue;
+    const fuente = o.el || o.img; if (o.el && o.el.readyState < 2) continue;
+    const r = rectSobre(z, o);
+    cx.save();
+    if (z.forma === 'circulo') { cx.beginPath(); cx.arc(r.x + r.w / 2, r.y + r.h / 2, Math.min(r.w, r.h) / 2, 0, Math.PI * 2); cx.clip(); }
+    else { rr(r.x, r.y, r.w, r.h, z.forma === 'recto' ? 0 : 18); cx.clip(); }
+    cx.drawImage(fuente, r.x, r.y, r.w, r.h); cx.restore();
+    if (z.borde) { cx.save(); cx.lineWidth = 6; cx.strokeStyle = '#ffffff'; if (z.forma === 'circulo') { cx.beginPath(); cx.arc(r.x + r.w / 2, r.y + r.h / 2, Math.min(r.w, r.h) / 2, 0, Math.PI * 2); } else rr(r.x, r.y, r.w, r.h, z.forma === 'recto' ? 0 : 18); cx.stroke(); cx.restore(); }
+  }
+}
+
+/* ---------- pistas de audio extra y efectos hechos con código ---------- */
+const SFX = { whoosh: 'Whoosh', pop: 'Pop', impacto: 'Impacto', subida: 'Subida', clic: 'Clic', ding: 'Ding' };
+const cacheSfx = new Map();
+function ruido(oac, seg) {
+  const b = oac.createBuffer(1, Math.ceil(seg * oac.sampleRate), oac.sampleRate), d = b.getChannelData(0);
+  for (let i = 0; i < d.length; i++) d[i] = Math.random() * 2 - 1;
+  const s = oac.createBufferSource(); s.buffer = b; return s;
+}
+/** Genera un efecto de sonido (sin archivos ni licencias: es síntesis). */
+async function bufferSfx(tipo) {
+  if (cacheSfx.has(tipo)) return cacheSfx.get(tipo);
+  const largo = { whoosh: 0.8, pop: 0.25, impacto: 1.2, subida: 2.2, clic: 0.08, ding: 1.4 }[tipo] || 0.5;
+  const sr = 44100, oac = new OfflineAudioContext(1, Math.ceil(largo * sr), sr), out = oac.createGain(); out.connect(oac.destination);
+  const env = (g, pico, ataque, caida) => { g.gain.setValueAtTime(0.0001, 0); g.gain.exponentialRampToValueAtTime(pico, ataque); g.gain.exponentialRampToValueAtTime(0.0001, caida); };
+  if (tipo === 'whoosh' || tipo === 'subida') {
+    const n = ruido(oac, largo), f = oac.createBiquadFilter(), g = oac.createGain(); f.type = 'bandpass'; f.Q.value = 1.2;
+    if (tipo === 'whoosh') { f.frequency.setValueAtTime(300, 0); f.frequency.exponentialRampToValueAtTime(3500, largo * 0.45); f.frequency.exponentialRampToValueAtTime(400, largo); env(g, 0.9, largo * 0.45, largo); }
+    else { f.frequency.setValueAtTime(200, 0); f.frequency.exponentialRampToValueAtTime(6000, largo); g.gain.setValueAtTime(0.0001, 0); g.gain.exponentialRampToValueAtTime(0.8, largo - 0.05); g.gain.linearRampToValueAtTime(0, largo); }
+    n.connect(f); f.connect(g); g.connect(out); n.start();
+    if (tipo === 'subida') { const o = oac.createOscillator(), go = oac.createGain(); o.type = 'sawtooth'; o.frequency.setValueAtTime(110, 0); o.frequency.exponentialRampToValueAtTime(880, largo); go.gain.setValueAtTime(0.0001, 0); go.gain.exponentialRampToValueAtTime(0.15, largo - 0.05); go.gain.linearRampToValueAtTime(0, largo); o.connect(go); go.connect(out); o.start(); }
+  } else if (tipo === 'pop') {
+    const o = oac.createOscillator(), g = oac.createGain(); o.frequency.setValueAtTime(900, 0); o.frequency.exponentialRampToValueAtTime(180, 0.08); env(g, 0.9, 0.005, 0.2); o.connect(g); g.connect(out); o.start();
+  } else if (tipo === 'impacto') {
+    const o = oac.createOscillator(), g = oac.createGain(); o.frequency.setValueAtTime(140, 0); o.frequency.exponentialRampToValueAtTime(38, 0.7); env(g, 1, 0.005, largo); o.connect(g); g.connect(out); o.start();
+    const n = ruido(oac, 0.4), f = oac.createBiquadFilter(), gn = oac.createGain(); f.type = 'lowpass'; f.frequency.value = 1800; env(gn, 0.7, 0.003, 0.35); n.connect(f); f.connect(gn); gn.connect(out); n.start();
+  } else if (tipo === 'clic') {
+    const n = ruido(oac, largo), f = oac.createBiquadFilter(), g = oac.createGain(); f.type = 'highpass'; f.frequency.value = 2500; env(g, 0.8, 0.001, 0.05); n.connect(f); f.connect(g); g.connect(out); n.start();
+  } else {
+    for (const [fr, v] of [[1320, 0.5], [2640, 0.2], [3960, 0.08]]) { const o = oac.createOscillator(), g = oac.createGain(); o.frequency.value = fr; env(g, v, 0.005, largo); o.connect(g); g.connect(out); o.start(); }
+  }
+  const b = await oac.startRendering(); cacheSfx.set(tipo, b); return b;
+}
+async function prepararPistas() {
+  for (const pz of P.pistas || []) {
+    if (R.pistasBuf.has(pz.id)) continue;
+    try { R.pistasBuf.set(pz.id, pz.tipo === 'sfx' ? await bufferSfx(pz.ref) : (await bufferCancion(pz.ref))?.buffer); } catch (e) { /* sin audio */ }
+  }
+}
 
 /* ---------- dibujo ---------- */
 function rr(x, y, w, h, r) {
@@ -386,12 +491,6 @@ function dibujarTapas(t) {
     cxTapa.drawImage(cv, x * k, y * k, w * k, h * k, 0, 0, sw, sh);
     cx.save(); rr(x, y, w, h, 10); cx.clip(); cx.imageSmoothingEnabled = true;
     cx.drawImage(lienzoTapa, 0, 0, sw, sh, x - 4, y - 4, w + 8, h + 8); cx.restore();
-  }
-  // contorno de la zona elegida, solo en la vista previa (nunca en el video exportado)
-  const z = !R.exporting && R.tapaSel != null && (P.tapas || [])[R.tapaSel];
-  if (z) {
-    cx.save(); cx.setLineDash([14, 10]); cx.lineWidth = 4; cx.strokeStyle = '#2f7cf6';
-    rr((z.x / 100) * W, (z.y / 100) * H, (z.w / 100) * W, (z.h / 100) * H, 10); cx.stroke(); cx.restore();
   }
 }
 function capaSimple(L, fam, texto) {
@@ -462,7 +561,9 @@ function cuadro() {
   if (P && P.segs.length) {
     const s = P.segs[R.activo], el = R.els[R.activo];
     if (s && el) dibujarVideo(el, s);
-    dibujarTapas(R.t); dibujarCapas(R.t);
+    dibujarSobre(R.t); dibujarTapas(R.t); dibujarCapas(R.t);
+    const zs = !R.exporting && pestana === 'extras' && P.sobre?.[R.sobreSel], os = zs && R.sobre.get(zs.id);
+    if (os) { const r = rectSobre(zs, os); cx.strokeStyle = '#2f7cf6'; cx.lineWidth = 4; cx.setLineDash([12, 8]); cx.strokeRect(r.x, r.y, r.w, r.h); cx.setLineDash([]); cx.fillStyle = '#2f7cf6'; cx.fillRect(r.x + r.w - 18, r.y + r.h - 18, 26, 26); }
     if (!R.exporting && pestana === 'tapar' && P.tapas[R.tapaSel]) {
       const z = P.tapas[R.tapaSel]; cx.strokeStyle = '#2f7cf6'; cx.lineWidth = 4; cx.setLineDash([12, 8]);
       cx.strokeRect(z.x / 100 * W, z.y / 100 * H, z.w / 100 * W, z.h / 100 * H); cx.setLineDash([]);
@@ -515,7 +616,7 @@ async function crearProyecto({ nombre, sel, k, molde = null, cancionId = null })
   P = {
     id: nuevoId('p'), nombre: nombre || 'Proyecto', creado: ahora(), actualizado: ahora(), segs,
     pools: { gancho: [...sel.gancho], cuerpo: [...sel.cuerpo], showcase: [...sel.showcase] },
-    texts: [], tapas: [], music: { libId: cancionId ?? molde?.music?.libId ?? null, vol: molde?.music?.vol ?? 80, start: molde?.music?.start || 0 },
+    texts: [], tapas: [], sobre: [], pistas: [], music: { libId: cancionId ?? molde?.music?.libId ?? null, vol: molde?.music?.vol ?? 80, start: molde?.music?.start || 0 },
     origVol: molde?.origVol ?? 0, fit: molde?.fit || 'cover', calidad: leer('ev_calidad', 1080), usados: [], moldeId: molde?.id || null,
   };
   await abrirProyecto(P);
@@ -530,13 +631,14 @@ async function crearProyecto({ nombre, sel, k, molde = null, cancionId = null })
 }
 async function abrirProyecto(p) {
   pausar(); P = p; R.sel = P.segs.length ? 0 : -1; R.tapaSel = -1; R.t = 0; R.activo = 0; R.variante = 0;
-  P.tapas ||= []; P.texts ||= []; P.usados ||= []; P.pools ||= { gancho: [], cuerpo: [], showcase: [] };
+  P.tapas ||= []; P.texts ||= []; P.usados ||= []; P.pools ||= { gancho: [], cuerpo: [], showcase: [] }; P.sobre ||= []; P.pistas ||= [];
+  R.sobreSel = -1; R.pistasBuf.clear();
   mostrar('editor'); activarPestana('clip');
   $('#ed-nombre').value = P.nombre;
-  await prepararSecuencia(); await ponerMusica(P.music.libId);
+  await prepararSecuencia(); await ponerMusica(P.music.libId); await prepararSobre(); await prepararPistas();
   await irA(0);
   $('#vacio').hidden = P.segs.length > 0;
-  dibujarEditor(); dibujarListaTextos(); dibujarTapasLista(); dibujarAudio(); dibujarMultiplicar(); dibujarCalidad();
+  dibujarEditor(); dibujarListaTextos(); dibujarTapasLista(); dibujarAudio(); dibujarMultiplicar(); dibujarCalidad(); dibujarExtras();
 }
 async function dibujarInicio() {
   const h = new Date().getHours();
@@ -668,6 +770,7 @@ function activarPestana(n) {
   for (const b of $$('.pestanas button')) b.classList.toggle('activa', b.dataset.tab === n);
   for (const p of $$('[data-panel]')) p.hidden = p.dataset.panel !== n;
   if (n === 'multiplicar') dibujarMultiplicar();
+  if (n === 'extras') dibujarExtras();
 }
 $$('.pestanas button').forEach((b) => { b.onclick = () => activarPestana(b.dataset.tab); });
 function dibujarEditor() {
@@ -874,6 +977,15 @@ $('#lista-tapas').addEventListener('click', (e) => {
   let arr = null;
   const pos = (e) => { const r = cv.getBoundingClientRect(); return { x: (e.clientX - r.left) / r.width * 100, y: (e.clientY - r.top) / r.height * 100 }; };
   cv.addEventListener('pointerdown', (e) => {
+    if (pestana === 'extras' && P) {
+      const p = pos(e);
+      const dentro = (z) => { const o = R.sobre.get(z.id); if (!o || !activaEn(z, R.t)) return false; const r = rectSobre(z, o); const x = p.x / 100 * W, y = p.y / 100 * H; return x >= r.x - 10 && x <= r.x + r.w + 10 && y >= r.y - 10 && y <= r.y + r.h + 10; };
+      let i = R.sobreSel; if (!P.sobre[i] || !dentro(P.sobre[i])) i = P.sobre.findIndex(dentro);
+      if (i < 0) return;
+      R.sobreSel = i; const z = P.sobre[i], r = rectSobre(z, R.sobre.get(z.id));
+      const esquina = p.x / 100 * W > r.x + r.w - 50 && p.y / 100 * H > r.y + r.h - 50;
+      arr = { sobre: true, i, esquina, p0: p, z0: { ...z } }; cv.setPointerCapture(e.pointerId); dibujarExtras(); return;
+    }
     if (pestana !== 'tapar' || !P) return;
     const p = pos(e); let i = R.tapaSel;
     const dentro = (z) => p.x >= z.x - 3 && p.x <= z.x + z.w + 3 && p.y >= z.y - 2 && p.y <= z.y + z.h + 2;
@@ -884,7 +996,8 @@ $('#lista-tapas').addEventListener('click', (e) => {
     arr = { i, esquina, p0: p, z0: { ...z } }; cv.setPointerCapture(e.pointerId); dibujarTapasLista();
   });
   cv.addEventListener('pointermove', (e) => {
-    if (!arr) return; const p = pos(e), z = P.tapas[arr.i], dx = p.x - arr.p0.x, dy = p.y - arr.p0.y;
+    if (!arr) return; const p = pos(e), z = (arr.sobre ? P.sobre : P.tapas)[arr.i], dx = p.x - arr.p0.x, dy = p.y - arr.p0.y;
+    if (arr.sobre) { if (arr.esquina) z.w = clamp(arr.z0.w + dx, 8, 100); else { z.x = clamp(arr.z0.x + dx, -20, 95); z.y = clamp(arr.z0.y + dy, -10, 95); } return; }
     if (arr.esquina) { z.w = clamp(arr.z0.w + dx, 4, 100 - z.x); z.h = clamp(arr.z0.h + dy, 2, 100 - z.y); }
     else { z.x = clamp(arr.z0.x + dx, 0, 100 - z.w); z.y = clamp(arr.z0.y + dy, 0, 100 - z.h); }
   });
@@ -1150,7 +1263,8 @@ function fusionar(a, b) {
     for (const x of xs) { const p = mapa.get(x.id); if (!p || (x.actualizado || 0) > (p.actualizado || 0)) mapa.set(x.id, x); }
     return [...mapa.values()].filter((x) => !(borrados[x.id] && borrados[x.id] >= (x.actualizado || 0)));
   };
-  return { moldes: unir([...(a.moldes || []), ...(b.moldes || [])]), textos: unir([...(a.textos || []), ...(b.textos || [])]), borrados };
+  const col = (k) => unir([...(a[k] || []), ...(b[k] || [])]);
+  return { moldes: col('moldes'), textos: col('textos'), publicaciones: col('publicaciones'), borrados };
 }
 let tSync = null;
 function sincronizarPronto() { clearTimeout(tSync); tSync = setTimeout(() => sincronizar(true), 1500); }
@@ -1159,10 +1273,11 @@ async function sincronizar(silencioso = false) {
   if (!base) { if (!silencioso) $('#estado-sync').textContent = 'Pega primero la dirección de conexión.'; return; }
   try {
     if (!silencioso) $('#estado-sync').textContent = 'Sincronizando…';
-    const r = await fetch(`${base}/api/datos`, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ moldes: leerMoldes(), textos: leerTextos(), borrados: leer('ev_borrados', {}) }) });
+    const r = await fetch(`${base}/api/datos`, { method: 'PUT', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ moldes: leerMoldes(), textos: leerTextos(), publicaciones: leer('ev_publicaciones', []), borrados: leer('ev_borrados', {}) }) });
     if (!r.ok) throw new Error(`respuesta ${r.status}`);
     const d = await r.json();
     guardar('ev_moldes', d.moldes); guardar('ev_textos', d.textos); guardar('ev_borrados', d.borrados);
+    if (Array.isArray(d.publicaciones)) { guardar('ev_publicaciones', d.publicaciones); if (!$('#v-publicar').hidden && typeof dibujarPublicar === 'function') dibujarPublicar(); }
     dibujarMoldes(); if (P) dibujarBiblioteca();
     $('#estado-sync').textContent = `Sincronizado: ${d.moldes.length} moldes y ${d.textos.length} textos (${new Date().toLocaleTimeString()}).`;
   } catch (err) { $('#estado-sync').textContent = 'No se pudo sincronizar: ' + err.message; }
@@ -1174,7 +1289,7 @@ $('#servidor-canciones').value = leer('ev_srv_canciones', '');
 $('#servidor-canciones').onchange = (e) => guardar('ev_srv_canciones', e.target.value.trim());
 
 /* ---------- exportación ---------- */
-const TAMANOS = { 480: [480, 854, 2.5e6], 720: [720, 1280, 5e6], 1080: [1080, 1920, 10e6] };
+const TAMANOS = { 480: [480, 854, 2.5e6], 720: [720, 1280, 5e6], 1080: [1080, 1920, 10e6], 1440: [1440, 2560, 20e6], 2160: [2160, 3840, 35e6] };
 function dibujarCalidad() { for (const b of $$('#calidad button')) b.classList.toggle('activa', +b.dataset.q === +P.calidad); }
 $('#calidad').addEventListener('click', (e) => { const q = e.target.dataset.q; if (!q) return; P.calidad = +q; guardar('ev_calidad', +q); dibujarCalidad(); guardarProyecto(); });
 function elegirMime() {
@@ -1233,6 +1348,7 @@ $('#btn-exportar').onclick = async () => {
     R.ultimo = r; const url = URL.createObjectURL(r.blob);
     $('#vista-final').src = url; Object.assign($('#btn-descargar'), { href: url, download: r.nombre }); $('#resultado').hidden = false;
     const k = claveCombinacion(P.segs); if (!P.usados.includes(k)) { P.usados.push(k); guardarProyecto(); }
+    registrarVideo(r).catch(() => {});
     estado(`Listo: ${r.nombre} (${(r.blob.size / 1048576).toFixed(1)} MB). Toca «Guardar / Compartir» y elige «Guardar video».`);
   } catch (err) { estado('No se pudo exportar: ' + (err?.message || err)); }
   finally { $('#btn-exportar').hidden = false; $('#btn-cancelar').hidden = true; prog.hidden = true; }
@@ -1317,7 +1433,7 @@ $('#btn-mult').onclick = async () => {
         else if (modoC === '__ninguna') R.musica = null;
         const r = await grabarVideo((v) => { prog.value = (i + v) / combos.length; }, `${P.nombre}-${i + 1}`);
         if (!r) break;
-        resultadosMult.push(r); P.usados.push(combos[i].clave); guardarProyecto();
+        resultadosMult.push(r); P.usados.push(combos[i].clave); guardarProyecto(); await registrarVideo(r).catch(() => {});
         const fila = document.createElement('div'); fila.className = 'resultado';
         const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(r.blob), download: r.nombre, textContent: 'Descargar' });
         const s = document.createElement('span'); s.textContent = `${r.nombre} · ${(r.blob.size / 1048576).toFixed(1)} MB`;

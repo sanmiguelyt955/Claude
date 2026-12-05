@@ -3,8 +3,11 @@
  *
  *  - /{CLAVE}/mcp        → servidor MCP (JSON-RPC por HTTP) para que Claude lea y cree moldes y textos.
  *  - /{CLAVE}/api/datos  → GET devuelve todo; PUT recibe lo del celular, lo fusiona y devuelve el resultado.
+ *  - /{CLAVE}/api/ocr       → POST {imagenes:[dataURL]} → textos que se ven en cada cuadro (Rayos X). IA de Workers AI.
+ *  - /{CLAVE}/api/detectar  → POST {audio: WAV en base64} (hasta ~30 s) → letra (Whisper) y canciones candidatas, verificadas con lrclib.net.
  *
- * Datos en KV (binding DATOS, llave "datos"): { moldes: [], textos: [], borrados: { id: fecha } }.
+ * Datos en KV (binding DATOS, llave "datos"): { moldes: [], textos: [], publicaciones: [], borrados: { id: fecha } }.
+ * Binding IA = Workers AI (cuota diaria gratis).
  * La CLAVE es un secreto del Worker (no está en este archivo). Quien no la sepa recibe 404.
  */
 
@@ -17,7 +20,7 @@ const nuevoId = (p) => p + ahora().toString(36) + Math.random().toString(36).sli
 /* ---------- datos ---------- */
 async function leerDatos(env) {
   const d = (await env.DATOS.get('datos', 'json')) || {};
-  return { moldes: d.moldes || [], textos: d.textos || [], borrados: d.borrados || {} };
+  return { moldes: d.moldes || [], textos: d.textos || [], publicaciones: d.publicaciones || [], borrados: d.borrados || {} };
 }
 async function guardarDatos(env, d) { await env.DATOS.put('datos', JSON.stringify(d)); return d; }
 
@@ -34,7 +37,8 @@ function fusionar(a, b) {
     }
     return [...mapa.values()].filter((x) => !(borrados[x.id] && borrados[x.id] >= (x.actualizado || 0)));
   };
-  return { moldes: unir([...(a.moldes || []), ...(b.moldes || [])]), textos: unir([...(a.textos || []), ...(b.textos || [])]), borrados };
+  const col = (k) => unir([...(a[k] || []), ...(b[k] || [])]);
+  return { moldes: col('moldes'), textos: col('textos'), publicaciones: col('publicaciones').slice(-500), borrados };
 }
 
 /* ---------- validación de moldes ---------- */
@@ -124,6 +128,14 @@ const TAPAS = {
     start: { type: 'number' }, end: { type: ['number', 'null'], description: 'null = todo el video.' },
   } },
 };
+const TOOLS_PUB = [
+  { name: 'listar_publicaciones', description: 'Lista los videos exportados desde la app: fecha planeada, red, texto (caption), estado, enlace, números (vistas, likes…) y la combinación de clips (gancho, cuerpo, showcase, canción). Sirve para ver qué gancho funciona mejor.', inputSchema: { type: 'object', properties: {} } },
+  { name: 'guardar_publicacion', description: 'Actualiza una publicación: números (por ejemplo sacados de vidIQ o Metricool), enlace, estado, fecha planeada, red o caption.', inputSchema: { type: 'object', required: ['id'], properties: {
+    id: { type: 'string' }, vistas: { type: 'number' }, likes: { type: 'number' }, comentarios: { type: 'number' }, compartidos: { type: 'number' },
+    url: { type: 'string' }, estado: { type: 'string', enum: ['plan', 'publicado'] }, fecha: { type: 'string', description: 'Fecha y hora ISO 8601.' },
+    caption: { type: 'string' }, red: { type: 'string', enum: ['tiktok', 'instagram', 'youtube', 'facebook'] },
+  } } },
+];
 const TOOLS = [
   { name: 'listar_moldes', description: 'Lista los moldes guardados (id, nombre, duración y textos).', inputSchema: { type: 'object', properties: {} } },
   { name: 'leer_molde', description: 'Devuelve un molde completo en JSON.', inputSchema: { type: 'object', required: ['id'], properties: { id: { type: 'string' } } } },
@@ -148,6 +160,72 @@ const TOOLS = [
   { name: 'borrar_texto', description: 'Quita un texto de la biblioteca.', inputSchema: { type: 'object', required: ['texto'], properties: { texto: { type: 'string' } } } },
 ];
 const INSTRUCCIONES = 'Conector del «Editor de videos» de Sanmi (app web en su iPhone). Aquí se guardan los MOLDES: plantillas de video vertical 720×1280. Un molde tiene una «estructura» (partes gancho → cuerpo → showcase con su duración, velocidad y zoom), textos y comentarios que aparecen en segundos concretos, zonas tapadas, el volumen del audio original y el de la canción. En la app se usa con «Usar molde»: se eligen clips para cada parte y luego «Multiplicar» crea muchos videos sin repetir combinación. El drop de la canción cae al empezar el primer showcase. Usa «||» dentro de un texto para variantes (video 1 usa la primera, video 2 la segunda…). Después de crear o cambiar algo, dile a Sanmi que toque «Sincronizar ahora» en la app (Ajustes → Conexiones).';
+
+/* ---------- IA (Workers AI) ---------- */
+const MODELO_VISION = '@cf/mistralai/mistral-small-3.1-24b-instruct';
+const MODELO_TEXTO = '@cf/qwen/qwen3.8-27b';
+const MODELO_VOZ = '@cf/openai/whisper-large-v3-turbo';
+function sacarJSON(t) {
+  const s = String(t || ''), i = s.indexOf('{'), j = s.lastIndexOf('}');
+  if (i < 0 || j <= i) return null;
+  try { return JSON.parse(s.slice(i, j + 1)); } catch { return null; }
+}
+const respuestaIA = (r) => r?.response ?? r?.choices?.[0]?.message?.content ?? '';
+async function leerCuadro(env, dataUrl) {
+  const pedido = 'Lee TODOS los textos superpuestos (rótulos, subtítulos, burbujas de comentario) en este cuadro de un video vertical. '
+    + 'Copia el texto exacto, con emojis si los hay. Ignora logos y textos de la interfaz de la app. '
+    + 'Responde SOLO JSON: {"textos":[{"texto":"","y":0,"tipo":"texto"}]} donde y es la altura del centro del texto en % (0 arriba, 100 abajo) '
+    + 'y tipo es "comentario" si está dentro de una burbuja blanca de comentario, si no "texto". Si no hay textos: {"textos":[]}.';
+  const r = await env.IA.run(MODELO_VISION, { messages: [{ role: 'user', content: [{ type: 'text', text: pedido }, { type: 'image_url', image_url: { url: dataUrl } }] }], max_tokens: 500 });
+  const j = sacarJSON(respuestaIA(r)) || { textos: [] };
+  return (Array.isArray(j.textos) ? j.textos : []).filter((x) => x && typeof x.texto === 'string' && x.texto.trim())
+    .slice(0, 8).map((x) => ({ texto: x.texto.trim().slice(0, 300), y: num(x.y, 35, 0, 100), tipo: x.tipo === 'comentario' ? 'comentario' : 'texto' }));
+}
+const palabras = (t) => String(t || '').toLowerCase().normalize('NFD').replace(/[\u0300-\u036f]/g, '').replace(/[^a-z0-9ñ\s]/g, ' ').split(/\s+/).filter((w) => w.length > 2);
+function coincidencia(letra, oida) {
+  const a = new Set(palabras(letra)), b = palabras(oida);
+  if (!b.length || !a.size) return 0;
+  return b.filter((w) => a.has(w)).length / b.length;
+}
+async function lrclib(params) {
+  const r = await fetch('https://lrclib.net/api/search?' + new URLSearchParams(params), { headers: { 'user-agent': 'editor-videos (https://github.com/sanmiguelyt955/claude)' } });
+  return r.ok ? r.json() : [];
+}
+async function porHuella(env, audioB64) {
+  // Opcional: solo si Sanmi guarda una clave de AudD (secreto AUDD). Reconoce también canciones sin letra.
+  if (!env.AUDD) return null;
+  const f = new FormData(); f.append('api_token', env.AUDD); f.append('audio', audioB64);
+  const r = await fetch('https://api.audd.io/', { method: 'POST', body: f }).then((x) => x.json()).catch(() => null);
+  const x = r?.result; return x?.title ? { titulo: x.title, artista: x.artist || '', coincidencia: 100, verificada: true, fuente: 'huella (AudD)' } : null;
+}
+async function detectarCancion(env, audioB64) {
+  const huella = await porHuella(env, audioB64);
+  if (huella) return { letra: '', idioma: '', candidatos: [huella] };
+  const voz = await env.IA.run(MODELO_VOZ, { audio: audioB64 });
+  const letra = String(voz?.text || '').trim(), idioma = voz?.transcription_info?.language || '';
+  if (palabras(letra).length < 4) return { letra, idioma, candidatos: [], aviso: 'No se entiende letra en este pedazo (puede ser instrumental). Prueba con otro tramo donde se cante.' };
+  const r = await env.IA.run(MODELO_TEXTO, { messages: [
+    { role: 'system', content: 'Eres experto en música de todo el mundo y en canciones virales de TikTok. Responde SOLO JSON: {"candidatos":[{"titulo":"","artista":""}]} con hasta 5 canciones cuya letra contenga el fragmento, la más probable primero. Si no sabes, {"candidatos":[]}.' },
+    { role: 'user', content: 'Fragmento de letra (transcrito automáticamente, puede tener errores): ' + letra.slice(0, 600) },
+  ], max_tokens: 400 });
+  const ideas = (sacarJSON(respuestaIA(r))?.candidatos || []).filter((c) => c?.titulo).slice(0, 5);
+  const salida = [];
+  for (const c of ideas) {
+    const xs = await lrclib({ track_name: c.titulo, artist_name: c.artista || '' }).catch(() => []);
+    const mejor = xs.map((x) => ({ x, p: coincidencia(x.plainLyrics, letra) })).sort((u, v) => v.p - u.p)[0];
+    salida.push({ titulo: mejor?.x?.trackName || c.titulo, artista: mejor?.x?.artistName || c.artista || '', coincidencia: Math.round((mejor?.p || 0) * 100), verificada: (mejor?.p || 0) >= 0.5 });
+  }
+  if (!salida.some((c) => c.verificada)) {
+    // segundo intento: buscar en lrclib por las palabras oídas
+    const xs = await lrclib({ q: palabras(letra).slice(0, 8).join(' ') }).catch(() => []);
+    for (const x of xs.slice(0, 10)) {
+      const p = coincidencia(x.plainLyrics, letra);
+      if (p >= 0.5) salida.push({ titulo: x.trackName, artista: x.artistName, coincidencia: Math.round(p * 100), verificada: true });
+    }
+  }
+  salida.sort((u, v) => (v.verificada - u.verificada) || (v.coincidencia - u.coincidencia));
+  return { letra, idioma, candidatos: salida.slice(0, 6) };
+}
 
 async function llamar(env, id, nombre, a) {
   const d = await leerDatos(env);
@@ -176,6 +254,21 @@ async function llamar(env, id, nombre, a) {
       return ok(id, 'Molde borrado.');
     }
     case 'listar_textos': return ok(id, d.textos.map((t) => t.texto));
+    case 'listar_publicaciones': {
+      const xs = d.publicaciones.slice().sort((u, v) => (v.fecha || '').localeCompare(u.fecha || ''));
+      return ok(id, xs.length ? xs.map(({ id: pid, nombre: n, fecha, red, estado, caption, url: u, vistas, likes, comentarios, compartidos, combo }) => ({ id: pid, video: n, fecha, red, estado, caption, url: u, vistas, likes, comentarios, compartidos, combo })) : 'Aún no hay videos exportados ni publicaciones.');
+    }
+    case 'guardar_publicacion': {
+      const p = d.publicaciones.find((x) => x.id === a.id); if (!p) throw new Error(`No existe la publicación «${a.id}». Usa listar_publicaciones.`);
+      for (const k of ['vistas', 'likes', 'comentarios', 'compartidos']) if (a[k] != null) p[k] = num(a[k], 0, 0, 1e12);
+      if (typeof a.url === 'string') p.url = a.url.slice(0, 500);
+      if (['plan', 'publicado'].includes(a.estado)) p.estado = a.estado;
+      if (typeof a.fecha === 'string' && !Number.isNaN(Date.parse(a.fecha))) p.fecha = new Date(a.fecha).toISOString();
+      if (typeof a.caption === 'string') p.caption = a.caption.slice(0, 2200);
+      if (['tiktok', 'instagram', 'youtube', 'facebook'].includes(a.red)) p.red = a.red;
+      p.actualizado = ahora(); await guardarDatos(env, d);
+      return ok(id, 'Publicación actualizada. Sanmi verá los números en Publicar → Estadísticas al sincronizar.');
+    }
     case 'guardar_texto': {
       const texto = String(a.texto || '').trim().slice(0, 500); if (!texto) throw new Error('Falta «texto».');
       const tid = 't:' + texto; d.textos = d.textos.filter((t) => t.id !== tid); d.textos.push({ id: tid, texto, actualizado: ahora() });
@@ -208,6 +301,23 @@ export default {
       return json({ error: 'Usa GET o PUT' }, 405);
     }
 
+    if (url.pathname === `${base}/api/ocr` && request.method === 'POST') {
+      if (!env.IA) return json({ error: 'Falta la IA en el conector.' }, 501);
+      let b; try { b = await request.json(); } catch { return json({ error: 'JSON no válido' }, 400); }
+      const imgs = (Array.isArray(b?.imagenes) ? b.imagenes : []).filter((x) => typeof x === 'string' && /^data:image\/(jpeg|png|webp);base64,/.test(x) && x.length < 700_000).slice(0, 12);
+      if (!imgs.length) return json({ error: 'Manda de 1 a 12 imágenes (data URL, menos de 500 KB cada una).' }, 400);
+      const salida = [];
+      for (const im of imgs) { try { salida.push(await leerCuadro(env, im)); } catch (e) { salida.push({ error: String(e.message || e).slice(0, 200) }); } }
+      return json({ cuadros: salida });
+    }
+    if (url.pathname === `${base}/api/detectar` && request.method === 'POST') {
+      if (!env.IA) return json({ error: 'Falta la IA en el conector.' }, 501);
+      let b; try { b = await request.json(); } catch { return json({ error: 'JSON no válido' }, 400); }
+      const audio = typeof b?.audio === 'string' ? b.audio : '';
+      if (audio.length < 2000 || audio.length > 5_500_000 || !/^[A-Za-z0-9+/=]+$/.test(audio.slice(0, 200))) return json({ error: 'Manda {audio: WAV en base64} de 5 a 30 segundos (máx. 4 MB).' }, 400);
+      try { return json(await detectarCancion(env, audio)); } catch (e) { return json({ error: 'No se pudo: ' + String(e.message || e).slice(0, 200) }, 502); }
+    }
+
     if (url.pathname !== `${base}/mcp`) return new Response('No encontrado', { status: 404 });
     if (request.method !== 'POST') return new Response('Usa POST (MCP por HTTP)', { status: 405 });
     let body; try { body = await request.json(); } catch { return err(null, 'JSON no válido', -32700); }
@@ -215,7 +325,7 @@ export default {
     if (method === 'initialize') return json({ jsonrpc: '2.0', id, result: { protocolVersion: '2025-03-26', capabilities: { tools: {} }, serverInfo: { name: 'editor-videos', version: '1.0.0' }, instructions: INSTRUCCIONES } });
     if (method?.startsWith('notifications/')) return new Response(null, { status: 202 });
     if (method === 'ping') return json({ jsonrpc: '2.0', id, result: {} });
-    if (method === 'tools/list') return json({ jsonrpc: '2.0', id, result: { tools: TOOLS } });
+    if (method === 'tools/list') return json({ jsonrpc: '2.0', id, result: { tools: [...TOOLS, ...TOOLS_PUB] } });
     if (method === 'tools/call') {
       try { return await llamar(env, id, params?.name || '', params?.arguments || {}); }
       catch (e) { return json({ jsonrpc: '2.0', id, result: { content: [{ type: 'text', text: 'Error: ' + e.message }], isError: true } }); }
@@ -224,4 +334,4 @@ export default {
   },
 };
 
-export { fusionar, limpiarMolde };
+export { fusionar, limpiarMolde, coincidencia, sacarJSON };

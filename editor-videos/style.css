@@ -170,3 +170,25 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
 .proyecto img{width:42px;height:74px;border-radius:8px;object-fit:cover;background:#000}
 .proyecto .info{flex:1;min-width:0}
 .proyecto .info b{display:block;overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+
+/* ---------- v5: Rayos X, Extras y Publicar ---------- */
+#menu .ancho{display:none}
+@media (min-width:900px){#menu .ancho{display:flex}}
+#menu button{position:relative}
+#menu button.con-aviso::after{content:"";position:absolute;top:4px;right:calc(50% - 16px);width:9px;height:9px;border-radius:50%;background:#ef4444;box-shadow:0 0 0 2px var(--fondo,#000)}
+.tarjeta.sel{outline:2px solid var(--acento)}
+.fila-rx{display:flex;gap:10px;align-items:flex-start}
+.fila-rx img{width:54px;height:96px;object-fit:cover;border-radius:8px;flex:none;background:#000}
+.fila-rx select{margin-top:6px}
+.fila-rx.gancho{border-left:4px solid var(--gancho)}.fila-rx.cuerpo{border-left:4px solid var(--cuerpo)}.fila-rx.showcase{border-left:4px solid var(--showcase)}
+#rx-video{width:100%;max-height:46vh;border-radius:12px;background:#000}
+.tarjeta.pub.vencida{outline:2px solid #ef4444}
+.tarjeta.pub.hecha{opacity:.7}
+.combo{font-size:12px;margin:4px 0}
+.barra-stat{display:grid;grid-template-columns:minmax(0,1.2fr) 1fr auto;gap:8px;align-items:center;font-size:13px;margin:6px 0}
+.barra-stat .nombre{overflow:hidden;text-overflow:ellipsis;white-space:nowrap}
+.barra-stat .barra{height:10px;border-radius:6px;background:var(--linea);overflow:hidden}
+.barra-stat .barra i{display:block;height:100%;background:var(--acento);border-radius:6px}
+.barra-stat .valor{color:var(--suave);font-size:12px;white-space:nowrap}
+.resultado{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--linea)}
+.resultado span{flex:1;min-width:0;font-size:14px}

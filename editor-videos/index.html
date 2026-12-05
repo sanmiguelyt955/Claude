@@ -23,7 +23,9 @@
   <button data-ir="clips"><i>▦</i><span>Clips</span></button>
   <button data-ir="canciones"><i>♪</i><span>Canciones</span></button>
   <button data-ir="drop"><i>✦</i><span>Drop</span></button>
-  <button data-ir="fotos"><i>◉</i><span>Fotos</span></button>
+  <button data-ir="rayos" class="ancho"><i>✧</i><span>Rayos X</span></button>
+  <button data-ir="publicar"><i>▤</i><span>Publicar</span></button>
+  <button data-ir="fotos" class="ancho"><i>◉</i><span>Fotos</span></button>
   <button data-ir="ajustes"><i>⚙</i><span>Ajustes</span></button>
 </nav>
 
@@ -44,6 +46,9 @@
   </div>
   <button id="btn-ir-multiplicar" class="tarjeta-accion">
     <i>⧉</i><span><b>Multiplicar videos</b><small>Combina tus clips sin repetir nunca la misma combinación.</small></span><i class="flecha">→</i>
+  </button>
+  <button class="tarjeta-accion" data-ir="rayos">
+    <i>✧</i><span><b>Rayos X</b><small>Copia la estructura, los textos y la canción de un video viral.</small></span><i class="flecha">→</i>
   </button>
 
   <div class="tres">
@@ -112,6 +117,7 @@
     <button data-tab="textos">Textos</button>
     <button data-tab="audio">Audio</button>
     <button data-tab="tapar">Tapar</button>
+    <button data-tab="extras">Extras</button>
     <button data-tab="multiplicar">Multiplicar</button>
     <button data-tab="exportar">Exportar</button>
   </div>
@@ -171,6 +177,25 @@
     <div id="lista-tapas" class="lista"></div>
   </div>
 
+  <!-- Extras: capas superpuestas y pistas de audio -->
+  <div class="panel" data-panel="extras" hidden>
+    <h3>Encima del video</h3>
+    <p class="nota">Un clip o una imagen (logo, captura, producto) encima del video. Arrástralo en la vista previa; la esquina inferior derecha cambia el tamaño.</p>
+    <div class="fila"><button id="btn-sobre-clip" class="btn">＋ Clip encima</button><label class="btn">＋ Imagen encima<input id="f-sobre-img" type="file" accept="image/*" hidden></label></div>
+    <div id="lista-sobre" class="lista"></div>
+    <hr>
+    <h3>Pistas de audio extra</h3>
+    <p class="nota">Además de la canción: efectos (whoosh, pop, impacto…), otra canción o tu voz grabada.</p>
+    <div class="fila">
+      <select id="sfx-tipo"><option value="whoosh">Whoosh</option><option value="pop">Pop</option><option value="impacto">Impacto</option><option value="subida">Subida (riser)</option><option value="clic">Clic</option><option value="ding">Ding</option></select>
+      <button id="btn-add-sfx" class="btn">＋ Aquí</button>
+      <button id="btn-sfx-cortes" class="btn">＋ En cada corte</button>
+    </div>
+    <div class="fila"><button id="btn-add-pista" class="btn">＋ Canción de la biblioteca</button><button id="btn-grabar-voz" class="btn">● Grabar voz</button></div>
+    <p id="estado-voz" class="nota"></p>
+    <div id="lista-pistas" class="lista"></div>
+  </div>
+
   <!-- Multiplicar -->
   <div class="panel" data-panel="multiplicar" hidden>
     <p class="nota">Crea muchos videos con esta misma estructura, combinando los clips de cada parte. Nunca se repite una combinación ya usada en este proyecto.</p>
@@ -193,10 +218,10 @@
   <div class="panel" data-panel="exportar" hidden>
     <label class="campo">Calidad
       <div class="segmentado" id="calidad">
-        <button data-q="480">480p</button><button data-q="720">720p</button><button data-q="1080" class="activa">1080p</button>
+        <button data-q="480">480p</button><button data-q="720">720p</button><button data-q="1080" class="activa">1080p</button><button data-q="1440">2K</button><button data-q="2160">4K</button>
       </div>
     </label>
-    <p class="nota">Vertical 9:16, sin marca de agua ni datos de ubicación. Se graba en tiempo real: no salgas de la app ni apagues la pantalla.</p>
+    <p class="nota">Vertical 9:16, sin marca de agua ni datos de ubicación. Se graba en tiempo real: no salgas de la app ni apagues la pantalla. 2K y 4K pesan mucho y en iPhones viejos pueden saltarse cuadros.</p>
     <button id="btn-exportar" class="btn primario grande">Exportar video</button>
     <button id="btn-cancelar" class="btn peligro" hidden>Cancelar</button>
     <progress id="progreso" max="1" value="0" hidden></progress>
@@ -229,13 +254,18 @@
     <input id="buscar-q" type="search" placeholder="Canción, artista o «sped up»…">
     <button id="btn-buscar" class="btn">Buscar</button>
   </div>
+  <div class="segmentado" id="fuente-busqueda"><button data-f="audius" class="activa">Audius</button><button data-f="soundcloud">SoundCloud</button><button data-f="openverse">Libre (CC)</button></div>
   <div id="resultados-busqueda" class="lista"></div>
   <div class="fila">
     <input id="url-cancion" type="url" placeholder="Pega un enlace (TikTok, Instagram, SoundCloud…)">
     <button id="btn-url-cancion" class="btn">Traer</button>
   </div>
   <p id="estado-url" class="nota"></p>
-  <label class="btn">＋ Añadir archivo de audio o video<input id="f-canciones" type="file" accept="audio/*,video/*" multiple hidden></label>
+  <div class="fila">
+    <label class="btn">＋ Añadir archivo de audio o video<input id="f-canciones" type="file" accept="audio/*,video/*" multiple hidden></label>
+    <label class="btn">♫ Detectar canción<input id="f-detectar" type="file" accept="audio/*,video/*" hidden></label>
+  </div>
+  <div id="detectar-res" class="lista"></div>
   <h2>Mi biblioteca</h2>
   <div id="lista-canciones" class="lista"></div>
   <audio id="aud-prev" hidden></audio>
@@ -250,6 +280,46 @@
     <canvas id="onda" width="1000" height="180"></canvas>
     <p class="nota">Toca la onda donde rompe la canción. <span id="drop-valor"></span></p>
     <div class="fila"><button id="btn-drop-oir" class="btn">▶ Escuchar desde 2 s antes</button><button id="btn-drop-parar" class="btn">■</button></div>
+  </div>
+</section>
+
+<!-- ================= RAYOS X ================= -->
+<section id="v-rayos" class="vista" hidden>
+  <h1>Rayos X</h1>
+  <p class="bajada">Elige un video que funcionó (tuyo o de referencia). La app encuentra sus cortes, lee sus textos y reconoce la canción. Con eso puedes crear un molde o un proyecto igual.</p>
+  <div class="fila">
+    <label class="btn primario">Elegir video<input id="f-rayos" type="file" accept="video/*" hidden></label>
+    <button id="btn-rayos-clip" class="btn">De mi biblioteca</button>
+  </div>
+  <label class="campo">Sensibilidad de cortes<input id="rx-sens" type="range" min="1" max="10" value="5"></label>
+  <progress id="rx-prog" max="1" value="0" hidden></progress>
+  <p id="rx-estado" class="nota"></p>
+  <div id="rx-res" hidden>
+    <video id="rx-video" playsinline controls muted></video>
+    <h2>Partes</h2>
+    <div id="rx-partes" class="lista"></div>
+    <h2>Textos</h2>
+    <div id="rx-textos" class="lista"></div>
+    <h2>Canción</h2>
+    <div id="rx-cancion" class="lista"></div>
+    <div class="barra-fija">
+      <button id="btn-rx-molde" class="btn">Guardar como molde</button>
+      <button id="btn-rx-proyecto" class="btn primario">Abrir como proyecto</button>
+    </div>
+  </div>
+</section>
+
+<!-- ================= PUBLICAR ================= -->
+<section id="v-publicar" class="vista" hidden>
+  <h1>Publicar</h1>
+  <div class="segmentado" id="pub-tabs"><button data-t="plan" class="activa">Programador</button><button data-t="stats">Estadísticas</button></div>
+  <div id="pub-plan">
+    <p class="bajada">Cada video que exportas queda aquí. Ponle fecha, red y texto; la app te deja un recordatorio en el calendario y, a la hora, lo compartes con un toque.</p>
+    <div id="lista-pub" class="lista"></div>
+  </div>
+  <div id="pub-stats" hidden>
+    <p class="bajada">Apunta las vistas de cada video (o pídele a Claude que las traiga con vidIQ o Metricool) y aquí verás qué gancho, cuerpo, showcase y canción funcionan mejor.</p>
+    <div id="stats-res"></div>
   </div>
 </section>
 
@@ -274,10 +344,15 @@
   </div>
   <div class="panel">
     <h2>Conexiones</h2>
-    <label class="campo">Conexión con Claude (moldes y textos)<input id="conexion-claude" type="url" placeholder="https://…workers.dev/…"></label>
+    <label class="campo">Conexión con Claude (moldes, textos, publicaciones, Rayos X y detectar canción)<input id="conexion-claude" type="url" placeholder="https://…workers.dev/…"></label>
     <button id="btn-sincronizar" class="btn chico">Sincronizar ahora</button>
     <p id="estado-sync" class="nota"></p>
     <label class="campo">Servidor de canciones<input id="servidor-canciones" type="url" placeholder="https://…onrender.com/…"></label>
+  </div>
+  <div class="panel">
+    <h2>Fotos de perfil</h2>
+    <p class="nota">Las fotos de los comentarios estilo TikTok.</p>
+    <button class="btn chico" data-ir="fotos">Abrir fotos</button>
   </div>
   <div class="panel">
     <h2>Moldes</h2>
@@ -306,5 +381,6 @@
 
 <video id="vid-tmp" muted playsinline hidden></video>
 <script src="app.js"></script>
+<script src="extras.js"></script>
 </body>
 </html>
