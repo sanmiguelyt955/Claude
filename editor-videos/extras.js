@@ -591,4 +591,27 @@ $('#stats-res').addEventListener('change', (e) => {
 });
 marcarPendientes();
 
+/* ---------- Descargar el modelo de separar voz/música desde Ajustes (con Wi-Fi) ---------- */
+const SHA_MODELO = 'ce74ef3b6a6024ce44211a07be9cf8bc6d87728cc852a68ab34eb8e58cde9c8b';
+async function estadoModelo() {
+  try { if (await (await caches.open('ev-modelos-v1')).match(CFG.modeloUrl)) { $('#estado-modelo').textContent = '✓ El modelo ya está guardado en el teléfono. No gasta datos.'; $('#btn-bajar-modelo').hidden = true; return true; } } catch (e) { /* sin Cache API */ }
+  return false;
+}
+$('#btn-bajar-modelo').onclick = async () => {
+  const b = $('#btn-bajar-modelo'), pr = $('#prog-modelo'), est = (t) => { $('#estado-modelo').textContent = t; };
+  if (await estadoModelo()) return;
+  b.disabled = true; pr.hidden = false; pr.value = 0;
+  try {
+    const r = await fetch(CFG.modeloUrl); if (!r.ok) throw new Error('respuesta ' + r.status);
+    const total = +r.headers.get('content-length') || 66759214, lector = r.body.getReader(); const trozos = []; let n = 0;
+    for (;;) { const { done, value } = await lector.read(); if (done) break; trozos.push(value); n += value.length; pr.value = n / total; est(`Descargando… ${(n / 1048576).toFixed(0)} de ${(total / 1048576).toFixed(0)} MB (no cierres la app)`); }
+    est('Verificando…'); const blob = new Blob(trozos); const buf = await blob.arrayBuffer();
+    const huella = [...new Uint8Array(await crypto.subtle.digest('SHA-256', buf))].map((x) => x.toString(16).padStart(2, '0')).join('');
+    if (huella !== SHA_MODELO) throw new Error('el archivo no coincide con su huella; no se guarda');
+    await (await caches.open('ev-modelos-v1')).put(CFG.modeloUrl, new Response(buf));
+    pr.hidden = true; await estadoModelo();
+  } catch (err) { est('No se pudo: ' + err.message + '. Inténtalo otra vez con Wi-Fi.'); b.disabled = false; pr.hidden = true; }
+};
+estadoModelo();
+
 window.__ev = Object.assign(window.__ev || {}, { analizarRayos, RX, registrarVideo, leerPubs, dibujarPublicar, bufferSfx, buscarMusica, detectarCancionDe, prepararSobre, prepararPistas });
