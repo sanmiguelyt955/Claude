@@ -2,7 +2,7 @@
  * Ahorro de datos: la app se abre siempre desde lo guardado en el teléfono (0 datos).
  * Solo cuando se publica una versión nueva (cambia VERSION) se bajan los archivos otra vez, una sola vez (~200 KB).
  */
-const VERSION = 'editor-v5.3';
+const VERSION = 'editor-v5.4';
 const ARCHIVOS = ['./', './index.html', './style.css', './app.js', './extras.js', './separador.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {

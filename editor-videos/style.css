@@ -192,3 +192,18 @@ dialog::backdrop{background:rgba(15,23,42,.5)}
 .barra-stat .valor{color:var(--suave);font-size:12px;white-space:nowrap}
 .resultado{display:flex;justify-content:space-between;align-items:center;gap:8px;padding:8px 0;border-bottom:1px solid var(--linea)}
 .resultado span{flex:1;min-width:0;font-size:14px}
+
+/* ---------- v5.4: nada se sale de la pantalla en el iPhone ---------- */
+html,body{overflow-x:hidden}
+main,.panel,.tarjeta,.vista{min-width:0;max-width:100%}
+.panel,.tarjeta,.resultado span,.combo{overflow-wrap:anywhere}
+.dos>*,.tres>*,.fila>*{min-width:0}
+/* «Empieza en el clip: 0.0 s» en una sola línea, y el control debajo */
+.campo{display:block;line-height:1.35}
+.campo>input,.campo>select,.campo>textarea{display:block;width:100%;margin-top:6px;box-sizing:border-box}
+.campo>input[type=range]{margin-top:10px}
+/* nombre largo del clip: máximo 2 líneas, cortado con «…» */
+.cab-clip{align-items:flex-start}
+.cab-clip b{flex:1;min-width:0;font-size:14px;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.cab-clip select{flex:none;max-width:45%}
+.pestanas{flex-wrap:wrap;overflow-x:visible}
