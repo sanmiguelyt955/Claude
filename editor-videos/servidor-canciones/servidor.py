@@ -1,0 +1,89 @@
+"""Servidor de canciones del Editor de videos.
+
+Recibe un enlace (TikTok, Instagram, YouTube…) y devuelve solo el audio, para usarlo como canción en la app.
+Usa yt-dlp. Solo responde en /{CLAVE}/descargar?url=..., así nadie más puede usarlo.
+
+En la app (pestaña Moldes → Conexiones → «Servidor de canciones») se pega:  https://TU-SERVIDOR/{CLAVE}
+
+Variables de entorno:
+  CLAVE   (obligatoria) texto largo y secreto.
+  PORT    puerto (lo pone el servicio de hosting; por defecto 8080).
+  MAX_MB  tamaño máximo del audio (por defecto 40).
+
+Importante: descarga solo audio que tengas derecho a usar. Algunas plataformas no lo permiten en sus términos.
+"""
+import os
+import re
+import subprocess
+import tempfile
+import urllib.parse
+from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
+from pathlib import Path
+
+CLAVE = os.environ.get("CLAVE", "")
+MAX_MB = int(os.environ.get("MAX_MB", "40"))
+TIPOS = {".m4a": "audio/mp4", ".mp3": "audio/mpeg", ".webm": "audio/webm", ".opus": "audio/ogg", ".ogg": "audio/ogg", ".wav": "audio/wav", ".aac": "audio/aac"}
+
+
+class Manejador(BaseHTTPRequestHandler):
+    def _cabeceras(self, codigo, tipo="text/plain; charset=utf-8", extra=None):
+        self.send_response(codigo)
+        self.send_header("Content-Type", tipo)
+        self.send_header("Access-Control-Allow-Origin", "*")
+        self.send_header("Access-Control-Expose-Headers", "Content-Disposition")
+        for k, v in (extra or {}).items():
+            self.send_header(k, v)
+        self.end_headers()
+
+    def _texto(self, codigo, texto):
+        self._cabeceras(codigo)
+        self.wfile.write(texto.encode())
+
+    def do_OPTIONS(self):
+        self._cabeceras(204, extra={"Access-Control-Allow-Methods": "GET, OPTIONS", "Access-Control-Max-Age": "86400"})
+
+    def do_GET(self):
+        p = urllib.parse.urlparse(self.path)
+        if p.path == "/":
+            return self._texto(200, "ok")
+        if not CLAVE or p.path != f"/{CLAVE}/descargar":
+            return self._texto(404, "No encontrado")
+        url = (urllib.parse.parse_qs(p.query).get("url") or [""])[0].strip()
+        if not re.match(r"^https?://[^\s]{4,2000}$", url):
+            return self._texto(400, "Falta un enlace válido (http/https).")
+        with tempfile.TemporaryDirectory() as tmp:
+            orden = [
+                "yt-dlp", "--no-playlist", "--no-progress", "-f", "bestaudio[ext=m4a]/bestaudio/best",
+                "--max-filesize", f"{MAX_MB}M", "--socket-timeout", "20",
+                "-o", str(Path(tmp) / "%(title).80B.%(ext)s"), "--", url,
+            ]
+            try:
+                r = subprocess.run(orden, capture_output=True, text=True, timeout=180)
+            except subprocess.TimeoutExpired:
+                return self._texto(504, "Tardó demasiado.")
+            archivos = [f for f in Path(tmp).iterdir() if f.is_file() and not f.name.endswith(".part")]
+            if r.returncode != 0 or not archivos:
+                motivo = (r.stderr or "").strip().splitlines()[-1:] or ["sin detalle"]
+                return self._texto(502, "No se pudo bajar: " + motivo[0][:300])
+            f = max(archivos, key=lambda x: x.stat().st_size)
+            if f.stat().st_size > MAX_MB * 1024 * 1024:
+                return self._texto(413, "El audio es demasiado grande.")
+            nombre = urllib.parse.quote(f.name)
+            self._cabeceras(200, TIPOS.get(f.suffix.lower(), "application/octet-stream"), {
+                "Content-Length": str(f.stat().st_size),
+                "Content-Disposition": f"attachment; filename*=UTF-8''{nombre}",
+            })
+            with f.open("rb") as fh:
+                while trozo := fh.read(65536):
+                    self.wfile.write(trozo)
+
+    def log_message(self, formato, *args):  # no guardar enlaces en los registros
+        pass
+
+
+if __name__ == "__main__":
+    if len(CLAVE) < 16:
+        raise SystemExit("Pon una CLAVE secreta de al menos 16 caracteres en las variables de entorno.")
+    puerto = int(os.environ.get("PORT", "8080"))
+    print(f"Servidor de canciones escuchando en el puerto {puerto}")
+    ThreadingHTTPServer(("0.0.0.0", puerto), Manejador).serve_forever()

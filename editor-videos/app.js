@@ -825,7 +825,7 @@ async function generarLote() {
     est(state.cancelLote ? `Cancelado. Se generaron ${resultadosLote.length} videos.` : `Listo: ${resultadosLote.length} videos. Toca «Guardar / Compartir todos».`);
   } catch (err) { est('Error en el lote: ' + err.message); }
   finally {
-    state.variante = 0; Object.assign(state.music, antes.music);
+    state.variante = 0; Object.assign(state.music, antes.music); state.texts = antes.texts; dibujarListaTextos();
     $('#btn-lote').hidden = false; $('#btn-lote-cancelar').hidden = true; prog.hidden = true;
     $('#btn-lote-compartir').hidden = !resultadosLote.length;
   }
