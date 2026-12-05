@@ -16,6 +16,7 @@ Importante: descarga solo audio que tengas derecho a usar. Algunas plataformas n
 import json
 import os
 import re
+import shutil
 import subprocess
 import tempfile
 import urllib.parse
@@ -23,6 +24,8 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
 
 CLAVE = os.environ.get("CLAVE", "")
+# yt-dlp resuelve los retos de JavaScript de YouTube con Node (como Viralipy); sin él, YouTube no da los formatos
+JS = ["--js-runtimes", "node"] if shutil.which("node") else []
 MAX_MB = int(os.environ.get("MAX_MB", "40"))
 TIPOS = {".mp4": "video/mp4", ".m4a": "audio/mp4", ".mp3": "audio/mpeg", ".webm": "audio/webm", ".opus": "audio/ogg", ".ogg": "audio/ogg", ".wav": "audio/wav", ".aac": "audio/aac"}
 
@@ -62,7 +65,7 @@ class Manejador(BaseHTTPRequestHandler):
                    if video else "bestaudio[ext=m4a]/bestaudio/best")
         with tempfile.TemporaryDirectory() as tmp:
             orden = [
-                "yt-dlp", "--no-playlist", "--no-progress", "-f", formato, *(["--merge-output-format", "mp4"] if video else []),
+                "yt-dlp", *JS, "--no-playlist", "--no-progress", "-f", formato, *(["--merge-output-format", "mp4"] if video else []),
                 "--max-filesize", f"{MAX_MB}M", "--socket-timeout", "20",
                 "-o", str(Path(tmp) / "%(title).80B.%(ext)s"), "--", url,
             ]
@@ -94,7 +97,7 @@ class Manejador(BaseHTTPRequestHandler):
         # como Viralipy: ytsearch / scsearch con --flat-playlist (solo la lista; buscar en YouTube no está bloqueado)
         fuente = "youtube" if (qs.get("fuente") or [""])[0] == "youtube" else "soundcloud"
         prefijo, nombre = ("ytsearch10", "YouTube") if fuente == "youtube" else ("scsearch10", "SoundCloud")
-        orden = ["yt-dlp", "--flat-playlist", "-J", "--no-warnings", "--socket-timeout", "20", "--", f"{prefijo}:{q}"]
+        orden = ["yt-dlp", *JS, "--flat-playlist", "-J", "--no-warnings", "--socket-timeout", "20", "--", f"{prefijo}:{q}"]
         try:
             r = subprocess.run(orden, capture_output=True, text=True, timeout=60)
         except subprocess.TimeoutExpired:
