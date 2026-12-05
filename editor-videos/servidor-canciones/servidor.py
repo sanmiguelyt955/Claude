@@ -2,6 +2,7 @@
 
 Recibe un enlace (TikTok, Instagram, YouTube…) y devuelve solo el audio, para usarlo como canción en la app.
 Usa yt-dlp. Solo responde en /{CLAVE}/descargar?url=... y /{CLAVE}/buscar?q=...&fuente=youtube|soundcloud, así nadie más puede usarlo.
+/{CLAVE}/estado[?url=...] muestra versiones y el registro de yt-dlp (diagnóstico, no baja nada).
 La búsqueda usa SoundCloud (YouTube bloquea los servidores en la nube).
 
 En la app (pestaña Moldes → Conexiones → «Servidor de canciones») se pega:  https://TU-SERVIDOR/{CLAVE}

@@ -13,7 +13,7 @@
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png">
 <link rel="stylesheet" href="style.css">
-<script>(function(){try{var t=JSON.parse(localStorage.getItem('ev_tema'))||'sistema';if(t==='sistema')t=matchMedia('(prefers-color-scheme: dark)').matches?'oscuro':'claro';document.documentElement.dataset.tema=t;}catch(e){}})();</script>
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ev_tema'))||'sistema';if(t==='sistema')t=matchMedia('(prefers-color-scheme: dark)').matches?'oscuro':'claro';document.documentElement.dataset.tema=t;document.documentElement.dataset.anim=JSON.parse(localStorage.getItem('ev_animaciones'))||'completas';}catch(e){}})();</script>
 </head>
 <body>
 
@@ -150,7 +150,8 @@
 
   <!-- Textos -->
   <div class="panel" data-panel="textos" hidden>
-    <div class="fila"><button id="btn-add-texto" class="btn">＋ Texto</button><button id="btn-add-comentario" class="btn">＋ Comentario TikTok</button></div>
+    <div class="fila"><button id="btn-add-texto" class="btn">＋ Texto</button><button id="btn-add-comentario" class="btn">＋ Comentario TikTok</button><button id="btn-add-caption" class="btn">＋ Caption</button></div>
+    <div class="fila"><select id="sel-estilo" aria-label="Estilos guardados"></select><button id="btn-borrar-estilo" class="btn chico" hidden>Borrar un estilo</button></div>
     <p class="nota">Consejo: escribe «opción 1||opción 2» y cada video multiplicado usa una distinta.</p>
     <div id="lista-textos" class="lista"></div>
     <details><summary>Textos guardados</summary><div id="lib-textos" class="chips"></div></details>
@@ -244,6 +245,11 @@
   </div>
   <div id="grid-clips" class="grid"></div>
   <p id="espacio" class="nota"></p>
+  <details class="papelera"><summary>🗑 Papelera <span id="papelera-n"></span></summary>
+    <p class="nota">Los clips y canciones que borras quedan aquí 30 días.</p>
+    <div id="lista-papelera" class="lista"></div>
+    <button id="btn-vaciar-papelera" class="btn chico peligro" hidden>Vaciar la papelera</button>
+  </details>
 </section>
 
 <!-- ================= CANCIONES ================= -->
@@ -270,6 +276,7 @@
   </div>
   <div id="detectar-res" class="lista"></div>
   <h2>Mi biblioteca</h2>
+  <div class="fila"><select id="filtro-canciones" aria-label="Carpeta o etiqueta"></select><button id="btn-carpeta-canciones" class="btn chico">＋ Carpeta</button></div>
   <div id="lista-canciones" class="lista"></div>
   <audio id="aud-prev" hidden></audio>
 </section>
@@ -289,7 +296,7 @@
 <!-- ================= RAYOS X ================= -->
 <section id="v-rayos" class="vista" hidden>
   <h1 class="titular">Rayos X.<br><em>La anatomía de un viral.</em></h1>
-  <p class="bajada">Pega el enlace de un video de TikTok o Instagram (de YouTube, elige el archivo): la app lo descarga, detecta cada corte con su captura, lee los textos en el orden en que aparecen y reconoce la canción. Guarda cualquier corte como clip suelto o conviértelo en molde para regrabarlo con tu producto.</p>
+  <p class="bajada">Pega el enlace de un video de TikTok, Instagram o YouTube: la app lo descarga, detecta cada corte con su captura, lee los textos en el orden en que aparecen y reconoce la canción. Guarda cualquier corte como clip suelto o conviértelo en molde para regrabarlo con tu producto.</p>
   <div class="panel">
     <div class="fila">
       <input id="rx-enlace" type="url" placeholder="https://www.tiktok.com/@cuenta/video/…" enterkeyhint="go">
@@ -320,6 +327,11 @@
       <button id="btn-rx-molde" class="btn">Guardar como molde</button>
       <button id="btn-rx-proyecto" class="btn primario">Abrir como proyecto</button>
     </div>
+  </div>
+  <div id="rx-historial-caja" hidden>
+    <h2>Análisis anteriores</h2>
+    <p class="nota">Se guardan los últimos 10, con su video: ábrelos sin volver a bajarlos.</p>
+    <div id="rx-historial" class="lista"></div>
   </div>
 </section>
 
@@ -359,6 +371,9 @@
   <div class="panel">
     <h2>Apariencia</h2>
     <div class="segmentado" id="tema"><button data-t="sistema">Como el sistema</button><button data-t="claro">Claro</button><button data-t="oscuro">Oscuro</button></div>
+    <h2>Animaciones</h2>
+    <div class="segmentado envolver" id="animaciones"><button data-a="completas">Completas</button><button data-a="equilibradas">Equilibradas</button><button data-a="rendimiento">Máximo rendimiento</button></div>
+    <p id="nota-animaciones" class="nota"></p>
   </div>
   <div class="panel">
     <h2>Conexiones</h2>

@@ -7,6 +7,7 @@
 const conexion = () => leer('ev_conexion', '').replace(/\/$/, '');
 const aBase64 = (blob) => new Promise((res, rej) => { const f = new FileReader(); f.onload = () => res(String(f.result).split(',')[1] || ''); f.onerror = () => rej(f.error); f.readAsDataURL(blob); });
 const crear = (tag, props = {}, hijos = []) => { const e = Object.assign(document.createElement(tag), props); for (const h of hijos) e.append(h); return e; };
+const botonA = (texto, a, clase = '') => { const b = crear('button', { textContent: texto, className: clase }); b.dataset.a = a; return b; };
 const boton = (texto, fn, clase = 'btn chico') => { const b = crear('button', { className: clase, textContent: texto, type: 'button' }); b.onclick = fn; return b; };
 
 /** Diálogo sencillo para elegir de una lista. Devuelve el valor elegido o null. */
@@ -195,7 +196,7 @@ async function bajarConAvance(url, alAvanzar) {
 }
 const palabrasDe = (t) => normalizar(t).split(' ').filter((w) => w.length > 1 && !['the', 'feat', 'ft', 'official', 'video', 'audio', 'lyrics', 'letra'].includes(w));
 const VERSIONES = /\b(cover|remix|sped|slowed|8d|karaoke|instrumental|nightcore|reverb|acapella|live|en vivo|mashup)\b/i;
-/** Busca en SoundCloud y Audius la misma canción que un resultado de YouTube (YouTube no deja bajar su audio desde la nube). */
+/** Busca en SoundCloud y Audius la misma canción que un resultado de YouTube (por si YouTube no deja bajarla en ese momento). */
 async function buscarEquivalente(x) {
   const base = limpiarTitulo(x.titulo), autor = String(x.artista || '').replace(/\s*-\s*Topic$|VEVO$/i, '').trim();
   // «Artista – Canción» ya trae el artista: el canal suele ser de letras o de fans, no se añade
@@ -220,20 +221,24 @@ async function bajarUno(x, avance) {
 async function guardarResultado(x, b, barra) {
   const avance = (v) => { barra.hidden = false; barra.value = v; };
   let res, aviso = '';
-  if (x.yt) {
+  if (x.yt) { // primero directo de YouTube (el servidor usa yt-dlp con motor de JavaScript, como Viralipy)
+    b.textContent = 'Descargando…';
+    try { res = await bajarConAvance(x.url, avance); } catch (err) { console.warn('YouTube directo:', err.message); }
+  }
+  if (x.yt && !res) { // si YouTube no deja, la misma canción desde SoundCloud o Audius
     b.textContent = 'Buscando…';
     const { q, cands } = await buscarEquivalente(x);
     const buenos = cands.filter((c) => c.puntos >= 0.6).slice(0, 5); const fallos = [];
     b.textContent = 'Descargando…';
     for (const c of buenos) {
-      try { res = await bajarUno(c, avance); aviso = ` YouTube no deja bajarla desde la nube: es la misma canción desde ${c.fuente} («${c.titulo}${c.artista ? ' – ' + c.artista : ''}»).`; break; }
+      try { res = await bajarUno(c, avance); aviso = ` YouTube no la dejó bajar ahora: es la misma canción desde ${c.fuente} («${c.titulo}${c.artista ? ' – ' + c.artista : ''}»).`; break; }
       catch (e) { fallos.push(e.message); }
     }
     if (!res) {
-      const e = new Error(`YouTube no deja bajar su audio desde la nube, y no pude bajar «${q}» igual de SoundCloud ni Audius${fallos.some((f) => /DRM/i.test(f)) ? ' (la copia de SoundCloud está protegida)' : ''}. Abajo tienes lo más parecido.`);
+      const e = new Error(`YouTube no la dejó bajar ahora, y no pude bajar «${q}» igual de SoundCloud ni Audius${fallos.some((f) => /DRM/i.test(f)) ? ' (la copia de SoundCloud está protegida)' : ''}. Abajo tienes lo más parecido.`);
       e.cands = cands.slice(0, 6); throw e;
     }
-  } else { b.textContent = 'Descargando…'; res = await bajarUno(x, avance); }
+  } else if (!res) { b.textContent = 'Descargando…'; res = await bajarUno(x, avance); }
   avance(1);
   await guardarCancionEnLib(res.blob, res.nombre, await duracionDe(res.blob), null); dibujarCanciones();
   return 'Canción guardada. Márcale el drop en Drop Editor.' + aviso;
@@ -279,16 +284,9 @@ async function buscarDesdeYouTube(u) {
     const d = await r.json(); titulo = limpiarTitulo(d.title); autor = String(d.author_name || '').replace(/\s*-\s*Topic$/i, '').replace(/VEVO$/i, '').trim();
   } catch (err) { aviso('No pude leer el video: ' + err.message); return; }
   const q = titulo.toLowerCase().includes(autor.toLowerCase()) || !autor ? titulo : `${autor} ${titulo}`;
-  $('#buscar-q').value = q; mostrar('canciones');
-  aviso(`YouTube no deja bajar su audio, así que busco «${q}» en SoundCloud y Audius…`);
-  const fuentes = [servidor() ? buscarMusica(q, 'soundcloud') : Promise.resolve([]), buscarMusica(q, 'audius').then((xs) => xs.slice(0, 6))];
-  const [sc, au] = await Promise.allSettled(fuentes);
-  const xs = [...(sc.value || []), ...(au.value || [])];
-  cont.innerHTML = '';
-  cont.append(crear('p', { className: 'nota', textContent: xs.length
-    ? `Del video de YouTube: «${q}». YouTube no deja bajar su audio; estas son las versiones que encontré en otros sitios. Escucha y guarda la correcta.${servidor() ? '' : ' (Con el servidor de canciones también busco en SoundCloud.)'}`
-    : `No encontré «${q}» en otros sitios. Prueba a cambiar el texto y tocar Buscar, o graba el audio y súbelo como archivo.` }));
-  pintarResultados(cont, xs, true);
+  $('#buscar-q').value = q; mostrar('canciones'); cont.innerHTML = '';
+  cont.append(crear('p', { className: 'nota', textContent: servidor() ? 'Toca «Guardar» para bajarla de YouTube. Si YouTube no deja en ese momento, la app busca la misma canción en SoundCloud o Audius.' : 'Para bajar canciones de YouTube, configura el servidor de canciones en Ajustes.' }));
+  pintarResultados(cont, [{ titulo, artista: autor, url: u.trim(), fuente: 'YouTube', yt: true }], true);
 }
 $('#btn-url-cancion').onclick = () => {
   const u = $('#url-cancion').value.trim(); if (!u) return;
@@ -306,7 +304,7 @@ $('#btn-buscar').onclick = async () => {
   cont.innerHTML = `<p class="nota">Buscando en ${nombreF}…${['youtube', 'soundcloud'].includes(fuenteBusqueda) ? ' (si el servidor dormía, tarda ~1 min)' : ''}</p>`;
   try {
     const xs = await buscarMusica(q, fuenteBusqueda); cont.innerHTML = xs.length ? '' : '<p class="nota">Sin resultados.</p>';
-    if (fuenteBusqueda === 'youtube' && xs.length) cont.append(crear('p', { className: 'nota', textContent: 'De YouTube no se puede bajar el audio desde la nube: al tocar Guardar, la app busca esa misma canción en SoundCloud o Audius y la guarda desde ahí.' }));
+    if (fuenteBusqueda === 'youtube' && xs.length) cont.append(crear('p', { className: 'nota', textContent: 'Al tocar Guardar, la app baja la canción de YouTube. Si YouTube no deja en ese momento, busca la misma canción en SoundCloud o Audius.' }));
     pintarResultados(cont, xs, false);
   } catch (err) { cont.innerHTML = ''; cont.append(crear('p', { className: 'nota', textContent: 'No se pudo buscar: ' + err.message })); }
 };
@@ -412,6 +410,7 @@ function adivinarParte(i, n, a, dur) {
 const normalizar = (t) => String(t || '').toLowerCase().replace(/[^\p{L}\p{N}]+/gu, ' ').trim();
 async function analizarRayos(blob, nombre, clipId = null) {
   const est = (t) => { $('#rx-estado').textContent = t; }, prog = $('#rx-prog');
+  if (blob !== RX.blob) RX.id = null; // otro video: entrada nueva en el historial
   Object.assign(RX, { blob, nombre, clipId, partes: [], textos: [], cancion: null });
   if (RX.url) URL.revokeObjectURL(RX.url); RX.url = URL.createObjectURL(blob);
   $('#rx-res').hidden = true; prog.hidden = false; prog.value = 0;
@@ -450,9 +449,42 @@ async function analizarRayos(blob, nombre, clipId = null) {
     }
     prog.value = 1;
     $('#rx-video').src = RX.url; pintarRayos(); $('#rx-res').hidden = false;
+    guardarAnalisis().catch(() => {});
     est(`Listo: ${RX.partes.length} ${RX.partes.length === 1 ? "parte" : "partes"}, ${RX.textos.length} ${RX.textos.length === 1 ? "texto" : "textos"}${RX.cancion?.candidatos?.length ? ', canción encontrada' : ''}. Revisa y corrige lo que haga falta.`);
   } catch (err) { est('Falló el análisis: ' + err.message); } finally { prog.hidden = true; v.removeAttribute('src'); v.load(); }
 }
+/* Historial de análisis (como rayosx:listar/borrar de Viralipy): los últimos 10, con su video, para volver a ellos sin bajarlos otra vez. */
+const MAX_ANALISIS = 10;
+async function guardarAnalisis() {
+  const id = RX.id || nuevoId('x'); RX.id = id;
+  await DB.poner('rayos', { id, nombre: RX.nombre, fecha: ahora(), dur: RX.dur, clipId: RX.clipId, partes: RX.partes, textos: RX.textos, cancion: RX.cancion, mini: RX.partes[0]?.mini || null, blob: RX.blob });
+  const xs = (await DB.todos('rayos')).sort((a, b) => b.fecha - a.fecha);
+  for (const x of xs.slice(MAX_ANALISIS)) await DB.quitar('rayos', x.id);
+  dibujarHistorialRayos();
+}
+async function dibujarHistorialRayos() {
+  const cont = $('#rx-historial'); if (!cont) return;
+  const xs = (await DB.todos('rayos')).sort((a, b) => b.fecha - a.fecha);
+  $('#rx-historial-caja').hidden = !xs.length; cont.innerHTML = '';
+  for (const x of xs) {
+    const d = crear('div', { className: 'tarjeta fila-analisis' }); d.dataset.id = x.id;
+    if (x.mini) d.append(crear('img', { src: x.mini, alt: '' }));
+    const tx = crear('div', { className: 'res-texto' });
+    tx.append(crear('b', { textContent: x.nombre }), crear('small', { textContent: `${new Date(x.fecha).toLocaleString('es', { dateStyle: 'short', timeStyle: 'short' })} · ${x.partes.length} partes · ${x.textos.length} textos` }));
+    const ac = crear('div', { className: 'acciones' }); ac.append(botonA('Abrir', 'abrir'), botonA('Borrar', 'borrar', 'peligro'));
+    d.append(tx, ac); cont.append(d);
+  }
+}
+$('#rx-historial').addEventListener('click', async (e) => {
+  const a = e.target.dataset.a; if (!a) return; const id = e.target.closest('.tarjeta').dataset.id;
+  if (a === 'borrar') { if (confirm('¿Borrar este análisis del historial?')) { await DB.quitar('rayos', id); dibujarHistorialRayos(); } return; }
+  const x = await DB.uno('rayos', id); if (!x) return;
+  if (RX.url) URL.revokeObjectURL(RX.url);
+  Object.assign(RX, { id: x.id, blob: x.blob, nombre: x.nombre, clipId: x.clipId, dur: x.dur, partes: x.partes, textos: x.textos, cancion: x.cancion, url: URL.createObjectURL(x.blob) });
+  $('#rx-video').src = RX.url; pintarRayos(); $('#rx-res').hidden = false;
+  $('#rx-estado').textContent = `Análisis guardado de «${x.nombre}».`; $('#rx-res').scrollIntoView({ behavior: 'smooth' });
+});
+dibujarHistorialRayos();
 function pintarRayos() {
   const cp = $('#rx-partes'); cp.innerHTML = '';
   RX.partes.forEach((p, i) => {
@@ -507,7 +539,6 @@ $('#btn-rx-otra').onclick = () => { if (RX.blob) analizarRayos(RX.blob, RX.nombr
 $('#btn-rx-enlace').onclick = async () => {
   const u = $('#rx-enlace').value.trim(), est = (t) => { $('#rx-estado').textContent = t; }, pr = $('#rx-prog');
   if (!/^https?:\/\//i.test(u)) { est('Pega un enlace que empiece por http.'); return; }
-  if (esYouTube(u)) { est('YouTube no deja bajar videos desde la nube (y no se salta ese bloqueo). Guarda el video en tu teléfono y elígelo con «Elegir video del teléfono».'); return; }
   const srv = servidor(); if (!srv) { est('Para analizar por enlace, configura el servidor de canciones en Ajustes. También puedes elegir el video del teléfono.'); return; }
   const b = $('#btn-rx-enlace'); b.disabled = true; pr.hidden = false; pr.value = 0; $('#rx-res').hidden = true;
   est('Descargando el video… (si el servidor dormía, tarda ~1 minuto; casi todo el análisis es descargar)');
@@ -517,7 +548,7 @@ $('#btn-rx-enlace').onclick = async () => {
     for (;;) { const { done, value } = await lector.read(); if (done) break; trozos.push(value); n += value.length; if (total) pr.value = n / total; }
     const nombre = decodeURIComponent((r.headers.get('content-disposition') || '').match(/filename\*?=(?:UTF-8'')?"?([^";]+)/i)?.[1] || 'viral.mp4');
     await analizarRayos(new Blob(trozos, { type: 'video/mp4' }), nombre);
-  } catch (err) { est('No se pudo bajar el video: ' + err.message); pr.hidden = true; }
+  } catch (err) { est(esYouTube(u) && /bot|sign in|player response/i.test(err.message) ? 'YouTube no dejó bajar este video ahora (y no se salta ese bloqueo). Guárdalo en tu teléfono y elígelo con «Elegir video del teléfono».' : 'No se pudo bajar el video: ' + err.message); pr.hidden = true; }
   finally { b.disabled = false; }
 };
 $('#rx-enlace').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('#btn-rx-enlace').click(); });
@@ -581,7 +612,6 @@ async function registrarVideo(r) {
  * Una tanda = { id, nombre, proyectoId, creado, trabajos: [{ nombre, estado, videoId, piezas, segs, cancionId }] }
  * estado: pendiente · haciendo · hecho · error · cancelado. Borrar una tanda no borra los videos de Publicar.
  * ===================================================================== */
-const botonA = (texto, a, clase = '') => { const b = crear('button', { textContent: texto, className: clase }); b.dataset.a = a; return b; };
 const leerTandas = () => leer('ev_tandas', []);
 const guardarTandas = (xs) => guardar('ev_tandas', xs.slice(0, 50));
 const ESTADO_TRABAJO = { pendiente: 'En cola', haciendo: 'Haciéndose…', hecho: 'Listo', error: 'Error', cancelado: 'Cancelado' };

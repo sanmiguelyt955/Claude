@@ -37,10 +37,10 @@ const FUENTES = {
 const DB = (() => {
   let p = null;
   const abrir = () => p || (p = new Promise((res, rej) => {
-    const r = indexedDB.open('editor-videos', 3);
+    const r = indexedDB.open('editor-videos', 4);
     r.onupgradeneeded = () => {
       const db = r.result;
-      for (const t of ['clips', 'canciones', 'avatares', 'videos', 'medios']) if (!db.objectStoreNames.contains(t)) db.createObjectStore(t, { keyPath: 'id' });
+      for (const t of ['clips', 'canciones', 'avatares', 'videos', 'medios', 'papelera', 'rayos']) if (!db.objectStoreNames.contains(t)) db.createObjectStore(t, { keyPath: 'id' });
     };
     r.onsuccess = () => res(r.result); r.onerror = () => rej(r.error);
   }));
@@ -139,7 +139,45 @@ function cuadricula(cont, clips, { marcados = [], botones = false } = {}) {
     cont.appendChild(d);
   }
 }
+/* ---------- papelera (como la de Viralipy: borrar no es para siempre) ---------- */
+const DIAS_PAPELERA = 30;
+async function aPapelera(tipo, id) {
+  const item = await DB.uno(tipo, id); if (!item) return;
+  await DB.poner('papelera', { id: `${tipo}:${id}`, tipo, item, fecha: ahora() }); await DB.quitar(tipo, id);
+}
+async function dibujarPapelera() {
+  const cont = $('#lista-papelera'); if (!cont) return;
+  const limite = ahora() - DIAS_PAPELERA * 864e5, xs = [];
+  for (const x of await DB.todos('papelera')) { if (x.fecha < limite) await DB.quitar('papelera', x.id); else xs.push(x); }
+  xs.sort((p, q) => q.fecha - p.fecha);
+  $('#papelera-n').textContent = xs.length ? `(${xs.length})` : '';
+  cont.innerHTML = xs.length ? '' : '<p class="nota">La papelera está vacía.</p>';
+  for (const x of xs) {
+    const d = document.createElement('div'); d.className = 'tarjeta'; d.dataset.id = x.id;
+    const dias = Math.max(0, DIAS_PAPELERA - Math.floor((ahora() - x.fecha) / 864e5));
+    d.innerHTML = `<div class="cab"><b></b><span class="suave">${x.tipo === 'clips' ? 'Clip' : 'Canción'} · se borra en ${dias} días</span></div>
+      <div class="acciones"><button data-a="restaurar">Restaurar</button><button data-a="eliminar" class="peligro">Borrar para siempre</button></div>`;
+    $('b', d).textContent = x.item.nombre || 'Sin nombre'; cont.appendChild(d);
+  }
+  $('#btn-vaciar-papelera').hidden = !xs.length;
+}
+$('#lista-papelera').addEventListener('click', async (e) => {
+  const a = e.target.dataset.a; if (!a) return;
+  const x = await DB.uno('papelera', e.target.closest('.tarjeta').dataset.id); if (!x) return;
+  if (a === 'restaurar') {
+    if (x.tipo === 'clips' && !carpetas().includes(x.item.carpeta)) guardar('ev_carpetas', [...carpetas(), x.item.carpeta || 'General']);
+    await DB.poner(x.tipo, x.item); await DB.quitar('papelera', x.id); dibujarClips(); dibujarCanciones();
+  }
+  if (a === 'eliminar' && confirm(`¿Borrar «${x.item.nombre}» para siempre?`)) await DB.quitar('papelera', x.id);
+  dibujarPapelera();
+});
+$('#btn-vaciar-papelera').onclick = async () => {
+  if (!confirm('¿Vaciar la papelera? Lo que hay dentro se borra para siempre.')) return;
+  for (const k of await DB.claves('papelera')) await DB.quitar('papelera', k);
+  dibujarPapelera();
+};
 async function dibujarClips() {
+  dibujarPapelera();
   llenarCarpetas($('#carpeta'), false);
   const clips = (await infoClips()).filter((c) => c.carpeta === ($('#carpeta').value || 'General')).reverse();
   cuadricula($('#grid-clips'), clips, { botones: true });
@@ -148,7 +186,7 @@ async function dibujarClips() {
 $('#grid-clips').addEventListener('click', async (e) => {
   const card = e.target.closest('.clip'); if (!card) return;
   const id = card.dataset.id, a = e.target.dataset.a;
-  if (a === 'borrar') { if (confirm('¿Borrar este clip de la biblioteca?')) { await DB.quitar('clips', id); R.clips.delete(id); dibujarClips(); } return; }
+  if (a === 'borrar') { if (confirm('¿Mandar este clip a la papelera? Podrás recuperarlo durante 30 días.')) { await aPapelera('clips', id); R.clips.delete(id); dibujarClips(); } return; }
   const c = await DB.uno('clips', id); if (!c) return;
   await crearProyecto({ nombre: c.nombre.replace(/\.[^.]+$/, ''), sel: { gancho: [], cuerpo: [id], showcase: [] }, k: { gancho: 0, cuerpo: 1, showcase: 0 } });
 });
@@ -501,16 +539,16 @@ function dibujarTapas(t) {
 function capaSimple(L, fam, texto) {
   const size = L.size;
   cx.font = `800 ${size}px ${fam}`; cx.textAlign = 'center'; cx.textBaseline = 'middle';
-  const lineas = partir(texto, W * 0.84), lh = size * 1.2, bh = lineas.length * lh;
+  const lineas = partir(texto, W * clamp((L.ancho || 84) / 100, 0.3, 0.95)), lh = size * 1.2, bh = lineas.length * lh;
   const yc = clamp(H * L.y / 100, bh / 2 + 20, H - bh / 2 - 20), top = yc - bh / 2;
   if (L.estilo === 'caja') {
     const bw = Math.max(...lineas.map((l) => cx.measureText(l).width)) + size * 0.9;
     rr(W / 2 - bw / 2, top - size * 0.3, bw, bh + size * 0.6, size * 0.35);
-    cx.fillStyle = contraste(L.color) === '#000000' ? 'rgba(255,255,255,.85)' : 'rgba(0,0,0,.72)'; cx.fill();
+    cx.fillStyle = L.colorCaja || (contraste(L.color) === '#000000' ? 'rgba(255,255,255,.85)' : 'rgba(0,0,0,.72)'); cx.fill();
   }
   lineas.forEach((l, i) => {
     const y = top + lh * (i + 0.5);
-    if (L.estilo === 'contorno') { cx.lineJoin = 'round'; cx.lineWidth = size * 0.2; cx.strokeStyle = contraste(L.color); cx.strokeText(l, W / 2, y); }
+    if (L.estilo === 'contorno') { cx.lineJoin = 'round'; cx.lineWidth = size * 0.2; cx.strokeStyle = L.colorContorno || contraste(L.color); cx.strokeText(l, W / 2, y); }
     cx.fillStyle = L.color; cx.fillText(l, W / 2, y);
   });
 }
@@ -598,9 +636,9 @@ function guardarProyecto() {
 }
 function nuevaCapa(kind = 'texto', extra = {}) {
   return {
-    id: nuevoId('l'), kind, text: kind === 'comentario' ? '¿Dónde lo compro? 😍' : 'Tu texto aquí',
-    start: 0, end: Math.min(R.total || 3, 3), y: kind === 'comentario' ? 62 : 32, size: 64, color: '#ffffff',
-    estilo: 'contorno', fuente: 'sans', usuario: 'maria_82', avatar: kind === 'comentario' ? 'random' : '', ...extra,
+    id: nuevoId('l'), kind, text: kind === 'comentario' ? '¿Dónde lo compro? 😍' : kind === 'caption' ? 'Escribe aquí el caption' : 'Tu texto aquí',
+    start: 0, end: Math.min(R.total || 3, 3), y: kind === 'comentario' ? 62 : kind === 'caption' ? 80 : 32, size: kind === 'caption' ? 44 : 64, color: '#ffffff',
+    estilo: kind === 'caption' ? 'caja' : 'contorno', ancho: kind === 'caption' ? 80 : 84, fuente: 'sans', usuario: 'maria_82', avatar: kind === 'comentario' ? 'random' : '', ...extra,
   };
 }
 function segDe(clip, parte, molde) {
@@ -884,7 +922,7 @@ function dibujarListaTextos() {
   for (const L of P.texts) {
     const d = document.createElement('div'); d.className = 'tarjeta'; d.dataset.id = L.id;
     d.innerHTML = `
-      <div class="cab"><b>${L.kind === 'comentario' ? '💬 Comentario' : '🔤 Texto'}</b></div>
+      <div class="cab"><b>${L.kind === 'comentario' ? '💬 Comentario' : L.kind === 'caption' ? '💭 Caption' : '🔤 Texto'}</b></div>
       <textarea data-f="text" rows="2"></textarea>
       ${L.kind === 'comentario' ? `<div class="dos"><input data-f="usuario" type="text" placeholder="Nombre de usuario"><select data-f="avatar">${opcionesAvatar(L.avatar)}</select></div>` : ''}
       <div class="dos">
@@ -895,17 +933,20 @@ function dibujarListaTextos() {
         <label class="campo">Color<input data-f="color" type="color"></label>
         <label class="campo">Estilo<select data-f="estilo"><option value="contorno">Con contorno</option><option value="caja">Con caja</option><option value="plano">Sin adorno</option></select></label>
         <label class="campo">Fuente<select data-f="fuente"><option value="sans">Moderna</option><option value="impact">Gruesa</option><option value="serif">Clásica</option></select></label>
+        ${L.kind === 'comentario' ? '' : `<label class="campo">Ancho máximo<input data-f="ancho" type="range" min="30" max="95"></label>
+        <label class="campo">Color de la caja<input data-f="colorCaja" type="color"></label>
+        <label class="campo">Color del contorno<input data-f="colorContorno" type="color"></label>`}
       </div>
-      <div class="acciones"><button data-a="dup">Duplicar</button><button data-a="lib">Guardar en biblioteca</button><button data-a="del" class="peligro">Quitar</button></div>`;
-    for (const el of $$('[data-f]', d)) el.value = L[el.dataset.f] ?? '';
+      <div class="acciones"><button data-a="dup">Duplicar</button><button data-a="lib">Guardar texto</button><button data-a="estilo">Guardar estilo</button><button data-a="del" class="peligro">Quitar</button></div>`;
+    for (const el of $$('[data-f]', d)) el.value = L[el.dataset.f] ?? (el.dataset.f === 'colorCaja' ? (contraste(L.color) === '#000000' ? '#ffffff' : '#000000') : el.dataset.f === 'colorContorno' ? contraste(L.color) : el.dataset.f === 'ancho' ? 84 : '');
     cont.appendChild(d);
   }
-  dibujarBiblioteca();
+  dibujarBiblioteca(); dibujarEstilos();
 }
 $('#lista-textos').addEventListener('input', (e) => {
   const f = e.target.dataset.f; if (!f) return;
   const L = P.texts.find((x) => x.id === e.target.closest('.tarjeta').dataset.id); if (!L) return;
-  L[f] = ['start', 'end', 'y', 'size'].includes(f) ? parseFloat(e.target.value) || 0 : e.target.value; guardarProyecto();
+  L[f] = ['start', 'end', 'y', 'size', 'ancho'].includes(f) ? parseFloat(e.target.value) || 0 : e.target.value; guardarProyecto();
 });
 $('#lista-textos').addEventListener('click', (e) => {
   const a = e.target.dataset.a; if (!a) return;
@@ -913,8 +954,32 @@ $('#lista-textos').addEventListener('click', (e) => {
   if (a === 'del') P.texts.splice(i, 1);
   if (a === 'dup') P.texts.splice(i + 1, 0, { ...P.texts[i], id: nuevoId('l') });
   if (a === 'lib') guardarTexto(P.texts[i].text);
+  if (a === 'estilo') { guardarEstilo(P.texts[i]); return; }
   dibujarListaTextos(); guardarProyecto();
 });
+/* Estilos guardados (presets): el aspecto de una capa (fuente, tamaño, colores, caja, posición…) con nombre, para reusarlo en cualquier proyecto. */
+const leerEstilos = () => leer('ev_estilos', []);
+function guardarEstilo(L) {
+  const nombre = prompt('Nombre del estilo (para encontrarlo luego):', (textoDe(L) || 'Mi estilo').split('\n')[0].slice(0, 30)); if (!nombre?.trim()) return;
+  const { id, start, end, ...capa } = structuredClone(L);
+  guardar('ev_estilos', [{ id: nuevoId('e'), nombre: nombre.trim(), creado: ahora(), capa }, ...leerEstilos()].slice(0, 100)); dibujarEstilos();
+}
+function dibujarEstilos() {
+  const sel = $('#sel-estilo'); if (!sel) return; const es = leerEstilos();
+  sel.innerHTML = `<option value="">${es.length ? 'Añadir con un estilo guardado…' : 'Aún no hay estilos guardados'}</option>` + es.map((e) => `<option value="${e.id}"></option>`).join('');
+  es.forEach((e, i) => { sel.options[i + 1].textContent = `${e.nombre} — ${(e.capa.text || '').split('||')[0].slice(0, 40)}`; });
+  $('#btn-borrar-estilo').hidden = !es.length;
+}
+$('#sel-estilo').onchange = (e) => {
+  const es = leerEstilos().find((x) => x.id === e.target.value); e.target.value = ''; if (!es) return;
+  P.texts.push({ ...structuredClone(es.capa), id: nuevoId('l'), start: +R.t.toFixed(2), end: +Math.min(R.total, R.t + 3).toFixed(2) }); dibujarListaTextos(); guardarProyecto();
+};
+$('#btn-borrar-estilo').onclick = () => {
+  const es = leerEstilos(); if (!es.length) return;
+  const n = prompt('¿Qué estilo borro? Escribe su número:\n' + es.map((e, i) => `${i + 1}. ${e.nombre}`).join('\n')); const i = parseInt(n, 10) - 1;
+  if (es[i] && confirm(`¿Borrar el estilo «${es[i].nombre}»?`)) { guardar('ev_estilos', es.filter((_, j) => j !== i)); dibujarEstilos(); }
+};
+$('#btn-add-caption').onclick = () => { P.texts.push(nuevaCapa('caption', { start: R.t, end: Math.min(R.total, R.t + 3) })); dibujarListaTextos(); guardarProyecto(); };
 $('#btn-add-texto').onclick = () => { P.texts.push(nuevaCapa('texto', { start: R.t, end: Math.min(R.total, R.t + 3) })); dibujarListaTextos(); guardarProyecto(); };
 $('#btn-add-comentario').onclick = () => { P.texts.push(nuevaCapa('comentario', { start: R.t, end: Math.min(R.total, R.t + 3) })); dibujarListaTextos(); guardarProyecto(); };
 function leerTextos() { return leer('ev_textos', []).map((t) => (typeof t === 'string' ? { id: 't:' + t, texto: t, actualizado: 1 } : t)); }
@@ -1079,24 +1144,54 @@ async function guardarCancionEnLib(blob, nombre, dur, drop = null) {
   const c = { id: nuevoId('s'), nombre, dur, drop, fecha: ahora(), blob };
   await DB.poner('canciones', c); return c;
 }
+const GENEROS = ['Pop', 'Hip hop', 'Electrónica', 'Reggaetón', 'Rock', 'Lo-fi', 'Cinemática', 'Otro'];
+const SENTIMIENTOS = ['Energía', 'Calma', 'Épico', 'Triste', 'Divertido', 'Romántico', 'Misterio'];
+const carpetasCanciones = () => leer('ev_carpetas_canciones', []);
+const opciones = (xs, actual, vacio) => `<option value="">${vacio}</option>` + xs.map((x) => `<option${x === actual ? ' selected' : ''}>${x}</option>`).join('');
+function dibujarFiltroCanciones(cs) {
+  const sel = $('#filtro-canciones'), act = sel.value, cs2 = carpetasCanciones();
+  const etiquetas = [...new Set(cs.flatMap((c) => [c.genero, c.sentimiento]).filter(Boolean))];
+  sel.innerHTML = `<option value="">Todas (${cs.length})</option><option value="carpeta:">Sueltas</option>`
+    + cs2.map((x) => `<option value="carpeta:${x}">📁 ${x} (${cs.filter((c) => c.carpeta === x).length})</option>`).join('')
+    + etiquetas.map((x) => `<option value="etiqueta:${x}">🏷 ${x}</option>`).join('');
+  sel.value = [...sel.options].some((o) => o.value === act) ? act : '';
+}
 async function dibujarCanciones() {
   const cont = $('#lista-canciones'); cont.innerHTML = '';
-  const cs = (await DB.todos('canciones')).sort((a, b) => b.fecha - a.fecha);
-  if (!cs.length) cont.innerHTML = '<p class="nota">Sin canciones todavía.</p>';
+  const todas = (await DB.todos('canciones')).sort((a, b) => b.fecha - a.fecha);
+  dibujarFiltroCanciones(todas);
+  const f = $('#filtro-canciones').value;
+  const cs = !f ? todas : f.startsWith('carpeta:') ? todas.filter((c) => (c.carpeta || '') === f.slice(8)) : todas.filter((c) => c.genero === f.slice(9) || c.sentimiento === f.slice(9));
+  if (!cs.length) cont.innerHTML = `<p class="nota">${todas.length ? 'No hay canciones aquí.' : 'Sin canciones todavía.'}</p>`;
   for (const c of cs) {
     const d = document.createElement('div'); d.className = 'tarjeta'; d.dataset.id = c.id;
-    d.innerHTML = `<div class="cab"><b></b><span>${fmt(c.dur)} s · ${c.drop == null ? 'sin drop' : 'drop ' + fmt(c.drop) + ' s'}</span></div>
+    d.innerHTML = `<div class="cab"><b></b><span>${fmt(c.dur)} s · ${c.drop == null ? 'sin drop' : 'drop ' + fmt(c.drop) + ' s'}${c.genero ? ' · ' + c.genero : ''}${c.sentimiento ? ' · ' + c.sentimiento : ''}</span></div>
+      <div class="dos etiquetas-cancion"><select data-a="carpeta" aria-label="Carpeta">${opciones(carpetasCanciones(), c.carpeta, 'Sin carpeta')}</select><select data-a="genero" aria-label="Género">${opciones(GENEROS, c.genero, 'Género')}</select><select data-a="sentimiento" aria-label="Sentimiento">${opciones(SENTIMIENTOS, c.sentimiento, 'Sentimiento')}</select></div>
       <div class="acciones"><button data-a="oir">▶ Escuchar</button><button data-a="drop">Abrir en Drop Editor</button><button data-a="borrar" class="peligro">Borrar</button></div>`;
     $('b', d).textContent = c.nombre; cont.appendChild(d);
   }
 }
+$('#lista-canciones').addEventListener('change', async (e) => {
+  const a = e.target.dataset.a; if (!['carpeta', 'genero', 'sentimiento'].includes(a)) return;
+  const c = await DB.uno('canciones', e.target.closest('.tarjeta').dataset.id); if (!c) return;
+  if (e.target.value) c[a] = e.target.value; else delete c[a];
+  await DB.poner('canciones', c); cacheCanciones.delete(c.id); dibujarCanciones();
+});
+$('#filtro-canciones').onchange = () => dibujarCanciones();
+$('#btn-carpeta-canciones').onclick = () => {
+  const n = prompt('Nombre de la carpeta de canciones (por ejemplo, un producto o un ritmo):')?.trim(); if (!n) return;
+  if (/[\\/:*?"<>|]/.test(n)) { alert('Ese nombre de carpeta no vale.'); return; }
+  if (!carpetasCanciones().includes(n)) guardar('ev_carpetas_canciones', [...carpetasCanciones(), n].sort((x, y) => x.localeCompare(y, 'es', { numeric: true })));
+  dibujarCanciones();
+};
 $('#lista-canciones').addEventListener('click', async (e) => {
   const a = e.target.dataset.a; if (!a) return;
   const id = e.target.closest('.tarjeta').dataset.id; const c = await DB.uno('canciones', id); if (!c) return;
   const aud = $('#aud-prev');
   if (a === 'oir') { if (!aud.paused && aud.dataset.id === id) { aud.pause(); return; } if (aud.src) URL.revokeObjectURL(aud.src); aud.src = URL.createObjectURL(c.blob); aud.dataset.id = id; aud.play(); }
   if (a === 'drop') { mostrar('drop'); $('#drop-cancion').value = id; abrirDrop(id); }
-  if (a === 'borrar' && confirm(`¿Borrar «${c.nombre}»?`)) { await DB.quitar('canciones', id); cacheCanciones.delete(id); dibujarCanciones(); }
+  if (a === 'borrar' && confirm(`¿Mandar «${c.nombre}» a la papelera? Podrás recuperarla durante 30 días.`)) { await aPapelera('canciones', id); cacheCanciones.delete(id); dibujarCanciones(); }
+  if (a === 'carpeta' || a === 'genero' || a === 'sentimiento') return;
 });
 $('#f-canciones').onchange = async (e) => {
   const fs = [...e.target.files]; e.target.value = '';
@@ -1398,6 +1493,10 @@ const permutaciones = (n, k) => { let r = 1; for (let i = 0; i < k; i++) r *= Ma
 function cuentaPartes() { return Object.fromEntries(PARTES.map((p) => [p, P.segs.filter((s) => s.parte === p).length])); }
 function dibujarMultiplicar() {
   if (!P) return;
+  const selC = $('#mult-cancion'), actC = selC.value;
+  for (const o of [...selC.options]) if (o.value.startsWith('__carpeta:')) o.remove();
+  for (const k of carpetasCanciones()) selC.add(new Option(`Una distinta de la carpeta «${k}»`, `__carpeta:${k}`));
+  if ([...selC.options].some((o) => o.value === actC)) selC.value = actC;
   const k = cuentaPartes(), cont = $('#mult-partes'); cont.innerHTML = '';
   let posibles = 1;
   for (const p of PARTES) {
@@ -1440,7 +1539,8 @@ $('#btn-mult').onclick = async () => {
   const n = clamp(parseInt($('#mult-n').value, 10) || 1, 1, 100);
   const combos = combinaciones(n);
   if (!combos.length) { est('No quedan combinaciones nuevas. Añade más clips a alguna parte con «Elegir clips».'); return; }
-  const canciones = (await DB.todos('canciones')).sort((a, b) => a.fecha - b.fecha), modoC = $('#mult-cancion').value;
+  let canciones = (await DB.todos('canciones')).sort((a, b) => a.fecha - b.fecha), modoC = $('#mult-cancion').value;
+  if (modoC.startsWith('__carpeta:')) { const k = modoC.slice(10); canciones = canciones.filter((c) => (c.carpeta || '') === k); modoC = '__orden'; }
   if (['__azar', '__orden'].includes(modoC) && !canciones.length) { est('No hay canciones en la biblioteca.'); return; }
   const original = { segs: structuredClone(P.segs), texts: structuredClone(P.texts), musica: R.musica, libId: P.music.libId };
   const totalTpl = original.segs.reduce((a, s) => a + durSeg(s), 0);
@@ -1499,6 +1599,20 @@ function aplicarTema(t) {
   for (const b of $$('#tema button')) b.classList.toggle('activa', b.dataset.t === t);
 }
 $('#tema').addEventListener('click', (e) => { if (e.target.dataset.t) aplicarTema(e.target.dataset.t); });
+/* Animaciones: tres niveles, como en Viralipy (Completas · Equilibradas · Máximo rendimiento) */
+const NIVELES_ANIM = {
+  completas: 'Toda la experiencia: las pantallas entran suaves, las tarjetas aparecen y los botones responden al tocarlos.',
+  equilibradas: 'Más ligero: transiciones cortas, sin desenfoques ni efectos de entrada.',
+  rendimiento: 'Sin animaciones ni desenfoques. Lo básico, para iPhones antiguos o videos largos.',
+};
+function aplicarAnimaciones(n) {
+  if (!NIVELES_ANIM[n]) n = 'completas';
+  guardar('ev_animaciones', n); document.documentElement.dataset.anim = n;
+  for (const b of $$('#animaciones button')) b.classList.toggle('activa', b.dataset.a === n);
+  $('#nota-animaciones').textContent = NIVELES_ANIM[n];
+}
+$('#animaciones').addEventListener('click', (e) => { if (e.target.dataset.a) aplicarAnimaciones(e.target.dataset.a); });
+aplicarAnimaciones(leer('ev_animaciones', 'completas'));
 
 /* ---------- inicio de la app ---------- */
 const esIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
