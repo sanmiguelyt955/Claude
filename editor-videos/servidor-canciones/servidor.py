@@ -1,7 +1,8 @@
 """Servidor de canciones del Editor de videos.
 
 Recibe un enlace (TikTok, Instagram, YouTube…) y devuelve solo el audio, para usarlo como canción en la app.
-Usa yt-dlp. Solo responde en /{CLAVE}/descargar?url=..., así nadie más puede usarlo.
+Usa yt-dlp. Solo responde en /{CLAVE}/descargar?url=... y /{CLAVE}/buscar?q=..., así nadie más puede usarlo.
+La búsqueda usa SoundCloud (YouTube bloquea los servidores en la nube).
 
 En la app (pestaña Moldes → Conexiones → «Servidor de canciones») se pega:  https://TU-SERVIDOR/{CLAVE}
 
@@ -12,6 +13,7 @@ Variables de entorno:
 
 Importante: descarga solo audio que tengas derecho a usar. Algunas plataformas no lo permiten en sus términos.
 """
+import json
 import os
 import re
 import subprocess
@@ -46,6 +48,8 @@ class Manejador(BaseHTTPRequestHandler):
         p = urllib.parse.urlparse(self.path)
         if p.path == "/":
             return self._texto(200, "ok")
+        if CLAVE and p.path == f"/{CLAVE}/buscar":
+            return self._buscar(p)
         if not CLAVE or p.path != f"/{CLAVE}/descargar":
             return self._texto(404, "No encontrado")
         url = (urllib.parse.parse_qs(p.query).get("url") or [""])[0].strip()
@@ -76,6 +80,33 @@ class Manejador(BaseHTTPRequestHandler):
             with f.open("rb") as fh:
                 while trozo := fh.read(65536):
                     self.wfile.write(trozo)
+
+    def _buscar(self, p):
+        q = (urllib.parse.parse_qs(p.query).get("q") or [""])[0].strip()
+        if not (1 <= len(q) <= 120):
+            return self._texto(400, "Escribe qué buscar (hasta 120 letras).")
+        orden = ["yt-dlp", "--flat-playlist", "-J", "--socket-timeout", "20", "--", f"scsearch8:{q}"]
+        try:
+            r = subprocess.run(orden, capture_output=True, text=True, timeout=60)
+        except subprocess.TimeoutExpired:
+            return self._texto(504, "Tardó demasiado.")
+        if r.returncode != 0:
+            motivo = (r.stderr or "").strip().splitlines()[-1:] or ["sin detalle"]
+            return self._texto(502, "No se pudo buscar: " + motivo[0][:300])
+        try:
+            datos = json.loads(r.stdout or "{}")
+        except ValueError:
+            return self._texto(502, "Respuesta rara del buscador.")
+        lista = []
+        for e in datos.get("entries") or []:
+            url = e.get("url") or e.get("webpage_url")
+            if not url or not str(url).startswith("http"):
+                continue
+            lista.append({"titulo": (e.get("title") or "Sin título")[:120], "url": url,
+                          "dur": e.get("duration"), "fuente": "SoundCloud"})
+        cuerpo = json.dumps(lista, ensure_ascii=False).encode()
+        self._cabeceras(200, "application/json; charset=utf-8", {"Content-Length": str(len(cuerpo))})
+        self.wfile.write(cuerpo)
 
     def log_message(self, formato, *args):  # no guardar enlaces en los registros
         pass

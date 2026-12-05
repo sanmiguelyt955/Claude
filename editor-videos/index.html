@@ -1,262 +1,310 @@
 <!DOCTYPE html>
-<html lang="es">
+<html lang="es" data-tema="claro">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Editor de videos</title>
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#0f1115">
+<meta name="theme-color" content="#f5f8ff">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-status-bar-style" content="default">
 <meta name="apple-mobile-web-app-title" content="Editor">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png">
 <link rel="stylesheet" href="style.css">
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ev_tema'))||'sistema';if(t==='sistema')t=matchMedia('(prefers-color-scheme: dark)').matches?'oscuro':'claro';document.documentElement.dataset.tema=t;}catch(e){}})();</script>
 </head>
 <body>
-<header>
-  <h1>🎬 Editor de videos</h1>
-  <button id="btn-ayuda" class="icono" aria-label="Ayuda">?</button>
-</header>
+
+<nav id="menu" aria-label="Secciones">
+  <div class="marca"><span class="logo">▶</span><span><b>Editor</b><small>de videos</small></span></div>
+  <button data-ir="inicio" class="activa"><i>⌂</i><span>Inicio</span></button>
+  <button data-ir="clips"><i>▦</i><span>Clips</span></button>
+  <button data-ir="canciones"><i>♪</i><span>Canciones</span></button>
+  <button data-ir="drop"><i>✦</i><span>Drop</span></button>
+  <button data-ir="fotos"><i>◉</i><span>Fotos</span></button>
+  <button data-ir="ajustes"><i>⚙</i><span>Ajustes</span></button>
+</nav>
 
 <div id="aviso-ios" class="aviso" hidden>
-  Para tenerla como app: toca <b>Compartir</b> → <b>Añadir a pantalla de inicio</b>.
-  <button id="cerrar-aviso" class="icono">✕</button>
+  Para tenerla como app: <b>Compartir</b> → <b>Añadir a pantalla de inicio</b>.
+  <button id="cerrar-aviso" class="x" aria-label="Cerrar">✕</button>
 </div>
 
 <main>
-  <section id="escenario">
-    <div id="marco">
-      <canvas id="cv" width="720" height="1280"></canvas>
-      <div id="vacio">
-        <label class="grande" for="f-video">📂 Elegir video</label>
-        <p>O elige uno de tu <b>Biblioteca</b>.</p>
-      </div>
+<!-- ================= INICIO ================= -->
+<section id="v-inicio" class="vista">
+  <p class="saludo"><span class="punto"></span><span id="saludo">Hola.</span> ¿Qué video montamos hoy?</p>
+  <h1 class="titular">De unos cuantos clips,<br><em>decenas de videos.</em></h1>
+  <p class="bajada">Separa tus clips en <b>gancho</b>, <b>cuerpo</b> y <b>showcase</b>, marca el drop de la canción y la app los combina en videos verticales distintos entre sí.</p>
+  <div class="fila-botones">
+    <button id="btn-nuevo" class="btn primario">＋ Nuevo proyecto</button>
+    <button id="btn-usar-molde" class="btn">Usar molde</button>
+  </div>
+  <button id="btn-ir-multiplicar" class="tarjeta-accion">
+    <i>⧉</i><span><b>Multiplicar videos</b><small>Combina tus clips sin repetir nunca la misma combinación.</small></span><i class="flecha">→</i>
+  </button>
+
+  <div class="tres">
+    <div class="caja"><small>Tu ritmo</small><div class="numeros"><b id="n-proyectos">0</b><b id="n-videos" class="azul">0</b></div><small>proyectos · videos exportados</small></div>
+    <div class="caja"><small>La fórmula</small><b>Tres partes por video</b>
+      <div class="formula"><span class="p-gancho"></span><span class="p-cuerpo"></span><span class="p-showcase"></span></div>
+      <div class="formula-txt"><span><b>Gancho</b> lo que se ve en el primer segundo</span><span><b>Cuerpo</b> el producto en uso</span><span><b>Showcase</b> el producto de cerca, con el drop</span></div>
     </div>
-    <video id="vid" playsinline webkit-playsinline preload="auto"></video>
+  </div>
+
+  <h2>Proyectos recientes</h2>
+  <div id="lista-proyectos" class="lista"></div>
+</section>
+
+<!-- ================= ASISTENTE (nuevo proyecto / usar molde) ================= -->
+<section id="v-asistente" class="vista" hidden>
+  <button class="volver" data-ir="inicio">‹ Inicio</button>
+  <p class="pasos" id="as-pasos"></p>
+  <h1 id="as-titulo">Escoge los ganchos</h1>
+  <p class="bajada" id="as-ayuda"></p>
+  <div id="as-cuantos" class="cuantos">
+    <span id="as-cuantos-txt">¿Cuántos clips de gancho quieres en cada video?</span>
+    <div class="contador"><button data-d="-1">−</button><b id="as-n">1</b><button data-d="1">＋</button></div>
+  </div>
+  <div class="fila">
+    <select id="as-carpeta"></select>
+    <label class="btn chico">＋ Añadir clips<input id="as-f-clips" type="file" accept="video/*" multiple hidden></label>
+  </div>
+  <div id="as-grid" class="grid"></div>
+  <div id="as-canciones" class="lista" hidden></div>
+  <div id="as-textos" hidden>
+    <p class="nota">Escribe los textos del molde. Usa «||» para variantes: cada video usará una distinta.</p>
+    <div id="as-lista-textos" class="lista"></div>
+  </div>
+  <div class="barra-fija">
+    <button id="as-atras" class="btn">Atrás</button>
+    <button id="as-saltar" class="btn">Saltar</button>
+    <button id="as-sig" class="btn primario">Siguiente</button>
+  </div>
+</section>
+
+<!-- ================= EDITOR ================= -->
+<section id="v-editor" class="vista" hidden>
+  <div class="ed-cab">
+    <button class="volver" data-ir="inicio">‹</button>
+    <input id="ed-nombre" class="nombre-proyecto" type="text" aria-label="Nombre del proyecto">
+    <button id="btn-guardar-molde" class="btn chico">Guardar molde</button>
+  </div>
+  <div id="escenario">
+    <div id="marco"><canvas id="cv" width="720" height="1280"></canvas><div id="vacio">Añade clips al proyecto</div></div>
     <div id="transporte">
-      <button id="btn-play" class="redondo" disabled aria-label="Reproducir">▶</button>
-      <input id="pos" type="range" min="0" max="1" step="0.01" value="0" disabled>
+      <button id="btn-play" class="redondo" aria-label="Reproducir">▶</button>
+      <input id="pos" type="range" min="0" max="1" step="0.01" value="0">
       <span id="tiempo">0.0 / 0.0</span>
     </div>
-  </section>
+  </div>
 
-  <nav class="pestanas" id="pestanas">
-    <button data-tab="video" class="activa">Video</button>
-    <button data-tab="audio">Audio</button>
+  <div id="timeline">
+    <div id="tl-clips" class="tl-fila"></div>
+    <div id="tl-cancion" class="tl-fila tl-musica"><span class="tl-vacia">Sin canción</span></div>
+    <div id="tl-cabezal"></div>
+  </div>
+
+  <div class="pestanas" role="tablist">
+    <button data-tab="clip" class="activa">Clip</button>
     <button data-tab="textos">Textos</button>
-    <button data-tab="moldes">Moldes</button>
-    <button data-tab="biblioteca">Biblioteca</button>
-    <button data-tab="lote">Lote</button>
+    <button data-tab="audio">Audio</button>
+    <button data-tab="tapar">Tapar</button>
+    <button data-tab="multiplicar">Multiplicar</button>
     <button data-tab="exportar">Exportar</button>
-  </nav>
+  </div>
 
-  <!-- VIDEO -->
-  <section class="panel" data-panel="video">
-    <input id="f-video" type="file" accept="video/*" hidden>
-    <div class="fila">
-      <label class="boton" for="f-video">📂 Elegir video</label>
-      <button id="btn-guardar-clip" class="boton" type="button" disabled>💾 Guardar en biblioteca</button>
-    </div>
-    <p id="info-video" class="nota">Aún no hay video.</p>
-    <label class="campo">Inicio: <b id="v-ini">0.0</b> s
-      <input id="trim-ini" type="range" min="0" max="1" step="0.05" value="0" disabled>
-    </label>
-    <label class="campo">Fin: <b id="v-fin">0.0</b> s
-      <input id="trim-fin" type="range" min="0" max="1" step="0.05" value="1" disabled>
-    </label>
-    <p class="nota">Dura <b id="v-dur">0.0</b> s. Los textos usan el tiempo del video ya recortado.</p>
-    <label class="campo">Encuadre
-      <select id="encuadre">
-        <option value="cover">Rellenar la pantalla (recorta los bordes)</option>
-        <option value="contain">Ajustar (barras negras)</option>
-      </select>
-    </label>
-  </section>
-
-  <!-- AUDIO -->
-  <section class="panel" data-panel="audio" hidden>
-    <label class="campo">Audio del video: <b id="v-vol-orig">0</b> %
-      <input id="vol-orig" type="range" min="0" max="100" step="5" value="0">
-    </label>
-    <p class="nota">En 0 % el audio del video queda silenciado.</p>
-
-    <details id="caja-separar">
-      <summary>✂️ Separar voz y música del video (IA)</summary>
-      <p class="nota">Funciona en el teléfono. La primera vez descarga el modelo (67 MB) y lo guarda. Tarda de segundos a un par de minutos.</p>
-      <button id="btn-separar" class="boton" type="button" disabled>Separar voz y música</button>
-      <progress id="prog-separar" value="0" max="1" hidden></progress>
+  <!-- Clip -->
+  <div class="panel" data-panel="clip">
+    <div id="sin-clip" class="nota">Toca un clip de la línea de tiempo para ajustarlo.</div>
+    <div id="caja-clip" hidden>
+      <div class="cab-clip"><b id="clip-nombre"></b><select id="clip-parte"><option value="gancho">Gancho</option><option value="cuerpo">Cuerpo</option><option value="showcase">Showcase</option></select></div>
+      <label class="campo">Empieza en el clip: <b id="v-ini">0.0</b> s<input id="clip-ini" type="range" min="0" max="1" step="0.05"></label>
+      <label class="campo">Termina en: <b id="v-fin">0.0</b> s <span class="suave">(dura <b id="v-dur">0.0</b> s)</span><input id="clip-fin" type="range" min="0" max="1" step="0.05"></label>
+      <div class="dos">
+        <label class="campo">Velocidad<select id="clip-vel"><option value="0.5">0.5×</option><option value="0.75">0.75×</option><option value="1">1×</option><option value="1.25">1.25×</option><option value="1.5">1.5×</option><option value="2">2×</option></select></label>
+        <label class="campo">Zoom: <b id="v-zoom">100</b>%<input id="clip-zoom" type="range" min="1" max="2.5" step="0.05"></label>
+        <label class="campo">Volumen del clip: <b id="v-vol-clip">100</b><input id="clip-vol" type="range" min="0" max="100"></label>
+        <label class="campo">Suena<select id="clip-pista"><option value="original">Audio original</option><option value="voz">Solo la voz</option><option value="musica">Solo la música</option></select></label>
+      </div>
+      <div class="acciones">
+        <button data-c="izq">← Mover</button><button data-c="der">Mover →</button><button data-c="cambiar">Cambiar clip</button>
+        <button data-c="dup">Duplicar</button><button data-c="separar">Separar voz/música</button><button data-c="quitar" class="peligro">Quitar</button>
+      </div>
+      <progress id="prog-separar" max="1" value="0" hidden></progress>
       <p id="estado-separar" class="nota"></p>
-      <div id="opciones-pista" hidden>
-        <label class="campo">Qué suena del video
-          <select id="pista">
-            <option value="original">Audio original</option>
-            <option value="voz">Solo la voz</option>
-            <option value="musica">Solo la música</option>
-          </select>
-        </label>
-        <button id="btn-musica-a-lib" class="boton" type="button">🎵 Guardar la música como canción</button>
-      </div>
-      <p class="nota creditos">Modelo Kim_Vocal_2 (KimberleyJensen) · Ultimate Vocal Remover · MDX-Net (kuielab).</p>
-    </details>
-    <hr>
-
-    <input id="f-musica" type="file" accept="audio/*,video/*" hidden>
-    <div class="fila">
-      <label class="boton" for="f-musica">🎵 Elegir canción</label>
-      <button id="btn-cancion-lib" class="boton" type="button" disabled>💾 Guardar en biblioteca</button>
+      <button id="btn-musica-a-lib" class="btn chico" hidden>Guardar la música de este clip como canción</button>
     </div>
-    <p class="nota">Puedes elegir un audio o un video (por ejemplo un TikTok guardado en Fotos): se usa su sonido.</p>
-    <details>
-      <summary>🔗 Canción desde un enlace</summary>
-      <input id="url-cancion" type="url" placeholder="https://…">
-      <button id="btn-url-cancion" class="boton" type="button">Traer canción</button>
-      <p class="nota">Enlaces directos a un MP3/M4A funcionan siempre. Para enlaces de TikTok, Instagram o YouTube hace falta el servidor de canciones (se configura en <b>Moldes → Conexiones</b>).</p>
-      <p id="estado-url" class="nota"></p>
-    </details>
-    <p id="info-musica" class="nota">Sin canción.</p>
-    <audio id="aud" controls hidden></audio>
+    <hr>
+    <button id="btn-add-clip" class="btn">＋ Añadir clip al video</button>
+    <label class="campo">Encuadre<select id="encuadre"><option value="cover">Llenar la pantalla</option><option value="contain">Video completo (con barras)</option></select></label>
+  </div>
+
+  <!-- Textos -->
+  <div class="panel" data-panel="textos" hidden>
+    <div class="fila"><button id="btn-add-texto" class="btn">＋ Texto</button><button id="btn-add-comentario" class="btn">＋ Comentario TikTok</button></div>
+    <p class="nota">Consejo: escribe «opción 1||opción 2» y cada video multiplicado usa una distinta.</p>
+    <div id="lista-textos" class="lista"></div>
+    <details><summary>Textos guardados</summary><div id="lib-textos" class="chips"></div></details>
+  </div>
+
+  <!-- Audio -->
+  <div class="panel" data-panel="audio" hidden>
+    <label class="campo">Volumen de los clips: <b id="v-vol-orig">0</b><input id="vol-orig" type="range" min="0" max="100" value="0"></label>
+    <hr>
+    <label class="campo">Canción<select id="sel-cancion"></select></label>
+    <p id="info-musica" class="nota"></p>
     <div id="caja-musica" hidden>
-      <label class="campo">Volumen de la canción: <b id="v-vol-mus">80</b> %
-        <input id="vol-mus" type="range" min="0" max="100" step="5" value="80">
-      </label>
-      <label class="campo">Empezar la canción en el segundo
-        <input id="mus-ini" type="number" min="0" step="0.1" value="0">
-      </label>
-      <hr>
-      <p class="nota"><b>Drop:</b> reproduce la canción arriba, pausa justo donde cae el drop y toca el botón.</p>
-      <button id="btn-drop" class="boton" type="button">📍 Marcar drop aquí</button>
-      <p class="nota">Drop marcado: <b id="v-drop">—</b></p>
-      <label class="campo">Que el drop suene en el segundo (del video final)
-        <input id="drop-en" type="number" min="0" step="0.1" value="3">
-      </label>
-      <button id="btn-aplicar-drop" class="boton" type="button">Colocar canción con el drop</button>
-      <p class="nota" id="nota-retardo"></p>
-      <button id="btn-quitar-musica" class="boton" type="button">Quitar canción</button>
+      <label class="campo">Volumen de la canción: <b id="v-vol-mus">80</b><input id="vol-mus" type="range" min="0" max="100" value="80"></label>
+      <p id="nota-drop" class="nota"></p>
+      <label class="campo" id="caja-mus-ini">La canción empieza en su segundo<input id="mus-ini" type="number" min="0" step="0.1" value="0"></label>
     </div>
-  </section>
+    <p class="nota">Añade o busca canciones en la sección <b>Canciones</b>, y marca su drop en <b>Drop</b>.</p>
+  </div>
 
-  <!-- TEXTOS -->
-  <section class="panel" data-panel="textos" hidden>
-    <div class="fila">
-      <button id="btn-add-texto" class="boton" type="button">＋ Añadir texto</button>
-      <button id="btn-add-comentario" class="boton" type="button">💬 Añadir comentario</button>
-    </div>
-    <p class="nota">Truco: escribe varias opciones separadas por <b>||</b> y en el <b>Lote</b> cada video usará una distinta.</p>
-    <div id="lista-textos"></div>
-    <details>
-      <summary>Biblioteca de textos guardados</summary>
-      <div id="lib-textos" class="chips"></div>
-      <p class="nota">Toca un texto para añadirlo al video. En cada texto puedes guardarlo en la biblioteca.</p>
-    </details>
-  </section>
+  <!-- Tapar -->
+  <div class="panel" data-panel="tapar" hidden>
+    <p class="nota">Para tapar un rótulo, marca de agua o logo que trae el clip. Arrastra la zona en la vista previa; las esquinas inferiores derechas la agrandan.</p>
+    <div class="fila"><button id="btn-tapa-dif" class="btn">＋ Zona difuminada</button><button id="btn-tapa-col" class="btn">＋ Zona de color</button></div>
+    <div id="lista-tapas" class="lista"></div>
+  </div>
 
-  <!-- MOLDES -->
-  <section class="panel" data-panel="moldes" hidden>
-    <p class="nota">Un molde guarda tus textos y ajustes de audio para repetirlos en otros videos.</p>
-    <label class="check"><input id="ajustar-tiempos" type="checkbox" checked> Ajustar los tiempos a la duración del video</label>
-    <div id="lista-moldes"></div>
-    <div class="fila">
-      <button id="btn-guardar-molde" class="boton" type="button">💾 Guardar como molde</button>
+  <!-- Multiplicar -->
+  <div class="panel" data-panel="multiplicar" hidden>
+    <p class="nota">Crea muchos videos con esta misma estructura, combinando los clips de cada parte. Nunca se repite una combinación ya usada en este proyecto.</p>
+    <div id="mult-partes"></div>
+    <p id="mult-posibles" class="nota"></p>
+    <div class="dos">
+      <label class="campo">¿Cuántos videos?<input id="mult-n" type="number" min="1" max="100" value="10"></label>
+      <label class="campo">Canción<select id="mult-cancion">
+        <option value="__actual">La del proyecto</option><option value="__azar">Una al azar</option><option value="__orden">Una distinta por video</option><option value="__ninguna">Sin canción</option></select></label>
     </div>
-    <details>
-      <summary>🤖 Conexiones (Claude y servidor de canciones)</summary>
-      <label class="campo">Dirección de conexión con Claude
-        <input id="conexion-claude" type="url" placeholder="https://editor-videos-mcp….workers.dev/CLAVE">
-      </label>
-      <div class="fila">
-        <button id="btn-sincronizar" class="boton" type="button">🔄 Sincronizar con Claude</button>
+    <button id="btn-mult" class="btn primario">Generar videos</button>
+    <button id="btn-mult-cancelar" class="btn peligro" hidden>Detener</button>
+    <progress id="prog-mult" max="1" value="0" hidden></progress>
+    <p id="estado-mult" class="nota"></p>
+    <div id="resultados-mult" class="lista"></div>
+    <button id="btn-mult-compartir" class="btn primario" hidden>Guardar / Compartir todos</button>
+  </div>
+
+  <!-- Exportar -->
+  <div class="panel" data-panel="exportar" hidden>
+    <label class="campo">Calidad
+      <div class="segmentado" id="calidad">
+        <button data-q="480">480p</button><button data-q="720">720p</button><button data-q="1080" class="activa">1080p</button>
       </div>
-      <p id="estado-sync" class="nota">Lo que Claude cree o cambie en tus moldes y textos aparece aquí al sincronizar (y al abrir la app).</p>
-      <label class="campo">Servidor de canciones (opcional)
-        <input id="servidor-canciones" type="url" placeholder="https://…/CLAVE">
-      </label>
-    </details>
-    <details>
-      <summary>Copia de seguridad</summary>
-      <div class="fila">
-        <button id="btn-exp-moldes" class="boton" type="button">Descargar moldes</button>
-        <label class="boton" for="f-moldes">Importar moldes</label>
-        <input id="f-moldes" type="file" accept="application/json,.json" hidden>
-      </div>
-      <p class="nota">Los moldes viven en este teléfono (y en Claude si sincronizas). Descarga la copia para no perderlos.</p>
-    </details>
-  </section>
-
-  <!-- BIBLIOTECA -->
-  <section class="panel" data-panel="biblioteca" hidden>
-    <h2>Clips</h2>
-    <div class="fila">
-      <select id="carpeta"></select>
-      <button id="btn-nueva-carpeta" class="boton" type="button">＋ Carpeta</button>
-    </div>
-    <input id="f-clips" type="file" accept="video/*" multiple hidden>
-    <label class="boton" for="f-clips">📥 Importar clips a esta carpeta</label>
-    <p class="nota">Toca un clip para marcarlo (para el Lote). «Editar» lo abre en el editor.</p>
-    <div id="grid-clips" class="grid"></div>
-    <hr>
-    <h2>Canciones</h2>
-    <input id="f-canciones" type="file" accept="audio/*,video/*" multiple hidden>
-    <label class="boton" for="f-canciones">📥 Importar canciones</label>
-    <div id="lista-canciones"></div>
-    <hr>
-    <p id="espacio" class="nota"></p>
-  </section>
-
-  <!-- LOTE -->
-  <section class="panel" data-panel="lote" hidden>
-    <p class="nota">Genera muchos videos de una vez: un molde aplicado a varios clips, con canciones y textos que cambian en cada video.</p>
-    <label class="campo">Molde
-      <select id="lote-molde"></select>
     </label>
-    <label class="campo">Clips
-      <select id="lote-clips"></select>
-    </label>
-    <label class="campo">Canción
-      <select id="lote-cancion"></select>
-    </label>
-    <label class="campo">Duración máxima de cada video (s, 0 = completo)
-      <input id="lote-max" type="number" min="0" step="1" value="15">
-    </label>
-    <button id="btn-lote" class="boton principal" type="button">⚙️ Generar videos</button>
-    <button id="btn-lote-cancelar" class="boton" type="button" hidden>Cancelar</button>
-    <progress id="prog-lote" value="0" max="1" hidden></progress>
-    <p id="estado-lote" class="nota"></p>
-    <div id="resultados-lote"></div>
-    <button id="btn-lote-compartir" class="boton principal" type="button" hidden>📲 Guardar / Compartir todos</button>
-  </section>
-
-  <!-- EXPORTAR -->
-  <section class="panel" data-panel="exportar" hidden>
-    <p class="nota">Sale en <b>720 × 1280</b>, 30 fps. Se graba en tiempo real: dura lo mismo que el video. <b>No salgas de la app ni apagues la pantalla</b> mientras exporta.</p>
-    <button id="btn-exportar" class="boton principal" type="button" disabled>⬇ Exportar video</button>
-    <button id="btn-cancelar" class="boton" type="button" hidden>Cancelar</button>
-    <progress id="progreso" value="0" max="1" hidden></progress>
+    <p class="nota">Vertical 9:16, sin marca de agua ni datos de ubicación. Se graba en tiempo real: no salgas de la app ni apagues la pantalla.</p>
+    <button id="btn-exportar" class="btn primario grande">Exportar video</button>
+    <button id="btn-cancelar" class="btn peligro" hidden>Cancelar</button>
+    <progress id="progreso" max="1" value="0" hidden></progress>
     <p id="estado-exp" class="nota"></p>
     <div id="resultado" hidden>
       <video id="vista-final" controls playsinline></video>
-      <div class="fila">
-        <button id="btn-compartir" class="boton principal" type="button">📲 Guardar / Compartir</button>
-        <a id="btn-descargar" class="boton" download>Descargar</a>
-      </div>
+      <div class="fila"><button id="btn-compartir" class="btn primario">Guardar / Compartir</button><a id="btn-descargar" class="btn" download>Descargar</a></div>
     </div>
-  </section>
+  </div>
+</section>
+
+<!-- ================= CLIPS ================= -->
+<section id="v-clips" class="vista" hidden>
+  <h1>Clips</h1>
+  <p class="bajada">Tu biblioteca de clips, en carpetas (una por producto). Se guarda en este teléfono.</p>
+  <div class="fila">
+    <select id="carpeta"></select>
+    <button id="btn-nueva-carpeta" class="btn chico">＋ Carpeta</button>
+    <label class="btn chico primario">＋ Añadir clips<input id="f-clips" type="file" accept="video/*" multiple hidden></label>
+  </div>
+  <div id="grid-clips" class="grid"></div>
+  <p id="espacio" class="nota"></p>
+</section>
+
+<!-- ================= CANCIONES ================= -->
+<section id="v-canciones" class="vista" hidden>
+  <h1>Canciones</h1>
+  <p class="bajada">Busca, pega un enlace de TikTok o Instagram, o añade un archivo. Escúchala y guárdala en tu biblioteca.</p>
+  <div class="fila">
+    <input id="buscar-q" type="search" placeholder="Canción, artista o «sped up»…">
+    <button id="btn-buscar" class="btn">Buscar</button>
+  </div>
+  <div id="resultados-busqueda" class="lista"></div>
+  <div class="fila">
+    <input id="url-cancion" type="url" placeholder="Pega un enlace (TikTok, Instagram, SoundCloud…)">
+    <button id="btn-url-cancion" class="btn">Traer</button>
+  </div>
+  <p id="estado-url" class="nota"></p>
+  <label class="btn">＋ Añadir archivo de audio o video<input id="f-canciones" type="file" accept="audio/*,video/*" multiple hidden></label>
+  <h2>Mi biblioteca</h2>
+  <div id="lista-canciones" class="lista"></div>
+  <audio id="aud-prev" hidden></audio>
+</section>
+
+<!-- ================= DROP ================= -->
+<section id="v-drop" class="vista" hidden>
+  <h1>Drop Editor</h1>
+  <p class="bajada">Marca dónde «pega» cada canción. Al ponerla en un video, el drop cae justo cuando empieza el showcase.</p>
+  <select id="drop-cancion"></select>
+  <div id="drop-caja" hidden>
+    <canvas id="onda" width="1000" height="180"></canvas>
+    <p class="nota">Toca la onda donde rompe la canción. <span id="drop-valor"></span></p>
+    <div class="fila"><button id="btn-drop-oir" class="btn">▶ Escuchar desde 2 s antes</button><button id="btn-drop-parar" class="btn">■</button></div>
+  </div>
+</section>
+
+<!-- ================= FOTOS ================= -->
+<section id="v-fotos" class="vista" hidden>
+  <h1>Fotos de perfil</h1>
+  <p class="bajada">Las fotos de tus comentarios estilo TikTok, separadas en hombre y mujer. En un comentario puedes elegir una o «al azar».</p>
+  <div class="fila">
+    <label class="btn">＋ Fotos de mujer<input id="f-fotos-m" type="file" accept="image/*" multiple hidden></label>
+    <label class="btn">＋ Fotos de hombre<input id="f-fotos-h" type="file" accept="image/*" multiple hidden></label>
+  </div>
+  <h2>Mujer</h2><div id="fotos-m" class="avatares"></div>
+  <h2>Hombre</h2><div id="fotos-h" class="avatares"></div>
+</section>
+
+<!-- ================= AJUSTES ================= -->
+<section id="v-ajustes" class="vista" hidden>
+  <h1>Ajustes</h1>
+  <div class="panel">
+    <h2>Apariencia</h2>
+    <div class="segmentado" id="tema"><button data-t="sistema">Como el sistema</button><button data-t="claro">Claro</button><button data-t="oscuro">Oscuro</button></div>
+  </div>
+  <div class="panel">
+    <h2>Conexiones</h2>
+    <label class="campo">Conexión con Claude (moldes y textos)<input id="conexion-claude" type="url" placeholder="https://…workers.dev/…"></label>
+    <button id="btn-sincronizar" class="btn chico">Sincronizar ahora</button>
+    <p id="estado-sync" class="nota"></p>
+    <label class="campo">Servidor de canciones<input id="servidor-canciones" type="url" placeholder="https://…onrender.com/…"></label>
+  </div>
+  <div class="panel">
+    <h2>Moldes</h2>
+    <div id="lista-moldes" class="lista"></div>
+    <div class="fila"><button id="btn-exp-moldes" class="btn chico">Descargar copia</button><label class="btn chico">Importar copia<input id="f-moldes" type="file" accept="application/json" hidden></label></div>
+  </div>
+  <div class="panel">
+    <h2>Separar voz y música</h2>
+    <p class="nota creditos">IA en el teléfono: modelo MDX-Net «Kim_Vocal_2» (UVR, licencia MIT) con onnxruntime-web. La primera vez descarga 67 MB.</p>
+  </div>
+</section>
 </main>
 
-<dialog id="dlg-ayuda">
-  <h2>Cómo se usa</h2>
-  <ol>
-    <li><b>Video:</b> elige tu clip (o uno de la Biblioteca) y recórtalo.</li>
-    <li><b>Audio:</b> silencia el original, separa voz y música si quieres, y pon una canción con su drop.</li>
-    <li><b>Textos:</b> añade textos y comentarios. Guárdalos como molde para repetirlos.</li>
-    <li><b>Lote:</b> aplica un molde a muchos clips de golpe.</li>
-    <li><b>Exportar:</b> espera a que termine y toca <i>Guardar / Compartir</i> → <i>Guardar video</i>.</li>
-  </ol>
-  <p>Todo ocurre en tu teléfono: los videos no se suben a ningún servidor.</p>
-  <form method="dialog"><button class="boton">Cerrar</button></form>
-</dialog>
+<dialog id="dlg-elegir"><form method="dialog">
+  <h2 id="dlg-titulo">Elige un clip</h2>
+  <select id="dlg-carpeta"></select>
+  <div id="dlg-grid" class="grid"></div>
+  <div class="fila"><button class="btn" value="cancel">Cancelar</button></div>
+</form></dialog>
 
+<dialog id="dlg-moldes"><form method="dialog">
+  <h2>Usar molde</h2>
+  <div id="dlg-lista-moldes" class="lista"></div>
+  <div class="fila"><button class="btn" value="cancel">Cancelar</button></div>
+</form></dialog>
+
+<video id="vid-tmp" muted playsinline hidden></video>
 <script src="app.js"></script>
 </body>
 </html>

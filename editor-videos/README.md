@@ -1,69 +1,87 @@
-# Editor de videos (PWA)
+# Editor de videos (PWA) · v4
 
-Editor de videos verticales que funciona en el navegador del teléfono y se puede
-añadir a la pantalla de inicio como una app. Código propio, hecho desde cero.
+Editor de videos verticales para el iPhone, hecho desde cero con código propio.
+Sigue el mismo flujo de trabajo que Viralipy (gancho → cuerpo → showcase, drop y
+multiplicar), pero no usa su código, su marca ni sus imágenes.
+
+App: https://sanmiguelyt955.github.io/Claude/editor-videos/
 
 ```mermaid
 flowchart LR
-  Cel["📱 App en el iPhone<br/>(GitHub Pages)"] -- "moldes y textos" --> Con["☁️ Conector<br/>(Cloudflare Worker + KV)"]
-  Claude["🤖 Claude Desktop / claude.ai"] -- "MCP: crear y cambiar moldes" --> Con
-  Cel -- "enlace de canción (opcional)" --> Srv["🎵 Servidor de canciones<br/>(yt-dlp en Render)"]
-  Cel -- "1.ª vez: modelo de IA (67 MB)" --> HF["Hugging Face"]
+  subgraph App["📱 App en el iPhone (GitHub Pages)"]
+    Clips["Clips<br/>(carpetas)"] --> As["Asistente<br/>gancho · cuerpo · showcase"]
+    Can["Canciones<br/>(buscar, enlace, archivo)"] --> Drop["Drop Editor"]
+    As --> Ed["Editor<br/>(línea de tiempo)"]
+    Drop --> Ed
+    Ed --> Exp["Exportar<br/>480 / 720 / 1080"]
+    Ed --> Mult["Multiplicar<br/>(sin repetir combinación)"]
+  end
+  App -- "moldes y textos" --> Con["☁️ Conector<br/>(Cloudflare Worker + KV)"]
+  Claude["🤖 Claude"] -- "MCP: crear y cambiar moldes" --> Con
+  App -- "buscar / bajar canción" --> Srv["🎵 Servidor de canciones<br/>(yt-dlp en Render)"]
+  App -- "1.ª vez: modelo IA (67 MB)" --> HF["Hugging Face"]
 ```
 
-## Qué hace
-- **Video:** recortar inicio y fin, encuadre (rellenar o barras negras).
-- **Audio:** silenciar o bajar el audio original, poner una canción, volumen,
-  punto de inicio y **drop** (marcas el drop y eliges en qué segundo del video suena).
-- **Separar voz y música** (IA en el teléfono, modelo MDX-Net Kim_Vocal_2): deja
-  solo la voz o solo la música del clip, y la música se puede guardar como canción.
-  La primera vez baja el modelo (67 MB) y lo guarda. Tarda ~10 s por segundo de audio.
-- **Canción por enlace:** pega un enlace a un archivo de audio. Para enlaces de
-  TikTok/Instagram/YouTube hace falta el servidor de canciones (ver abajo).
-- **Textos:** con contorno, caja o sin adorno, y comentarios estilo TikTok;
-  inicio, fin, altura, tamaño, color y fuente. Biblioteca de textos guardados.
-  Variantes: escribe `opción 1||opción 2||opción 3` y cada video del lote usa una.
-- **Moldes:** guardan textos y ajustes para repetirlos. Vienen Firmo 15 s y 10 s.
-- **Biblioteca de clips:** carpetas, miniaturas, marcar varios. Canciones guardadas con su drop.
-- **Lote:** un molde + muchos clips → muchos videos de una vez (canción fija, al azar
-  o una distinta por video; duración máxima). Al final, «Guardar / Compartir todos».
-- **Exportar:** 720×1280, 30 fps. MP4 en iPhone/Safari y Chrome reciente; WebM si no.
-  Se graba en tiempo real.
+## Secciones
+- **Inicio:** proyectos recientes, «Nuevo proyecto», «Usar molde» y «Multiplicar».
+- **Asistente (4 pasos):** eliges los clips de **gancho**, **cuerpo** y **showcase** (y
+  cuántos de cada parte van en cada video), y luego la canción.
+- **Editor:** vista previa 9:16, línea de tiempo con colores por parte y la canción debajo.
+  - **Clip:** parte, inicio y fin, velocidad, zoom, volumen, mover, cambiar, duplicar,
+    quitar y **separar voz/música** (IA en el teléfono, MDX-Net Kim_Vocal_2).
+  - **Textos:** rótulos y comentarios estilo TikTok con foto de perfil. Biblioteca de
+    textos. Variantes con `opción 1||opción 2` (cada video del lote usa una).
+  - **Audio:** volumen de los clips y de la canción. El **drop** cae solo al empezar el showcase.
+  - **Tapar:** zonas difuminadas o de color (marcas de agua, por ejemplo), que se arrastran en la vista previa.
+  - **Multiplicar:** combina los clips de cada parte y nunca repite una combinación ya usada.
+    Canción: la del proyecto, al azar, en orden o ninguna. Al final, «Guardar / Compartir todos».
+  - **Exportar:** 480p, 720p o 1080p, 30 fps. MP4 en iPhone y Chrome reciente; WebM si no.
+- **Clips:** biblioteca con carpetas y miniaturas.
+- **Canciones:** buscar (SoundCloud), pegar enlace (TikTok, Instagram…) o subir archivo.
+- **Drop Editor:** tocas la onda donde «rompe» la canción y la escuchas desde 2 s antes.
+- **Fotos:** fotos de perfil (mujer/hombre) para los comentarios.
+- **Ajustes:** tema claro/oscuro, conexiones y moldes (descargar e importar copia).
 
 ## Conector con Claude (`conector/worker.js`)
-Cloudflare Worker `editor-videos` con KV. Dos direcciones, las dos con una clave secreta
-en la ruta (la clave NO está en el repositorio):
-- `https://editor-videos.sanmiguelyt955.workers.dev/<CLAVE>/mcp` → en Claude:
-  **Configuración → Conectores → Añadir conector personalizado**.
-  Herramientas: `listar_moldes`, `leer_molde`, `crear_molde`, `guardar_molde`,
-  `anadir_capa`, `borrar_molde`, `listar_textos`, `guardar_texto`, `borrar_texto`.
-- `https://editor-videos.sanmiguelyt955.workers.dev/<CLAVE>` → en la app:
-  **Moldes → Conexiones → Conexión con Claude**. Se sincroniza al abrir y al cambiar algo.
-
-Fusión: gana la versión más nueva de cada molde; lo borrado no revive.
+Cloudflare Worker `editor-videos` con KV. La clave secreta va en la ruta y **no** está en el repositorio:
+- `https://editor-videos.sanmiguelyt955.workers.dev/<CLAVE>/mcp`: en Claude, **Configuración →
+  Conectores → Añadir conector personalizado**. Herramientas: `listar_moldes`, `leer_molde`,
+  `crear_molde`, `guardar_molde`, `anadir_capa`, `borrar_molde`, `listar_textos`,
+  `guardar_texto`, `borrar_texto`. Los moldes guardan `estructura`, `texts`, `tapas` y `music`.
+- `https://editor-videos.sanmiguelyt955.workers.dev/<CLAVE>`: en la app, en **Ajustes →
+  Conexiones**. Se sincroniza al abrir y al cambiar algo. Gana la versión más nueva de cada
+  molde, y lo que se borra no vuelve.
 
 ## Servidor de canciones (`servidor-canciones/`)
-Python + yt-dlp con Dockerfile. Publicado en Render (plan gratis) como
-`servidor-canciones-editor`, con la variable secreta `CLAVE`. En la app se pega
-`https://servidor-canciones-editor.onrender.com/<CLAVE>` en **Moldes → Conexiones →
-Servidor de canciones**. El plan gratis se duerme tras 15 min sin uso (la primera
-descarga tarda ~1 min). YouTube bloquea servidores en la nube. Descarga solo audio que tengas
-derecho a usar.
+Python + yt-dlp en Docker, publicado en Render (plan gratis) con la variable secreta `CLAVE`.
+- `/<CLAVE>/buscar?q=`: busca en SoundCloud y devuelve hasta 8 resultados.
+- `/<CLAVE>/descargar?url=`: devuelve solo el audio.
+
+El plan gratis se duerme tras 15 min sin uso, así que la primera petición tarda ~1 min.
+YouTube bloquea los servidores en la nube y no se intenta saltar ese bloqueo. Usa solo audio
+que tengas derecho a usar.
 
 ## Privacidad
-Videos, clips y canciones se procesan y guardan en el teléfono (IndexedDB). Solo los
-moldes y textos viajan al conector si lo configuras.
+Clips, canciones, fotos y videos se quedan en el teléfono (IndexedDB). Solo los moldes y los
+textos viajan al conector, y solo si lo configuras.
 
 ## Instalar en iPhone
 Abre la dirección en **Safari** → **Compartir** → **Añadir a pantalla de inicio**.
 
+## Lo que aún no tiene (respecto a Viralipy)
+- **Rayos X:** detectar cortes y textos de un video ajeno. Necesita un servidor con OCR.
+- **Detectar canción:** necesita una API de reconocimiento de pago.
+- **Estadísticas y Programador:** necesitan conectar cuentas de redes sociales.
+- **Otros:** clips superpuestos, pistas de audio extra y exportar en 2K/4K.
+
 ## Límites conocidos
 - La exportación es en tiempo real: no salgas de la app ni apagues la pantalla.
-- Pensado para clips cortos (hasta ~60 s) en 480p–1080p.
-- Separar voz/música usa mucha memoria; en iPhones viejos puede fallar con clips largos.
-- Probado en Chromium de escritorio; falta probar en un iPhone real.
+- Pensado para clips cortos (hasta ~60 s).
+- Separar voz/música usa mucha memoria. En iPhones viejos puede fallar con clips largos.
+- Probado de punta a punta en Chromium (asistente, exportar y multiplicar 3 videos).
+  Falta probarlo en un iPhone real.
 
 ## Archivos
-`index.html`, `style.css`, `app.js` (lógica), `separador.js` (IA de separación en un
-worker), `sw.js` (sin conexión), `manifest.webmanifest`, íconos, `conector/`,
-`servidor-canciones/`. Sin paso de compilación.
+`index.html`, `style.css`, `app.js` (lógica), `separador.js` (IA de separación en un worker),
+`sw.js` (sin conexión), `manifest.webmanifest`, íconos, `conector/`, `servidor-canciones/`.
+No hay paso de compilación.

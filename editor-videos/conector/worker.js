@@ -50,21 +50,47 @@ function limpiarCapa(c, dur) {
     color: /^#[0-9a-f]{6}$/i.test(c.color || '') ? c.color : '#ffffff',
     estilo: ESTILOS.includes(c.estilo) ? c.estilo : 'contorno', fuente: FUENTES.includes(c.fuente) ? c.fuente : 'sans',
     usuario: typeof c.usuario === 'string' ? c.usuario.slice(0, 40) : (kind === 'comentario' ? 'maria_82' : ''),
+    avatar: typeof c.avatar === 'string' ? c.avatar.slice(0, 40) : (kind === 'comentario' ? 'random' : ''),
   };
+}
+const PARTES = ['gancho', 'cuerpo', 'showcase'];
+function limpiarEstructura(e, dur) {
+  if (e == null) return null;
+  if (!Array.isArray(e) || !e.length || e.length > 30) throw new Error('«estructura» debe ser una lista de 1 a 30 partes.');
+  return e.map((p) => ({
+    parte: PARTES.includes(p?.parte) ? p.parte : 'cuerpo', dur: num(p?.dur, Math.min(3, dur), 0.2, 180),
+    vel: num(p?.vel, 1, 0.25, 4), zoom: num(p?.zoom, 1, 1, 4), vol: num(p?.vol, 100, 0, 100),
+  }));
+}
+function limpiarTapas(t, dur) {
+  if (!Array.isArray(t)) return [];
+  return t.slice(0, 20).map((z) => ({
+    modo: z?.modo === 'color' ? 'color' : 'dif', color: /^#[0-9a-f]{6}$/i.test(z?.color || '') ? z.color : '#000000',
+    x: num(z?.x, 20, 0, 100), y: num(z?.y, 8, 0, 100), w: num(z?.w, 60, 1, 100), h: num(z?.h, 8, 1, 100),
+    start: num(z?.start, 0, 0, dur), end: z?.end == null ? null : num(z.end, dur, 0, dur),
+  }));
 }
 function limpiarMolde(m, previo = {}) {
   const dur = num(m.dur ?? previo.dur, 15, 1, 180);
   const capas = m.texts ?? previo.texts ?? [];
   if (!Array.isArray(capas)) throw new Error('«texts» debe ser una lista.');
-  return {
+  const salida = {
     id: previo.id || (typeof m.id === 'string' && m.id ? m.id : nuevoId('m')),
     name: String(m.name ?? previo.name ?? 'Molde sin nombre').slice(0, 80),
     dur, fit: (m.fit ?? previo.fit) === 'contain' ? 'contain' : 'cover',
     origVol: num(m.origVol ?? previo.origVol, 0, 0, 100),
-    music: { vol: num(m.music?.vol ?? previo.music?.vol, 80, 0, 100), start: num(m.music?.start ?? previo.music?.start, 0, 0, 3600), delay: num(m.music?.delay ?? previo.music?.delay, 0, 0, 60) },
+    music: {
+      vol: num(m.music?.vol ?? previo.music?.vol, 80, 0, 100), start: num(m.music?.start ?? previo.music?.start, 0, 0, 3600),
+      delay: num(m.music?.delay ?? previo.music?.delay, 0, 0, 60),
+      libId: typeof (m.music?.libId ?? previo.music?.libId) === 'string' ? (m.music?.libId ?? previo.music?.libId).slice(0, 60) : null,
+    },
     texts: capas.map((c) => limpiarCapa(c, dur)),
+    tapas: limpiarTapas(m.tapas ?? previo.tapas, dur),
     actualizado: ahora(),
   };
+  const est = limpiarEstructura(m.estructura ?? previo.estructura, dur);
+  if (est) salida.estructura = est;
+  return salida;
 }
 
 /* ---------- herramientas MCP ---------- */
@@ -82,6 +108,22 @@ const CAPA = {
     usuario: { type: 'string', description: 'Solo para «comentario»: nombre de usuario que se ve en la burbuja.' },
   },
 };
+const ESTRUCTURA = {
+  type: 'array', description: 'Partes del video en orden. gancho = lo que se ve el primer segundo; cuerpo = el producto en uso; showcase = el producto de cerca (el drop de la canción cae al empezar el primer showcase). Al multiplicar, cada parte usa un clip distinto.',
+  items: { type: 'object', required: ['parte', 'dur'], properties: {
+    parte: { type: 'string', enum: PARTES }, dur: { type: 'number', description: 'Segundos de esa parte.' },
+    vel: { type: 'number', description: 'Velocidad 0.25-4 (normal 1).' }, zoom: { type: 'number', description: 'Zoom 1-4 (normal 1).' },
+    vol: { type: 'number', description: 'Volumen del audio original de esa parte 0-100.' },
+  } },
+};
+const TAPAS = {
+  type: 'array', description: 'Zonas tapadas (por ejemplo una marca de agua). Posición y tamaño en % de la pantalla.',
+  items: { type: 'object', properties: {
+    modo: { type: 'string', enum: ['dif', 'color'], description: 'dif = difuminado; color = rectángulo de color.' }, color: { type: 'string' },
+    x: { type: 'number' }, y: { type: 'number' }, w: { type: 'number' }, h: { type: 'number' },
+    start: { type: 'number' }, end: { type: ['number', 'null'], description: 'null = todo el video.' },
+  } },
+};
 const TOOLS = [
   { name: 'listar_moldes', description: 'Lista los moldes guardados (id, nombre, duración y textos).', inputSchema: { type: 'object', properties: {} } },
   { name: 'leer_molde', description: 'Devuelve un molde completo en JSON.', inputSchema: { type: 'object', required: ['id'], properties: { id: { type: 'string' } } } },
@@ -92,12 +134,12 @@ const TOOLS = [
       fit: { type: 'string', enum: ['cover', 'contain'], description: 'cover = llena la pantalla recortando; contain = completo con barras.' },
       origVol: { type: 'number', description: 'Volumen del audio original del clip, 0-100 (normal 0).' },
       music: { type: 'object', properties: { vol: { type: 'number' }, start: { type: 'number' }, delay: { type: 'number' } } },
-      texts: { type: 'array', items: CAPA },
+      texts: { type: 'array', items: CAPA }, estructura: ESTRUCTURA, tapas: TAPAS,
     } },
   },
   {
     name: 'guardar_molde', description: 'Cambia un molde existente. Solo manda los campos que cambian; «texts» reemplaza todas las capas.',
-    inputSchema: { type: 'object', required: ['id'], properties: { id: { type: 'string' }, name: { type: 'string' }, dur: { type: 'number' }, fit: { type: 'string', enum: ['cover', 'contain'] }, origVol: { type: 'number' }, music: { type: 'object' }, texts: { type: 'array', items: CAPA } } },
+    inputSchema: { type: 'object', required: ['id'], properties: { id: { type: 'string' }, name: { type: 'string' }, dur: { type: 'number' }, fit: { type: 'string', enum: ['cover', 'contain'] }, origVol: { type: 'number' }, music: { type: 'object' }, texts: { type: 'array', items: CAPA }, estructura: ESTRUCTURA, tapas: TAPAS } },
   },
   { name: 'anadir_capa', description: 'Añade un texto o comentario a un molde existente.', inputSchema: { type: 'object', required: ['id', 'capa'], properties: { id: { type: 'string' }, capa: CAPA } } },
   { name: 'borrar_molde', description: 'Borra un molde (también del celular al sincronizar).', inputSchema: { type: 'object', required: ['id'], properties: { id: { type: 'string' } } } },
@@ -105,7 +147,7 @@ const TOOLS = [
   { name: 'guardar_texto', description: 'Guarda un texto en la biblioteca de textos (para reutilizarlo en la app).', inputSchema: { type: 'object', required: ['texto'], properties: { texto: { type: 'string' } } } },
   { name: 'borrar_texto', description: 'Quita un texto de la biblioteca.', inputSchema: { type: 'object', required: ['texto'], properties: { texto: { type: 'string' } } } },
 ];
-const INSTRUCCIONES = 'Conector del «Editor de videos» de Sanmi (app web en su iPhone). Aquí se guardan los MOLDES: plantillas de video vertical 720×1280 con textos que aparecen en segundos concretos, el volumen del audio original y el de la canción. En la app, un molde se aplica a uno o muchos clips (pestaña Lote). Los tiempos se reescalan si el clip dura distinto. Usa «||» dentro de un texto para variantes (video 1 usa la primera, video 2 la segunda…). Después de crear o cambiar algo, dile a Sanmi que toque «Sincronizar ahora» en la app (pestaña Moldes → Conexiones).';
+const INSTRUCCIONES = 'Conector del «Editor de videos» de Sanmi (app web en su iPhone). Aquí se guardan los MOLDES: plantillas de video vertical 720×1280. Un molde tiene una «estructura» (partes gancho → cuerpo → showcase con su duración, velocidad y zoom), textos y comentarios que aparecen en segundos concretos, zonas tapadas, el volumen del audio original y el de la canción. En la app se usa con «Usar molde»: se eligen clips para cada parte y luego «Multiplicar» crea muchos videos sin repetir combinación. El drop de la canción cae al empezar el primer showcase. Usa «||» dentro de un texto para variantes (video 1 usa la primera, video 2 la segunda…). Después de crear o cambiar algo, dile a Sanmi que toque «Sincronizar ahora» en la app (Ajustes → Conexiones).';
 
 async function llamar(env, id, nombre, a) {
   const d = await leerDatos(env);
