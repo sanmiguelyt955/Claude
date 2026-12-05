@@ -450,7 +450,7 @@ async function analizarRayos(blob, nombre, clipId = null) {
     }
     prog.value = 1;
     $('#rx-video').src = RX.url; pintarRayos(); $('#rx-res').hidden = false;
-    est(`Listo: ${RX.partes.length} partes, ${RX.textos.length} textos${RX.cancion?.candidatos?.length ? ', canción encontrada' : ''}. Revisa y corrige lo que haga falta.`);
+    est(`Listo: ${RX.partes.length} ${RX.partes.length === 1 ? "parte" : "partes"}, ${RX.textos.length} ${RX.textos.length === 1 ? "texto" : "textos"}${RX.cancion?.candidatos?.length ? ', canción encontrada' : ''}. Revisa y corrige lo que haga falta.`);
   } catch (err) { est('Falló el análisis: ' + err.message); } finally { prog.hidden = true; v.removeAttribute('src'); v.load(); }
 }
 function pintarRayos() {
