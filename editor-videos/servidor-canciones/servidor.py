@@ -1,7 +1,7 @@
 """Servidor de canciones del Editor de videos.
 
 Recibe un enlace (TikTok, Instagram, YouTube…) y devuelve solo el audio, para usarlo como canción en la app.
-Usa yt-dlp. Solo responde en /{CLAVE}/descargar?url=... y /{CLAVE}/buscar?q=..., así nadie más puede usarlo.
+Usa yt-dlp. Solo responde en /{CLAVE}/descargar?url=... y /{CLAVE}/buscar?q=...&fuente=youtube|soundcloud, así nadie más puede usarlo.
 La búsqueda usa SoundCloud (YouTube bloquea los servidores en la nube).
 
 En la app (pestaña Moldes → Conexiones → «Servidor de canciones») se pega:  https://TU-SERVIDOR/{CLAVE}
@@ -82,10 +82,14 @@ class Manejador(BaseHTTPRequestHandler):
                     self.wfile.write(trozo)
 
     def _buscar(self, p):
-        q = (urllib.parse.parse_qs(p.query).get("q") or [""])[0].strip()
+        qs = urllib.parse.parse_qs(p.query)
+        q = (qs.get("q") or [""])[0].strip()
         if not (1 <= len(q) <= 120):
             return self._texto(400, "Escribe qué buscar (hasta 120 letras).")
-        orden = ["yt-dlp", "--flat-playlist", "-J", "--socket-timeout", "20", "--", f"scsearch8:{q}"]
+        # como Viralipy: ytsearch / scsearch con --flat-playlist (solo la lista; buscar en YouTube no está bloqueado)
+        fuente = "youtube" if (qs.get("fuente") or [""])[0] == "youtube" else "soundcloud"
+        prefijo, nombre = ("ytsearch10", "YouTube") if fuente == "youtube" else ("scsearch10", "SoundCloud")
+        orden = ["yt-dlp", "--flat-playlist", "-J", "--no-warnings", "--socket-timeout", "20", "--", f"{prefijo}:{q}"]
         try:
             r = subprocess.run(orden, capture_output=True, text=True, timeout=60)
         except subprocess.TimeoutExpired:
@@ -102,8 +106,9 @@ class Manejador(BaseHTTPRequestHandler):
             url = e.get("url") or e.get("webpage_url")
             if not url or not str(url).startswith("http"):
                 continue
-            lista.append({"titulo": (e.get("title") or "Sin título")[:120], "url": url,
-                          "dur": e.get("duration"), "fuente": "SoundCloud"})
+            autor = (e.get("channel") or e.get("uploader") or "").strip()[:80] or None
+            lista.append({"titulo": (e.get("title") or "Sin título")[:120], "url": url, "autor": autor,
+                          "dur": e.get("duration"), "fuente": nombre})
         cuerpo = json.dumps(lista, ensure_ascii=False).encode()
         self._cabeceras(200, "application/json; charset=utf-8", {"Content-Length": str(len(cuerpo))})
         self.wfile.write(cuerpo)

@@ -207,3 +207,12 @@ main,.panel,.tarjeta,.vista{min-width:0;max-width:100%}
 .cab-clip b{flex:1;min-width:0;font-size:14px;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .cab-clip select{flex:none;max-width:45%}
 .pestanas{flex-wrap:wrap;overflow-x:visible}
+/* ---------- v5.5: buscador de canciones como Viralipy ---------- */
+.segmentado.envolver{flex-wrap:wrap;height:auto}
+.segmentado.envolver button{flex:1 1 auto}
+.res-texto{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.res-texto b{font-size:14px;font-weight:600;overflow-wrap:anywhere}
+.res-texto small{color:var(--suave);font-size:12px}
+.res-texto progress{width:100%;height:6px;margin-top:4px}
+.res-texto .nota{margin:4px 0 0}
+.sub-resultados{margin-top:6px;padding-left:8px;border-left:2px solid var(--linea)}

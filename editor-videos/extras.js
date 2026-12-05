@@ -148,9 +148,14 @@ $('#btn-grabar-voz').onclick = async () => {
 /* =====================================================================
  * Música: Audius, SoundCloud (servidor) y Openverse (licencias libres)
  * ===================================================================== */
-let fuenteBusqueda = leer('ev_fuente', 'audius');
-function pintarFuente() { for (const b of $$('#fuente-busqueda button')) b.classList.toggle('activa', b.dataset.f === fuenteBusqueda); }
-$('#fuente-busqueda').addEventListener('click', (e) => { if (!e.target.dataset.f) return; fuenteBusqueda = e.target.dataset.f; guardar('ev_fuente', fuenteBusqueda); pintarFuente(); });
+let fuenteBusqueda = leer('ev_fuente2', 'youtube');
+function pintarFuente() {
+  for (const b of $$('#fuente-busqueda button')) b.classList.toggle('activa', b.dataset.f === fuenteBusqueda);
+  const enlace = fuenteBusqueda === 'enlace', q = $('#buscar-q');
+  q.type = enlace ? 'url' : 'search'; q.placeholder = enlace ? 'https://… (TikTok, Instagram, SoundCloud o YouTube)' : 'Canción, artista o «sped up»…';
+  $('#btn-buscar').textContent = enlace ? 'Abrir' : 'Buscar';
+}
+$('#fuente-busqueda').addEventListener('click', (e) => { if (!e.target.dataset.f) return; fuenteBusqueda = e.target.dataset.f; guardar('ev_fuente2', fuenteBusqueda); pintarFuente(); $('#resultados-busqueda').innerHTML = ''; });
 pintarFuente();
 const AUDIUS = 'https://api.audius.co/v1', APP = 'app_name=editor-videos';
 async function buscarMusica(q, fuente) {
@@ -173,26 +178,77 @@ async function buscarMusica(q, fuente) {
       },
     }));
   }
-  const srv = servidor(); if (!srv) throw new Error('Para SoundCloud, configura el servidor de canciones en Ajustes.');
-  const r = await fetch(`${srv}/buscar?q=${encodeURIComponent(q)}`); if (!r.ok) throw new Error(await r.text());
-  return (await r.json()).map((x) => ({ titulo: x.titulo, artista: '', dur: x.dur, fuente: 'SoundCloud', oir: null, url: x.url }));
+  const srv = servidor(); if (!srv) throw new Error(`Para ${fuente === 'youtube' ? 'YouTube' : 'SoundCloud'}, configura el servidor de canciones en Ajustes.`);
+  const r = await fetch(`${srv}/buscar?fuente=${fuente === 'youtube' ? 'youtube' : 'soundcloud'}&q=${encodeURIComponent(q)}`); if (!r.ok) throw new Error(await r.text());
+  return (await r.json()).map((x) => ({ titulo: x.titulo, artista: x.autor || '', dur: x.dur, fuente: x.fuente || 'SoundCloud', oir: null, url: x.url, yt: (x.fuente || '') === 'YouTube' }));
 }
 async function duracionDe(blob) { try { return (await decodificar(await blob.arrayBuffer())).duration; } catch (e) { return 0; } }
-function pintarResultados(cont, xs, conFuente = false) {
+const mmss = (d) => (d ? `${Math.floor(d / 60)}:${String(Math.round(d % 60)).padStart(2, '0')}` : '');
+/** Baja un enlace por el servidor mostrando el avance (como la barra de Viralipy). */
+async function bajarConAvance(url, alAvanzar) {
+  const srv = servidor(); if (!srv) throw new Error('Configura el servidor de canciones en Ajustes.');
+  const r = await fetch(`${srv}/descargar?url=${encodeURIComponent(url)}`); if (!r.ok) throw new Error((await r.text()).slice(0, 200));
+  const total = +r.headers.get('content-length') || 0, lector = r.body.getReader(), trozos = []; let n = 0;
+  for (;;) { const { done, value } = await lector.read(); if (done) break; trozos.push(value); n += value.length; if (total) alAvanzar(n / total); }
+  const nombre = decodeURIComponent((r.headers.get('content-disposition') || '').match(/filename\*?=(?:UTF-8'')?"?([^";]+)/i)?.[1] || 'cancion.m4a');
+  return { blob: new Blob(trozos, { type: r.headers.get('content-type') || 'audio/mp4' }), nombre };
+}
+const palabrasDe = (t) => normalizar(t).split(' ').filter((w) => w.length > 1 && !['the', 'feat', 'ft', 'official', 'video', 'audio', 'lyrics', 'letra'].includes(w));
+const VERSIONES = /\b(cover|remix|sped|slowed|8d|karaoke|instrumental|nightcore|reverb|acapella|live|en vivo|mashup)\b/i;
+/** Busca en SoundCloud y Audius la misma canción que un resultado de YouTube (YouTube no deja bajar su audio desde la nube). */
+async function buscarEquivalente(x) {
+  const base = limpiarTitulo(x.titulo), autor = String(x.artista || '').replace(/\s*-\s*Topic$|VEVO$/i, '').trim();
+  const q = !autor || normalizar(base).includes(normalizar(autor)) ? base : `${autor} ${base}`;
+  const quiere = palabrasDe(q), versionOriginal = VERSIONES.test(x.titulo);
+  const fuentes = await Promise.allSettled([servidor() ? buscarMusica(q, 'soundcloud') : Promise.resolve([]), buscarMusica(q, 'audius')]);
+  const cands = fuentes.flatMap((f) => f.value || []).map((c) => {
+    const tiene = new Set(palabrasDe(`${c.titulo} ${c.artista}`));
+    let p = quiere.length ? quiere.filter((w) => tiene.has(w)).length / quiere.length : 0;
+    if (x.dur && c.dur) { const dd = Math.abs(x.dur - c.dur); p -= dd > 30 ? 0.35 : dd > 12 ? 0.15 : 0; }
+    if (!versionOriginal && VERSIONES.test(c.titulo)) p -= 0.4;
+    if (c.fuente === 'SoundCloud') p += 0.03; // suele tener el original
+    return { ...c, puntos: p };
+  }).sort((a, b) => b.puntos - a.puntos);
+  return { q, cands };
+}
+async function guardarResultado(x, b, barra) {
+  const avance = (v) => { barra.hidden = false; barra.value = v; };
+  let blob, nombre, aviso = '';
+  if (x.yt) {
+    b.textContent = 'Buscando…';
+    const { q, cands } = await buscarEquivalente(x);
+    const mejor = cands[0];
+    if (!mejor || mejor.puntos < 0.6) {
+      const e = new Error(`YouTube no deja bajar su audio desde la nube, y no encontré «${q}» igual en SoundCloud ni Audius. Abajo tienes lo más parecido.`);
+      e.cands = cands.slice(0, 6); throw e;
+    }
+    x = mejor; aviso = ` YouTube no deja bajarla desde la nube: es la misma canción desde ${mejor.fuente}.`;
+  }
+  b.textContent = 'Descargando…';
+  if (x.url) ({ blob, nombre } = await bajarConAvance(x.url, avance));
+  else { blob = await x.bajar(); const ext = (blob.type.split('/')[1] || 'mp3').replace('mpeg', 'mp3').split(';')[0]; nombre = `${x.titulo}${x.artista ? ' – ' + x.artista : ''}${x.licencia ? ' (' + x.licencia + ')' : ''}.${ext}`; }
+  avance(1);
+  await guardarCancionEnLib(blob, nombre, await duracionDe(blob), null); dibujarCanciones();
+  return 'Canción guardada. Márcale el drop en Drop Editor.' + aviso;
+}
+function pintarResultados(cont, xs, conFuente = true) {
   for (const x of xs) {
     const fila = crear('div', { className: 'resultado' });
-    const info = crear('span', { textContent: `${x.titulo}${x.artista ? ' – ' + x.artista : ''}${x.dur ? ` · ${Math.round(x.dur)} s` : ''}${x.licencia ? ' · ' + x.licencia : ''}${conFuente ? ' · ' + x.fuente : ''}` });
+    const info = crear('div', { className: 'res-texto' });
+    info.append(crear('b', { textContent: x.titulo }), crear('small', { textContent: [x.artista, mmss(x.dur), x.licencia, conFuente ? x.fuente : ''].filter(Boolean).join(' · ') }));
+    const barra = crear('progress', { max: 1, value: 0, hidden: true });
+    const nota = crear('p', { className: 'nota', hidden: true });
+    info.append(barra, nota);
     const acciones = crear('div', { className: 'fila' });
     if (x.oir) acciones.append(boton('▶', () => { const a = $('#aud-prev'); if (a.src === x.oir && !a.paused) { a.pause(); return; } a.src = x.oir; a.play().catch(() => {}); }));
+    else if (x.yt) acciones.append(boton('▶', () => window.open(x.url, '_blank', 'noopener')));
     acciones.append(boton('Guardar', async (e) => {
-      const b = e.target; b.disabled = true; b.textContent = 'Bajando…';
-      try {
-        if (x.url) { await traerCancion(x.url); b.textContent = 'Listo'; return; }
-        const blob = await x.bajar(), dur = await duracionDe(blob);
-        const ext = (blob.type.split('/')[1] || 'mp3').replace('mpeg', 'mp3').split(';')[0];
-        await guardarCancionEnLib(blob, `${x.titulo}${x.artista ? ' – ' + x.artista : ''}${x.licencia ? ' (' + x.licencia + ')' : ''}.${ext}`, dur, null);
-        b.textContent = 'Guardada ✓'; dibujarCanciones();
-      } catch (err) { b.disabled = false; b.textContent = 'Reintentar'; $('#estado-url').textContent = 'No se pudo guardar: ' + err.message; }
+      const b = e.target; b.disabled = true; nota.hidden = true;
+      try { const t = await guardarResultado(x, b, barra); b.textContent = 'Guardada ✓'; nota.textContent = t; nota.hidden = false; }
+      catch (err) {
+        b.disabled = false; b.textContent = 'Reintentar'; barra.hidden = true; nota.textContent = 'No se pudo: ' + err.message; nota.hidden = false;
+        if (err.cands?.length) { const sub = crear('div', { className: 'lista sub-resultados' }); pintarResultados(sub, err.cands); info.append(sub); }
+      }
     }, 'btn chico primario'));
     fila.append(info, acciones); cont.append(fila);
   }
@@ -234,11 +290,17 @@ $('#btn-url-cancion').onclick = () => {
 
 $('#btn-buscar').onclick = async () => {
   const q = $('#buscar-q').value.trim(), cont = $('#resultados-busqueda'); if (!q) return;
-  if (esYouTube(q)) { buscarDesdeYouTube(q); return; }
-  cont.innerHTML = `<p class="nota">Buscando en ${{ audius: 'Audius', soundcloud: 'SoundCloud', openverse: 'música libre' }[fuenteBusqueda]}…${fuenteBusqueda === 'soundcloud' ? ' (si el servidor dormía, tarda ~1 min)' : ''}</p>`;
+  if (fuenteBusqueda === 'enlace' || /^https?:\/\//i.test(q)) {
+    if (!/^https?:\/\//i.test(q)) { cont.innerHTML = '<p class="nota">Pega un enlace que empiece por http.</p>'; return; }
+    if (esYouTube(q)) { buscarDesdeYouTube(q); return; }
+    cont.innerHTML = ''; traerCancion(q); return;
+  }
+  const nombreF = { youtube: 'YouTube', audius: 'Audius', soundcloud: 'SoundCloud', openverse: 'música libre' }[fuenteBusqueda] || 'YouTube';
+  cont.innerHTML = `<p class="nota">Buscando en ${nombreF}…${['youtube', 'soundcloud'].includes(fuenteBusqueda) ? ' (si el servidor dormía, tarda ~1 min)' : ''}</p>`;
   try {
     const xs = await buscarMusica(q, fuenteBusqueda); cont.innerHTML = xs.length ? '' : '<p class="nota">Sin resultados.</p>';
-    pintarResultados(cont, xs);
+    if (fuenteBusqueda === 'youtube' && xs.length) cont.append(crear('p', { className: 'nota', textContent: 'De YouTube no se puede bajar el audio desde la nube: al tocar Guardar, la app busca esa misma canción en SoundCloud o Audius y la guarda desde ahí.' }));
+    pintarResultados(cont, xs, false);
   } catch (err) { cont.innerHTML = ''; cont.append(crear('p', { className: 'nota', textContent: 'No se pudo buscar: ' + err.message })); }
 };
 $('#buscar-q').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('#btn-buscar').click(); });

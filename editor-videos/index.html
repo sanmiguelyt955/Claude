@@ -249,15 +249,18 @@
 <!-- ================= CANCIONES ================= -->
 <section id="v-canciones" class="vista" hidden>
   <h1>Canciones</h1>
-  <p class="bajada">Busca, pega un enlace de TikTok o Instagram, o añade un archivo. Escúchala y guárdala en tu biblioteca.</p>
-  <div class="fila">
-    <input id="buscar-q" type="search" placeholder="Canción, artista o «sped up»…">
-    <button id="btn-buscar" class="btn">Buscar</button>
+  <p class="bajada">Busca en YouTube y SoundCloud, pega un enlace de TikTok o Instagram, o pregúntale a la app qué canción suena. Escúchala antes de guardarla en tu biblioteca.</p>
+  <div class="panel" id="panel-buscar">
+    <h2>🔍 Buscar canciones</h2>
+    <div class="segmentado envolver" id="fuente-busqueda"><button data-f="youtube" class="activa">YouTube</button><button data-f="soundcloud">SoundCloud</button><button data-f="enlace">TikTok · Instagram · enlace</button><button data-f="audius">Audius</button><button data-f="openverse">Libre (CC)</button></div>
+    <div class="fila">
+      <input id="buscar-q" type="search" placeholder="Canción, artista o «sped up»…" enterkeyhint="search">
+      <button id="btn-buscar" class="btn primario">Buscar</button>
+    </div>
+    <div id="resultados-busqueda" class="lista"></div>
   </div>
-  <div class="segmentado" id="fuente-busqueda"><button data-f="audius" class="activa">Audius</button><button data-f="soundcloud">SoundCloud</button><button data-f="openverse">Libre (CC)</button></div>
-  <div id="resultados-busqueda" class="lista"></div>
-  <div class="fila">
-    <input id="url-cancion" type="url" placeholder="Pega un enlace (TikTok, Instagram, SoundCloud, YouTube…)">
+  <div class="fila" hidden>
+    <input id="url-cancion" type="url">
     <button id="btn-url-cancion" class="btn">Traer</button>
   </div>
   <p id="estado-url" class="nota"></p>
