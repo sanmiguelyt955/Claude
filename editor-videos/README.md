@@ -88,6 +88,14 @@ El plan gratis se duerme tras 15 min sin uso, así que la primera petición tard
 YouTube bloquea los servidores en la nube y no se intenta saltar ese bloqueo. Usa solo audio
 que tengas derecho a usar.
 
+## Datos móviles
+- La app (~200 KB) queda guardada en el teléfono: abrirla y editar, exportar o multiplicar **no gasta datos**,
+  y funciona sin conexión. Solo cuando hay una versión nueva se baja otra vez, una vez.
+- Gastan datos solo: buscar, escuchar y bajar canciones, Rayos X / detectar canción (envía unos cuadros pequeños
+  y 18 s de audio), sincronizar (pocos KB) y, la primera vez, el modelo para separar voz (67 MB, queda guardado).
+- **YouTube:** su audio no se baja (bloquea los servidores en la nube y no se salta). Al pegar un enlace de
+  YouTube, la app lee el título y busca la misma canción en SoundCloud y Audius.
+
 ## Privacidad
 Clips, canciones, fotos y videos se quedan en el teléfono (IndexedDB). Solo los moldes y los
 textos viajan al conector, y solo si lo configuras.

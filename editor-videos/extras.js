@@ -178,28 +178,67 @@ async function buscarMusica(q, fuente) {
   return (await r.json()).map((x) => ({ titulo: x.titulo, artista: '', dur: x.dur, fuente: 'SoundCloud', oir: null, url: x.url }));
 }
 async function duracionDe(blob) { try { return (await decodificar(await blob.arrayBuffer())).duration; } catch (e) { return 0; } }
+function pintarResultados(cont, xs, conFuente = false) {
+  for (const x of xs) {
+    const fila = crear('div', { className: 'resultado' });
+    const info = crear('span', { textContent: `${x.titulo}${x.artista ? ' – ' + x.artista : ''}${x.dur ? ` · ${Math.round(x.dur)} s` : ''}${x.licencia ? ' · ' + x.licencia : ''}${conFuente ? ' · ' + x.fuente : ''}` });
+    const acciones = crear('div', { className: 'fila' });
+    if (x.oir) acciones.append(boton('▶', () => { const a = $('#aud-prev'); if (a.src === x.oir && !a.paused) { a.pause(); return; } a.src = x.oir; a.play().catch(() => {}); }));
+    acciones.append(boton('Guardar', async (e) => {
+      const b = e.target; b.disabled = true; b.textContent = 'Bajando…';
+      try {
+        if (x.url) { await traerCancion(x.url); b.textContent = 'Listo'; return; }
+        const blob = await x.bajar(), dur = await duracionDe(blob);
+        const ext = (blob.type.split('/')[1] || 'mp3').replace('mpeg', 'mp3').split(';')[0];
+        await guardarCancionEnLib(blob, `${x.titulo}${x.artista ? ' – ' + x.artista : ''}${x.licencia ? ' (' + x.licencia + ')' : ''}.${ext}`, dur, null);
+        b.textContent = 'Guardada ✓'; dibujarCanciones();
+      } catch (err) { b.disabled = false; b.textContent = 'Reintentar'; $('#estado-url').textContent = 'No se pudo guardar: ' + err.message; }
+    }, 'btn chico primario'));
+    fila.append(info, acciones); cont.append(fila);
+  }
+}
+
+/* ---------- YouTube: no se baja su audio (lo bloquea); se lee el título y se busca la misma canción en otro sitio ---------- */
+const esYouTube = (u) => /^(https?:\/\/)?((www|m|music)\.)?(youtube\.com|youtu\.be)\//i.test(u.trim());
+function limpiarTitulo(t) {
+  return String(t || '')
+    .replace(/[\(\[][^\)\]]*(official|oficial|video|v[ií]deo|lyric|letra|audio|remaster|4k|hd|visuali[sz]er|en vivo|live|mv|clip)[^\)\]]*[\)\]]/gi, ' ')
+    .replace(/\b(official (music )?video|video oficial|lyrics?|letra|audio oficial|official audio|hd|4k)\b/gi, ' ')
+    .replace(/[|•]+.*$/, ' ').replace(/#\S+/g, ' ').replace(/\s{2,}/g, ' ').trim();
+}
+async function buscarDesdeYouTube(u) {
+  const cont = $('#resultados-busqueda'), aviso = (t) => { cont.innerHTML = ''; cont.append(crear('p', { className: 'nota', textContent: t })); };
+  aviso('Leyendo el título del video de YouTube…');
+  let titulo, autor;
+  try {
+    const r = await fetch(`https://www.youtube.com/oembed?format=json&url=${encodeURIComponent(u.trim())}`);
+    if (!r.ok) throw new Error(r.status === 404 || r.status === 401 ? 'el video es privado o no existe' : 'YouTube respondió ' + r.status);
+    const d = await r.json(); titulo = limpiarTitulo(d.title); autor = String(d.author_name || '').replace(/\s*-\s*Topic$/i, '').replace(/VEVO$/i, '').trim();
+  } catch (err) { aviso('No pude leer el video: ' + err.message); return; }
+  const q = titulo.toLowerCase().includes(autor.toLowerCase()) || !autor ? titulo : `${autor} ${titulo}`;
+  $('#buscar-q').value = q; mostrar('canciones');
+  aviso(`YouTube no deja bajar su audio, así que busco «${q}» en SoundCloud y Audius…`);
+  const fuentes = [servidor() ? buscarMusica(q, 'soundcloud') : Promise.resolve([]), buscarMusica(q, 'audius').then((xs) => xs.slice(0, 6))];
+  const [sc, au] = await Promise.allSettled(fuentes);
+  const xs = [...(sc.value || []), ...(au.value || [])];
+  cont.innerHTML = '';
+  cont.append(crear('p', { className: 'nota', textContent: xs.length
+    ? `Del video de YouTube: «${q}». YouTube no deja bajar su audio; estas son las versiones que encontré en otros sitios. Escucha y guarda la correcta.${servidor() ? '' : ' (Con el servidor de canciones también busco en SoundCloud.)'}`
+    : `No encontré «${q}» en otros sitios. Prueba a cambiar el texto y tocar Buscar, o graba el audio y súbelo como archivo.` }));
+  pintarResultados(cont, xs, true);
+}
+$('#btn-url-cancion').onclick = () => {
+  const u = $('#url-cancion').value.trim(); if (!u) return;
+  if (esYouTube(u)) buscarDesdeYouTube(u); else traerCancion(u);
+};
+
 $('#btn-buscar').onclick = async () => {
   const q = $('#buscar-q').value.trim(), cont = $('#resultados-busqueda'); if (!q) return;
+  if (esYouTube(q)) { buscarDesdeYouTube(q); return; }
   cont.innerHTML = `<p class="nota">Buscando en ${{ audius: 'Audius', soundcloud: 'SoundCloud', openverse: 'música libre' }[fuenteBusqueda]}…${fuenteBusqueda === 'soundcloud' ? ' (si el servidor dormía, tarda ~1 min)' : ''}</p>`;
   try {
     const xs = await buscarMusica(q, fuenteBusqueda); cont.innerHTML = xs.length ? '' : '<p class="nota">Sin resultados.</p>';
-    for (const x of xs) {
-      const fila = crear('div', { className: 'resultado' });
-      const info = crear('span', { textContent: `${x.titulo}${x.artista ? ' – ' + x.artista : ''}${x.dur ? ` · ${Math.round(x.dur)} s` : ''}${x.licencia ? ' · ' + x.licencia : ''}` });
-      const acciones = crear('div', { className: 'fila' });
-      if (x.oir) acciones.append(boton('▶', () => { const a = $('#aud-prev'); if (a.src === x.oir && !a.paused) { a.pause(); return; } a.src = x.oir; a.play().catch(() => {}); }));
-      acciones.append(boton('Guardar', async (e) => {
-        const b = e.target; b.disabled = true; b.textContent = 'Bajando…';
-        try {
-          if (x.url) { await traerCancion(x.url); b.textContent = 'Listo'; return; }
-          const blob = await x.bajar(), dur = await duracionDe(blob);
-          const ext = (blob.type.split('/')[1] || 'mp3').replace('mpeg', 'mp3').split(';')[0];
-          await guardarCancionEnLib(blob, `${x.titulo}${x.artista ? ' – ' + x.artista : ''}${x.licencia ? ' (' + x.licencia + ')' : ''}.${ext}`, dur, null);
-          b.textContent = 'Guardada ✓'; dibujarCanciones();
-        } catch (err) { b.disabled = false; b.textContent = 'Reintentar'; $('#estado-url').textContent = 'No se pudo guardar: ' + err.message; }
-      }, 'btn chico primario'));
-      fila.append(info, acciones); cont.append(fila);
-    }
+    pintarResultados(cont, xs);
   } catch (err) { cont.innerHTML = ''; cont.append(crear('p', { className: 'nota', textContent: 'No se pudo buscar: ' + err.message })); }
 };
 $('#buscar-q').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('#btn-buscar').click(); });

@@ -1487,6 +1487,11 @@ cargarAvatares();
 mostrar('inicio');
 requestAnimationFrame(cuadro);
 sincronizar(true);
-if ('serviceWorker' in navigator && location.protocol === 'https:') navigator.serviceWorker.register('sw.js').catch(() => {});
+if ('serviceWorker' in navigator && location.protocol === 'https:') {
+  // Al llegar una versión nueva, se recarga una vez para usarla (ya quedó guardada: no vuelve a gastar datos).
+  const habia = !!navigator.serviceWorker.controller; let recargada = false;
+  navigator.serviceWorker.addEventListener('controllerchange', () => { if (habia && !recargada && !$('#v-inicio').hidden) { recargada = true; location.reload(); } });
+  navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
+}
 
 window.__ev = { R, get P() { return P; }, DB, crearProyecto, abrirProyecto, grabarVideo, combinaciones, leerMoldes, empezarAsistente, irA, reproducir, pausar, fusionar, sincronizar, separar, importarClips, guardarCancionEnLib, mostrar, activarPestana };
