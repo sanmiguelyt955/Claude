@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Editor de videos</title>
+<link rel="manifest" href="manifest.webmanifest">
+<meta name="theme-color" content="#0f1115">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Editor">
+<link rel="apple-touch-icon" href="apple-touch-icon.png">
+<link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+  <h1>🎬 Editor de videos</h1>
+  <button id="btn-ayuda" class="icono" aria-label="Ayuda">?</button>
+</header>
+
+<div id="aviso-ios" class="aviso" hidden>
+  Para tenerla como app: toca <b>Compartir</b> → <b>Añadir a pantalla de inicio</b>.
+  <button id="cerrar-aviso" class="icono">✕</button>
+</div>
+
+<main>
+  <section id="escenario">
+    <div id="marco">
+      <canvas id="cv" width="720" height="1280"></canvas>
+      <div id="vacio">
+        <label class="grande" for="f-video">📂 Elegir video</label>
+        <p>Vertical, de 5 a 30 segundos.</p>
+      </div>
+    </div>
+    <video id="vid" playsinline webkit-playsinline preload="auto"></video>
+    <div id="transporte">
+      <button id="btn-play" class="redondo" disabled aria-label="Reproducir">▶</button>
+      <input id="pos" type="range" min="0" max="1" step="0.01" value="0" disabled>
+      <span id="tiempo">0.0 / 0.0</span>
+    </div>
+  </section>
+
+  <nav class="pestanas" id="pestanas">
+    <button data-tab="video" class="activa">Video</button>
+    <button data-tab="audio">Audio</button>
+    <button data-tab="textos">Textos</button>
+    <button data-tab="moldes">Moldes</button>
+    <button data-tab="exportar">Exportar</button>
+  </nav>
+
+  <!-- VIDEO -->
+  <section class="panel" data-panel="video">
+    <input id="f-video" type="file" accept="video/*" hidden>
+    <label class="boton" for="f-video">📂 Elegir otro video</label>
+    <p id="info-video" class="nota">Aún no hay video.</p>
+    <label class="campo">Inicio: <b id="v-ini">0.0</b> s
+      <input id="trim-ini" type="range" min="0" max="1" step="0.05" value="0" disabled>
+    </label>
+    <label class="campo">Fin: <b id="v-fin">0.0</b> s
+      <input id="trim-fin" type="range" min="0" max="1" step="0.05" value="1" disabled>
+    </label>
+    <p class="nota">Dura <b id="v-dur">0.0</b> s. Los textos usan el tiempo del video ya recortado.</p>
+    <label class="campo">Encuadre
+      <select id="encuadre">
+        <option value="cover">Rellenar la pantalla (recorta los bordes)</option>
+        <option value="contain">Ajustar (barras negras)</option>
+      </select>
+    </label>
+  </section>
+
+  <!-- AUDIO -->
+  <section class="panel" data-panel="audio" hidden>
+    <label class="campo">Audio original del video: <b id="v-vol-orig">0</b> %
+      <input id="vol-orig" type="range" min="0" max="100" step="5" value="0">
+    </label>
+    <p class="nota">En 0 % el audio original queda silenciado.</p>
+    <hr>
+    <input id="f-musica" type="file" accept="audio/*,video/*" hidden>
+    <label class="boton" for="f-musica">🎵 Elegir canción</label>
+    <p id="info-musica" class="nota">Sin canción.</p>
+    <audio id="aud" controls hidden></audio>
+    <div id="caja-musica" hidden>
+      <label class="campo">Volumen de la canción: <b id="v-vol-mus">80</b> %
+        <input id="vol-mus" type="range" min="0" max="100" step="5" value="80">
+      </label>
+      <label class="campo">Empezar la canción en el segundo
+        <input id="mus-ini" type="number" min="0" step="0.1" value="0">
+      </label>
+      <hr>
+      <p class="nota"><b>Drop:</b> reproduce la canción arriba, pausa justo donde cae el drop y toca el botón.</p>
+      <button id="btn-drop" class="boton" type="button">📍 Marcar drop aquí</button>
+      <p class="nota">Drop marcado: <b id="v-drop">—</b></p>
+      <label class="campo">Que el drop suene en el segundo (del video final)
+        <input id="drop-en" type="number" min="0" step="0.1" value="3">
+      </label>
+      <button id="btn-aplicar-drop" class="boton" type="button">Colocar canción con el drop</button>
+      <p class="nota" id="nota-retardo"></p>
+    </div>
+  </section>
+
+  <!-- TEXTOS -->
+  <section class="panel" data-panel="textos" hidden>
+    <div class="fila">
+      <button id="btn-add-texto" class="boton" type="button">＋ Añadir texto</button>
+      <button id="btn-add-comentario" class="boton" type="button">💬 Añadir comentario</button>
+    </div>
+    <div id="lista-textos"></div>
+    <details>
+      <summary>Biblioteca de textos guardados</summary>
+      <div id="lib-textos" class="chips"></div>
+      <p class="nota">Toca un texto para añadirlo al video. En cada texto puedes guardarlo en la biblioteca.</p>
+    </details>
+  </section>
+
+  <!-- MOLDES -->
+  <section class="panel" data-panel="moldes" hidden>
+    <p class="nota">Un molde guarda tus textos y ajustes de audio para repetirlos en otros videos.</p>
+    <label class="check"><input id="ajustar-tiempos" type="checkbox" checked> Ajustar los tiempos a la duración del video</label>
+    <div id="lista-moldes"></div>
+    <div class="fila">
+      <button id="btn-guardar-molde" class="boton" type="button">💾 Guardar como molde</button>
+    </div>
+    <details>
+      <summary>Copia de seguridad</summary>
+      <div class="fila">
+        <button id="btn-exp-moldes" class="boton" type="button">Descargar moldes</button>
+        <label class="boton" for="f-moldes">Importar moldes</label>
+        <input id="f-moldes" type="file" accept="application/json,.json" hidden>
+      </div>
+      <p class="nota">Los moldes viven en este teléfono. Descarga la copia para no perderlos.</p>
+    </details>
+  </section>
+
+  <!-- EXPORTAR -->
+  <section class="panel" data-panel="exportar" hidden>
+    <p class="nota">Sale en <b>720 × 1280</b>, 30 fps. Se graba en tiempo real: dura lo mismo que el video. <b>No salgas de la app ni apagues la pantalla</b> mientras exporta.</p>
+    <button id="btn-exportar" class="boton principal" type="button" disabled>⬇ Exportar video</button>
+    <button id="btn-cancelar" class="boton" type="button" hidden>Cancelar</button>
+    <progress id="progreso" value="0" max="1" hidden></progress>
+    <p id="estado-exp" class="nota"></p>
+    <div id="resultado" hidden>
+      <video id="vista-final" controls playsinline></video>
+      <div class="fila">
+        <button id="btn-compartir" class="boton principal" type="button">📲 Guardar / Compartir</button>
+        <a id="btn-descargar" class="boton" download>Descargar</a>
+      </div>
+    </div>
+  </section>
+</main>
+
+<dialog id="dlg-ayuda">
+  <h2>Cómo se usa</h2>
+  <ol>
+    <li><b>Video:</b> elige tu clip y recórtalo.</li>
+    <li><b>Audio:</b> silencia el original y pon una canción. Marca el drop para que caiga en el segundo que quieras.</li>
+    <li><b>Textos:</b> añade textos con su inicio y fin. Guárdalos como molde para repetirlos.</li>
+    <li><b>Exportar:</b> espera a que termine y toca <i>Guardar / Compartir</i> → <i>Guardar video</i>.</li>
+  </ol>
+  <p>Todo ocurre en tu teléfono: los videos no se suben a ningún servidor.</p>
+  <form method="dialog"><button class="boton">Cerrar</button></form>
+</dialog>
+
+<script src="app.js"></script>
+</body>
+</html>
