@@ -573,7 +573,84 @@ async function registrarVideo(r) {
   await DB.poner('videos', { id, nombre: r.nombre, blob: r.blob, fecha: ahora() });
   const claves = (await DB.claves('videos')).sort(); // los ids empiezan con la hora: los primeros son los más viejos
   for (const k of claves.slice(0, Math.max(0, claves.length - 40))) await DB.quitar('videos', k);
+  return id;
 }
+
+/* =====================================================================
+ * Tandas: historial de cada «Multiplicar» (como las tandas de Viralipy, hechas a nuestra manera)
+ * Una tanda = { id, nombre, proyectoId, creado, trabajos: [{ nombre, estado, videoId, piezas, segs, cancionId }] }
+ * estado: pendiente · haciendo · hecho · error · cancelado. Borrar una tanda no borra los videos de Publicar.
+ * ===================================================================== */
+const botonA = (texto, a, clase = '') => { const b = crear('button', { textContent: texto, className: clase }); b.dataset.a = a; return b; };
+const leerTandas = () => leer('ev_tandas', []);
+const guardarTandas = (xs) => guardar('ev_tandas', xs.slice(0, 50));
+const ESTADO_TRABAJO = { pendiente: 'En cola', haciendo: 'Haciéndose…', hecho: 'Listo', error: 'Error', cancelado: 'Cancelado' };
+function nuevaTanda(nombre, combos, base = P.nombre) {
+  const nombreDe = (id) => R.clips.get(id)?.nombre || 'clip';
+  const t = { id: nuevoId('t'), nombre, proyectoId: P.id, creado: ahora(),
+    trabajos: combos.map((c, i) => ({ nombre: `${base}-${i + 1}`, estado: 'pendiente', videoId: null, segs: structuredClone(c.segs),
+      piezas: { clips: c.segs.map((s) => ({ hueco: NOMBRE_PARTE[s.parte] || s.parte, nombre: nombreDe(s.clipId) })), cancion: null, textos: [] } })) };
+  guardarTandas([t, ...leerTandas()]); return t.id;
+}
+function cambiarTrabajo(idTanda, i, cambios) {
+  guardarTandas(leerTandas().map((t) => (t.id !== idTanda ? t : { ...t, trabajos: t.trabajos.map((x, j) => (j === i ? { ...x, ...cambios } : x)) })));
+  if (pubTab === 'tandas' && !$('#v-publicar').hidden) dibujarTandas();
+}
+function cerrarTanda(idTanda) { // lo que quedó en cola o a medias, cancelado
+  guardarTandas(leerTandas().map((t) => (t.id !== idTanda ? t : { ...t, trabajos: t.trabajos.map((x) => (['pendiente', 'haciendo'].includes(x.estado) ? { ...x, estado: 'cancelado' } : x)) })));
+}
+let turnoTandas = 0;
+async function dibujarTandas() {
+  const turno = ++turnoTandas, cont = $('#lista-tandas'), ts = leerTandas();
+  const abiertas = new Set($$('#lista-tandas details[open]').map((d) => d.dataset.id));
+  const guardados = new Set(await DB.claves('videos'));
+  if (turno !== turnoTandas) return; // llegó un dibujo más nuevo
+  cont.innerHTML = '';
+  if (!ts.length) { cont.innerHTML = '<p class="nota">Todavía no hay tandas. En el editor, pestaña «Multiplicar», genera varios videos de una vez y aparecerán aquí.</p>'; return; }
+  for (const t of ts) {
+    const hechos = t.trabajos.filter((x) => x.estado === 'hecho').length;
+    const d = crear('details', { className: 'tarjeta tanda', open: abiertas.has(t.id) }); d.dataset.id = t.id;
+    const s = crear('summary'); s.append(crear('b', { textContent: t.nombre }), crear('span', { className: 'suave', textContent: ` · ${hechos}/${t.trabajos.length} listos` }));
+    d.append(s);
+    t.trabajos.forEach((x, i) => {
+      const f = crear('div', { className: 'trabajo' }); f.dataset.i = i;
+      const hay = x.videoId && guardados.has(x.videoId);
+      f.append(crear('div', { className: 'res-texto' }));
+      const tx = $('.res-texto', f);
+      tx.append(crear('b', { textContent: `${x.nombre} · ${ESTADO_TRABAJO[x.estado] || x.estado}` }),
+        crear('small', { textContent: x.piezas.clips.map((c) => `${c.hueco}: ${c.nombre}`).join(' · ') + (x.piezas.cancion ? ` · ♪ ${x.piezas.cancion}` : '') }));
+      const ac = crear('div', { className: 'acciones' });
+      if (hay) ac.append(botonA('Ver', 'ver'), botonA('Guardar en el teléfono', 'bajar'));
+      else if (x.estado === 'hecho') ac.append(crear('span', { className: 'nota', textContent: 'Ya no está guardado (se guardan los 40 más recientes).' }));
+      if (x.segs?.length) ac.append(botonA('Abrir en el editor', 'editar'));
+      f.append(ac); d.append(f);
+    });
+    const pie = crear('div', { className: 'acciones' });
+    if (hechos) pie.append(botonA(`Guardar los ${hechos} en el teléfono`, 'todos', 'primario'));
+    pie.append(botonA('Quitar la tanda', 'quitar', 'peligro'));
+    d.append(pie); cont.append(d);
+  }
+}
+$('#lista-tandas').addEventListener('click', async (e) => {
+  const a = e.target.dataset.a; if (!a) return;
+  const t = leerTandas().find((x) => x.id === e.target.closest('.tanda').dataset.id); if (!t) return;
+  const x = t.trabajos[+e.target.closest('.trabajo')?.dataset.i];
+  if (a === 'quitar') { if (confirm(`¿Quitar la tanda «${t.nombre}»? Los videos siguen en Publicar.`)) { guardarTandas(leerTandas().filter((y) => y.id !== t.id)); dibujarTandas(); } return; }
+  if (a === 'todos') { const vs = (await Promise.all(t.trabajos.filter((y) => y.videoId).map((y) => DB.uno('videos', y.videoId)))).filter(Boolean); if (vs.length) compartir(vs); return; }
+  if (!x) return;
+  if (a === 'ver' || a === 'bajar') {
+    const v = await DB.uno('videos', x.videoId); if (!v) { alert('Este video ya no está guardado en el teléfono.'); return; }
+    if (a === 'bajar') { compartir([v]); return; }
+    const vid = crear('video', { src: URL.createObjectURL(v.blob), controls: true, autoplay: true, playsInline: true, className: 'vista-previa' });
+    const f = e.target.closest('.trabajo'); $('video', f)?.remove(); f.append(vid);
+  }
+  if (a === 'editar') {
+    const p = leerProyectos().find((y) => y.id === t.proyectoId); if (!p) { alert('El proyecto de esta tanda ya no existe.'); return; }
+    const nuevo = { ...structuredClone(p), id: nuevoId('p'), nombre: `${x.nombre} (retoque)`, segs: structuredClone(x.segs), usados: [], actualizado: ahora() };
+    if (x.cancionId) nuevo.music = { ...(nuevo.music || {}), libId: x.cancionId };
+    await abrirProyecto(nuevo); guardarProyecto();
+  }
+});
 const vencida = (p) => p.estado === 'plan' && p.fecha && Date.parse(p.fecha) <= Date.now();
 function marcarPendientes() {
   const n = leerPubs().filter(vencida).length, b = $('#menu [data-ir="publicar"]');
@@ -585,8 +662,8 @@ let pubTab = 'plan';
 $('#pub-tabs').addEventListener('click', (e) => { if (e.target.dataset.t) { pubTab = e.target.dataset.t; dibujarPublicar(); } });
 function dibujarPublicar() {
   for (const b of $$('#pub-tabs button')) b.classList.toggle('activa', b.dataset.t === pubTab);
-  $('#pub-plan').hidden = pubTab !== 'plan'; $('#pub-stats').hidden = pubTab !== 'stats';
-  if (pubTab === 'plan') dibujarPlan(); else dibujarStats();
+  $('#pub-plan').hidden = pubTab !== 'plan'; $('#pub-stats').hidden = pubTab !== 'stats'; $('#pub-tandas').hidden = pubTab !== 'tandas';
+  if (pubTab === 'plan') dibujarPlan(); else if (pubTab === 'tandas') dibujarTandas(); else dibujarStats();
   marcarPendientes();
 }
 const textoCombo = (c = {}) => ['gancho', 'cuerpo', 'showcase'].filter((p) => c[p]?.length).map((p) => `${NOMBRE_PARTE[p]}: ${c[p].join(', ')}`).concat(c.cancion ? [`♪ ${c.cancion}`] : []).join(' · ');
@@ -719,4 +796,4 @@ $('#btn-bajar-modelo').onclick = async () => {
 };
 estadoModelo();
 
-window.__ev = Object.assign(window.__ev || {}, { analizarRayos, RX, registrarVideo, leerPubs, dibujarPublicar, bufferSfx, buscarMusica, detectarCancionDe, prepararSobre, prepararPistas });
+window.__ev = Object.assign(window.__ev || {}, { leerTandas, dibujarTandas, analizarRayos, RX, registrarVideo, leerPubs, dibujarPublicar, bufferSfx, buscarMusica, detectarCancionDe, prepararSobre, prepararPistas });

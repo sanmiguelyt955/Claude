@@ -1446,10 +1446,12 @@ $('#btn-mult').onclick = async () => {
   const totalTpl = original.segs.reduce((a, s) => a + durSeg(s), 0);
   resultadosMult = []; $('#resultados-mult').innerHTML = ''; $('#btn-mult-compartir').hidden = true;
   $('#btn-mult').hidden = true; $('#btn-mult-cancelar').hidden = false; prog.hidden = false; R.cancelMult = false;
+  const idTanda = nuevaTanda(`${P.nombre} · ${new Date().toLocaleString('es', { day: 'numeric', month: 'short', hour: '2-digit', minute: '2-digit' })}`, combos);
+  let actual = -1;
   try {
     await despierto(async () => {
       for (let i = 0; i < combos.length && !R.cancelMult; i++) {
-        est(`Video ${i + 1} de ${combos.length}…`);
+        est(`Video ${i + 1} de ${combos.length}…`); actual = i; cambiarTrabajo(idTanda, i, { estado: 'haciendo' });
         // mismos tiempos de la plantilla, ajustados a la duración de cada clip nuevo
         P.segs = await Promise.all(combos[i].segs.map(async (s, j) => {
           const c = await infoClip(s.clipId), tpl = original.segs[j], largo = tpl.fin - tpl.ini;
@@ -1466,7 +1468,9 @@ $('#btn-mult').onclick = async () => {
         else if (modoC === '__ninguna') R.musica = null;
         const r = await grabarVideo((v) => { prog.value = (i + v) / combos.length; }, `${P.nombre}-${i + 1}`);
         if (!r) break;
-        resultadosMult.push(r); P.usados.push(combos[i].clave); guardarProyecto(); await registrarVideo(r).catch(() => {});
+        resultadosMult.push(r); P.usados.push(combos[i].clave); guardarProyecto(); const videoId = await registrarVideo(r).catch(() => null);
+        cambiarTrabajo(idTanda, i, { estado: 'hecho', videoId, cancionId: P.music?.libId || null,
+          piezas: { clips: P.segs.map((s) => ({ hueco: NOMBRE_PARTE[s.parte], nombre: R.clips.get(s.clipId)?.nombre || 'clip' })), cancion: R.musica?.nombre || null, textos: P.texts.map((t) => t.text).filter(Boolean) } });
         const fila = document.createElement('div'); fila.className = 'resultado';
         const a = Object.assign(document.createElement('a'), { href: URL.createObjectURL(r.blob), download: r.nombre, textContent: 'Descargar' });
         const s = document.createElement('span'); s.textContent = `${r.nombre} · ${(r.blob.size / 1048576).toFixed(1)} MB`;
@@ -1474,8 +1478,9 @@ $('#btn-mult').onclick = async () => {
       }
     });
     est(R.cancelMult ? `Detenido. Se generaron ${resultadosMult.length} videos.` : `Listo: ${resultadosMult.length} videos distintos. Toca «Guardar / Compartir todos».`);
-  } catch (err) { est('Error al multiplicar: ' + err.message); }
+  } catch (err) { est('Error al multiplicar: ' + err.message); if (actual >= 0) cambiarTrabajo(idTanda, actual, { estado: 'error', error: err.message }); }
   finally {
+    cerrarTanda(idTanda);
     P.segs = original.segs; P.texts = original.texts; R.musica = original.musica; P.music.libId = original.libId; R.variante = 0;
     await prepararSecuencia(); await irA(0); dibujarEditor(); dibujarListaTextos(); dibujarMultiplicar(); guardarProyecto();
     $('#btn-mult').hidden = false; $('#btn-mult-cancelar').hidden = true; prog.hidden = true;

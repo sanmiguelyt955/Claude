@@ -216,3 +216,10 @@ main,.panel,.tarjeta,.vista{min-width:0;max-width:100%}
 .res-texto progress{width:100%;height:6px;margin-top:4px}
 .res-texto .nota{margin:4px 0 0}
 .sub-resultados{margin-top:6px;padding-left:8px;border-left:2px solid var(--linea)}
+
+/* v5.7 · Tandas */
+.tanda summary { cursor: pointer; list-style: none; padding: 2px 0; }
+.tanda summary::-webkit-details-marker { display: none; }
+.tanda .trabajo { border-top: 1px solid var(--borde, #e3e8f2); padding: 10px 0; display: grid; gap: 6px; min-width: 0; }
+.tanda .trabajo small { display: block; color: var(--suave, #6b7385); overflow-wrap: anywhere; }
+.tanda .vista-previa { width: 100%; max-height: 60vh; border-radius: 12px; background: #000; }

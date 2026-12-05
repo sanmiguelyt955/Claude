@@ -1,6 +1,34 @@
 # REA de Viralipy vs. nuestro Editor de videos
 
 Ingeniería inversa de Viralipy (app Electron de EDS Solutions) **solo para entender el flujo**.
+
+## Hecho con la herramienta REA (morluto/rea)
+
+- Herramienta: [REA, Reverse Engineer Anything](https://github.com/morluto/rea), versión 7.0.0, instalada desde npm (`rea-agents`) sin scripts de instalación. Se revisó antes de usarla: el análisis es local y no sube la app a ningún sitio.
+- Comando: `rea analyze-javascript-application <app> --source-path …` (solo el código propio de Viralipy: `package.json`, `out/main/*`, `out/preload/index.js`, `out/renderer/index.html` y `out/renderer/assets/index-*.js`). No se analizaron sus 116 MB de librerías.
+- Resultado: 1 ventana, 1 puente (`contextBridge`) con **106 funciones**, **107 canales internos** (IPC), 2 protocolos propios.
+- Módulos del proceso principal: ajustes, herramientas, ytdlp, diagnóstico, mcpb, miniaturas, servicios, **envío**, **lotes (tandas)**, ocr, **rayosx**, notificaciones, moldes, separación, nube, cuenta, programador, versión, mcp, medio.
+
+### Canales internos (inventario de lo que Viralipy sabe hacer)
+| Grupo | Canales | En nuestra app |
+|---|---|---|
+| canciones | buscar, descargar, detectar, drop, onda, importar, listar, **carpetas, crearCarpeta, mover, etiquetar** | ✅ salvo carpetas/etiquetas ⏳ |
+| clips | listar, importar, importarEn, detalle, carpeta, crearCarpeta, metadatos, limpiarMetadatos, **papelera** | ✅ (papelera ⏳) |
+| rayosx | analizar, cancelar, estado, recoger, guardarCortes, guardarEnBiblioteca, **listar, borrar** (historial) | ✅ (historial de análisis ⏳) |
+| lotes | generar, listar, cancelar, borrar, copiar | ✅ **Tandas** (v5.7) |
+| textos | leer, añadir, borrar (biblioteca de textos) | ⏳ |
+| presets | leer, guardar, borrar (estilos de texto) | ⏳ |
+| moldes | listar, guardar, borrar | ✅ |
+| separacion | empezar, estado, cancelar, recoger, modelo | ✅ (en el teléfono) |
+| programador | conexiones, programar, cancelar, enlaces, avisos, creador-tiktok… | 🟡 (sin publicar automático) |
+| envio | iniciar, parar, estado: servidor Wi-Fi con QR para pasar videos del PC al iPhone | 🚫 no hace falta (la app ya vive en el iPhone) |
+| avatares | importar, listar | ✅ (Fotos) |
+| mcp | estado, alternar, instalar-claude | ✅ (conector con Claude) |
+| cuenta, version, ytdlp, sistema | cuenta de usuario, actualizaciones, yt-dlp, diagnóstico | no aplica (PWA) |
+
+### Cómo son las tandas en Viralipy (de `lotes.ts`), y cómo las hicimos
+Cada «Procesar todo» crea una tanda `{nombre, fecha, alto, molde, trabajos}`. Cada trabajo tiene `estado` (pendiente → renderizando → hecho, error o cancelado), `progreso` y `piezas` (qué clip va en cada hueco, la canción, los textos y las variantes). Se guardan en `tandas.json`, se listan de la más nueva a la más vieja, y borrar una tanda no borra los videos.
+Nuestra versión, escrita desde cero: `ev_tandas` en el teléfono, pestaña **Publicar → Tandas**, botones Ver, Guardar en el teléfono, Abrir en el editor (abre una copia del proyecto con esa combinación) y Quitar la tanda.
 No se copió código, imágenes ni marca: todo lo de aquí está construido desde cero para el iPhone (PWA).
 
 Leyenda: ✅ igual o equivalente · 🟡 parcial · ⏳ falta · 🚫 no se hace (bloqueo de plataforma o no aplica a iPhone)
@@ -34,7 +62,7 @@ Leyenda: ✅ igual o equivalente · 🟡 parcial · ⏳ falta · 🚫 no se hace
 | Paso Textos (importar textos, presets) | Textos dentro del molde/editor, variantes con «‖» | 🟡 ⏳ paso propio en el asistente |
 | Paso Canciones | Igual | ✅ |
 | Paso Cantidad → «Procesar todo» | Multiplicar en el editor | 🟡 |
-| Tandas (lista de videos generados, Al móvil, Enviar al editor) | Videos guardados | ⏳ historial de tandas |
+| Tandas (lista de videos generados, Al móvil, Enviar al editor) | Publicar → Tandas: Ver, Guardar en el teléfono, Abrir en el editor | ✅ |
 
 ## Editor
 
@@ -54,8 +82,9 @@ Leyenda: ✅ igual o equivalente · 🟡 parcial · ⏳ falta · 🚫 no se hace
 | Exportar 9:16 | 720p / 1080p / 2K / 4K vertical | ✅ |
 
 ## Lo que falta (siguientes tandas)
-1. Tandas: historial de cada «Procesar todo» con sus videos (Al móvil / Enviar al editor).
+1. Biblioteca de textos (`textos:*`) y presets de estilo (`presets:*`).
 2. Texto tipo caption y presets de estilo; color, contorno y ancho máximo de la caja.
 3. Paso «Textos» en el asistente de multiplicar.
-4. Carpetas de canciones.
-5. Animaciones en Ajustes.
+4. Carpetas y etiquetas de canciones.
+5. Papelera de clips e historial de análisis de Rayos X.
+6. Animaciones en Ajustes.
