@@ -1,6 +1,6 @@
 /* Service worker: deja la app disponible sin conexión (solo guarda los archivos de la app, nunca tus videos). */
-const VERSION = 'editor-v1';
-const ARCHIVOS = ['./', './index.html', './style.css', './app.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+const VERSION = 'editor-v2';
+const ARCHIVOS = ['./', './index.html', './style.css', './app.js', './separador.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
 
 self.addEventListener('install', (e) => {
   e.waitUntil(caches.open(VERSION).then((c) => c.addAll(ARCHIVOS)).then(() => self.skipWaiting()));
