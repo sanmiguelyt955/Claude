@@ -53,6 +53,8 @@ class Manejador(BaseHTTPRequestHandler):
             return self._texto(200, "ok")
         if CLAVE and p.path == f"/{CLAVE}/buscar":
             return self._buscar(p)
+        if CLAVE and p.path == f"/{CLAVE}/estado":
+            return self._estado(p)
         if not CLAVE or p.path != f"/{CLAVE}/descargar":
             return self._texto(404, "No encontrado")
         qs = urllib.parse.parse_qs(p.query)
@@ -120,6 +122,21 @@ class Manejador(BaseHTTPRequestHandler):
         cuerpo = json.dumps(lista, ensure_ascii=False).encode()
         self._cabeceras(200, "application/json; charset=utf-8", {"Content-Length": str(len(cuerpo))})
         self.wfile.write(cuerpo)
+
+    def _estado(self, p):
+        """Diagnóstico: versiones y, con ?url=, el final del registro detallado de yt-dlp (sin bajar nada)."""
+        def correr(orden, t=60):
+            try:
+                r = subprocess.run(orden, capture_output=True, text=True, timeout=t)
+                return (r.stdout + r.stderr).strip()
+            except Exception as e:  # noqa: BLE001
+                return f"error: {e}"
+        lineas = [f"node: {shutil.which('node')} {correr(['node', '--version'], 10) if shutil.which('node') else ''}",
+                  f"yt-dlp: {correr(['yt-dlp', '--version'], 20)}", f"js: {JS}"]
+        url = (urllib.parse.parse_qs(p.query).get("url") or [""])[0].strip()
+        if re.match(r"^https?://[^\s]{4,2000}$", url):
+            lineas.append(correr(["yt-dlp", *JS, "-v", "--simulate", "--no-playlist", "--", url], 120)[-4000:])
+        return self._texto(200, "\n".join(lineas))
 
     def log_message(self, formato, *args):  # no guardar enlaces en los registros
         pass
