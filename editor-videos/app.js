@@ -240,7 +240,7 @@ async function buscarEl(el, t) {
 async function infoClip(id) {
   if (R.clips.has(id)) return R.clips.get(id);
   const c = await DB.uno('clips', id); if (!c) return null;
-  const v = { id, nombre: c.nombre, dur: c.dur, mini: c.mini, carpeta: c.carpeta, url: URL.createObjectURL(c.blob), blob: c.blob };
+  const v = { id, nombre: c.nombre, dur: c.durFuente || c.dur, ini: c.ini || 0, fin: c.fin ?? null, mini: c.mini, carpeta: c.carpeta, url: URL.createObjectURL(c.blob), blob: c.blob };
   R.clips.set(id, v); return v;
 }
 const durSeg = (s) => Math.max(0.1, (s.fin - s.ini) / s.vel);
@@ -386,6 +386,10 @@ function sincronizarSobre() {
 }
 function rectSobre(z, o) {
   const fw = o.el ? o.el.videoWidth : o.img.naturalWidth, fh = o.el ? o.el.videoHeight : o.img.naturalHeight;
+  if (z.forma === 'completo') { // B-roll: tapa toda la pantalla (recorta lo que sobra)
+    const k = fw && fh ? Math.max(W / fw, H / fh) : 1, w = fw ? fw * k : W, h = fh ? fh * k : H;
+    return { x: (W - w) / 2, y: (H - h) / 2, w, h };
+  }
   const w = (z.w / 100) * W, h = fw && fh ? w * fh / fw : w;
   return { x: (z.x / 100) * W, y: (z.y / 100) * H, w, h };
 }
@@ -395,10 +399,11 @@ function dibujarSobre(t) {
     const fuente = o.el || o.img; if (o.el && o.el.readyState < 2) continue;
     const r = rectSobre(z, o);
     cx.save();
-    if (z.forma === 'circulo') { cx.beginPath(); cx.arc(r.x + r.w / 2, r.y + r.h / 2, Math.min(r.w, r.h) / 2, 0, Math.PI * 2); cx.clip(); }
+    if (z.forma === 'completo') { cx.beginPath(); cx.rect(0, 0, W, H); cx.clip(); }
+    else if (z.forma === 'circulo') { cx.beginPath(); cx.arc(r.x + r.w / 2, r.y + r.h / 2, Math.min(r.w, r.h) / 2, 0, Math.PI * 2); cx.clip(); }
     else { rr(r.x, r.y, r.w, r.h, z.forma === 'recto' ? 0 : 18); cx.clip(); }
     cx.drawImage(fuente, r.x, r.y, r.w, r.h); cx.restore();
-    if (z.borde) { cx.save(); cx.lineWidth = 6; cx.strokeStyle = '#ffffff'; if (z.forma === 'circulo') { cx.beginPath(); cx.arc(r.x + r.w / 2, r.y + r.h / 2, Math.min(r.w, r.h) / 2, 0, Math.PI * 2); } else rr(r.x, r.y, r.w, r.h, z.forma === 'recto' ? 0 : 18); cx.stroke(); cx.restore(); }
+    if (z.borde && z.forma !== 'completo') { cx.save(); cx.lineWidth = 6; cx.strokeStyle = '#ffffff'; if (z.forma === 'circulo') { cx.beginPath(); cx.arc(r.x + r.w / 2, r.y + r.h / 2, Math.min(r.w, r.h) / 2, 0, Math.PI * 2); } else rr(r.x, r.y, r.w, r.h, z.forma === 'recto' ? 0 : 18); cx.stroke(); cx.restore(); }
   }
 }
 
@@ -599,8 +604,9 @@ function nuevaCapa(kind = 'texto', extra = {}) {
   };
 }
 function segDe(clip, parte, molde) {
-  const dur = clip.dur || 5, quiere = molde?.dur;
-  return { id: nuevoId('g'), clipId: clip.id, parte, ini: 0, fin: quiere ? Math.min(dur, quiere) : dur, vel: molde?.vel || 1, zoom: molde?.zoom || 1, vol: molde?.vol ?? 100, pista: 'original' };
+  // un corte guardado desde Rayos X es el video entero con su inicio y su fin (ini/fin)
+  const a = clip.ini || 0, b = clip.fin ?? (clip.durFuente || clip.dur || 5), quiere = molde?.dur;
+  return { id: nuevoId('g'), clipId: clip.id, parte, ini: a, fin: quiere ? Math.min(b, a + quiere) : b, vel: molde?.vel || 1, zoom: molde?.zoom || 1, vol: molde?.vol ?? 100, pista: 'original' };
 }
 /** Crea un proyecto con los clips elegidos en el asistente (o desde un molde) y lo abre. */
 async function crearProyecto({ nombre, sel, k, molde = null, cancionId = null }) {
@@ -829,6 +835,17 @@ $('#clip-pista').onchange = (e) => {
   if (s.pista !== 'original' && P.origVol === 0) { P.origVol = 100; dibujarAudio(); }
 };
 $('#encuadre').onchange = (e) => { P.fit = e.target.value; guardarProyecto(); };
+/** «Cortar en el cabezal (C)»: parte en dos el trozo que está bajo el cabezal. */
+function cortarEnCabezal() {
+  const i = R.starts.findLastIndex((x) => x <= R.t + 1e-3); const s = P.segs[i]; if (!s) return false;
+  const corte = s.ini + (R.t - R.starts[i]) * (s.vel || 1);
+  if (corte - s.ini < 0.15 || s.fin - corte < 0.15) { alert('Mueve el cabezal más adentro del trozo para cortarlo.'); return false; }
+  P.segs.splice(i + 1, 0, { ...s, id: nuevoId('g'), ini: +corte.toFixed(3) }); s.fin = +corte.toFixed(3); R.sel = i + 1; return true;
+}
+document.addEventListener('keydown', (e) => {
+  if (e.key.toLowerCase() !== 'c' || e.metaKey || e.ctrlKey || /INPUT|TEXTAREA|SELECT/.test(document.activeElement?.tagName) || $('#v-editor')?.hidden) return;
+  $('#caja-clip .acciones [data-c="cortar"]')?.click();
+});
 $('#caja-clip .acciones').addEventListener('click', async (e) => {
   const a = e.target.dataset.c; if (!a || R.sel < 0) return;
   pausar(); const i = R.sel, s = P.segs[i];
@@ -836,9 +853,10 @@ $('#caja-clip .acciones').addEventListener('click', async (e) => {
   if (a === 'der' && i < P.segs.length - 1) { [P.segs[i + 1], P.segs[i]] = [P.segs[i], P.segs[i + 1]]; R.sel = i + 1; }
   if (a === 'dup') { P.segs.splice(i + 1, 0, { ...s, id: nuevoId('g') }); R.sel = i + 1; }
   if (a === 'quitar') { P.segs.splice(i, 1); R.sel = Math.min(i, P.segs.length - 1); }
+  if (a === 'cortar' && !cortarEnCabezal()) return;
   if (a === 'cambiar') {
     const r = await elegirClips({ titulo: `Cambiar el clip de ${s.parte}` }); if (!r) return;
-    const c = await infoClip(r[0]); Object.assign(s, { clipId: c.id, ini: 0, fin: Math.min(c.dur || 5, s.fin - s.ini > 0 ? Math.max(s.fin - s.ini, 1) : c.dur), pista: 'original' });
+    const c = await infoClip(r[0]), a = c.ini || 0, b = c.fin ?? (c.dur || 5); Object.assign(s, { clipId: c.id, ini: a, fin: Math.min(b, a + (s.fin - s.ini > 0 ? Math.max(s.fin - s.ini, 1) : b - a)), pista: 'original' });
     if (!P.pools[s.parte].includes(c.id)) P.pools[s.parte].push(c.id);
   }
   if (a === 'separar') { await separar(s.clipId); return; }
@@ -1068,7 +1086,7 @@ async function dibujarCanciones() {
   for (const c of cs) {
     const d = document.createElement('div'); d.className = 'tarjeta'; d.dataset.id = c.id;
     d.innerHTML = `<div class="cab"><b></b><span>${fmt(c.dur)} s · ${c.drop == null ? 'sin drop' : 'drop ' + fmt(c.drop) + ' s'}</span></div>
-      <div class="acciones"><button data-a="oir">▶ Escuchar</button><button data-a="drop">Marcar drop</button><button data-a="borrar" class="peligro">Borrar</button></div>`;
+      <div class="acciones"><button data-a="oir">▶ Escuchar</button><button data-a="drop">Abrir en Drop Editor</button><button data-a="borrar" class="peligro">Borrar</button></div>`;
     $('b', d).textContent = c.nombre; cont.appendChild(d);
   }
 }
@@ -1436,7 +1454,8 @@ $('#btn-mult').onclick = async () => {
         P.segs = await Promise.all(combos[i].segs.map(async (s, j) => {
           const c = await infoClip(s.clipId), tpl = original.segs[j], largo = tpl.fin - tpl.ini;
           const mismo = tpl.clipId === s.clipId;
-          return { ...s, ini: mismo ? tpl.ini : 0, fin: mismo ? tpl.fin : Math.min(c?.dur || largo, largo), pista: R.sep.has(s.clipId) ? s.pista : 'original' };
+          const a = c?.ini || 0, b = c?.fin ?? (c?.dur || largo);
+          return { ...s, ini: mismo ? tpl.ini : a, fin: mismo ? tpl.fin : Math.min(b, a + largo), pista: R.sep.has(s.clipId) ? s.pista : 'original' };
         }));
         await prepararSecuencia();
         const f = totalTpl > 0 ? R.total / totalTpl : 1;

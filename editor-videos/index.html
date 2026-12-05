@@ -137,7 +137,7 @@
       </div>
       <div class="acciones">
         <button data-c="izq">← Mover</button><button data-c="der">Mover →</button><button data-c="cambiar">Cambiar clip</button>
-        <button data-c="dup">Duplicar</button><button data-c="separar">Separar voz/música</button><button data-c="quitar" class="peligro">Quitar</button>
+        <button data-c="cortar">✂ Cortar en el cabezal (C)</button><button data-c="dup">Duplicar</button><button data-c="separar">Separar voz/música</button><button data-c="quitar" class="peligro">Quitar</button>
       </div>
       <progress id="prog-separar" max="1" value="0" hidden></progress>
       <p id="estado-separar" class="nota"></p>
@@ -288,13 +288,23 @@
 
 <!-- ================= RAYOS X ================= -->
 <section id="v-rayos" class="vista" hidden>
-  <h1>Rayos X</h1>
-  <p class="bajada">Elige un video que funcionó (tuyo o de referencia). La app encuentra sus cortes, lee sus textos y reconoce la canción. Con eso puedes crear un molde o un proyecto igual.</p>
-  <div class="fila">
-    <label class="btn primario">Elegir video<input id="f-rayos" type="file" accept="video/*" hidden></label>
-    <button id="btn-rayos-clip" class="btn">De mi biblioteca</button>
+  <h1 class="titular">Rayos X.<br><em>La anatomía de un viral.</em></h1>
+  <p class="bajada">Pega el enlace de un video de TikTok, Instagram o YouTube: la app lo descarga, detecta cada corte con su captura, lee los textos en el orden en que aparecen y reconoce la canción. Guarda cualquier corte como clip suelto o conviértelo en molde para regrabarlo con tu producto.</p>
+  <div class="panel">
+    <div class="fila">
+      <input id="rx-enlace" type="url" placeholder="https://www.tiktok.com/@cuenta/video/…" enterkeyhint="go">
+      <button id="btn-rx-enlace" class="btn primario">Analizar</button>
+    </div>
+    <div class="fila">
+      <label class="btn">Elegir video del teléfono<input id="f-rayos" type="file" accept="video/*" hidden></label>
+      <button id="btn-rayos-clip" class="btn">De mi biblioteca</button>
+    </div>
+    <div class="campo">Cortes
+      <div class="segmentado" id="rx-cortes"><button data-s="3">Pocos cortes</button><button data-s="5" class="activa">Normal</button><button data-s="8">Muchos cortes</button></div>
+    </div>
+    <p id="rx-cortes-nota" class="nota">Lo habitual en un video de producto. Si salen de más o de menos, cambia esto y vuelve a analizar: el video no se baja otra vez.</p>
+    <input id="rx-sens" type="hidden" value="5">
   </div>
-  <label class="campo">Sensibilidad de cortes<input id="rx-sens" type="range" min="1" max="10" value="5"></label>
   <progress id="rx-prog" max="1" value="0" hidden></progress>
   <p id="rx-estado" class="nota"></p>
   <div id="rx-res" hidden>
@@ -305,6 +315,7 @@
     <div id="rx-textos" class="lista"></div>
     <h2>Canción</h2>
     <div id="rx-cancion" class="lista"></div>
+    <button id="btn-rx-otra" class="btn chico">Volver a analizar</button>
     <div class="barra-fija">
       <button id="btn-rx-molde" class="btn">Guardar como molde</button>
       <button id="btn-rx-proyecto" class="btn primario">Abrir como proyecto</button>

@@ -24,7 +24,7 @@ from pathlib import Path
 
 CLAVE = os.environ.get("CLAVE", "")
 MAX_MB = int(os.environ.get("MAX_MB", "40"))
-TIPOS = {".m4a": "audio/mp4", ".mp3": "audio/mpeg", ".webm": "audio/webm", ".opus": "audio/ogg", ".ogg": "audio/ogg", ".wav": "audio/wav", ".aac": "audio/aac"}
+TIPOS = {".mp4": "video/mp4", ".m4a": "audio/mp4", ".mp3": "audio/mpeg", ".webm": "audio/webm", ".opus": "audio/ogg", ".ogg": "audio/ogg", ".wav": "audio/wav", ".aac": "audio/aac"}
 
 
 class Manejador(BaseHTTPRequestHandler):
@@ -52,12 +52,17 @@ class Manejador(BaseHTTPRequestHandler):
             return self._buscar(p)
         if not CLAVE or p.path != f"/{CLAVE}/descargar":
             return self._texto(404, "No encontrado")
-        url = (urllib.parse.parse_qs(p.query).get("url") or [""])[0].strip()
+        qs = urllib.parse.parse_qs(p.query)
+        url = (qs.get("url") or [""])[0].strip()
         if not re.match(r"^https?://[^\s]{4,2000}$", url):
             return self._texto(400, "Falta un enlace válido (http/https).")
+        # tipo=video (Rayos X): MP4 h264 de hasta 720p, como Viralipy; si no, solo el audio
+        video = (qs.get("tipo") or [""])[0] == "video"
+        formato = ("bv*[ext=mp4][vcodec^=avc1][height<=1280][width<=720]+ba[ext=m4a]/b[ext=mp4][height<=1280]/bv*[height<=1280]+ba/b"
+                   if video else "bestaudio[ext=m4a]/bestaudio/best")
         with tempfile.TemporaryDirectory() as tmp:
             orden = [
-                "yt-dlp", "--no-playlist", "--no-progress", "-f", "bestaudio[ext=m4a]/bestaudio/best",
+                "yt-dlp", "--no-playlist", "--no-progress", "-f", formato, *(["--merge-output-format", "mp4"] if video else []),
                 "--max-filesize", f"{MAX_MB}M", "--socket-timeout", "20",
                 "-o", str(Path(tmp) / "%(title).80B.%(ext)s"), "--", url,
             ]

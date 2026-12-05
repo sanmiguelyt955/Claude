@@ -38,7 +38,7 @@ function dibujarExtras() {
         <label class="campo">Desde (s)<input data-f="start" type="number" min="0" step="0.1"></label>
         <label class="campo">Hasta (s, vacío = todo)<input data-f="end" type="number" min="0" step="0.1"></label>
         <label class="campo">Tamaño<input data-f="w" type="range" min="8" max="100"></label>
-        <label class="campo">Forma<select data-f="forma"><option value="redondeado">Redondeada</option><option value="recto">Recta</option><option value="circulo">Círculo</option></select></label>
+        <label class="campo">Forma<select data-f="forma"><option value="redondeado">Redondeada</option><option value="recto">Recta</option><option value="circulo">Círculo</option><option value="completo">B-roll (pantalla completa)</option></select></label>
         ${z.tipo === 'clip' ? '<label class="campo">Volumen<input data-f="vol" type="range" min="0" max="100"></label>' : ''}
         <label class="campo">Borde blanco<select data-f="borde"><option value="">No</option><option value="1">Sí</option></select></label>
       </div>
@@ -459,7 +459,7 @@ function pintarRayos() {
     const d = crear('div', { className: 'tarjeta fila-rx' }); d.dataset.i = i;
     d.innerHTML = `<img alt="" src="${p.mini}"><div><b>Parte ${i + 1}</b> · ${fmt(p.a)}–${fmt(p.b)} s (${fmt(p.b - p.a)} s)
       <select data-f="parte"><option value="gancho">Gancho</option><option value="cuerpo">Cuerpo</option><option value="showcase">Showcase</option></select>
-      <div class="acciones"><button data-a="ver">Ver</button>${i > 0 ? '<button data-a="unir">Unir con la anterior</button>' : ''}</div></div>`;
+      <div class="acciones"><button data-a="ver">Ver</button><button data-a="lib">A la biblioteca…</button>${i > 0 ? '<button data-a="unir">Unir con la anterior</button>' : ''}</div></div>`;
     $('select', d).value = p.parte; d.classList.add(p.parte); cp.append(d);
   });
   const ct = $('#rx-textos'); ct.innerHTML = '';
@@ -479,12 +479,48 @@ $('#rx-partes').addEventListener('click', (e) => {
   const a = e.target.dataset.a; if (!a) return; const i = +e.target.closest('.tarjeta').dataset.i;
   if (a === 'ver') { const v = $('#rx-video'); v.currentTime = RX.partes[i].a; v.play().catch(() => {}); return; }
   if (a === 'unir') { RX.partes[i - 1].b = RX.partes[i].b; RX.partes.splice(i, 1); pintarRayos(); }
+  if (a === 'lib') corteABiblioteca(i, e.target);
 });
 $('#rx-textos').addEventListener('input', (e) => {
   const f = e.target.dataset.f; if (!f) return; const L = RX.textos[+e.target.closest('.tarjeta').dataset.i];
   L[f] = f === 'text' ? e.target.value : parseFloat(e.target.value) || 0;
 });
 $('#rx-textos').addEventListener('click', (e) => { if (e.target.dataset.a === 'del') { RX.textos.splice(+e.target.closest('.tarjeta').dataset.i, 1); pintarRayos(); } });
+/** «A la biblioteca…» (como Viralipy): guarda un corte como clip suelto. Es el mismo video con su inicio y su fin, sin recomprimir. */
+async function corteABiblioteca(i, b) {
+  const p = RX.partes[i]; if (!p) return;
+  const lista = carpetas(), carpeta = prompt(`¿En qué carpeta lo guardo?\n(${lista.join(', ')})`, lista.includes('Rayos X') ? 'Rayos X' : 'Rayos X'); if (!carpeta) return;
+  if (!lista.includes(carpeta.trim())) guardar('ev_carpetas', [...lista, carpeta.trim()]);
+  const base = (RX.nombre || 'video').replace(/\.[^.]+$/, '');
+  await DB.poner('clips', { id: nuevoId('c'), nombre: `${base} · corte ${i + 1} (${NOMBRE_PARTE[p.parte] || p.parte}).mp4`, carpeta: carpeta.trim(), tipo: RX.blob.type || 'video/mp4', tam: RX.blob.size,
+    dur: +(p.b - p.a).toFixed(2), durFuente: RX.dur, ini: +p.a.toFixed(2), fin: +p.b.toFixed(2), mini: p.mini, fecha: ahora(), blob: RX.blob });
+  b.textContent = 'En la biblioteca ✓'; b.disabled = true;
+}
+const NOTAS_CORTES = { 3: 'Solo cambios de plano claros.', 5: 'Lo habitual en un video de producto.', 8: 'También transiciones suaves y zooms.' };
+$('#rx-cortes').addEventListener('click', (e) => {
+  const v = e.target.dataset.s; if (!v) return; $('#rx-sens').value = v;
+  for (const x of $$('#rx-cortes button')) x.classList.toggle('activa', x === e.target);
+  $('#rx-cortes-nota').textContent = NOTAS_CORTES[v] + (RX.blob ? ' Toca «Volver a analizar» para aplicarlo (el video no se baja otra vez).' : '');
+});
+$('#btn-rx-otra').onclick = () => { if (RX.blob) analizarRayos(RX.blob, RX.nombre, RX.clipId); };
+/** Analizar por enlace (TikTok, Instagram…): el servidor baja el video. */
+$('#btn-rx-enlace').onclick = async () => {
+  const u = $('#rx-enlace').value.trim(), est = (t) => { $('#rx-estado').textContent = t; }, pr = $('#rx-prog');
+  if (!/^https?:\/\//i.test(u)) { est('Pega un enlace que empiece por http.'); return; }
+  if (esYouTube(u)) { est('YouTube no deja bajar videos desde la nube (y no se salta ese bloqueo). Guarda el video en tu teléfono y elígelo con «Elegir video del teléfono».'); return; }
+  const srv = servidor(); if (!srv) { est('Para analizar por enlace, configura el servidor de canciones en Ajustes. También puedes elegir el video del teléfono.'); return; }
+  const b = $('#btn-rx-enlace'); b.disabled = true; pr.hidden = false; pr.value = 0; $('#rx-res').hidden = true;
+  est('Descargando el video… (si el servidor dormía, tarda ~1 minuto; casi todo el análisis es descargar)');
+  try {
+    const r = await fetch(`${srv}/descargar?tipo=video&url=${encodeURIComponent(u)}`); if (!r.ok) throw new Error((await r.text()).slice(0, 200));
+    const total = +r.headers.get('content-length') || 0, lector = r.body.getReader(), trozos = []; let n = 0;
+    for (;;) { const { done, value } = await lector.read(); if (done) break; trozos.push(value); n += value.length; if (total) pr.value = n / total; }
+    const nombre = decodeURIComponent((r.headers.get('content-disposition') || '').match(/filename\*?=(?:UTF-8'')?"?([^";]+)/i)?.[1] || 'viral.mp4');
+    await analizarRayos(new Blob(trozos, { type: 'video/mp4' }), nombre);
+  } catch (err) { est('No se pudo bajar el video: ' + err.message); pr.hidden = true; }
+  finally { b.disabled = false; }
+};
+$('#rx-enlace').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('#btn-rx-enlace').click(); });
 $('#f-rayos').onchange = (e) => { const f = e.target.files[0]; e.target.value = ''; if (f) analizarRayos(f, f.name); };
 $('#btn-rayos-clip').onclick = async () => {
   const r = await elegirClips({ titulo: 'Video para Rayos X' }); if (!r) return;
