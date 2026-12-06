@@ -2,6 +2,7 @@
 import { createStore } from './store.js';
 import { hydrateIcons } from './icons.js';
 import { createPresenter } from './presenter.js';
+import { QUALITIES, qualityOf, setQuality } from '../shared/model.js';
 
 const $ = (id) => document.getElementById(id);
 function h(tag, props, ...kids) {
@@ -26,8 +27,8 @@ function toast(msg) {
 }
 
 const store = await createStore('presenter');
-store.db.settings ??= { perf: true };
-store.db.settings.perf ??= true; // activado por defecto
+store.db.settings ??= {};
+setQuality(store.db.settings, qualityOf(store.db.settings)); // por defecto: modo rendimiento
 hydrateIcons();
 
 // ---------- Proyector ----------
@@ -67,20 +68,32 @@ function renderClients() {
 }
 $('btnProjector').onclick = openProjector;
 
-// ---------- Modo rendimiento ----------
+// ---------- Calidad de imagen (modo rendimiento, 1080p o 2K) ----------
 function renderPerf() {
-  const on = !!store.db.settings.perf;
-  document.body.classList.toggle('perf', on);
-  $('btnPerf').classList.toggle('on', on);
-  $('perfLabel').textContent = on ? 'Rendimiento: activado' : 'Rendimiento: apagado';
-  $('btnPerf').title = on
-    ? 'Modo rendimiento activado: páginas a 1280×720, sin animaciones y con menos envíos al proyector. Clic para usar calidad alta.'
-    : 'Calidad alta: páginas a 1920×1080. Clic para activar el modo rendimiento (recomendado en computadoras modestas).';
+  const q = QUALITIES.find(x => x.id === qualityOf(store.db.settings));
+  document.body.classList.toggle('perf', q.id === 'perf');
+  $('btnPerf').classList.toggle('on', q.id === 'perf');
+  $('perfLabel').textContent = q.id === 'perf' ? 'Modo rendimiento (720p)' : `Calidad ${q.name.toLowerCase()} (${q.res})`;
+  $('btnPerf').title = `Calidad de imagen: ${q.name}, ${q.size}. Clic para cambiarla.`;
 }
-$('btnPerf').onclick = () => {
-  store.db.settings.perf = !store.db.settings.perf; store.saveDb(); renderPerf();
-  toast(store.db.settings.perf ? 'Modo rendimiento activado. Se aplica también a los PDF que abras desde ahora.' : 'Calidad alta activada. Los PDF nuevos se prepararán a 1920×1080.');
-};
+function showQuality() {
+  const d = $('dlg'), cur = qualityOf(store.db.settings);
+  const pick = (id) => {
+    setQuality(store.db.settings, id); store.saveDb(); renderPerf(); d.close();
+    const q = QUALITIES.find(x => x.id === id);
+    toast(`Calidad ${q.name.toLowerCase()} (${q.size}). Se usa en los PDF que abras desde ahora; para mejorar uno ya guardado, ábrelo otra vez.`);
+  };
+  d.replaceChildren(h('div', { class: 'in' },
+    h('h2', {}, 'Calidad de imagen'),
+    h('p', { class: 'muted' }, 'Elige qué tan nítidas se preparan las páginas. Si no sabes cuál, deja «Rendimiento».'),
+    h('div', { class: 'qlist' }, QUALITIES.map(q => h('button', { class: 'qopt' + (q.id === cur ? ' on' : ''), onclick: () => pick(q.id) },
+      h('span', { class: 'qres' }, q.res),
+      h('span', { class: 'qtxt' }, h('b', {}, q.name, q.id === 'perf' ? h('em', {}, 'Recomendado') : null), h('small', {}, q.desc), h('small', { class: 'qsize' }, `Páginas de hasta ${q.size}`))))),
+    h('p', { class: 'muted small' }, `Esta pantalla mide ${Math.round(screen.width * devicePixelRatio)}×${Math.round(screen.height * devicePixelRatio)}. La que importa es la del proyector o televisor.`),
+    h('div', { class: 'row' }, h('button', { onclick: () => d.close() }, 'Cerrar'))));
+  d.showModal();
+}
+$('btnPerf').onclick = showQuality;
 
 // ---------- Atajos ----------
 const KEYS = [['→  Espacio  Av Pág', 'Página siguiente'], ['←  Re Pág', 'Página anterior'], ['Inicio / Fin', 'Primera / última página'], ['Enter', 'Empezar a proyectar'],

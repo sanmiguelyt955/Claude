@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { liveReducer, defaultLive, pdfToPresentation, pdfDaysLeft, expiredPdfs, pdfSrc, pdfKey, PDF_KEEP_DAYS, defaultDb, renderOpts, RENDER } from '../public/shared/model.js';
+import { liveReducer, defaultLive, pdfToPresentation, pdfDaysLeft, expiredPdfs, pdfSrc, pdfKey, PDF_KEEP_DAYS, defaultDb, renderOpts, RENDER, qualityOf, setQuality } from '../public/shared/model.js';
 import { timerColor, mmss } from '../public/shared/timer.js';
 import { fitRect, zoomTransform } from '../public/js/overlay.js';
 
@@ -43,8 +43,15 @@ test('el historial caduca a los 14 días sin abrirse', () => {
 test('el modo rendimiento viene activado y usa páginas más pequeñas', () => {
   assert.equal(defaultDb().settings.perf, true);
   assert.equal(renderOpts(defaultDb().settings), RENDER.perf);
-  assert.ok(RENDER.perf.w < RENDER.normal.w);
-  assert.equal(renderOpts({ perf: false }), RENDER.normal);
+  assert.deepEqual([RENDER.perf.h, RENDER.hd.h, RENDER.qhd.h], [720, 1080, 1440]);
+  assert.equal(qualityOf({ perf: false }), 'hd'); // ajustes de la versión 1.0.0
+  assert.equal(qualityOf({}), 'perf');
+});
+test('calidad 1080p y 2K', () => {
+  const s = setQuality({}, 'qhd');
+  assert.equal(s.perf, false); assert.equal(renderOpts(s).w, 2560);
+  setQuality(s, 'hd'); assert.equal(renderOpts(s).w, 1920);
+  setQuality(s, 'nada'); assert.equal(s.quality, 'perf'); assert.equal(s.perf, true);
 });
 test('cronómetro: formato y colores', () => {
   assert.equal(mmss(75), '01:15'); assert.equal(mmss(3725), '1:02:05');

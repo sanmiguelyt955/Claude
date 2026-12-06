@@ -179,3 +179,14 @@ body.perf button.primary:hover, body.perf .projector:hover { background: #ff9478
 .pen { border-radius: 50%; }
 .projector.open, body.perf .projector.open { background: var(--ok-soft); color: var(--ok); border-color: #1f5a4a; }
 .projector.open:hover, body.perf .projector.open:hover { background: #183a32; }
+
+/* Diálogo «Calidad de imagen» */
+.qlist { display: grid; gap: 8px; }
+.qopt { display: flex; align-items: center; gap: 14px; text-align: left; white-space: normal; border-radius: 16px; padding: 12px 14px; justify-content: flex-start; }
+.qopt.on { border-color: var(--accent); background: var(--accent-soft); }
+.qres { flex: none; width: 64px; height: 44px; border-radius: 12px; display: grid; place-items: center; font-weight: 800; font-size: 15px; background: var(--field); color: var(--accent); }
+.qopt.on .qres { background: var(--accent); color: var(--accent-ink); }
+.qtxt { display: grid; gap: 2px; } .qtxt b { font-size: 15px; display: flex; gap: 8px; align-items: center; }
+.qtxt em { font-style: normal; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: var(--ok-soft); color: var(--ok); }
+.qtxt small { color: var(--muted); font-size: 12.5px; } .qtxt .qsize { color: var(--text); opacity: .7; }
+.dlg .small { font-size: 12.5px; }

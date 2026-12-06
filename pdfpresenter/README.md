@@ -9,7 +9,7 @@ Está pensado para **computadoras modestas**: el **modo rendimiento viene activa
 
 ## ⬇ Descargar para Windows
 
-**[Descargar PDFPresenter-Setup-1.0.0.exe](https://github.com/sanmiguelyt955/PDFPresenter/raw/main/instaladores/PDFPresenter-Setup-1.0.0.exe)** (23 MB) y ábrelo.
+**[Descargar PDFPresenter-Setup-1.1.0.exe](https://github.com/sanmiguelyt955/PDFPresenter/raw/main/instaladores/PDFPresenter-Setup-1.1.0.exe)** (23 MB) y ábrelo.
 No pide permisos de administrador y **no hace falta instalar nada más** (trae su propio Node.js). Crea un acceso directo en el escritorio y en el menú Inicio.
 
 > Windows puede mostrar «Windows protegió tu PC» porque el instalador no está firmado: pulsa **Más información → Ejecutar de todas formas**.
@@ -43,12 +43,20 @@ Todas las teclas rápidas están en el botón **«Teclas rápidas»** (o pulsa *
 ### Mis PDF
 Los PDF quedan guardados para volver a abrirlos al instante. Si pasan **14 días sin abrirse**, se quitan solos para no llenar el disco (el archivo PDF original nunca se toca).
 
-### Modo rendimiento (activado por defecto)
-- Prepara las páginas a 1280×720 en lugar de 1920×1080: se abren y cambian más rápido y ocupan menos.
-- Quita animaciones, degradados y sombras de la interfaz.
-- Envía el puntero y los trazos al proyector la mitad de veces y no precarga la página siguiente.
+### Calidad de imagen: Rendimiento, 1080p o 2K
+El botón de arriba («Modo rendimiento (720p)») abre el selector de calidad:
 
-Se apaga con el botón verde «Rendimiento: activado» si tu equipo es potente y quieres la máxima nitidez (se aplica a los PDF que abras desde ese momento).
+| Calidad | Páginas de hasta | Para qué |
+|---|---|---|
+| **Rendimiento** (por defecto) | 1280×720 | Computadoras modestas. Abre y cambia de página más rápido. |
+| **Alta** | 1920×1080 | Texto nítido en proyectores y televisores Full HD. |
+| **Máxima (2K)** | 2560×1440 | Pantallas o proyectores 2K. Necesita una computadora potente. |
+
+- Cada página respeta su forma: un PDF 16:9 queda exactamente a ese tamaño; uno A4 apaisado, a esa altura.
+- En modo rendimiento, además, se quitan animaciones, degradados y sombras, el puntero y los trazos se envían la mitad de veces y no se precarga la página siguiente.
+![Selector de calidad](docs/calidad.png)
+
+- La calidad se aplica a los PDF que abras desde ese momento. Para mejorar uno ya guardado, **ábrelo otra vez**: se vuelve a preparar con la nueva calidad y sustituye a la copia anterior. En «Mis PDF» se ve con qué calidad está cada uno (720p, 1080p o 2K).
 
 ## Instalar y abrir
 

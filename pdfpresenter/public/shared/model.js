@@ -1,6 +1,6 @@
 // Modelo de datos de PDFPresenter (sin dependencias del navegador: lo usan el servidor, las páginas y las pruebas).
 export const APP_NAME = 'PDFPresenter';
-export const VERSION = '1.0.0';
+export const VERSION = '1.1.0';
 
 export const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 const DAY = 86400e3;
@@ -22,16 +22,30 @@ export function pdfToPresentation(pdf) {
   return { id: uid(), type: 'pdf', pdfId: pdf.id, title: pdf.name, slides };
 }
 
-// ---------- Modo rendimiento ----------
-/** Calidad con la que se preparan las páginas. El modo rendimiento usa imágenes más pequeñas: se preparan y cambian más rápido. */
+// ---------- Calidad de imagen (y modo rendimiento) ----------
+/**
+ * Tamaño máximo con que se prepara cada página. Una página nunca pasa de ese recuadro (respeta su forma):
+ * un PDF 16:9 queda exactamente a ese tamaño; uno A4 apaisado, a esa altura.
+ *  perf: modo rendimiento, para computadoras modestas · hd: nítido en proyectores Full HD · qhd: pantallas 2K
+ */
 export const RENDER = {
-  normal: { w: 1920, h: 1080, q: 0.86, thumb: 320, tq: 0.7 },
   perf: { w: 1280, h: 720, q: 0.8, thumb: 200, tq: 0.62 },
+  hd: { w: 1920, h: 1080, q: 0.86, thumb: 320, tq: 0.7 },
+  qhd: { w: 2560, h: 1440, q: 0.86, thumb: 320, tq: 0.7 },
 };
-export const renderOpts = (settings) => (settings?.perf ? RENDER.perf : RENDER.normal);
+export const QUALITIES = [
+  { id: 'perf', name: 'Rendimiento', res: '720p', size: '1280×720', desc: 'Para computadoras modestas. Abre los PDF y cambia de página más rápido. Se ve bien en la mayoría de proyectores.' },
+  { id: 'hd', name: 'Alta', res: '1080p', size: '1920×1080', desc: 'Texto nítido en proyectores y televisores Full HD (1080p). Necesita un poco más de memoria.' },
+  { id: 'qhd', name: 'Máxima', res: '2K', size: '2560×1440', desc: 'Para pantallas o proyectores 2K (1440p). Tarda más en preparar el PDF y usa más memoria: solo en computadoras potentes.' },
+];
+/** Calidad elegida. Las versiones anteriores solo guardaban perf (true/false). */
+export const qualityOf = (settings) => (RENDER[settings?.quality] ? settings.quality : settings?.perf === false ? 'hd' : 'perf');
+export const renderOpts = (settings) => RENDER[qualityOf(settings)];
+/** Cambia la calidad; el modo rendimiento (sin animaciones, menos envíos) va unido a la calidad «perf». */
+export function setQuality(settings, id) { settings.quality = RENDER[id] ? id : 'perf'; settings.perf = settings.quality === 'perf'; return settings; }
 
 export function defaultDb() {
-  return { pdfs: [], settings: { perf: true } }; // el modo rendimiento viene activado: pensado para computadoras modestas
+  return { pdfs: [], settings: { quality: 'perf', perf: true } }; // el modo rendimiento viene activado: pensado para computadoras modestas
 }
 
 /**

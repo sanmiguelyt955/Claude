@@ -6,7 +6,7 @@ import { icon } from './icons.js';
 import { resolveSrc } from './store.js';
 import { createOverlay, fitRect, MIN_STEP } from './overlay.js';
 import { timerColor, mmss } from '../shared/timer.js';
-import { pdfToPresentation, pdfDaysLeft, pdfLastUse, PDF_KEEP_DAYS, renderOpts } from '../shared/model.js';
+import { pdfToPresentation, pdfDaysLeft, pdfLastUse, PDF_KEEP_DAYS, renderOpts, qualityOf, QUALITIES } from '../shared/model.js';
 
 /** Lápices y resaltadores (teclas 1 a 7). Los anchos son fracciones de la altura de la página. */
 export const PENS = [
@@ -161,15 +161,21 @@ export function createPresenter(ctx) {
     if (P.busy) return toast('Espera: todavía se está preparando otro PDF');
     if (!/\.pdf$/i.test(file.name) && file.type !== 'application/pdf') return toast('Ese archivo no es un PDF');
     const name = file.name.replace(/\.pdf$/i, '');
+    const quality = qualityOf(store.db.settings);
     const same = store.db.pdfs.find(p => p.name === name && p.size === file.size);
-    if (same) { same.lastOpened = Date.now(); store.saveDb(); open(same.id); return toast('Ya estaba en el historial: se abrió sin volver a prepararlo'); }
+    // El mismo PDF ya preparado con esta calidad se abre al instante; con otra calidad se vuelve a preparar.
+    if (same && (same.quality ?? 'perf') === quality) { same.lastOpened = Date.now(); store.saveDb(); open(same.id); return toast('Ya estaba en el historial: se abrió sin volver a prepararlo'); }
     P.busy = { name, done: 0, total: 0 }; renderList();
     let id = '';
     try {
       const { renderPdf, newPdfId } = await import('./pdf-slides.js');
       id = newPdfId();
       const { pages } = await renderPdf(file, store, id, (done, tot) => { P.busy.done = done; P.busy.total = tot; renderProgress(); }, renderOpts(store.db.settings));
-      store.db.pdfs.unshift({ id, name, pages, size: file.size, addedAt: Date.now(), lastOpened: Date.now(), pattern: store.mode === 'server' ? `/pdf/${id}/{k}.jpg` : `idb:pdf:${id}:{k}` });
+      if (same) { // sustituye a la copia preparada con otra calidad
+        if (isLive() && P.pdf?.id === same.id) end();
+        await store.deletePdfFiles(same); store.db.pdfs = store.db.pdfs.filter(x => x !== same);
+      }
+      store.db.pdfs.unshift({ id, name, pages, size: file.size, quality, addedAt: Date.now(), lastOpened: Date.now(), pattern: store.mode === 'server' ? `/pdf/${id}/{k}.jpg` : `idb:pdf:${id}:{k}` });
       store.saveDb(); P.busy = null; open(id);
       toast(`Listo: ${pages} página${pages === 1 ? '' : 's'}. Pulsa «Empezar a presentar» cuando quieras.`);
     } catch (e) {
@@ -300,7 +306,7 @@ export function createPresenter(ctx) {
         onclick: () => open(p.id), ondblclick: () => open(p.id, true), onkeydown: (e) => { if (e.key === 'Enter' && e.target === e.currentTarget) open(p.id, true); } },
         h('span', { class: 'kind pdf' }, icon('file', 16)),
         h('span', { class: 'main' }, h('b', { class: 'ell' }, p.name),
-          h('small', { class: 'ell' }, `${p.pages} pág. · ${relDays(pdfLastUse(p))}`),
+          h('small', { class: 'ell' }, `${p.pages} pág. · ${QUALITIES.find(q => q.id === (p.quality ?? 'perf')).res} · ${relDays(pdfLastUse(p))}`),
           h('small', { class: 'ell', style: left <= 3 ? { color: 'var(--bible)' } : {} }, `se quita en ${left} día${left === 1 ? '' : 's'} si no lo abres`)),
         h('span', { class: 'acts', onclick: (e) => e.stopPropagation(), ondblclick: (e) => e.stopPropagation() },
           h('button', { class: 'act danger', title: 'Quitar del historial (se borran sus páginas guardadas)', 'aria-label': 'Quitar del historial', onclick: () => removePdf(p) }, icon('trash', 16))));

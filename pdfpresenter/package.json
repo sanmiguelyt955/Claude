@@ -1,6 +1,6 @@
 {
   "name": "pdfpresenter",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "Presenta un PDF como si fuera un PowerPoint: consola del presentador en tu pantalla y página limpia en el proyector. Ligero, sin dependencias.",
   "type": "module",
   "license": "MIT",
