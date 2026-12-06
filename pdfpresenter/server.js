@@ -75,6 +75,11 @@ async function api(req, res, url) {
   const p = url.pathname;
   if (p === '/api/ping') return send(res, 200, { name: APP_NAME, version: VERSION });
   if (p === '/api/state') return send(res, 200, { db, live });
+  // El instalador pide cerrar una copia en marcha (guarda antes) para poder reemplazar sus archivos. Solo desde este equipo.
+  if (p === '/api/quit' && req.method === 'POST') {
+    if (!['127.0.0.1', '::1', '::ffff:127.0.0.1'].includes(req.socket.remoteAddress)) return send(res, 403, { error: 'Solo desde este equipo' });
+    send(res, 200, { ok: true }); for (const c of clients) c.end(); setTimeout(quit, 200); return;
+  }
   if (p === '/api/events') {
     res.writeHead(200, { 'Content-Type': 'text/event-stream', 'Cache-Control': 'no-store', Connection: 'keep-alive', 'X-Accel-Buffering': 'no' });
     res.role = String(url.searchParams.get('role') || 'presenter').replace(/[^a-z]/g, '').slice(0, 12);

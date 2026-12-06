@@ -7,6 +7,13 @@ Presenta cualquier PDF **como si fuera un PowerPoint**, con dos pantallas:
 
 Está pensado para **computadoras modestas**: el **modo rendimiento viene activado** y la app no necesita instalar nada más que Node.js.
 
+## ⬇ Descargar para Windows
+
+**[Descargar PDFPresenter-Setup-1.0.0.exe](https://github.com/sanmiguelyt955/PDFPresenter/raw/main/instaladores/PDFPresenter-Setup-1.0.0.exe)** (23 MB) y ábrelo.
+No pide permisos de administrador y **no hace falta instalar nada más** (trae su propio Node.js). Crea un acceso directo en el escritorio y en el menú Inicio.
+
+> Windows puede mostrar «Windows protegió tu PC» porque el instalador no está firmado: pulsa **Más información → Ejecutar de todas formas**.
+
 ![Consola del presentador](docs/consola.png)
 
 ## Cómo se usa (3 pasos)
@@ -45,7 +52,9 @@ Se apaga con el botón verde «Rendimiento: activado» si tu equipo es potente y
 
 ## Instalar y abrir
 
-Necesitas **Node.js 22 o más nuevo** (gratis, en https://nodejs.org). Después descarga este proyecto (botón verde **Code → Download ZIP**) y descomprímelo.
+En Windows lo más fácil es el **instalador** de arriba. Para desinstalar: menú Inicio → PDFPresenter → Desinstalar (tu historial «Mis PDF» se conserva).
+
+Sin instalador (Windows, Linux o macOS) necesitas **Node.js 22 o más nuevo** (gratis, en https://nodejs.org). Descarga este proyecto (botón verde **Code → Download ZIP**) y descomprímelo.
 
 - **Windows:** doble clic en **`Iniciar PDFPresenter.bat`**.
 - **Linux / macOS:** ejecuta `./iniciar.sh`.
@@ -53,6 +62,8 @@ Necesitas **Node.js 22 o más nuevo** (gratis, en https://nodejs.org). Después 
 Se abre en su propia ventana (Edge, Chrome o Brave en modo aplicación). Los datos se guardan en tu carpeta de usuario (`%APPDATA%\PDFPresenter` en Windows, `~/.local/share/pdfpresenter` en Linux). La app se cierra sola al cerrar todas sus ventanas.
 
 Para desarrollo: `npm start` (abre http://localhost:7800) y `npm test`.
+
+Para generar el instalador: `node tools/build-installer.mjs` (necesita `makensis`; en Linux, `apt install nsis`). Descarga Node.js para Windows y comprueba su huella oficial.
 
 > Con Chrome o Edge y dos pantallas, el navegador puede pedir permiso para «administrar ventanas»: acéptalo y el proyector se colocará solo en la segunda pantalla.
 
@@ -67,6 +78,7 @@ Para desarrollo: `npm start` (abre http://localhost:7800) y `npm test`.
 |---|---|
 | `server.js` | Servidor local, guarda páginas y sincroniza las ventanas |
 | `launcher.mjs` | Abre la app en su propia ventana |
+| `tools/build-installer.mjs` · `tools/installer/` | Instalador de Windows (NSIS) |
 | `public/js/presenter.js` | Consola del presentador |
 | `public/js/screen.js` · `output.html` | Pantalla del proyector |
 | `public/js/pdf-slides.js` | Convierte el PDF en imágenes |
