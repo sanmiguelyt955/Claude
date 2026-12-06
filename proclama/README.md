@@ -98,12 +98,20 @@ dispositivos, API ni importación de EasyWorship.
   herramientas; el proyector solo la página actual. Puntero láser, resaltador y lápiz con deshacer, lupa, cuadrícula de páginas,
   pantalla en negro e ir a una página. Historial «Mis PDF» que se limpia solo a las 2 semanas sin abrirlo. Estudio de la
   herramienta en que se inspira: [docs/pympress-ingenieria-inversa.md](docs/pympress-ingenieria-inversa.md).
+- **Funciones al estilo ProPresenter** (código propio; estudio en [docs/propresenter-estudio.md](docs/propresenter-estudio.md)):
+  quitar por capas con `F1`–`F6` (todo, texto, fondo, props, audio, mensaje); **fondo fijo** («De fondo» en Imágenes y videos:
+  se queda detrás de las letras aunque cambies de canción); **props** (logo en una esquina, rótulo con el nombre del predicador…);
+  **mensajes con datos** («Padres de {Niño}, favor de pasar a {Lugar}»); **música** con repetir y lista seguida; temporizador
+  **hasta una hora** o **cronómetro**; **avance automático** con bucle para anuncios; y **grupos** de la canción como botones
+  (Verso 1, Coro…) con atajos.
 - **Importar**: texto plano, ChordPro, OpenSong, OpenLyrics/OpenLP, JSON de Holyrics y la base de datos de
   EasyWorship 6.1+ (`Songs.db` + `SongWords.db`). Copia de seguridad en JSON.
 
 ![Presentar PDF](docs/12-pdf-herramientas.png)
 
-Atajos en «Culto»: `→`/espacio siguiente · `←` anterior · `Enter` proyectar la vista previa · `B` negro · `C` ocultar texto · `L` logo.
+Atajos en «Culto»: `→`/espacio siguiente · `←` anterior · `Enter` proyectar la vista previa · `B` negro · `C` ocultar texto · `L` logo ·
+`1`–`9` ir al Verso n · `Mayús+C` coro · `Mayús+P` puente · `Mayús+R` pre-coro · `Mayús+V` siguiente verso · `Mayús+I`/`Mayús+F` intro/final ·
+`F1` quitar todo · `F2` texto · `F3` fondo · `F4` props · `F5` música · `F6` mensaje.
 
 ## Pensada para equipos modestos
 
@@ -136,6 +144,11 @@ Para Stream Deck, Bitfocus Companion o scripts. `GET` o `POST` (JSON) a `/api/ac
 | `show-verse` | `ref` (p. ej. `Juan 3:16`), `version` opcional |
 | `show-text` | `title`, `text` |
 | `show-media` | `id` o `name` |
+| `clear-all`, `clear-media`, `clear-props`, `clear-audio`, `clear-message` | — (como F1, F3, F4, F5, F6) |
+| `background` | `id` o `name` de una imagen o video (`value=0` lo quita) |
+| `prop` | `id` o `name`; `value` opcional (sin él, alterna) |
+| `message` | `id` o `name`, y un parámetro por cada dato (p. ej. `Placas=ABC-123`) |
+| `auto` | `seconds` (0 lo apaga), `loop` (`1`/`0`) |
 
 ```bash
 curl "http://localhost:7700/api/action/show-verse?ref=Salmos%2023:1-3"
@@ -188,7 +201,7 @@ server.js            servidor (HTTP, SSE, API, medios) — sin dependencias
 launcher.mjs         arranque como app de escritorio (ventana propia, datos en la carpeta del usuario)
 lib/easyworship.js   lector de la base de datos de EasyWorship (node:sqlite)
 public/shared/       lógica común a navegador y servidor: modelo, Biblia, importadores
-public/js/           operador (app.js), presentador de PDF (presenter.js, pdf-slides.js, overlay.js), motor de pantalla (render.js), sincronización (store.js)
+public/js/           operador (app.js), extras (props, mensajes, audio: extras.js), presentador de PDF (presenter.js, pdf-slides.js, overlay.js), motor de pantalla (render.js), sincronización (store.js)
 public/*.html        operador, proyector, escenario, control remoto
 test/                pruebas (`npm test`)
 ```
@@ -198,9 +211,10 @@ test/                pruebas (`npm test`)
 Ningún código copiado; sirvieron para entender formatos y funciones:
 [jamesinglis/ew61-export](https://github.com/jamesinglis/ew61-export) (esquema de EasyWorship 6.1 y letras en RTF),
 [holyrics/jslib](https://github.com/holyrics/jslib) y [holyrics/JSCommunity](https://github.com/holyrics/JSCommunity)
-(acciones, importadores de canciones), [wcmark/Holyrics-Web-Control](https://github.com/wcmark/Holyrics-Web-Control) (control web).
+(acciones, importadores de canciones), [wcmark/Holyrics-Web-Control](https://github.com/wcmark/Holyrics-Web-Control) (control web),
+[Cimbali/pympress](https://github.com/Cimbali/pympress) (presentador de PDF) y la documentación pública de ProPresenter (capas, props, mensajes, temporizadores).
 
 ## Pendiente
 
 Notas del presentador y videos dentro de los PDF, guardar varios programas, fondos de video en bucle por canción, editor de diapositivas con varias cajas de texto,
-disparadores/scripts al estilo Holyrics, acordes para músicos, instalador para macOS, probar el intercambio de pantallas con dos monitores reales.
+disparadores/scripts al estilo Holyrics, macros y «Looks» de ProPresenter (varias salidas con capas distintas), editor de diseño del escenario, acordes para músicos, instalador para macOS, probar el intercambio de pantallas con dos monitores reales.

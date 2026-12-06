@@ -1,9 +1,9 @@
 {
  "name": "Proclama",
- "version": "0.4.4",
- "date": "2026-11-15",
+ "version": "0.5.0",
+ "date": "2026-12-06",
  "notes": [
-  "Temas: botón visible «Añadir fotos o videos como tema» y miniaturas de los temas con foto o video."
+  "Funciones al estilo ProPresenter: quitar por capas (F1–F6), fondo fijo, props, mensajes con datos, música, temporizador hasta una hora y cronómetro, avance automático en bucle y grupos de canción con atajos."
  ],
  "files": {
   ".gitignore": {
@@ -23,7 +23,7 @@
    "size": 5083
   },
   "package.json": {
-   "sha256": "1e8f8efee25f2a3e775636e7e43aa0ae8624a55e507805873330eac3125e974a",
+   "sha256": "c9d68da86a2e1d07952f468b62e551437a2c00b80b355caf0bd99334af07baa4",
    "size": 463
   },
   "public/bibles/index.json": {
@@ -39,28 +39,32 @@
    "size": 4003891
   },
   "public/css/app.css": {
-   "sha256": "40079bc7ff80b8a18fec969c812a1e63ccd2c5b24c0f08cdedb5e7400f260e99",
-   "size": 27568
+   "sha256": "0100181f19c17395967843b6e53cd10da03b18c0818cdf2cc7a80101f7e5f63d",
+   "size": 30535
   },
   "public/css/screen.css": {
-   "sha256": "b686ab45072992221a715c4f29d41cfb608a49b060696f80a565900227095d40",
-   "size": 4453
+   "sha256": "33bda86ca9d16c0624c87787c009920e6d591331b39f44454880d2ea143d2811",
+   "size": 5573
   },
   "public/icon.svg": {
    "sha256": "ffbe85bc824e464f7a55a660ab6167c387861c618750d3d101590fa7aa2b278e",
    "size": 354
   },
   "public/index.html": {
-   "sha256": "3d89b39f1f06779bf357fd0f62873c6877c81635e32637db609eb818b1dad352",
-   "size": 6353
+   "sha256": "4953cf8e2458fee7dc87217b7ba638e6fa378d1448436c4e7c3477e50f2efaf8",
+   "size": 8471
   },
   "public/js/app.js": {
-   "sha256": "8a9fd5a1c0d6b51cc95a732567b986be282f9f537611e9d602410f833b30cdf9",
-   "size": 58710
+   "sha256": "777cc8aa03ff177e732173ce642c307155ac82dfc218b0cb3eaf5df38b4c88a3",
+   "size": 64640
+  },
+  "public/js/extras.js": {
+   "sha256": "3f59c9522cf7997d54b029d2c76a4ea3e459bcb0ba8d58a133bfc38f106058f2",
+   "size": 12185
   },
   "public/js/icons.js": {
-   "sha256": "255657450d7b746d5b3eef7ed7d506a1cdcbd15c3a33de3c11296d56f82b659f",
-   "size": 3685
+   "sha256": "cc6e450e6e09ccb5e24121a9c7cf062553a2b3715825d5a61ef59ca5244d790d",
+   "size": 4039
   },
   "public/js/overlay.js": {
    "sha256": "9719a4d85bc20dc6f8eef84b15f4f9d5a503e91fd069bf4142c95eaf1b1717d8",
@@ -79,16 +83,16 @@
    "size": 29787
   },
   "public/js/render.js": {
-   "sha256": "d6f26767ec9718a6fe1c95bc1553dcd82612d75c48f56cac771b41221c24bc4f",
-   "size": 11608
+   "sha256": "b7516027e8714c688924fa9e3b6480ffef44e131095a20094476f3ffb1508b40",
+   "size": 13226
   },
   "public/js/resolve.js": {
    "sha256": "fd028682b717f1b77965aaa029995e372dd3989d2c1d48df92361d3073c68974",
    "size": 2592
   },
   "public/js/store.js": {
-   "sha256": "d88a1c4df9bd23b979134c337f43783a9a2c5195f82b30008f96a12bea0a055f",
-   "size": 11983
+   "sha256": "16b137db03582b70c7d119df28663c975e16f1145f3c60e16167d2e0f554475f",
+   "size": 12026
   },
   "public/manifest.webmanifest": {
    "sha256": "5bf8d75ce0c92ceacf43fb1abc0d442e987b5db44509b46d90dd87004dfe05a0",
@@ -99,8 +103,8 @@
    "size": 1126
   },
   "public/remote.html": {
-   "sha256": "7710492050dd89bdc636e0a08e937726199fc530f1bb7ee6297353ef5f64c219",
-   "size": 8913
+   "sha256": "99c5baef34bfb2a5f95d9ecdb7cd37e7c65bc0c9626a9697eb1ba01b53572c7f",
+   "size": 10260
   },
   "public/shared/bible-import.js": {
    "sha256": "24a15e883469ba43f52dcf36f3e10528296c176ca8ea7abc1da3d84672223246",
@@ -119,16 +123,16 @@
    "size": 10392
   },
   "public/shared/model.js": {
-   "sha256": "ba71ec07c9745be8e2e3a0229049a4c14a5c708b8cf235adc898abe216729135",
-   "size": 13572
+   "sha256": "63d0588362aac383a3e4c820defc5e8f7b1a3b0920f39c6fecc4756e9e2fe4f6",
+   "size": 18254
   },
   "public/shared/timer.js": {
    "sha256": "723a1dc9ff76fe73a94a271a70bb0fddfdb02cec17a94980ba87ce46bfee61e5",
    "size": 1093
   },
   "public/stage.html": {
-   "sha256": "a6d01b2b46298974713ee80608cc6a96777dbe0fa48d0096699a9163cb42231a",
-   "size": 3193
+   "sha256": "9efdab2d8f2529d9df428dbd211ef44537aa344008a3d27b1e0481f4876e8cde",
+   "size": 3176
   },
   "public/vendor/pdfjs/LEEME.txt": {
    "sha256": "4b49a36ec7b2506dd1e4bbf299071465db7224deb667ea6bbde7c59776d3a543",
@@ -147,12 +151,12 @@
    "size": 1417586
   },
   "README.md": {
-   "sha256": "ad6385bec346d9860ce62111f74b977cc4a13c9173a914ce604de0eac5a89229",
-   "size": 12170
+   "sha256": "91bdfbbf83409543205a8dcdb1d99a170e03633d89b3eb167c60f4c8e818b85f",
+   "size": 13816
   },
   "server.js": {
-   "sha256": "24523c465f84747a206d039dfbfec89f6a5ffc0525f9e0f28e195d11baa5e779",
-   "size": 22063
+   "sha256": "5d8db698835fb4e594a5c7c8daa379f84fcbb78b87e508cc4aa2b1f7e368c159",
+   "size": 24486
   },
   "tools/build-bibles.mjs": {
    "sha256": "46ddf160f6d35b7c7a9c46a65184c2de6461d76846c1aae488c0bb7f45e721a9",

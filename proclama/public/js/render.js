@@ -1,6 +1,6 @@
 // Motor de pantalla: dibuja el estado en vivo sobre un lienzo lógico de 1920x1080 escalado al contenedor.
 // Lo usan el proyector, la vista previa y el monitor "en vivo" del operador.
-import { fmtClock } from '../shared/model.js';
+import { timerText } from '../shared/model.js';
 import { resolveSrc } from './store.js';
 import { createOverlay, fitRect, zoomTransform } from './overlay.js';
 
@@ -26,8 +26,9 @@ export function createScreen(container, opts = {}) {
   ovBox.append(overlay.svg); zoomEl.append(media, ovBox);
   const textA = el('ps-text'), textB = el('ps-text');
   const footer = el('ps-footer'), count = el('ps-count'), alertBar = el('ps-alert'), logo = el('ps-logo'), black = el('ps-black');
+  const propsEl = el('ps-props');
   alertBar.append(el('ps-alert-in', 'span'));
-  root.append(bg, dim, zoomEl, textA, textB, footer, count, logo, alertBar, black);
+  root.append(bg, dim, zoomEl, textA, textB, footer, propsEl, count, logo, alertBar, black);
   container.append(root);
 
   const fit = () => {
@@ -150,11 +151,36 @@ export function createScreen(container, opts = {}) {
   function tick() {
     const cd = state?.countdown;
     if (!cd?.on || opts.chrome === false) { count.classList.remove('on'); return; }
-    const left = cd.endAt - Date.now();
     count.classList.add('on');
     count.classList.toggle('big', !state.pres || state.clear);
-    const html = (cd.label ? `<small>${esc(cd.label)}</small>` : '') + `<b>${fmtClock(left)}</b>`;
+    const html = (cd.label ? `<small>${esc(cd.label)}</small>` : '') + `<b>${timerText(cd)}</b>`;
     if (html !== lastCount) { lastCount = html; count.innerHTML = html; }
+  }
+
+  /** Props: gráficos o textos encima de la diapositiva, cada uno en su sitio. */
+  let lastProps = '';
+  async function paintProps(list) {
+    const key = JSON.stringify(list) + lite();
+    if (key === lastProps) return;
+    lastProps = key;
+    const nodes = await Promise.all(list.map(async (p) => {
+      const box = el('ps-prop pos-' + (p.pos || 'br'));
+      box.style.setProperty('--sz', (Number(p.size) || 25) + '%');
+      if (p.kind === 'text') {
+        const t = el('ps-prop-text', 'span'); t.textContent = p.text || p.name || '';
+        if (p.color) t.style.color = p.color;
+        if (p.bgColor) t.style.background = p.bgColor;
+        box.append(t);
+      } else {
+        const url = await resolveSrc(p.src);
+        if (!url) return null;
+        if (p.kind === 'video' && !lite()) { const v = el('', 'video'); v.src = url; v.muted = true; v.loop = true; v.autoplay = true; v.playsInline = true; box.append(v); }
+        else { const i = el('', 'img'); i.src = url + (p.kind === 'video' ? '#t=0.5' : ''); i.alt = ''; box.append(i); }
+      }
+      return box;
+    }));
+    if (lastProps !== key) return;
+    propsEl.replaceChildren(...nodes.filter(Boolean));
   }
 
   /** Puntero, anotaciones y lupa del presentador sobre la página de PDF que se está mostrando. */
@@ -173,8 +199,12 @@ export function createScreen(container, opts = {}) {
     const pres = live.pres, slide = pres?.slides[live.index];
     const chrome = opts.chrome !== false;
     root.classList.toggle('empty', !pres);
-    if (pres) { setBg(pres.theme, my); dim.style.background = `rgba(0,0,0,${(pres.theme.dim || 0) / 100})`; }
+    // Capa de fondo: si el operador puso uno («De fondo»), sustituye al fondo del tema y se queda entre diapositivas.
+    const layer = live.bg && pres?.type !== 'media' && pres?.type !== 'pdf' ? live.bg : null;
+    if (layer) { setBg({ bg: { type: layer.kind, color: '#000', color2: '#000', src: layer.src } }, my); dim.style.background = `rgba(0,0,0,${pres ? 0.3 : 0})`; }
+    else if (pres) { setBg(pres.theme, my); dim.style.background = `rgba(0,0,0,${(pres.theme.dim || 0) / 100})`; }
     else { lastBg = ''; bg.replaceChildren(); bg.style.background = '#000'; dim.style.background = 'transparent'; }
+    paintProps(chrome ? live.props ?? [] : []);
     setMedia(pres && !live.clear ? slide?.media : null);
     paintOverlay();
     const nextMedia = pres?.slides[live.index + 1]?.media; // se precarga la página siguiente para que el cambio sea instantáneo

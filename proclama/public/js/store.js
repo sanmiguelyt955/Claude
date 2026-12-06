@@ -145,7 +145,7 @@ export async function createStore(role = 'operator') {
     };
     store.saveDb = () => { emit('db'); ch?.postMessage({ type: 'db', data: store.db }); persist('proclama.db', store.db); };
     store.uploadMedia = async (file) => {
-      const kind = file.type.startsWith('video/') ? 'video' : file.type.startsWith('image/') ? 'image' : null;
+      const kind = file.type.startsWith('video/') ? 'video' : file.type.startsWith('image/') ? 'image' : file.type.startsWith('audio/') ? 'audio' : null;
       if (!kind) throw new Error('Tipo de archivo no admitido');
       const id = uid();
       await idbOp('readwrite', s => s.put(file, id));

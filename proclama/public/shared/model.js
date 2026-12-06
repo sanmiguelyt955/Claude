@@ -1,7 +1,7 @@
 // Modelo de datos y lógica compartida entre el navegador y el servidor (sin dependencias).
 
 export const APP_NAME = 'Proclama';
-export const VERSION = '0.4.4';
+export const VERSION = '0.5.0';
 
 export const uid = () => Math.random().toString(36).slice(2, 10) + Date.now().toString(36).slice(-4);
 
@@ -103,6 +103,11 @@ export function defaultDb() {
     pdfs: [],
     themes: [tSong, tBible, tClean],
     schedule: { name: 'Culto', items: [] },
+    props: [],     // gráficos que se ponen encima de todo (logo en la esquina, rótulo con nombre…)
+    messages: [    // mensajes con datos para rellenar: {Nombre} se pide al mostrarlo
+      { id: 'msg-padres', name: 'Llamar a padres', text: 'Padres de {Niño}, favor de pasar a {Lugar}' },
+      { id: 'msg-auto', name: 'Mover auto', text: 'Favor de mover el auto con placas {Placas}' },
+    ],
     settings: {
       churchName: 'Mi Iglesia', songThemeId: tSong.id, bibleThemeId: tBible.id, textThemeId: tSong.id,
       bibleVersion: 'rv1909', versesPerSlide: 1, logoSrc: '', lowPower: true,
@@ -128,9 +133,32 @@ export function defaultLive() {
     rev: 0, pres: null, index: 0, black: false, clear: false, ov: emptyOv(),
     logo: { on: false, src: '', text: '', theme: null },
     alert: { on: false, text: '' },
-    countdown: { on: false, endAt: 0, label: '' },
+    countdown: { on: false, endAt: 0, label: '', up: false },
     stageMsg: '',
+    bg: null,          // capa de fondo propia: { kind, src, name } que se queda aunque cambien las diapositivas
+    props: [],         // props en pantalla (copias)
+    audio: { on: false, src: '', name: '', loop: false, n: 0 }, // lo reproduce la ventana del operador
+    auto: { sec: 0, loop: false, at: 0 }, // avance automático
   };
+}
+
+/** Campos {así} de un mensaje, sin repetir. */
+export const messageTokens = (text) => [...new Set([...String(text ?? '').matchAll(/\{([^{}]{1,40})\}/g)].map(m => m[1].trim()))];
+/** Rellena un mensaje con los valores dados (los que falten se quitan). */
+export const fillMessage = (text, values = {}) => String(text ?? '').replace(/\{([^{}]{1,40})\}/g, (_, k) => values[k.trim()] ?? '').replace(/\s{2,}/g, ' ').trim();
+
+/** Grupos de una presentación en orden de aparición: [{ label, index }] (primer índice de cada grupo). */
+export function slideGroups(pres) {
+  const out = [];
+  (pres?.slides ?? []).forEach((s, i) => { if (s.label && s.label !== (pres.slides[i - 1]?.label)) out.push({ label: s.label, index: i }); });
+  return out;
+}
+/** Siguiente diapositiva (después de la actual, dando la vuelta) cuyo grupo empieza con «word» (p. ej. 'coro', 'verso 2'). */
+export function findGroup(pres, word, from = -1) {
+  const w = norm(word), groups = slideGroups(pres);
+  const hits = groups.filter(g => norm(g.label) === w || norm(g.label).startsWith(w + ' ') || (w.length > 1 && norm(g.label).startsWith(w)));
+  if (!hits.length) return -1;
+  return (hits.find(g => g.index > from) ?? hits[0]).index;
 }
 
 // ---------- Canciones ----------
@@ -267,6 +295,7 @@ export function liveReducer(live, action) {
   const on = (cur, v) => (v === undefined || v === null ? !cur : !!v);
   switch (action.type) {
     case 'show':
+      l.auto = { sec: Number(action.auto?.sec) || 0, loop: !!action.auto?.loop, at: action.now ?? Date.now() };
       l.pres = action.pres; l.index = Math.max(0, Math.min((action.pres?.slides.length ?? 1) - 1, action.index | 0));
       l.black = false; l.clear = false; l.logo = { ...l.logo, on: false }; l.ov = emptyOv();
       break;
@@ -279,7 +308,7 @@ export function liveReducer(live, action) {
       // El logo puede ser una imagen (src) o un tema entero (theme: su fondo y su letra, con el nombre de la iglesia).
       l.logo = { on: on(l.logo.on, action.value), src: action.src ?? l.logo.src, text: action.text ?? l.logo.text, theme: action.theme ?? null };
       break;
-    case 'close': l.pres = null; l.index = 0; l.clear = false; l.ov = emptyOv(); break;
+    case 'close': l.pres = null; l.index = 0; l.clear = false; l.ov = emptyOv(); l.auto = { sec: 0, loop: false, at: 0 }; break;
     case 'overlay': l.ov = { ...(l.ov ?? emptyOv()), ...action.patch }; break; // puntero, anotaciones y lupa del presentador
     case 'alert': {
       const text = action.text ?? l.alert.text;
@@ -289,17 +318,58 @@ export function liveReducer(live, action) {
     case 'countdown': {
       const secs = Number(action.seconds) || 0;
       l.countdown = secs > 0 && action.value !== false
-        ? { on: true, endAt: (action.now ?? Date.now()) + secs * 1000, label: action.label ?? '' }
-        : { on: false, endAt: 0, label: '' };
+        ? { on: true, endAt: (action.now ?? Date.now()) + secs * 1000, label: action.label ?? '', up: false }
+        : { on: false, endAt: 0, label: '', up: false };
       break;
     }
     case 'stage': l.stageMsg = String(action.text ?? ''); break;
+    case 'bg': l.bg = action.media ? { kind: action.media.kind, src: action.media.src, name: action.media.name ?? '' } : null; break;
+    case 'prop': {
+      const has = l.props.some(p => p.id === action.prop.id);
+      const want = action.value === undefined ? !has : !!action.value;
+      l.props = l.props.filter(p => p.id !== action.prop.id);
+      if (want) l.props = [...l.props, structuredClone(action.prop)];
+      break;
+    }
+    case 'audio':
+      // keep: solo cambia «repetir» sin volver a empezar la canción
+      l.audio = action.src ? { on: true, src: action.src, name: action.name ?? '', loop: !!action.loop, n: action.keep ? l.audio.n : (l.audio?.n ?? 0) + 1 } : { ...l.audio, on: false };
+      break;
+    case 'auto': l.auto = { sec: Math.max(0, Number(action.sec) || 0), loop: !!action.loop, at: action.now ?? Date.now() }; break;
+    case 'timer': { // cuenta regresiva hasta una hora del día, o cronómetro que sube
+      const now = action.now ?? Date.now();
+      if (action.value === false) l.countdown = { on: false, endAt: 0, label: '', up: false };
+      else if (action.up) l.countdown = { on: true, endAt: now, label: action.label ?? '', up: true };
+      else if (action.endAt > now) l.countdown = { on: true, endAt: action.endAt, label: action.label ?? '', up: false };
+      break;
+    }
+    // Limpiar por capas, como las teclas F1–F6 de ProPresenter
+    case 'clearAll':
+      l.pres = null; l.index = 0; l.clear = false; l.black = false; l.ov = emptyOv(); l.bg = null; l.props = [];
+      l.alert = { ...l.alert, on: false }; l.audio = { ...l.audio, on: false }; l.logo = { ...l.logo, on: false }; l.auto = { sec: 0, loop: false, at: 0 };
+      break;
+    case 'clearMedia': l.bg = null; if (l.pres?.type === 'media') { l.pres = null; l.index = 0; } break;
+    case 'clearProps': l.props = []; break;
     default: return live;
   }
   // Al cambiar de página se limpian puntero, anotaciones y lupa (el presentador puede devolver las de esa página en la misma acción).
-  if (action.type !== 'show' && action.type !== 'overlay' && l.index !== (live?.index ?? 0)) l.ov = { ...emptyOv(), ...(action.ov ?? {}) };
+  if (action.type !== 'show' && action.type !== 'overlay' && l.index !== (live?.index ?? 0)) {
+    l.ov = { ...emptyOv(), ...(action.ov ?? {}) };
+    if (l.auto?.sec) l.auto = { ...l.auto, at: action.now ?? Date.now() }; // el avance automático cuenta desde la última diapositiva
+  }
   l.rev = (live?.rev ?? 0) + 1;
   return l;
+}
+
+/** Texto del temporizador en vivo: cuenta atrás o cronómetro. */
+export const timerText = (cd, now = Date.now()) => fmtClock(cd.up ? now - cd.endAt : cd.endAt - now);
+
+/** Qué toca hacer con el avance automático ahora: 'next', 'first' (vuelve al inicio), 'stop' o null. */
+export function autoStep(live, now = Date.now()) {
+  const a = live?.auto, n = live?.pres?.slides.length ?? 0;
+  if (!a?.sec || !n || live.black || now - a.at < a.sec * 1000) return null;
+  if (live.index < n - 1) return 'next';
+  return a.loop && n > 1 ? 'first' : 'stop';
 }
 
 export function fmtClock(ms) {

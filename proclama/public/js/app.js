@@ -2,12 +2,13 @@
 import { createStore, resolveSrc, withToken } from './store.js';
 import { createScreen } from './render.js';
 import { resolveItem, itemInfo, labelColor } from './resolve.js';
-import { logoFromSettings, defaultLive, defaultTheme, defaultDb, songToPresentation, mediaToPresentation, themeById, norm, uid, FONTS, PDF_KEEP_DAYS, pdfDaysLeft, pdfLastUse } from '../shared/model.js';
+import { slideGroups, findGroup, autoStep, logoFromSettings, defaultLive, defaultTheme, defaultDb, songToPresentation, mediaToPresentation, themeById, norm, uid, FONTS, PDF_KEEP_DAYS, pdfDaysLeft, pdfLastUse } from '../shared/model.js';
 import { BOOKS_ES, bookName, parseReference, formatRef, searchBible, bibleToPresentation } from '../shared/bible.js';
 import { importSongFile } from '../shared/importers.js';
 import { buildBible } from '../shared/bible-import.js';
 import { icon, hydrateIcons } from './icons.js';
 import { createPresenter } from './presenter.js';
+import { createExtras } from './extras.js';
 
 const $ = (id) => document.getElementById(id);
 function h(tag, props, ...kids) {
@@ -104,6 +105,7 @@ function openDialog(title, body, buttons = []) {
   return close;
 }
 const field = (label, input, cls = '') => h('label', { class: 'field ' + cls }, h('span', {}, label), input);
+const extras = createExtras({ store, h, act, field, openDialog, toast, body: $('libBody') });
 
 // ---------- Vista previa ----------
 function setPreview(pres, index = 0, item = null) {
@@ -176,14 +178,32 @@ $('pvAdd').onclick = () => { if (ui.preview?.item) addToSchedule({ ...ui.preview
 function renderLive() {
   const l = store.live;
   $('lvTitle').textContent = l.pres ? `${l.pres.title} · ${l.index + 1} de ${l.pres.slides.length}` : 'Nada en pantalla';
-  const state = l.black ? 'PANTALLA EN NEGRO' : l.logo.on ? 'MOSTRANDO EL LOGO' : l.clear && l.pres ? 'TEXTO OCULTO' : '';
+  const state = l.black ? 'PANTALLA EN NEGRO' : l.logo.on ? 'MOSTRANDO EL LOGO' : l.clear && l.pres ? 'TEXTO OCULTO'
+    : l.auto?.sec && l.pres ? `AVANCE AUTOMÁTICO · ${l.auto.sec} s` : '';
   $('lvState').textContent = state; $('lvState').hidden = !state;
   $('lvClose').disabled = !l.pres; $('lvPrev').disabled = !l.pres || l.index === 0; $('lvNext').disabled = !l.pres || l.index >= l.pres.slides.length - 1;
-  $('toolsDot').hidden = !(l.alert.on || l.countdown.on || l.stageMsg);
+  $('toolsDot').hidden = !(l.alert.on || l.countdown.on || l.stageMsg || l.auto?.sec);
   lvScreen.update(l);
   syncSlides($('lvSlides'), l.pres?.slides ?? null, l.index,
     (s, i) => slideCard(s, i, false, () => store.dispatch({ type: 'goto', index: i })),
     () => h('div', { class: 'empty' }, h('b', {}, 'Nada en pantalla'), 'Lo que proyectes aparecerá aquí. Toca una diapositiva para saltar a ella.'));
+  // Capas ocupadas: el botón de «Quitar» de cada una se marca (como los botones de limpiar de ProPresenter)
+  const layers = { clAll: !!(l.pres || l.bg || l.props?.length || l.alert.on || l.audio?.on || l.logo.on), clText: l.clear || (!!l.pres && !l.pres.slides[l.index]?.media),
+    clMedia: !!(l.bg || l.pres?.type === 'media'), clProps: !!l.props?.length, clAudio: !!l.audio?.on, clMsg: l.alert.on };
+  for (const [id, on] of Object.entries(layers)) { $(id).classList.toggle('has', on); $(id).disabled = !on; }
+  $('clText').disabled = !l.pres; $('clText').classList.toggle('on', l.clear);
+  // Grupos de la canción (Verso, Coro, Puente…): un clic salta a ese grupo
+  const groups = slideGroups(l.pres), cur = [...groups].reverse().find(g => g.index <= l.index);
+  $('lvGroups').hidden = groups.length < 2;
+  $('lvGroups').replaceChildren(...groups.map(g => {
+    const c = labelColor(g.label);
+    return h('button', { class: g === cur ? 'on' : '', style: c ? { '--lab': c } : {}, title: 'Ir a ' + g.label + (groupKey(g.label) ? ` (${groupKey(g.label)})` : ''),
+      onclick: () => store.dispatch({ type: 'goto', index: g.index }) }, g.label, groupKey(g.label) && h('kbd', {}, groupKey(g.label)));
+  }));
+  if (document.activeElement !== $('autoSec')) $('autoSec').value = String(l.auto?.sec ?? 0);
+  $('autoLoop').checked = l.auto?.sec ? !!l.auto.loop : $('autoLoop').checked;
+  if (ui.tab === 'extras' && !$('libBody').contains(document.activeElement)) extras.view();
+  extras.syncAudio();
   $('lvBlack').classList.toggle('on', l.black);
   $('lvClear').classList.toggle('on', l.clear);
   $('lvLogo').classList.toggle('on', l.logo.on);
@@ -209,9 +229,47 @@ $('alertBtn').onclick = () => {
   store.dispatch({ type: 'alert', text, value: true });
 };
 $('alertText').onkeydown = (e) => { if (e.key === 'Enter') { store.dispatch({ type: 'alert', text: e.target.value.trim(), value: true }); } };
-$('cdBtn').onclick = () => store.dispatch(store.live.countdown.on
-  ? { type: 'countdown', value: false }
-  : { type: 'countdown', seconds: Math.round(Number($('cdMin').value) * 60), label: 'Comenzamos en' });
+$('cdMode').onchange = () => { const m = $('cdMode').value; $('cdMin').hidden = m !== 'min'; $('cdAt').hidden = m !== 'at'; };
+$('cdBtn').onclick = () => {
+  if (store.live.countdown.on) return store.dispatch({ type: 'countdown', value: false });
+  const mode = $('cdMode').value;
+  if (mode === 'up') return store.dispatch({ type: 'timer', up: true, label: '' });
+  if (mode === 'at') {
+    const [hh, mm] = $('cdAt').value.split(':').map(Number);
+    if (!Number.isFinite(hh)) return toast('Elige la hora');
+    const at = new Date(); at.setHours(hh, mm || 0, 0, 0);
+    if (at <= Date.now()) return toast('Esa hora ya pasó');
+    return store.dispatch({ type: 'timer', endAt: at.getTime(), label: 'Comenzamos en' });
+  }
+  store.dispatch({ type: 'countdown', seconds: Math.round(Number($('cdMin').value) * 60), label: 'Comenzamos en' });
+};
+const setAuto = () => store.dispatch({ type: 'auto', sec: Number($('autoSec').value), loop: $('autoLoop').checked });
+$('autoSec').onchange = () => { setAuto(); if (Number($('autoSec').value) && !store.live.pres) toast('Proyecta algo y pasará solo de diapositiva'); };
+$('autoLoop').onchange = () => { if (store.live.auto?.sec) setAuto(); };
+// Limpiar por capas (F1–F6)
+const clearAll = () => store.dispatch({ type: 'clearAll' });
+const clearMedia = () => store.dispatch({ type: 'clearMedia' });
+const clearProps = () => store.dispatch({ type: 'clearProps' });
+const clearAudio = () => store.dispatch({ type: 'audio' });
+const clearMsg = () => store.dispatch({ type: 'alert', value: false });
+$('clAll').onclick = clearAll; $('clText').onclick = () => store.dispatch({ type: 'clear' }); $('clMedia').onclick = clearMedia;
+$('clProps').onclick = clearProps; $('clAudio').onclick = clearAudio; $('clMsg').onclick = clearMsg;
+// Atajos de grupo: números = Verso n; Mayús + letra = Coro, Puente, Pre-coro, Intro, Final, siguiente Verso
+const GROUP_KEYS = { C: 'coro', P: 'puente', R: 'pre-coro', I: 'intro', F: 'final', V: 'verso', T: 'tag' };
+function groupKey(label) {
+  const m = /^(\S+?)(?:\s+(\d))?$/.exec(norm(label));
+  if (!m) return '';
+  if (m[1] === 'verso' && m[2]) return m[2];
+  const k = Object.entries(GROUP_KEYS).find(([, w]) => w === m[1]);
+  return k ? '⇧' + k[0] : '';
+}
+// Avance automático: en modo servidor lo lleva el servidor; sin servidor, esta ventana.
+if (store.mode !== 'server') setInterval(() => {
+  const step = autoStep(store.live);
+  if (step === 'next') store.dispatch({ type: 'next' });
+  else if (step === 'first') store.dispatch({ type: 'goto', index: 0 });
+  else if (step === 'stop') store.dispatch({ type: 'auto', sec: 0 });
+}, 250);
 $('stageText').oninput = debounce((e) => store.dispatch({ type: 'stage', text: e.target.value }), 250);
 
 // ---------- Programa ----------
@@ -416,7 +474,7 @@ function mediaBar() {
     h('button', { onclick: () => input.click() }, icon('plus', 16), 'Añadir imágenes o videos')];
 }
 function mediaList() {
-  const tiles = store.db.media.map(m => {
+  const tiles = store.db.media.filter(m => m.kind !== 'audio').map(m => {
     const thumb = h('button', { class: 'thumb', title: 'Vista previa', 'aria-label': 'Vista previa de ' + m.name, onclick: () => previewItem({ type: 'media', mediaId: m.id }) }, m.kind === 'video' ? icon('video', 28) : null);
     if (m.kind === 'image' || !lite()) resolveSrc(m.src).then(url => {
       if (!url) return;
@@ -426,6 +484,11 @@ function mediaList() {
     return h('div', { class: 'tile' }, thumb, h('div', { class: 'cap ell' }, m.name), h('div', { class: 'acts' },
       act('play', 'Proyectar ahora', () => previewItem({ type: 'media', mediaId: m.id }, true), 'Proyectar', 'go'),
       act('plus', 'Añadir al programa', () => addToSchedule({ type: 'media', mediaId: m.id }), 'Programa', 'add'),
+      act('layers', 'Ponerlo de fondo detrás de las letras; se queda aunque cambies de canción (F3 lo quita)', () => {
+        const on = store.live.bg?.src === m.src;
+        store.dispatch({ type: 'bg', media: on ? null : m });
+        toast(on ? 'Fondo quitado' : 'Fondo puesto: las letras se verán encima. F3 lo quita');
+      }, store.live.bg?.src === m.src ? 'Quitar fondo' : 'De fondo'),
       m.kind === 'image' && act('logo', 'Usar esta imagen como logo de la iglesia', () => { store.db.settings.logoSrc = m.src; store.db.settings.logoThemeId = ''; store.saveDb(); refreshLogo(); toast('Listo: esta imagen es el logo'); }, 'Logo'),
       act('trash', 'Eliminar', async () => { if (confirm(`¿Eliminar “${m.name}”?`)) { await store.deleteMedia(m.id); mediaList(); } }, '', 'danger')));
   });
@@ -563,6 +626,7 @@ async function renderLibrary(opts = {}) {
     if (opts.keepQuery && active) { const i = $('libBar').querySelector('input'); i.focus(); i.setSelectionRange(i.value.length, i.value.length); }
     bibleList(opts.keepQuery ? parseReference(ui.bible.query, ui.bible.data)?.from ?? 0 : 0);
   } else if (tab === 'media') { $('libBar').replaceChildren(...mediaBar()); mediaList(); }
+  else if (tab === 'extras') { $('libBar').replaceChildren(h('span', { class: 'muted ell' }, 'Props, mensajes con datos y música: se combinan con lo que esté en pantalla.')); extras.view(); }
   else { themesView(); }
 }
 document.querySelectorAll('.tabs button').forEach(b => b.onclick = () => { ui.tab = b.dataset.tab; renderLibrary(); });
@@ -829,6 +893,9 @@ $('btnSettings').onclick = async () => {
 // ---------- Teclado ----------
 addEventListener('keydown', (e) => {
   if ($('dlg').open) return;
+  // F1–F6: quitar por capas, como en ProPresenter (también en «Presentar PDF» y aunque se esté escribiendo)
+  const F = { F1: clearAll, F2: () => store.dispatch({ type: 'clear' }), F3: clearMedia, F4: clearProps, F5: clearAudio, F6: clearMsg }[e.key];
+  if (F && !e.ctrlKey && !e.metaKey && !e.altKey) { e.preventDefault(); F(); return; }
   if (ui.view === 'pdf') { if (presenter.onKey(e)) e.preventDefault(); return; }
   if (e.ctrlKey || e.metaKey || e.altKey) return;
   const tag = e.target.tagName;
@@ -838,6 +905,12 @@ addEventListener('keydown', (e) => {
   if (k === 'ArrowRight' || k === 'ArrowDown' || k === 'PageDown' || (k === ' ' && !onButton)) store.dispatch({ type: 'next' });
   else if (k === 'ArrowLeft' || k === 'ArrowUp' || k === 'PageUp') store.dispatch({ type: 'prev' });
   else if (k === 'Enter' && !onButton) goLive();
+  else if (/^[1-9]$/.test(k) && findGroup(store.live.pres, 'verso ' + k) >= 0) store.dispatch({ type: 'goto', index: findGroup(store.live.pres, 'verso ' + k) });
+  else if (e.shiftKey && GROUP_KEYS[k.toUpperCase()]) { // Mayús + letra: ir a ese grupo (si la canción no lo tiene, no hace nada)
+    const i = findGroup(store.live.pres, GROUP_KEYS[k.toUpperCase()], store.live.index);
+    if (i >= 0) store.dispatch({ type: 'goto', index: i });
+    else if (store.live.pres) toast(`Esta canción no tiene ${GROUP_KEYS[k.toUpperCase()]}`);
+  }
   else if (k === 'b' || k === 'B') store.dispatch({ type: 'black' });
   else if (k === 'c' || k === 'C') store.dispatch({ type: 'clear' });
   else if (k === 'l' || k === 'L') toggleLogo();
@@ -847,7 +920,7 @@ addEventListener('keydown', (e) => {
 });
 
 // ---------- Arranque ----------
-let lastOnAir = null;
+let lastOnAir = null, lastBgSrc = '';
 function renderStatus() {
   const s = $('status');
   if (store.mode === 'server') { s.textContent = store.online ? 'Conectado' : 'Sin conexión'; s.className = 'chip ' + (store.online ? 'ok' : 'bad'); }
@@ -856,12 +929,15 @@ function renderStatus() {
 store.on((what) => {
   if (what === 'live') {
     renderLive();
+    if (ui.tab === 'media' && (store.live.bg?.src ?? '') !== lastBgSrc) mediaList();
+    lastBgSrc = store.live.bg?.src ?? '';
     const onAir = store.live.pres?.itemId ?? null;
     if (onAir !== lastOnAir) { lastOnAir = onAir; renderSchedule(); }
   }
   else if (what === 'db') {
     renderSchedule();
     if (ui.tab === 'songs') songsList(); else if (ui.tab === 'media') mediaList();
+    else if (ui.tab === 'extras' && !$('libBody').contains(document.activeElement)) extras.view();
     else if (ui.tab === 'themes' && !$('libBody').contains(document.activeElement)) themesView();
     const sel = $('pvTheme'), cur = sel.value;
     sel._themes = store.db.themes;

@@ -54,3 +54,15 @@
 /* Logo hecho con un tema: ocupa la pantalla con el fondo del tema y el nombre encima */
 .ps-logo-theme { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; overflow: hidden; }
 .ps-logo-theme video { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; }
+
+/* Props: gráficos y rótulos encima de la diapositiva (estilo ProPresenter) */
+.pscreen .ps-props { pointer-events: none; }
+.ps-prop { position: absolute; width: var(--sz, 25%); display: flex; }
+.ps-prop img, .ps-prop video { width: 100%; height: auto; max-height: 100%; object-fit: contain; display: block; }
+.ps-prop.pos-tl { left: 3%; top: 4%; } .ps-prop.pos-tr { right: 3%; top: 4%; justify-content: flex-end; }
+.ps-prop.pos-bl { left: 3%; bottom: 5%; } .ps-prop.pos-br { right: 3%; bottom: 5%; justify-content: flex-end; }
+.ps-prop.pos-center { left: 50%; top: 50%; transform: translate(-50%, -50%); justify-content: center; }
+.ps-prop.pos-full { inset: 0; width: 100%; } .ps-prop.pos-full img, .ps-prop.pos-full video { height: 100%; object-fit: cover; }
+.ps-prop.pos-lower { left: 4%; right: 4%; bottom: 12%; width: auto; }
+.ps-prop-text { font: 700 54px/1.25 system-ui, sans-serif; color: #fff; background: rgba(0,0,0,.65); padding: 18px 34px; border-radius: 14px; text-shadow: 0 2px 6px rgba(0,0,0,.6); }
+.ps-prop.pos-lower .ps-prop-text { width: 100%; border-left: 12px solid #c8102e; border-radius: 6px; }

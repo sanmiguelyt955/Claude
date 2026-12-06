@@ -8,7 +8,7 @@ import fsp from 'node:fs/promises';
 import path from 'node:path';
 import os from 'node:os';
 import { fileURLToPath } from 'node:url';
-import { logoFromSettings, expiredPdfs, APP_NAME, VERSION, defaultDb, defaultLive, liveReducer, songToPresentation, textToPresentation, mediaToPresentation, norm, uid } from './public/shared/model.js';
+import { autoStep, messageTokens, fillMessage, logoFromSettings, expiredPdfs, APP_NAME, VERSION, defaultDb, defaultLive, liveReducer, songToPresentation, textToPresentation, mediaToPresentation, norm, uid } from './public/shared/model.js';
 import { parseReference, bibleToPresentation } from './public/shared/bible.js';
 import { importEasyWorship } from './lib/easyworship.js';
 import { checkUpdate, applyUpdate } from './lib/update.js';
@@ -35,9 +35,11 @@ const MIME = {
   '.html': 'text/html; charset=utf-8', '.js': 'text/javascript; charset=utf-8', '.mjs': 'text/javascript; charset=utf-8', '.css': 'text/css; charset=utf-8',
   '.json': 'application/json; charset=utf-8', '.svg': 'image/svg+xml', '.png': 'image/png', '.jpg': 'image/jpeg', '.jpeg': 'image/jpeg',
   '.gif': 'image/gif', '.webp': 'image/webp', '.avif': 'image/avif', '.mp4': 'video/mp4', '.webm': 'video/webm', '.mov': 'video/quicktime',
-  '.m4v': 'video/mp4', '.ogv': 'video/ogg', '.ico': 'image/x-icon', '.webmanifest': 'application/manifest+json',
+  '.m4v': 'video/mp4', '.ogv': 'video/ogg', '.mp3': 'audio/mpeg', '.m4a': 'audio/mp4', '.aac': 'audio/aac', '.wav': 'audio/wav',
+  '.ogg': 'audio/ogg', '.oga': 'audio/ogg', '.opus': 'audio/ogg', '.flac': 'audio/flac', '.ico': 'image/x-icon', '.webmanifest': 'application/manifest+json',
 };
-const MEDIA_KINDS = { image: ['.png', '.jpg', '.jpeg', '.gif', '.webp', '.avif', '.svg'], video: ['.mp4', '.webm', '.mov', '.m4v', '.ogv'] };
+const MEDIA_KINDS = { image: ['.png', '.jpg', '.jpeg', '.gif', '.webp', '.avif', '.svg'], video: ['.mp4', '.webm', '.mov', '.m4v', '.ogv'],
+  audio: ['.mp3', '.m4a', '.aac', '.wav', '.ogg', '.oga', '.opus', '.flac'] };
 const PAGES = { '/': 'index.html', '/output': 'output.html', '/stage': 'stage.html', '/remote': 'remote.html' };
 
 fs.mkdirSync(MEDIA, { recursive: true });
@@ -151,6 +153,14 @@ function setLive(next, origin) {
   else broadcast('live', live, origin);
 }
 
+// Avance automático de diapositivas (anuncios en bucle): lo lleva el servidor para que no dependa de una ventana.
+setInterval(() => {
+  const step = autoStep(live);
+  if (step === 'next') setLive(liveReducer(live, { type: 'next' }), 'server');
+  else if (step === 'first') setLive(liveReducer(live, { type: 'goto', index: 0 }), 'server');
+  else if (step === 'stop') setLive(liveReducer(live, { type: 'auto', sec: 0 }), 'server');
+}, 250).unref();
+
 // ---------- API de acciones (control remoto / automatización) ----------
 async function runAction(name, p) {
   const bool = (v) => (v === undefined || v === '' ? undefined : !['0', 'false', 'off', 'no'].includes(String(v).toLowerCase()));
@@ -184,6 +194,30 @@ async function runAction(name, p) {
       if (!m) throw new Error('Medio no encontrado');
       setLive(liveReducer(live, { type: 'show', pres: mediaToPresentation(m, db), index: 0 }), 'api'); break;
     }
+    // Limpiar por capas (como F1–F6 de ProPresenter), props, mensajes, fondo y avance automático
+    case 'clear-all': setLive(liveReducer(live, { type: 'clearAll' }), 'api'); break;
+    case 'clear-media': setLive(liveReducer(live, { type: 'clearMedia' }), 'api'); break;
+    case 'clear-props': setLive(liveReducer(live, { type: 'clearProps' }), 'api'); break;
+    case 'clear-audio': setLive(liveReducer(live, { type: 'audio' }), 'api'); break;
+    case 'clear-message': setLive(liveReducer(live, { type: 'alert', value: false }), 'api'); break;
+    case 'prop': {
+      const prop = (db.props ?? []).find(x => x.id === p.id || x.name === p.name);
+      if (!prop) throw new Error('Prop no encontrado');
+      setLive(liveReducer(live, { type: 'prop', prop, value: bool(p.value) }), 'api'); break;
+    }
+    case 'message': {
+      const m = (db.messages ?? []).find(x => x.id === p.id || x.name === p.name);
+      if (!m) throw new Error('Mensaje no encontrado');
+      const values = Object.fromEntries(messageTokens(m.text).map(k => [k, p[k] ?? '']));
+      setLive(liveReducer(live, { type: 'alert', text: fillMessage(m.text, values), value: true }), 'api'); break;
+    }
+    case 'background': {
+      if (bool(p.value) === false) { setLive(liveReducer(live, { type: 'bg', media: null }), 'api'); break; }
+      const m = db.media.find(x => (x.id === p.id || x.name === p.name) && x.kind !== 'audio');
+      if (!m) throw new Error('Medio no encontrado');
+      setLive(liveReducer(live, { type: 'bg', media: m }), 'api'); break;
+    }
+    case 'auto': setLive(liveReducer(live, { type: 'auto', sec: Number(p.seconds) || 0, loop: bool(p.loop) ?? false }), 'api'); break;
     case 'status': break;
     default: throw new Error('Acción desconocida: ' + name);
   }

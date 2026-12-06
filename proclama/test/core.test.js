@@ -166,3 +166,40 @@ test('PDF: presentación, caducidad de 2 semanas y capa del presentador', async 
   assert.equal(timerColor(600), 'rgb(234,238,246)'); assert.equal(timerColor(0), 'rgb(255,194,71)'); assert.equal(timerColor(-300), 'rgb(255,77,94)'); assert.equal(timerColor(-1000), 'rgb(255,77,94)');
   assert.equal(mmss(65.9), '01:05'); assert.equal(mmss(3725), '1:02:05'); assert.equal(mmss(-3), '00:00');
 });
+
+test('funciones al estilo ProPresenter: capas, props, mensajes, grupos, temporizador y avance automático', async () => {
+  const m = await import('../public/shared/model.js');
+  const db = m.defaultDb();
+  const pres = m.songToPresentation({ title: 'T', text: 'Verso 1\na\n\nb\n\nCoro\nc\n\nVerso 2\nd\n\nCoro\ne', order: '' }, db);
+  let l = m.liveReducer(m.defaultLive(), { type: 'show', pres, now: 1000 });
+  // grupos y saltos
+  assert.deepEqual(m.slideGroups(pres).map(g => [g.label, g.index]), [['Verso 1', 0], ['Coro', 2], ['Verso 2', 3], ['Coro', 4]]);
+  assert.equal(m.findGroup(pres, 'coro', 2), 4); assert.equal(m.findGroup(pres, 'coro', 4), 2); assert.equal(m.findGroup(pres, 'verso 2'), 3);
+  assert.equal(m.findGroup(pres, 'puente'), -1);
+  // capas: fondo, props, audio, mensaje y limpiar
+  l = m.liveReducer(l, { type: 'bg', media: { kind: 'video', src: '/media/x.mp4', name: 'x' } });
+  const prop = { id: 'p1', kind: 'text', text: 'Pastor', pos: 'lower' };
+  l = m.liveReducer(l, { type: 'prop', prop }); assert.equal(l.props.length, 1);
+  l = m.liveReducer(l, { type: 'prop', prop }); assert.equal(l.props.length, 0, 'segundo toque lo quita');
+  l = m.liveReducer(l, { type: 'prop', prop, value: true });
+  l = m.liveReducer(l, { type: 'audio', src: '/media/a.mp3', name: 'a' }); assert.equal(l.audio.on, true); assert.equal(l.audio.n, 1);
+  l = m.liveReducer(l, { type: 'audio', ...l.audio, loop: true, keep: true }); assert.equal(l.audio.n, 1, 'cambiar repetir no reinicia');
+  l = m.liveReducer(l, { type: 'clearMedia' }); assert.equal(l.bg, null); assert.ok(l.pres, 'F3 no quita la canción');
+  l = m.liveReducer(l, { type: 'clearProps' }); assert.equal(l.props.length, 0);
+  l = m.liveReducer(l, { type: 'alert', text: m.fillMessage('Padres de {Niño}, pasar a {Lugar}', { 'Niño': 'Ana', Lugar: 'recepción' }), value: true });
+  assert.equal(l.alert.text, 'Padres de Ana, pasar a recepción');
+  assert.deepEqual(m.messageTokens('Hola {A} y {B} y {A}'), ['A', 'B']);
+  l = m.liveReducer(l, { type: 'clearAll' });
+  assert.equal(l.pres, null); assert.equal(l.audio.on, false); assert.equal(l.alert.on, false);
+  // temporizadores
+  l = m.liveReducer(l, { type: 'timer', up: true, now: 0 }); assert.equal(m.timerText(l.countdown, 65000), '01:05');
+  l = m.liveReducer(l, { type: 'timer', endAt: 120000, now: 0 }); assert.equal(m.timerText(l.countdown, 60000), '01:00');
+  // avance automático con bucle
+  l = m.liveReducer(m.defaultLive(), { type: 'show', pres, now: 0 });
+  l = m.liveReducer(l, { type: 'auto', sec: 5, loop: true, now: 0 });
+  assert.equal(m.autoStep(l, 4000), null); assert.equal(m.autoStep(l, 5000), 'next');
+  l = m.liveReducer(l, { type: 'next', now: 5000 }); assert.equal(m.autoStep(l, 9000), null, 'cuenta desde la última diapositiva');
+  l = m.liveReducer(l, { type: 'goto', index: 4, now: 10000 }); assert.equal(m.autoStep(l, 15000), 'first');
+  l = m.liveReducer(l, { type: 'auto', sec: 5, loop: false, now: 0 }); assert.equal(m.autoStep(l, 6000), 'stop');
+  assert.equal(m.liveReducer(l, { type: 'show', pres, now: 0 }).auto.sec, 0, 'al proyectar otra cosa se apaga');
+});

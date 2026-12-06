@@ -32,6 +32,7 @@
   #next { background: var(--accent); border-color: var(--accent); color: #06142e; }
   .tg { display: grid; grid-template-columns: repeat(4, 1fr); gap: 8px; }
   .tg button { padding: 12px 2px; font-size: 13.5px; }
+  .tg.cl { grid-template-columns: repeat(5, 1fr); } .tg.cl button { padding: 10px 2px; font-size: 13px; } .tg.cl button:disabled { opacity: .4; }
   #msg { color: var(--muted); font-size: 13px; min-height: 1.2em; }
 </style>
 </head>
@@ -41,6 +42,11 @@
   <div class="tg">
     <button id="black">Negro</button><button id="clear">Ocultar texto</button><button id="logo">Logo</button><button id="close">Quitar</button>
   </div>
+  <h2>Quitar de la pantalla</h2>
+  <div class="tg cl">
+    <button id="clAll">Todo</button><button id="clMedia">Fondo</button><button id="clProps">Props</button><button id="clAudio">Música</button><button id="clMsg">Mensaje</button>
+  </div>
+  <h2 id="propsH" hidden>Props</h2><div id="props" class="tg"></div>
   <h2>Proyectar una cita bíblica</h2>
   <div class="row"><input id="ref" placeholder="Ej.: Juan 3:16" aria-label="Cita bíblica" enterkeyhint="go"><button id="goRef">Proyectar</button></div>
   <h2>Alerta en pantalla</h2>
@@ -55,7 +61,7 @@
 <script type="module">
 import { createStore, resolveSrc } from './js/store.js';
 import { resolveItem, itemInfo } from './js/resolve.js';
-import { norm } from './shared/model.js';
+import { norm, logoFromSettings } from './shared/model.js';
 import { parseReference, bibleToPresentation } from './shared/bible.js';
 const $ = (id) => document.getElementById(id);
 const store = await createStore('remote');
@@ -97,7 +103,21 @@ $('next').onclick = () => store.dispatch({ type: 'next' });
 $('black').onclick = () => store.dispatch({ type: 'black' });
 $('clear').onclick = () => store.dispatch({ type: 'clear' });
 $('close').onclick = () => store.dispatch({ type: 'close' });
-$('logo').onclick = () => store.dispatch({ type: 'logo', src: store.db.settings.logoSrc, text: store.db.settings.churchName });
+$('logo').onclick = () => store.dispatch({ type: 'logo', value: !store.live.logo.on, ...logoFromSettings(store.db) });
+$('clAll').onclick = () => store.dispatch({ type: 'clearAll' });
+$('clMedia').onclick = () => store.dispatch({ type: 'clearMedia' });
+$('clProps').onclick = () => store.dispatch({ type: 'clearProps' });
+$('clAudio').onclick = () => store.dispatch({ type: 'audio' });
+$('clMsg').onclick = () => store.dispatch({ type: 'alert', value: false });
+function drawExtras() {
+  const l = store.live;
+  $('clMedia').disabled = !(l.bg || l.pres?.type === 'media'); $('clProps').disabled = !l.props?.length;
+  $('clAudio').disabled = !l.audio?.on; $('clMsg').disabled = !l.alert.on;
+  const props = store.db.props ?? [];
+  $('propsH').hidden = !props.length;
+  $('props').replaceChildren(...props.map(p => { const b = btn(l.props?.some(x => x.id === p.id) ? 'on' : '', '', p.name, () => store.dispatch({ type: 'prop', prop: p })); return b; }));
+}
+store.on(() => drawExtras()); drawExtras();
 const goRef = async () => {
   try {
     const bible = await store.loadBible();

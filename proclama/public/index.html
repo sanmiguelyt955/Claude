@@ -59,6 +59,7 @@
       <button id="lvClose" class="sm quiet" data-icon="x" data-icon-size="14" title="Quitar esta presentación de la pantalla">Quitar</button>
     </div>
     <div class="monitor" id="lvMonitor"><div id="lvState" class="mstate" hidden></div></div>
+    <div id="lvGroups" class="groups" hidden></div>
     <div id="lvSlides" class="slides grow"></div>
     <div class="pfoot navrow">
       <button id="lvPrev" data-icon="left" title="Diapositiva anterior (←)">Anterior</button>
@@ -69,13 +70,27 @@
       <button id="lvClear" class="toggle" data-icon="eyeoff" title="Oculta la letra y deja el fondo (C)">Ocultar texto <kbd>C</kbd></button>
       <button id="lvLogo" class="toggle" data-icon="logo" title="Muestra el logo de la iglesia (L)">Logo <kbd>L</kbd></button>
     </div>
+    <div class="pfoot clears" role="group" aria-label="Quitar de la pantalla por capas" title="Quitar de la pantalla por capas">
+      <button id="clAll" class="sm" title="Quita todo de la pantalla: diapositiva, fondo, props, mensaje y audio (F1)">Todo <kbd>F1</kbd></button>
+      <button id="clText" class="sm" title="Oculta la letra y deja el fondo (F2)">Texto <kbd>F2</kbd></button>
+      <button id="clMedia" class="sm" title="Quita el fondo puesto con «De fondo» o la imagen o video en pantalla (F3)">Fondo <kbd>F3</kbd></button>
+      <button id="clProps" class="sm" title="Quita los props: logos de esquina, rótulos… (F4)">Props <kbd>F4</kbd></button>
+      <button id="clAudio" class="sm" title="Detiene la música (F5)">Audio <kbd>F5</kbd></button>
+      <button id="clMsg" class="sm" title="Quita el mensaje o alerta (F6)">Mensaje <kbd>F6</kbd></button>
+    </div>
     <details id="tools" class="tools">
-      <summary><span data-icon="more" data-icon-size="16"></span>Alerta, cuenta regresiva y mensaje al escenario<span id="toolsDot" class="dot" hidden></span></summary>
+      <summary><span data-icon="more" data-icon-size="16"></span>Alerta, temporizador, avance automático y escenario<span id="toolsDot" class="dot" hidden></span></summary>
       <div class="toolgrid">
         <label class="field"><span>Alerta en pantalla</span><input id="alertText" placeholder="Ej.: Mover el auto placas ABC-123"></label>
         <button id="alertBtn" class="toggle">Mostrar</button>
-        <label class="field"><span>Cuenta (min)</span><input id="cdMin" type="number" min="0" step="0.5" value="5"></label>
+        <label class="field"><span>Temporizador</span><span class="drow tight"><select id="cdMode" aria-label="Tipo de temporizador">
+          <option value="min">Cuenta atrás (min)</option><option value="at">Hasta la hora</option><option value="up">Cronómetro</option></select>
+          <input id="cdMin" type="number" min="0" step="0.5" value="5" aria-label="Minutos"><input id="cdAt" type="time" value="10:00" aria-label="Hora" hidden></span></label>
         <button id="cdBtn" class="toggle">Iniciar</button>
+        <label class="field wide" title="Pasa solo a la siguiente diapositiva. Ideal para anuncios en bucle."><span>Avance automático (anuncios en bucle)</span><span class="drow tight"><select id="autoSec" aria-label="Cada cuántos segundos">
+          <option value="0">Apagado</option><option value="5">Cada 5 s</option><option value="8">Cada 8 s</option><option value="10">Cada 10 s</option>
+          <option value="15">Cada 15 s</option><option value="20">Cada 20 s</option><option value="30">Cada 30 s</option><option value="60">Cada minuto</option></select>
+          <label class="check"><input id="autoLoop" type="checkbox" checked> Repetir</label></span></label>
         <label class="field wide"><span>Mensaje a los músicos</span><input id="stageText" placeholder="Ej.: Repetir el coro"></label>
       </div>
     </details>
@@ -87,6 +102,7 @@
       <button data-tab="bible" role="tab" data-icon="book">Biblia</button>
       <button data-tab="media" role="tab" data-icon="image">Imágenes y videos</button>
       <button data-tab="themes" role="tab" data-icon="palette">Temas</button>
+      <button data-tab="extras" role="tab" data-icon="layers" title="Props, mensajes con datos y música">Extras</button>
     </div>
     <div id="libBar" class="phead bar"></div>
     <div id="libBody" class="grow"></div>
@@ -102,6 +118,7 @@
   <button data-panel="live" data-icon="monitor" data-icon-size="22"><span>En pantalla</span></button>
 </nav>
 
+<audio id="player" preload="auto" hidden></audio>
 <dialog id="dlg"></dialog>
 <div id="toast" role="status"></div>
 <script type="module" src="js/app.js"></script>
