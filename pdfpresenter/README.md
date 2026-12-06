@@ -1,0 +1,77 @@
+# PDFPresenter
+
+Presenta cualquier PDF **como si fuera un PowerPoint**, con dos pantallas:
+
+- **En tu computadora** ves la consola del presentador: la página actual, la siguiente, un cronómetro, la hora y las herramientas.
+- **En el proyector** el público ve solo la página limpia, con lo que señales o subrayes.
+
+Está pensado para **computadoras modestas**: el **modo rendimiento viene activado** y la app no necesita instalar nada más que Node.js.
+
+![Consola del presentador](docs/consola.png)
+
+## Cómo se usa (3 pasos)
+
+1. **Abre un PDF** con el botón «Abrir PDF…», o arrástralo a la ventana. Se prepara una sola vez y queda en «Mis PDF».
+2. **Abre el proyector** con el botón de arriba a la derecha y lleva esa ventana a la pantalla grande. Pulsa **F** (o doble clic) para pantalla completa.
+3. Pulsa **«Empezar a presentar»** y avanza con la **flecha derecha** o la **barra espaciadora**.
+
+Si no sabes qué hace un botón, **pasa el ratón por encima**: la barra con el signo **?** te lo explica en palabras sencillas.
+
+## Qué puedes hacer
+
+| Botón | Qué hace |
+|---|---|
+| Página anterior / siguiente | Cambia de página (flechas o barra espaciadora) |
+| Señalar | Un punto rojo que el público ve donde muevas el ratón |
+| Subrayar o dibujar | Marcadores de colores y lápices; el público lo ve al instante |
+| Borrar trazos · Deshacer · Rehacer · Limpiar página | Corrige lo que dibujaste |
+| Acercar una parte | Dibuja un recuadro y el público lo ve ampliado |
+| Pantalla negra | Apaga la imagen un momento sin cerrar el PDF |
+| Ver todas las páginas | Todas en pequeño para saltar a la que quieras |
+| Cambiar de pantalla | Si el proyector quedó en la pantalla equivocada |
+| Cronómetro · «Mi charla dura» | Mide tu tiempo y cambia de color al acercarse el final |
+
+Todas las teclas rápidas están en el botón **«Teclas rápidas»** (o pulsa **?**).
+
+### Mis PDF
+Los PDF quedan guardados para volver a abrirlos al instante. Si pasan **14 días sin abrirse**, se quitan solos para no llenar el disco (el archivo PDF original nunca se toca).
+
+### Modo rendimiento (activado por defecto)
+- Prepara las páginas a 1280×720 en lugar de 1920×1080: se abren y cambian más rápido y ocupan menos.
+- Quita animaciones, degradados y sombras de la interfaz.
+- Envía el puntero y los trazos al proyector la mitad de veces y no precarga la página siguiente.
+
+Se apaga con el botón verde «Rendimiento: activado» si tu equipo es potente y quieres la máxima nitidez (se aplica a los PDF que abras desde ese momento).
+
+## Instalar y abrir
+
+Necesitas **Node.js 22 o más nuevo** (gratis, en https://nodejs.org). Después descarga este proyecto (botón verde **Code → Download ZIP**) y descomprímelo.
+
+- **Windows:** doble clic en **`Iniciar PDFPresenter.bat`**.
+- **Linux / macOS:** ejecuta `./iniciar.sh`.
+
+Se abre en su propia ventana (Edge, Chrome o Brave en modo aplicación). Los datos se guardan en tu carpeta de usuario (`%APPDATA%\PDFPresenter` en Windows, `~/.local/share/pdfpresenter` en Linux). La app se cierra sola al cerrar todas sus ventanas.
+
+Para desarrollo: `npm start` (abre http://localhost:7800) y `npm test`.
+
+> Con Chrome o Edge y dos pantallas, el navegador puede pedir permiso para «administrar ventanas»: acéptalo y el proyector se colocará solo en la segunda pantalla.
+
+## Cómo está hecho
+
+- JavaScript puro, sin dependencias. Servidor local (`server.js`) que solo escucha en este equipo (127.0.0.1).
+- Las páginas del PDF se convierten a imagen en el navegador con [pdf.js](https://mozilla.github.io/pdf.js/) (Mozilla, Apache 2.0, en `public/vendor/pdfjs`).
+- La consola y el proyector se sincronizan al instante (SSE). Sin servidor, también funciona en un mismo navegador con `BroadcastChannel` e IndexedDB.
+- Funciones inspiradas en el presentador libre **pympress**; el código está escrito desde cero. Sale de la sección «Presentar PDF» de [Proclama](https://github.com/sanmiguelyt955/Proclama), ahora como app independiente y con diseño propio.
+
+| Archivo | Para qué |
+|---|---|
+| `server.js` | Servidor local, guarda páginas y sincroniza las ventanas |
+| `launcher.mjs` | Abre la app en su propia ventana |
+| `public/js/presenter.js` | Consola del presentador |
+| `public/js/screen.js` · `output.html` | Pantalla del proyector |
+| `public/js/pdf-slides.js` | Convierte el PDF en imágenes |
+| `public/js/overlay.js` | Puntero, trazos y lupa |
+| `public/shared/model.js` | Estado de la presentación y modo rendimiento |
+
+## Licencia
+MIT. pdf.js: Apache 2.0.

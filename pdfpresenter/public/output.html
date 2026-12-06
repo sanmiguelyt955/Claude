@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PDFPresenter · Proyector</title>
+<link rel="icon" href="icon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="css/screen.css">
+</head>
+<body class="fullpage">
+<div class="waiting" id="waiting">Proyector listo. Esperando a que pulses «Proyectar».</div>
+<button class="fullhint" id="hint">Clic para pantalla completa (F)</button>
+<script type="module">
+import { createStore } from './js/store.js';
+import { createScreen } from './js/screen.js';
+const hint = document.getElementById('hint'), waiting = document.getElementById('waiting');
+const goFull = () => document.documentElement.requestFullscreen?.().catch(() => {});
+hint.onclick = goFull;
+addEventListener('dblclick', goFull);
+addEventListener('keydown', (e) => { if (e.key === 'f' || e.key === 'F') goFull(); });
+setTimeout(() => hint.classList.add('hide'), 5000);
+const store = await createStore('output');
+const screen = createScreen(document.body, { perf: () => !!store.db.settings?.perf });
+const paint = () => { waiting.hidden = !!store.live.pres; screen.update(store.live); };
+paint();
+store.on((what) => { if (what === 'live') paint(); });
+</script>
+</body>
+</html>
