@@ -17,7 +17,10 @@ Si está apagado, usa el de Render y, si YouTube no deja, la misma canción de S
 
 | Equipo | ¿Sirve? | Notas |
 |---|---|---|
-| Raspberry Pi 5 (4 GB) o Pi 4 (2 GB o más), 64 bits | ✅ Lo ideal | Gasta ~5 W y puede estar encendida siempre. Cuesta unos 60–90 USD con fuente y tarjeta microSD de 32 GB. |
+| Celular Android viejo (Android 7 o más nuevo) con Termux | ✅ 0 USD | `instalar-android.sh`. Enchufado y con wifi. La dirección cambia si se reinicia (no probado aún en un celular real). |
+| Laptop que ya tienes | ✅ 0 USD | Ver abajo. |
+| Raspberry Pi 4/5, 64 bits | ✅ | Encendida siempre, pero cara en algunos países (150–300 USD). |
+| ESP32 / ESP8266 | ❌ | Tiene ~0,5 MB de memoria y no corre Linux: yt-dlp y Node necesitan cientos de MB. |
 | Laptop con Windows | ✅ | Solo funciona mientras la laptop esté encendida y con la ventana abierta. |
 | Mac o laptop con Linux | ✅ | Igual que la de Windows. |
 | Raspberry Pi 3 o Zero | 🟡 | Funciona, pero lenta (Node + yt-dlp tardan). |
