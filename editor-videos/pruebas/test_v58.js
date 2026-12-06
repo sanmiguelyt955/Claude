@@ -42,7 +42,7 @@ const srv = http.createServer((q, r) => { let u = q.url.split('?')[0]; if (u ===
   // --- Editor: caption, colores, estilos guardados
   await p.evaluate(() => window.__ev.mostrar('inicio')); await p.click('#btn-nuevo'); await p.waitForTimeout(700);
   for (const i of [0, 1, 2]) { await p.click(`#as-grid .clip[data-id="${ids.clips[i]}"]`); await p.click('#as-sig'); await p.waitForTimeout(400); }
-  await p.click('#as-canciones label:nth-child(2) input'); await p.click('#as-sig');
+  await p.click('#as-sig'); await p.waitForTimeout(300); await p.click('#as-canciones label:nth-child(2) input'); await p.click('#as-sig');
   await p.waitForFunction(() => window.__ev.P && window.__ev.R.total > 0, null, { timeout: 15000 });
   await p.evaluate(() => window.__ev.activarPestana('textos'));
   await p.click('#btn-add-caption'); await p.waitForTimeout(300);

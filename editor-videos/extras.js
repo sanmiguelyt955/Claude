@@ -179,16 +179,15 @@ async function buscarMusica(q, fuente) {
       },
     }));
   }
-  const srv = servidor(); if (!srv) throw new Error(`Para ${fuente === 'youtube' ? 'YouTube' : 'SoundCloud'}, configura el servidor de canciones en Ajustes.`);
-  const r = await fetch(`${srv}/buscar?fuente=${fuente === 'youtube' ? 'youtube' : 'soundcloud'}&q=${encodeURIComponent(q)}`); if (!r.ok) throw new Error(await r.text());
+  if (!servidor() && !servidorCasa()) throw new Error(`Para ${fuente === 'youtube' ? 'YouTube' : 'SoundCloud'}, configura el servidor de canciones en Ajustes.`);
+  const r = await pedirServidores(`/buscar?fuente=${fuente === 'youtube' ? 'youtube' : 'soundcloud'}&q=${encodeURIComponent(q)}`, { youtube: fuente === 'youtube' });
   return (await r.json()).map((x) => ({ titulo: x.titulo, artista: x.autor || '', dur: x.dur, fuente: x.fuente || 'SoundCloud', oir: null, url: x.url, yt: (x.fuente || '') === 'YouTube' }));
 }
 async function duracionDe(blob) { try { return (await decodificar(await blob.arrayBuffer())).duration; } catch (e) { return 0; } }
 const mmss = (d) => (d ? `${Math.floor(d / 60)}:${String(Math.round(d % 60)).padStart(2, '0')}` : '');
 /** Baja un enlace por el servidor mostrando el avance (como la barra de Viralipy). */
 async function bajarConAvance(url, alAvanzar) {
-  const srv = servidor(); if (!srv) throw new Error('Configura el servidor de canciones en Ajustes.');
-  const r = await fetch(`${srv}/descargar?url=${encodeURIComponent(url)}`); if (!r.ok) throw new Error((await r.text()).slice(0, 200));
+  const r = await pedirServidores(`/descargar?url=${encodeURIComponent(url)}`, { url });
   const total = +r.headers.get('content-length') || 0, lector = r.body.getReader(), trozos = []; let n = 0;
   for (;;) { const { done, value } = await lector.read(); if (done) break; trozos.push(value); n += value.length; if (total) alAvanzar(n / total); }
   const nombre = decodeURIComponent((r.headers.get('content-disposition') || '').match(/filename\*?=(?:UTF-8'')?"?([^";]+)/i)?.[1] || 'cancion.m4a');
@@ -202,7 +201,7 @@ async function buscarEquivalente(x) {
   // «Artista – Canción» ya trae el artista: el canal suele ser de letras o de fans, no se añade
   const q = !autor || /\s[-–—]\s/.test(base) || normalizar(base).includes(normalizar(autor)) ? base : `${autor} ${base}`;
   const quiere = palabrasDe(q), versionOriginal = VERSIONES.test(x.titulo);
-  const fuentes = await Promise.allSettled([servidor() ? buscarMusica(q, 'soundcloud') : Promise.resolve([]), buscarMusica(q, 'audius')]);
+  const fuentes = await Promise.allSettled([servidor() || servidorCasa() ? buscarMusica(q, 'soundcloud') : Promise.resolve([]), buscarMusica(q, 'audius')]);
   const cands = fuentes.flatMap((f) => f.value || []).map((c) => {
     const tiene = new Set(palabrasDe(`${c.titulo} ${c.artista}`));
     let p = quiere.length ? quiere.filter((w) => tiene.has(w)).length / quiere.length : 0;
@@ -285,7 +284,7 @@ async function buscarDesdeYouTube(u) {
   } catch (err) { aviso('No pude leer el video: ' + err.message); return; }
   const q = titulo.toLowerCase().includes(autor.toLowerCase()) || !autor ? titulo : `${autor} ${titulo}`;
   $('#buscar-q').value = q; mostrar('canciones'); cont.innerHTML = '';
-  cont.append(crear('p', { className: 'nota', textContent: servidor() ? 'Toca «Guardar» para bajarla de YouTube. Si YouTube no deja en ese momento, la app busca la misma canción en SoundCloud o Audius.' : 'Para bajar canciones de YouTube, configura el servidor de canciones en Ajustes.' }));
+  cont.append(crear('p', { className: 'nota', textContent: servidor() || servidorCasa() ? 'Toca «Guardar» para bajarla de YouTube. Si YouTube no deja en ese momento, la app busca la misma canción en SoundCloud o Audius.' : 'Para bajar canciones de YouTube, configura el servidor de canciones en Ajustes.' }));
   pintarResultados(cont, [{ titulo, artista: autor, url: u.trim(), fuente: 'YouTube', yt: true }], true);
 }
 $('#btn-url-cancion').onclick = () => {
@@ -539,16 +538,16 @@ $('#btn-rx-otra').onclick = () => { if (RX.blob) analizarRayos(RX.blob, RX.nombr
 $('#btn-rx-enlace').onclick = async () => {
   const u = $('#rx-enlace').value.trim(), est = (t) => { $('#rx-estado').textContent = t; }, pr = $('#rx-prog');
   if (!/^https?:\/\//i.test(u)) { est('Pega un enlace que empiece por http.'); return; }
-  const srv = servidor(); if (!srv) { est('Para analizar por enlace, configura el servidor de canciones en Ajustes. También puedes elegir el video del teléfono.'); return; }
+  if (!servidor() && !servidorCasa()) { est('Para analizar por enlace, configura el servidor de canciones en Ajustes. También puedes elegir el video del teléfono.'); return; }
   const b = $('#btn-rx-enlace'); b.disabled = true; pr.hidden = false; pr.value = 0; $('#rx-res').hidden = true;
   est('Descargando el video… (si el servidor dormía, tarda ~1 minuto; casi todo el análisis es descargar)');
   try {
-    const r = await fetch(`${srv}/descargar?tipo=video&url=${encodeURIComponent(u)}`); if (!r.ok) throw new Error((await r.text()).slice(0, 200));
+    const r = await pedirServidores(`/descargar?tipo=video&url=${encodeURIComponent(u)}`, { url: u });
     const total = +r.headers.get('content-length') || 0, lector = r.body.getReader(), trozos = []; let n = 0;
     for (;;) { const { done, value } = await lector.read(); if (done) break; trozos.push(value); n += value.length; if (total) pr.value = n / total; }
     const nombre = decodeURIComponent((r.headers.get('content-disposition') || '').match(/filename\*?=(?:UTF-8'')?"?([^";]+)/i)?.[1] || 'viral.mp4');
     await analizarRayos(new Blob(trozos, { type: 'video/mp4' }), nombre);
-  } catch (err) { est(esYouTube(u) && /bot|sign in|player response/i.test(err.message) ? 'YouTube no dejó bajar este video ahora (y no se salta ese bloqueo). Guárdalo en tu teléfono y elígelo con «Elegir video del teléfono».' : 'No se pudo bajar el video: ' + err.message); pr.hidden = true; }
+  } catch (err) { est(esYouTube(u) && /bot|sign in|player response/i.test(err.message) ? `YouTube no dejó bajar este video ahora (y no se salta ese bloqueo). ${servidorCasa() ? '' : 'Con un «servidor de casa» (Ajustes) sí se puede. '}También puedes guardarlo en tu teléfono y elegirlo con «Elegir video del teléfono».` : 'No se pudo bajar el video: ' + err.message); pr.hidden = true; }
   finally { b.disabled = false; }
 };
 $('#rx-enlace').addEventListener('keydown', (e) => { if (e.key === 'Enter') $('#btn-rx-enlace').click(); });

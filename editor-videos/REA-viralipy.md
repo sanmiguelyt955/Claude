@@ -38,7 +38,7 @@ Leyenda: ✅ igual o equivalente · 🟡 parcial · ⏳ falta · 🚫 no se hace
 | Viralipy | Nuestra app | Estado |
 |---|---|---|
 | Inicio (tarjetas de acciones) | Inicio: «Multiplicar», «Rayos X», proyectos recientes | ✅ |
-| Canciones: buscador (YouTube/SoundCloud con yt-dlp `ytsearch10`/`scsearch10`) | Canciones: YouTube, SoundCloud, enlace, Audius, Openverse (mismo método `ytsearch10`/`scsearch10` en nuestro servidor) | 🟡 YouTube: el servidor ya usa Node como motor JS (igual que Viralipy). En Render, YouTube responde 429/403 a la IP del centro de datos → la app baja la versión equivalente de SoundCloud/Audius. En una IP de casa (laptop) baja directo. |
+| Canciones: buscador (YouTube/SoundCloud con yt-dlp `ytsearch10`/`scsearch10`) | Canciones: YouTube, SoundCloud, enlace, Audius, Openverse (mismo método `ytsearch10`/`scsearch10` en nuestro servidor) | 🟡 YouTube: el servidor ya usa Node como motor JS (igual que Viralipy). En Render, YouTube responde 429/403 a la IP del centro de datos → la app baja la versión equivalente de SoundCloud/Audius. Con el «servidor de casa» (laptop o Raspberry Pi, `servidor-canciones/casa`) baja directo: la app lo prueba primero para YouTube (v5.9). |
 | Canciones: detector de canción | «Detectar canción» (IA del conector) | ✅ |
 | Canciones: fila «Abrir en Drop Editor» | Botón «Abrir en Drop Editor» en cada canción | ✅ |
 | Canciones: carpetas, biblioteca pública | Carpetas, género y sentimiento + filtro; multiplicar con «una canción distinta de la carpeta» | ✅ |
@@ -59,7 +59,7 @@ Leyenda: ✅ igual o equivalente · 🟡 parcial · ⏳ falta · 🚫 no se hace
 | Viralipy | Nuestra app | Estado |
 |---|---|---|
 | Clips: gancho / cuerpo / showcase, «¿Cuántos…?», Saltar | Igual | ✅ |
-| Paso Textos (importar textos, presets) | Textos dentro del molde/editor, variantes con «‖» | 🟡 ⏳ paso propio en el asistente |
+| Paso Textos (importar textos, presets) | Paso «Textos» en el asistente: variantes, pegar lista, textos guardados, estilo y cuándo sale | ✅ (v5.9) |
 | Paso Canciones | Igual | ✅ |
 | Paso Cantidad → «Procesar todo» | Multiplicar en el editor | 🟡 |
 | Tandas (lista de videos generados, Al móvil, Enviar al editor) | Publicar → Tandas: Ver, Guardar en el teléfono, Abrir en el editor | ✅ |
@@ -82,9 +82,8 @@ Leyenda: ✅ igual o equivalente · 🟡 parcial · ⏳ falta · 🚫 no se hace
 | Exportar 9:16 | 720p / 1080p / 2K / 4K vertical | ✅ |
 
 ## Lo que falta (siguientes tandas)
-1. Paso «Textos» propio en el asistente de multiplicar.
-2. YouTube directo: correr el servidor de canciones en la laptop (IP de casa), como hace Viralipy en la computadora. No se usan cookies ni proxys para saltar el bloqueo.
-3. Instalar REA en la laptop (`npx rea-agents setup`) — pendiente, cuando Sanmi use la laptop.
+1. Encender el servidor de casa en la laptop o en una Raspberry Pi (guía en `servidor-canciones/casa/LEEME.md`) — lo hace Sanmi con el equipo.
+2. Instalar REA en la laptop (`npx rea-agents setup`) — pendiente, cuando Sanmi use la laptop.
 
 ## YouTube: qué encontró REA y qué pasó (dic 2026)
 - Viralipy llama a yt-dlp con `--no-update --js-runtimes node:<ruta>` y **sin cookies**: YouTube exige resolver retos de JavaScript.

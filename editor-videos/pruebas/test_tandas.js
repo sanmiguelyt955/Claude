@@ -19,7 +19,7 @@ const srv = http.createServer((q, r) => { let u = q.url.split('?')[0]; if (u ===
   });
   await p.click('#btn-nuevo'); await p.waitForTimeout(700);
   for (const i of [0, 1, 2]) { await p.click(`#as-grid .clip[data-id="${ids.clips[i]}"]`); await p.click('#as-sig'); await p.waitForTimeout(400); }
-  await p.click('#as-canciones label:nth-child(2) input'); await p.click('#as-sig');
+  await p.click('#as-sig'); await p.waitForTimeout(300); await p.click('#as-canciones label:nth-child(2) input'); await p.click('#as-sig');
   await p.waitForFunction(() => window.__ev.P && window.__ev.R.total > 0, null, { timeout: 15000 });
   // más clips en el gancho para que haya combinaciones
   await p.evaluate((cl) => { const P = window.__ev.P; for (const k of ['gancho', 'cuerpo', 'showcase']) P.pools[k] = [...new Set([...P.pools[k], ...cl])]; }, ids.clips);

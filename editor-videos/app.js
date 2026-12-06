@@ -647,7 +647,7 @@ function segDe(clip, parte, molde) {
   return { id: nuevoId('g'), clipId: clip.id, parte, ini: a, fin: quiere ? Math.min(b, a + quiere) : b, vel: molde?.vel || 1, zoom: molde?.zoom || 1, vol: molde?.vol ?? 100, pista: 'original' };
 }
 /** Crea un proyecto con los clips elegidos en el asistente (o desde un molde) y lo abre. */
-async function crearProyecto({ nombre, sel, k, molde = null, cancionId = null }) {
+async function crearProyecto({ nombre, sel, k, molde = null, cancionId = null, textos = [] }) {
   const clips = new Map((await infoClips()).map((c) => [c.id, c]));
   const estructura = molde ? estructuraDe(molde) : null;
   const segs = [];
@@ -671,6 +671,7 @@ async function crearProyecto({ nombre, sel, k, molde = null, cancionId = null })
     P.tapas = (molde.tapas || []).map((z) => ({ ...z, id: nuevoId('z') }));
     dibujarListaTextos(); dibujarTapasLista();
   }
+  if (textos.length) { P.texts.push(...capasDelAsistente(textos)); dibujarListaTextos(); }
   guardarProyecto();
 }
 async function abrirProyecto(p) {
@@ -711,24 +712,25 @@ $('#lista-proyectos').addEventListener('click', async (e) => {
 $('#ed-nombre').oninput = (e) => { if (P) { P.nombre = e.target.value; guardarProyecto(); } };
 
 /* ---------- asistente: nuevo proyecto / usar molde ---------- */
-const AS = { modo: 'nuevo', molde: null, pasos: [], i: 0, sel: {}, k: {}, cancion: null };
+const AS = { modo: 'nuevo', molde: null, pasos: [], i: 0, sel: {}, k: {}, cancion: null, textos: [] };
 function estructuraDe(m) {
   if (m.estructura?.length) return m.estructura;
   return [{ parte: 'cuerpo', dur: m.dur || 15, vel: 1, zoom: 1, vol: 100 }]; // moldes antiguos: un solo clip
 }
 function empezarAsistente(molde = null) {
-  AS.modo = molde ? 'molde' : 'nuevo'; AS.molde = molde; AS.i = 0; AS.cancion = molde?.music?.libId ?? null;
+  AS.modo = molde ? 'molde' : 'nuevo'; AS.molde = molde; AS.i = 0; AS.cancion = molde?.music?.libId ?? null; AS.textos = [];
   AS.sel = { gancho: [], cuerpo: [], showcase: [] };
   if (molde) {
     const e = estructuraDe(molde); AS.k = Object.fromEntries(PARTES.map((p) => [p, e.filter((x) => x.parte === p).length]));
-    AS.pasos = [...PARTES.filter((p) => AS.k[p] > 0), 'cancion'];
-  } else { AS.k = { gancho: 1, cuerpo: 1, showcase: 1 }; AS.pasos = [...PARTES, 'cancion']; }
+    AS.pasos = [...PARTES.filter((p) => AS.k[p] > 0), 'textos', 'cancion'];
+  } else { AS.k = { gancho: 1, cuerpo: 1, showcase: 1 }; AS.pasos = [...PARTES, 'textos', 'cancion']; }
   mostrar('asistente'); pasoAsistente();
 }
 const AYUDAS = {
   gancho: ['Escoge los ganchos', 'Lo que se ve en el primer segundo. Elige varios: al multiplicar, cada video usa uno distinto.'],
   cuerpo: ['Escoge los clips de cuerpo', 'El producto en uso. Puedes elegirlos de varias carpetas.'],
   showcase: ['Escoge los clips de showcase', 'El producto de cerca: aquí cae el drop de la canción.'],
+  textos: ['Escribe los textos', 'Opcional. Cada texto puede tener variantes: escríbelas separadas con «||» o pega una lista (una por línea) y cada video usará una distinta.'],
   cancion: ['Elige la canción', 'Su drop caerá justo al empezar el showcase. Puedes cambiarla después.'],
 };
 async function pasoAsistente() {
@@ -737,10 +739,11 @@ async function pasoAsistente() {
   $('#as-titulo').textContent = AYUDAS[paso][0]; $('#as-ayuda').textContent = AYUDAS[paso][1];
   for (const id of ['#as-cuantos', '#as-grid', '#as-carpeta']) $(id).hidden = !esParte;
   $('#as-f-clips').closest('label').hidden = !esParte;
-  $('#as-canciones').hidden = paso !== 'cancion';
-  $('#as-saltar').hidden = !esParte || AS.modo === 'molde';
+  $('#as-canciones').hidden = paso !== 'cancion'; $('#as-textos').hidden = paso !== 'textos';
+  $('#as-saltar').hidden = !(esParte && AS.modo !== 'molde') && paso !== 'textos';
   $('#as-atras').hidden = AS.i === 0;
   $('#as-sig').textContent = AS.i === AS.pasos.length - 1 ? 'Crear proyecto' : 'Siguiente';
+  if (paso === 'textos') { dibujarAsTextos(); return; }
   if (esParte) {
     $('#as-cuantos-txt').textContent = `¿Cuántos clips de ${paso} quieres en cada video?`;
     $('#as-n').textContent = AS.k[paso];
@@ -763,6 +766,62 @@ async function pasoAsistente() {
   }
 }
 $('#as-carpeta').onchange = pasoAsistente;
+/* Paso «Textos» (como el de Viralipy): textos con variantes, su estilo y cuándo salen. Se ponen al crear el proyecto. */
+const CUANDO_TEXTO = { inicio: 'Al inicio (3 s)', todo: 'Todo el video', showcase: 'Desde el showcase', final: 'Al final (3 s)' };
+function opcionesEstilo() {
+  return [['texto', 'Texto'], ['caption', 'Caption'], ['comentario', 'Comentario'], ...leerEstilos().map((e) => ['e:' + e.id, '★ ' + e.nombre])];
+}
+function dibujarAsTextos() {
+  const cont = $('#as-lista-textos'); cont.innerHTML = '';
+  const base = AS.molde?.texts?.length || 0;
+  if (base) cont.append(crear('p', { className: 'nota', textContent: `El molde ya trae ${base} ${base === 1 ? 'texto' : 'textos'}. Los que escribas aquí se suman.` }));
+  if (!AS.textos.length && !base) cont.append(crear('p', { className: 'nota', textContent: 'Sin textos todavía. Puedes saltar este paso y ponerlos después en el editor.' }));
+  AS.textos.forEach((t, i) => {
+    const d = crear('div', { className: 'tarjeta' }); d.dataset.i = i;
+    const ta = crear('textarea', { rows: 2, value: t.text, placeholder: 'Tu texto… (variantes: uno || otro)' }); ta.dataset.f = 'text';
+    const se = crear('select'); se.dataset.f = 'estilo';
+    for (const [v, n] of opcionesEstilo()) se.append(crear('option', { value: v, textContent: n }));
+    se.value = t.estilo; if (se.value !== t.estilo) se.value = 'texto';
+    const sc = crear('select'); sc.dataset.f = 'cuando';
+    for (const [v, n] of Object.entries(CUANDO_TEXTO)) sc.append(crear('option', { value: v, textContent: n }));
+    sc.value = t.cuando;
+    const nv = (t.text || '').split('||').filter((x) => x.trim()).length;
+    const fila = crear('div', { className: 'fila' }); fila.append(se, sc);
+    const pie = crear('div', { className: 'fila' });
+    const ac = crear('div', { className: 'acciones' }); ac.append(botonA('Quitar', 'quitar', 'peligro'));
+    pie.append(crear('small', { className: 'suave', textContent: nv > 1 ? `${nv} variantes` : '' }), ac); pie.style.justifyContent = 'space-between';
+    d.append(ta, fila, pie); cont.append(d);
+  });
+  const lib = $('#as-lib-textos'); lib.innerHTML = ''; const ts = leerTextos();
+  $('#as-lib-caja').hidden = !ts.length;
+  for (const { texto } of ts) { const c = crear('button', { className: 'chip', textContent: texto }); c.type = 'button'; c.dataset.t = texto; lib.append(c); }
+}
+function nuevoAsTexto(text = '') { AS.textos.push({ text, estilo: AS.textos.at(-1)?.estilo || 'texto', cuando: AS.textos.length ? 'todo' : 'inicio' }); dibujarAsTextos(); }
+$('#as-mas-texto').onclick = () => nuevoAsTexto();
+$('#as-pegar-textos').onclick = () => {
+  const s = prompt('Pega tus textos, uno por línea. Se guardan como variantes de un mismo texto: cada video usará uno distinto.'); if (!s) return;
+  const xs = s.split(/\r?\n/).map((x) => x.replace(/\|\|/g, ' ').trim()).filter(Boolean); if (!xs.length) return;
+  nuevoAsTexto(xs.join(' || '));
+};
+$('#as-lib-textos').addEventListener('click', (e) => { if (e.target.dataset.t) nuevoAsTexto(e.target.dataset.t); });
+$('#as-lista-textos').addEventListener('input', (e) => {
+  const d = e.target.closest('.tarjeta'), f = e.target.dataset.f; if (!d || !f) return;
+  AS.textos[+d.dataset.i][f] = e.target.value;
+  if (f === 'text') { const nv = e.target.value.split('||').filter((x) => x.trim()).length; $('small', d).textContent = nv > 1 ? `${nv} variantes` : ''; }
+});
+$('#as-lista-textos').addEventListener('click', (e) => {
+  if (e.target.dataset.a !== 'quitar') return; AS.textos.splice(+e.target.closest('.tarjeta').dataset.i, 1); dibujarAsTextos();
+});
+/** Convierte los textos del asistente en capas, con sus tiempos según el video ya montado. */
+function capasDelAsistente(textos) {
+  const T = R.total || 3, sc = inicioShowcase();
+  return textos.filter((t) => t.text.trim()).map((t) => {
+    const [a, b] = t.cuando === 'todo' ? [0, T] : t.cuando === 'showcase' ? [sc ?? 0, T] : t.cuando === 'final' ? [Math.max(0, T - 3), T] : [0, Math.min(T, 3)];
+    const es = t.estilo.startsWith('e:') ? leerEstilos().find((x) => 'e:' + x.id === t.estilo) : null;
+    const capa = es ? { ...structuredClone(es.capa) } : nuevaCapa(t.estilo);
+    return { ...capa, id: nuevoId('l'), text: t.text.trim(), start: +a.toFixed(2), end: +b.toFixed(2) };
+  });
+}
 $('#as-grid').addEventListener('click', (e) => {
   const card = e.target.closest('.clip'); if (!card) return;
   const paso = AS.pasos[AS.i], id = card.dataset.id, xs = AS.sel[paso];
@@ -778,7 +837,7 @@ $('#as-f-clips').onchange = async (e) => {
   const ids = await importarClips(fs, carpeta); const p = AS.pasos[AS.i]; AS.sel[p] = [...AS.sel[p], ...ids]; pasoAsistente();
 };
 $('#as-atras').onclick = () => { AS.i = Math.max(0, AS.i - 1); pasoAsistente(); };
-$('#as-saltar').onclick = () => { const p = AS.pasos[AS.i]; AS.sel[p] = []; AS.k[p] = 0; AS.i++; pasoAsistente(); };
+$('#as-saltar').onclick = () => { const p = AS.pasos[AS.i]; if (p === 'textos') AS.textos = []; else { AS.sel[p] = []; AS.k[p] = 0; } AS.i++; pasoAsistente(); };
 $('#as-sig').onclick = async () => {
   const p = AS.pasos[AS.i];
   if (PARTES.includes(p) && !AS.sel[p].length) {
@@ -788,7 +847,7 @@ $('#as-sig').onclick = async () => {
   if (AS.i < AS.pasos.length - 1) { AS.i++; pasoAsistente(); return; }
   if (!PARTES.some((x) => AS.sel[x].length && AS.k[x] > 0)) { alert('Faltan clips: vuelve atrás y elige al menos uno.'); return; }
   const nombre = AS.molde ? AS.molde.name : `Proyecto ${leerProyectos().length + 1}`;
-  await crearProyecto({ nombre, sel: AS.sel, k: AS.k, molde: AS.molde, cancionId: AS.cancion });
+  await crearProyecto({ nombre, sel: AS.sel, k: AS.k, molde: AS.molde, cancionId: AS.cancion, textos: AS.textos });
 };
 $('#btn-nuevo').onclick = () => empezarAsistente();
 $('#btn-usar-molde').onclick = () => {
@@ -1202,11 +1261,29 @@ $('#f-canciones').onchange = async (e) => {
   dibujarCanciones();
 };
 const servidor = () => leer('ev_srv_canciones', '').replace(/\/$/, '');
+/* Servidor de casa (laptop o Raspberry Pi con el internet de casa): YouTube no bloquea esas conexiones como las de la nube.
+   Para enlaces de YouTube se prueba primero el de casa; para lo demás, primero el de la nube. */
+const servidorCasa = () => leer('ev_srv_casa', '').replace(/\/$/, '');
+const esEnlaceYT = (u) => /(^|\/\/|\.)(youtube\.com|youtu\.be)\//i.test(String(u));
+function servidoresPara(url, youtube = esEnlaceYT(url)) {
+  const c = servidorCasa(), s = servidor();
+  return [...new Set((youtube ? [c, s] : [s, c]).filter(Boolean))];
+}
+/** Pide algo a los servidores en orden; devuelve la primera respuesta buena. */
+async function pedirServidores(ruta, { url = '', youtube } = {}) {
+  const lista = servidoresPara(url, youtube); if (!lista.length) throw new Error('Configura el servidor de canciones en Ajustes.');
+  let ultimo;
+  for (const srv of lista) {
+    try { const r = await fetch(srv + ruta); if (r.ok) return r; ultimo = new Error((await r.text()).slice(0, 200) || 'respondió ' + r.status); }
+    catch (e) { ultimo = new Error(srv === servidorCasa() ? 'el servidor de casa no responde (¿está encendido?)' : e.message); }
+  }
+  throw ultimo;
+}
 async function traerCancion(url) {
-  const est = (t) => { $('#estado-url').textContent = t; }, srv = servidor();
+  const est = (t) => { $('#estado-url').textContent = t; }, srv = servidor() || servidorCasa();
   try {
     est('Descargando… (si el servidor estaba dormido, tarda ~1 minuto)');
-    const r = await fetch(srv ? `${srv}/descargar?url=${encodeURIComponent(url)}` : url);
+    const r = srv ? await pedirServidores(`/descargar?url=${encodeURIComponent(url)}`, { url }) : await fetch(url);
     if (!r.ok) throw new Error((await r.text()).slice(0, 200) || `respuesta ${r.status}`);
     const blob = await r.blob();
     const nombre = decodeURIComponent((r.headers.get('content-disposition') || '').match(/filename\*?=(?:UTF-8'')?"?([^";]+)/i)?.[1] || url.split('/').pop().split('?')[0] || 'cancion');
@@ -1219,7 +1296,7 @@ async function traerCancion(url) {
 }
 $('#btn-url-cancion').onclick = () => { const u = $('#url-cancion').value.trim(); if (u) traerCancion(u); };
 $('#btn-buscar').onclick = async () => {
-  const q = $('#buscar-q').value.trim(), cont = $('#resultados-busqueda'), srv = servidor(); if (!q) return;
+  const q = $('#buscar-q').value.trim(), cont = $('#resultados-busqueda'), srv = servidor() || servidorCasa(); if (!q) return;
   if (!srv) { cont.innerHTML = '<p class="nota">Para buscar, configura el servidor de canciones en Ajustes.</p>'; return; }
   cont.innerHTML = '<p class="nota">Buscando… (si el servidor estaba dormido, tarda ~1 minuto)</p>';
   try {
@@ -1399,6 +1476,21 @@ $('#btn-sincronizar').onclick = () => sincronizar(false);
 $('#conexion-claude').value = leer('ev_conexion', '');
 $('#conexion-claude').onchange = (e) => { guardar('ev_conexion', e.target.value.trim()); sincronizar(false); };
 $('#servidor-canciones').value = leer('ev_srv_canciones', '');
+$('#servidor-casa').value = leer('ev_srv_casa', '');
+$('#servidor-casa').oninput = $('#servidor-casa').onchange = (e) => guardar('ev_srv_casa', e.target.value.trim());
+$('#btn-probar-casa').onclick = async () => {
+  const est = $('#estado-casa'), b = $('#btn-probar-casa'); guardar('ev_srv_casa', $('#servidor-casa').value.trim());
+  const srv = servidorCasa(); if (!srv) { est.textContent = 'Pega la dirección que te dio el servidor de casa (termina en tu clave).'; return; }
+  b.disabled = true; est.textContent = 'Probando…';
+  try {
+    const r = await fetch(`${srv}/estado`);
+    if (r.status === 404) throw new Error('la clave no es correcta, o el servidor es de una versión antigua');
+    if (!r.ok) throw new Error('respondió ' + r.status);
+    const t = await r.text(), node = /node: \S+ (v\d+)/.exec(t)?.[1];
+    est.textContent = node ? `✓ Funciona (Node ${node}). Las canciones y videos de YouTube se bajarán por aquí.` : '⚠ Responde, pero le falta Node: vuelve a correr el instalador.';
+  } catch (e) { est.textContent = 'No funcionó: ' + (/fetch|Load failed/i.test(e.message) ? 'no hay respuesta (¿está encendido el servidor de casa?)' : e.message); }
+  finally { b.disabled = false; }
+};
 $('#servidor-canciones').oninput = $('#servidor-canciones').onchange = (e) => guardar('ev_srv_canciones', e.target.value.trim());
 $('#conexion-claude').oninput = (e) => guardar('ev_conexion', e.target.value.trim());
 $('#btn-probar-srv').onclick = async () => {

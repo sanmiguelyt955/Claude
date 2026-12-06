@@ -33,7 +33,7 @@ const srv = http.createServer((q, r) => {
   await p.click('#as-sig'); await p.waitForTimeout(400);
   await p.click(`#as-grid .clip[data-id="${ids.clips[2]}"]`); await p.click(`#as-grid .clip[data-id="${ids.clips[3]}"]`); await p.click('#as-sig'); await p.waitForTimeout(400);
   await p.click(`#as-grid .clip[data-id="${ids.clips[4]}"]`); await p.click(`#as-grid .clip[data-id="${ids.clips[5]}"]`); await p.click('#as-sig'); await p.waitForTimeout(400);
-  await p.click('#as-canciones label:nth-child(2) input'); await p.click('#as-sig');
+  await p.click('#as-sig'); await p.waitForTimeout(300); await p.click('#as-canciones label:nth-child(2) input'); await p.click('#as-sig');
   await p.waitForFunction(() => window.__ev.P && window.__ev.R.total > 0, null, { timeout: 15000 });
   const proy = await p.evaluate(() => ({ segs: window.__ev.P.segs.map((s) => s.parte + ':' + s.clipId), total: window.__ev.R.total, cancion: window.__ev.P.music.libId }));
 

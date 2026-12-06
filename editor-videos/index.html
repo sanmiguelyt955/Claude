@@ -80,8 +80,9 @@
   <div id="as-grid" class="grid"></div>
   <div id="as-canciones" class="lista" hidden></div>
   <div id="as-textos" hidden>
-    <p class="nota">Escribe los textos del molde. Usa «||» para variantes: cada video usará una distinta.</p>
     <div id="as-lista-textos" class="lista"></div>
+    <div class="fila envolver"><button id="as-mas-texto" class="btn chico">＋ Texto</button><button id="as-pegar-textos" class="btn chico">Pegar una lista</button></div>
+    <details id="as-lib-caja"><summary>Textos guardados</summary><div id="as-lib-textos" class="chips"></div></details>
   </div>
   <div class="barra-fija">
     <button id="as-atras" class="btn">Atrás</button>
@@ -383,6 +384,9 @@
     <label class="campo">Servidor de canciones<input id="servidor-canciones" type="url" placeholder="https://…onrender.com/…"></label>
     <button id="btn-probar-srv" class="btn chico">Guardar y probar servidor</button>
     <p id="estado-srv" class="nota"></p>
+    <label class="campo">Servidor de casa (opcional, para YouTube)<input id="servidor-casa" type="url" placeholder="https://…ts.net/… o https://…trycloudflare.com/…"></label>
+    <button id="btn-probar-casa" class="btn chico">Guardar y probar servidor de casa</button>
+    <p id="estado-casa" class="nota">Una laptop o Raspberry Pi en tu casa baja YouTube directo (YouTube bloquea los servidores de la nube). Guía: carpeta «servidor-canciones/casa» del repositorio.</p>
   </div>
   <div class="panel">
     <h2>Fotos de perfil</h2>
