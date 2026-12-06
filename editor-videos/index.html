@@ -30,7 +30,7 @@
 </nav>
 
 <div id="aviso-ios" class="aviso" hidden>
-  Para tenerla como app: <b>Compartir</b> → <b>Añadir a pantalla de inicio</b>.
+  <span id="aviso-texto">Para tenerla como app: <b>Compartir</b> → <b>Añadir a pantalla de inicio</b>.</span>
   <button id="cerrar-aviso" class="x" aria-label="Cerrar">✕</button>
 </div>
 
@@ -369,6 +369,12 @@
 <!-- ================= AJUSTES ================= -->
 <section id="v-ajustes" class="vista" hidden>
   <h1>Ajustes</h1>
+  <div class="panel" id="panel-datos">
+    <h2>Tus datos</h2>
+    <p id="estado-guardado" class="nota"></p>
+    <div class="fila envolver"><button id="btn-respaldo" class="btn chico">Copiar enlace de respaldo</button><button id="btn-pegar-respaldo" class="btn chico">Pegar respaldo</button></div>
+    <p class="nota">El enlace guarda tus servidores, conexión, estilos, textos y preferencias (no los videos). Guárdalo en Notas: al abrirlo, la app recupera todo. Tiene tus claves: no lo compartas.</p>
+  </div>
   <div class="panel">
     <h2>Apariencia</h2>
     <div class="segmentado" id="tema"><button data-t="sistema">Como el sistema</button><button data-t="claro">Claro</button><button data-t="oscuro">Oscuro</button></div>

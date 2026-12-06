@@ -1,0 +1,26 @@
+const { chromium, devices } = require('playwright');
+const http = require('http'), fs = require('fs'), path = require('path');
+const APP = '/home/user/Claude/editor-videos/';
+const tipos = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.png': 'image/png' };
+const srv = http.createServer((q, r) => { let u = q.url.split('?')[0]; if (u === '/') u = '/index.html';
+  fs.readFile(path.join(APP, u), (e, d) => { if (e) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'content-type': tipos[path.extname(u)] || 'application/octet-stream' }); r.end(d); }); }).listen(8807);
+(async () => {
+  const b = await chromium.launch(); const ctx = await b.newContext({ ...devices['iPhone 13'] });
+  await ctx.route(/workers\.dev|onrender/, (rt) => rt.abort());
+  const p = await ctx.newPage(); const err = []; p.on('pageerror', (e) => err.push(e.message));
+  const r = {};
+  await p.goto('http://localhost:8807/'); await p.waitForTimeout(500);
+  r.avisoVisible = await p.isVisible('#aviso-ios'); r.aviso = await p.textContent('#aviso-texto');
+  await p.evaluate(() => { localStorage.setItem('ev_srv_canciones', JSON.stringify('https://x.onrender.com/clave-de-prueba-123456')); localStorage.setItem('ev_srv_casa', JSON.stringify('https://casa.ts.net/otra-clave-7890')); localStorage.setItem('ev_tema', JSON.stringify('oscuro')); });
+  const url = await p.evaluate(() => crearRespaldo());
+  r.largo = url.length;
+  await p.evaluate(() => localStorage.clear());
+  await p.goto(url); await p.waitForTimeout(1200);
+  r.urlTras = p.url();
+  r.restaurado = await p.evaluate(() => [JSON.parse(localStorage.getItem('ev_srv_canciones')), JSON.parse(localStorage.getItem('ev_srv_casa')), JSON.parse(localStorage.getItem('ev_tema'))]);
+  await p.evaluate(() => window.__ev.mostrar('ajustes')); await p.waitForTimeout(300);
+  r.campo = await p.inputValue('#servidor-canciones'); r.estado = await p.textContent('#estado-guardado');
+  r.ancho = await p.evaluate(() => document.documentElement.scrollWidth);
+  await p.screenshot({ path: __dirname + '/respaldo.png' });
+  console.log(JSON.stringify({ ...r, err }, null, 1)); await b.close(); srv.close();
+})().catch((e) => { console.error('FALLO', e.message); process.exit(1); });

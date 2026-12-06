@@ -1709,8 +1709,61 @@ aplicarAnimaciones(leer('ev_animaciones', 'completas'));
 /* ---------- inicio de la app ---------- */
 const esIOS = /iphone|ipad|ipod/i.test(navigator.userAgent) || (navigator.platform === 'MacIntel' && navigator.maxTouchPoints > 1);
 const instalada = window.matchMedia('(display-mode: standalone)').matches || navigator.standalone;
-if (esIOS && !instalada && !leer('ev_aviso', false)) $('#aviso-ios').hidden = false;
-$('#cerrar-aviso').onclick = () => { $('#aviso-ios').hidden = true; guardar('ev_aviso', true); };
+/* ---------- ¿se guardan los datos? ----------
+   En iPhone se borra todo al salir si la app se abre en modo privado, desde un enlace dentro de otra app (Claude, WhatsApp…)
+   o si Safari bloquea el guardado. Abierta desde su ícono de inicio, los datos se quedan. */
+const guardaBien = (() => { try { localStorage.setItem('ev__prueba', '1'); const ok = localStorage.getItem('ev__prueba') === '1'; localStorage.removeItem('ev__prueba'); return ok; } catch (e) { return false; } })();
+const NO_RESPALDAR = ['ev_proyectos', 'ev_tandas', 'ev_publicaciones', 'ev_aviso', 'ev_borrados'];
+function clavesRespaldo() { return Object.keys(localStorage).filter((k) => k.startsWith('ev_') && !NO_RESPALDAR.includes(k)); }
+function crearRespaldo() {
+  const datos = {}; for (const k of clavesRespaldo()) datos[k] = localStorage.getItem(k);
+  const b64 = btoa(String.fromCharCode(...new TextEncoder().encode(JSON.stringify(datos)))).replace(/\+/g, '-').replace(/\//g, '_').replace(/=+$/, '');
+  return `${location.origin}${location.pathname}#ajustes=${b64}`;
+}
+function aplicarRespaldo(txt) {
+  const m = /#ajustes=([A-Za-z0-9_-]+)/.exec(txt); if (!m) return 0;
+  const b = atob(m[1].replace(/-/g, '+').replace(/_/g, '/'));
+  const datos = JSON.parse(new TextDecoder().decode(Uint8Array.from(b, (c) => c.charCodeAt(0))));
+  let n = 0; for (const [k, v] of Object.entries(datos)) if (k.startsWith('ev_') && typeof v === 'string') { try { localStorage.setItem(k, v); n++; } catch (e) { /* lleno */ } }
+  return n;
+}
+function restaurarDesdeEnlace() {
+  if (!location.hash.startsWith('#ajustes=')) return;
+  let n = 0; try { n = aplicarRespaldo(location.hash); } catch (e) { /* enlace roto */ }
+  history.replaceState(null, '', location.pathname); // la clave no queda a la vista
+  if (n) location.reload();
+}
+restaurarDesdeEnlace();
+window.addEventListener('hashchange', restaurarDesdeEnlace); // por si Safari ya tenía la app abierta
+async function dibujarEstadoGuardado() {
+  const persiste = await navigator.storage?.persisted?.().catch(() => false);
+  const modo = instalada ? 'abierta desde su ícono' : esIOS ? 'abierta en Safari u otra app' : 'en el navegador';
+  $('#estado-guardado').textContent = !guardaBien
+    ? '⚠ Este navegador no deja guardar nada (modo privado o «Bloquear cookies»). Al salir se borra todo.'
+    : esIOS && !instalada
+      ? `⚠ La app está ${modo}: iPhone puede borrar tus datos al salir. Ábrela desde su ícono (Compartir → Añadir a pantalla de inicio).`
+      : `✓ Tus datos se guardan en este equipo (${modo}${persiste ? ', guardado permanente' : ''}).`;
+}
+if (!guardaBien) {
+  $('#aviso-texto').innerHTML = '⚠ <b>No se están guardando tus datos</b> (modo privado o Safari bloquea el guardado). Abre la app en Safari normal o desde su ícono.';
+  $('#aviso-ios').hidden = false;
+} else if (esIOS && !instalada) {
+  // se muestra siempre: si se borran los datos, también se borraría el «ya lo vi»
+  $('#aviso-texto').innerHTML = '⚠ Así <b>se borran tus datos al salir</b>. Instálala: <b>Compartir</b> → <b>Añadir a pantalla de inicio</b>, y ábrela siempre desde ese ícono (no desde enlaces de otras apps).';
+  $('#aviso-ios').hidden = false;
+}
+$('#cerrar-aviso').onclick = () => { $('#aviso-ios').hidden = true; };
+dibujarEstadoGuardado();
+$('#btn-respaldo').onclick = async () => {
+  const url = crearRespaldo();
+  try { await navigator.clipboard.writeText(url); alert(`Enlace copiado (${clavesRespaldo().length} ajustes). Pégalo en Notas. Para recuperar todo: ábrelo, o usa «Pegar respaldo».`); }
+  catch (e) { prompt('Copia este enlace y guárdalo en Notas:', url); }
+};
+$('#btn-pegar-respaldo').onclick = () => {
+  const t = prompt('Pega aquí tu enlace de respaldo:'); if (!t) return;
+  try { const n = aplicarRespaldo(t); if (!n) throw new Error(); alert(`Listo: ${n} ajustes recuperados.`); location.reload(); }
+  catch (e) { alert('Ese texto no es un enlace de respaldo de la app.'); }
+};
 if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});
 aplicarTema(leer('ev_tema', 'sistema'));
 cargarAvatares();
