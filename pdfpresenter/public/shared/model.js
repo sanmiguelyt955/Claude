@@ -1,6 +1,6 @@
 // Modelo de datos de PDFPresenter (sin dependencias del navegador: lo usan el servidor, las páginas y las pruebas).
 export const APP_NAME = 'PDFPresenter';
-export const VERSION = '1.1.0';
+export const VERSION = '1.2.1';
 
 export const uid = () => Date.now().toString(36) + Math.random().toString(36).slice(2, 8);
 const DAY = 86400e3;

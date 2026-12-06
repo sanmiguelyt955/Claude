@@ -353,3 +353,5 @@ body[data-view=pdf] .mobnav { display: none; }
 .xbar { display: flex; flex-wrap: wrap; gap: 8px; align-items: center; margin-bottom: 8px; }
 .xbar input[type=range] { width: 110px; }
 .tokens { display: grid; gap: 8px; }
+.vers { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; background: var(--panel2); border-radius: 10px; padding: 12px 14px; margin-bottom: 10px; }
+.vers span { color: var(--muted); } .vers b { font-variant-numeric: tabular-nums; } .vers b.new { color: var(--ok); }

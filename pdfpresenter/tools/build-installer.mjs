@@ -19,7 +19,7 @@ const NODE_LINE = 'latest-v22.x';
 const get = async (url) => { const r = await fetch(url); if (!r.ok) throw new Error(`${url}: ${r.status}`); return Buffer.from(await r.arrayBuffer()); };
 
 // 1. La app: solo lo necesario para funcionar (sin pruebas, capturas ni herramientas).
-const APP = ['server.js', 'launcher.mjs', 'package.json', 'LICENSE', 'README.md', 'public'];
+const APP = ['server.js', 'launcher.mjs', 'package.json', 'LICENSE', 'README.md', 'release.json', 'lib', 'public'];
 for (const rel of APP) fs.cpSync(path.join(root, rel), path.join(stage, 'app', rel), { recursive: true });
 
 // 2. Node.js para Windows, comprobado contra la lista oficial de huellas.

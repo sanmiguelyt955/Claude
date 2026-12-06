@@ -190,3 +190,12 @@ body.perf button.primary:hover, body.perf .projector:hover { background: #ff9478
 .qtxt em { font-style: normal; font-size: 11px; font-weight: 700; padding: 2px 8px; border-radius: 99px; background: var(--ok-soft); color: var(--ok); }
 .qtxt small { color: var(--muted); font-size: 12.5px; } .qtxt .qsize { color: var(--text); opacity: .7; }
 .dlg .small { font-size: 12.5px; }
+
+/* Actualizaciones */
+.update { background: var(--ok); border-color: var(--ok); color: #062418; font-weight: 700; }
+.update:hover { background: #6fe0b6; border-color: #6fe0b6; }
+.notes { margin: 4px 0 0; padding-left: 20px; display: grid; gap: 4px; }
+.verrow { display: flex; align-items: center; justify-content: space-between; gap: 6px; margin-top: 6px; }
+.verrow button { padding: 3px 8px; font-size: 12px; }
+.vers { display: grid; grid-template-columns: auto 1fr; gap: 6px 12px; background: var(--panel2); border-radius: 12px; padding: 12px 14px; font-size: 15px; }
+.vers span { color: var(--muted); } .vers b { font-variant-numeric: tabular-nums; } .vers b.new { color: var(--ok); }

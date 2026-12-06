@@ -2,7 +2,7 @@
 import { createStore } from './store.js';
 import { hydrateIcons } from './icons.js';
 import { createPresenter } from './presenter.js';
-import { QUALITIES, qualityOf, setQuality } from '../shared/model.js';
+import { QUALITIES, qualityOf, setQuality, VERSION } from '../shared/model.js';
 
 const $ = (id) => document.getElementById(id);
 function h(tag, props, ...kids) {
@@ -95,6 +95,56 @@ function showQuality() {
 }
 $('btnPerf').onclick = showQuality;
 
+// ---------- Actualizaciones, como en la tienda de apps ----------
+// Al abrir (y cada 6 horas) se mira si hay versión nueva. Si la hay, aparece «Actualizar a X» arriba:
+// se ven las novedades y se instala con un clic, sin perder «Mis PDF».
+let update = null;
+async function checkForUpdate(force = false) {
+  if (store.mode !== 'server') return null;
+  try { update = await (await fetch('/api/update' + (force ? '?force=1' : ''))).json(); } catch { update = null; }
+  $('btnUpdate').hidden = !update?.available;
+  if (update?.available) $('updLabel').textContent = 'Actualizar a ' + update.latest;
+  return update;
+}
+function openUpdateDialog() {
+  const d = $('dlg');
+  const status = h('p', { class: 'muted' });
+  const later = h('button', { onclick: () => d.close() }, update?.available ? 'Ahora no' : 'Cerrar');
+  const go = h('button', { class: 'primary', hidden: !update?.available, onclick: async () => {
+    if (store.live.pres && !confirm('Estás presentando. La app se reinicia unos segundos al actualizar. ¿Continuar?')) return;
+    go.disabled = later.disabled = true; go.textContent = 'Descargando…';
+    try {
+      const r = await fetch('/api/update/apply', { method: 'POST' });
+      const data = await r.json();
+      if (!r.ok) throw new Error(data.error);
+      status.textContent = `Versión ${data.version} instalada. Se abre de nuevo en unos segundos…`;
+      if (!data.restarting) setTimeout(() => location.reload(), 1200);
+    } catch (e) { status.textContent = 'No se pudo actualizar: ' + e.message + ' No se cambió nada.'; go.disabled = later.disabled = false; go.textContent = 'Reintentar'; }
+  } }, 'Actualizar ahora');
+  // Las dos versiones, una debajo de otra, para ver que de verdad es distinta (solo se ofrece si la publicada es más nueva).
+  const versions = (latest, label) => h('div', { class: 'vers' },
+    h('span', {}, 'Versión actual:'), h('b', {}, update?.current ?? VERSION),
+    h('span', {}, label), h('b', { class: update?.available ? 'new' : '' }, latest));
+  const body = !update ? [versions('—', 'Versión de la actualización:'), h('p', {}, 'No se pudo comprobar. Revisa tu conexión a internet.')]
+    : update.error ? [versions('—', 'Versión de la actualización:'), h('p', { class: 'muted' }, 'No se pudo comprobar si hay otra: ' + update.error)]
+    : update.available ? [
+      versions(update.latest + (update.date ? `  (publicada el ${update.date})` : ''), 'Versión de la actualización:'),
+      update.notes.length ? [h('b', {}, 'Novedades'), h('ul', { class: 'notes' }, update.notes.map(n => h('li', {}, n)))] : null,
+      h('p', { class: 'muted small' }, 'Se descargan solo los archivos que cambiaron. Tus PDF guardados y tus ajustes no se tocan, y se guarda una copia de la versión anterior.')]
+    : [versions(update.latest, 'Versión publicada:'), h('p', {}, '✔ Son la misma: ya tienes la versión más reciente. No hay nada que actualizar.')];
+  d.replaceChildren(h('div', { class: 'in' },
+    h('h2', {}, update?.available ? `PDFPresenter ${update.latest} disponible` : 'Actualizaciones'), ...body, status,
+    h('div', { class: 'row' }, later, go)));
+  if (!d.open) d.showModal();
+}
+$('btnUpdate').onclick = openUpdateDialog;
+async function manualCheck(btn) {
+  btn.disabled = true; btn.textContent = 'Buscando…';
+  await checkForUpdate(true);
+  btn.disabled = false; btn.textContent = 'Buscar actualizaciones';
+  openUpdateDialog();
+}
+
 // ---------- Atajos ----------
 const KEYS = [['→  Espacio  Av Pág', 'Página siguiente'], ['←  Re Pág', 'Página anterior'], ['Inicio / Fin', 'Primera / última página'], ['Enter', 'Empezar a proyectar'],
   ['G', 'Ir a una página'], ['D', 'Ver todas las páginas'], ['B', 'Pantalla en negro'], ['L', 'Puntero láser'], ['H', 'Resaltador y lápiz'],
@@ -129,7 +179,17 @@ addEventListener('drop', (e) => {
 store.on((what) => {
   if (what === 'clients') renderClients();
   else if (what === 'db') renderPerf();
+  else if (what === 'reload') { toast('PDFPresenter se actualizó. Abriendo la versión nueva…'); setTimeout(() => location.reload(), 1500); }
+  else if (what === 'update-progress') { const b = document.querySelector('#dlg .row .primary'); if (b && store['update-progress']) b.textContent = `Descargando ${store['update-progress'].done} de ${store['update-progress'].total}…`; }
   else if (what === 'online') { $('status').hidden = store.online; $('status').textContent = 'Sin conexión con el servidor'; $('status').className = 'chip bad'; }
 });
 renderClients(); renderPerf();
+// Versión y botón «Buscar actualizaciones» al pie de «Mis PDF»
+const foot = document.querySelector('.pd-sidefoot');
+if (foot && store.mode === 'server') {
+  const btn = h('button', { class: 'sm quiet', 'data-help': 'Mirar si hay una versión nueva de PDFPresenter', onclick: () => manualCheck(btn) }, 'Buscar actualizaciones');
+  foot.append(h('div', { class: 'verrow' }, h('span', {}, 'Versión ' + VERSION), btn));
+}
+checkForUpdate();
+setInterval(checkForUpdate, 6 * 3600e3);
 store.pruneLocalPdfs();

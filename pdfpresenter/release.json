@@ -1,0 +1,119 @@
+{
+ "name": "PDFPresenter",
+ "version": "1.2.1",
+ "date": "2026-12-06",
+ "notes": [
+  "La ventana de actualización muestra la «Versión actual» y la «Versión de la actualización», para confirmar que de verdad es distinta",
+  "Si ya tienes la más reciente, lo dice claramente y no ofrece actualizar"
+ ],
+ "files": {
+  ".gitignore": {
+   "sha256": "97d91185e2b39ffecbd307c8dda00b9a75d24c2626cbd247fbe320720857ae3c",
+   "size": 26
+  },
+  "Iniciar PDFPresenter.bat": {
+   "sha256": "beeda696b94e4bfec5ca6800ecbc7bf65fbc3bf1611724c14cc624408f0f6645",
+   "size": 298
+  },
+  "iniciar.sh": {
+   "sha256": "d2d2d7738281bf977ebae963e3ada0e147c007f438f424b3a8eb5ea0303bd977",
+   "size": 137
+  },
+  "launcher.mjs": {
+   "sha256": "7377adf3f2614bb24ee647426937ebf71cf4b629d5ceae46c96ca14e4a23a78a",
+   "size": 4345
+  },
+  "lib/update.js": {
+   "sha256": "f80a818a6ecfe263968ab2f691d1d2617e48c09198a7ffec648beeb7f9662dd0",
+   "size": 5096
+  },
+  "LICENSE": {
+   "sha256": "02a7cb659848ab20295e007703d521527be6f4e2b99720dd7e3432e6c5b2a3f3",
+   "size": 1071
+  },
+  "package.json": {
+   "sha256": "744633ffc9a1328b9bd50ba645f66c335438bd06a8ef8af6025e1bcd57357a9b",
+   "size": 566
+  },
+  "public/css/app.css": {
+   "sha256": "21957412b13f16333b113a51f275d103fa877e9d75bee0a4a561029d2fbc63be",
+   "size": 18336
+  },
+  "public/css/screen.css": {
+   "sha256": "1e869610f33058303fe9455c9c1a8cd5e54b64f1c186a4bc1e52a834ecc54bc3",
+   "size": 1310
+  },
+  "public/icon.svg": {
+   "sha256": "c581e61c1e600b07ad0a94c0cb4674661a28e03911fec778a43da233d13cfa76",
+   "size": 478
+  },
+  "public/index.html": {
+   "sha256": "a535ef1c100ab7a09306393ab1461784c91a66e3cfa2fc4d061d38c3f579ba5c",
+   "size": 1371
+  },
+  "public/js/app.js": {
+   "sha256": "c9e6fa74150a74f6ce4514016ff61948f188408c9254eb104dec5a6a53c3b9c3",
+   "size": 12184
+  },
+  "public/js/icons.js": {
+   "sha256": "cc6e450e6e09ccb5e24121a9c7cf062553a2b3715825d5a61ef59ca5244d790d",
+   "size": 4039
+  },
+  "public/js/overlay.js": {
+   "sha256": "9719a4d85bc20dc6f8eef84b15f4f9d5a503e91fd069bf4142c95eaf1b1717d8",
+   "size": 3196
+  },
+  "public/js/pdf-slides.js": {
+   "sha256": "b644ee0cb03e75f027861277c7559f17d0a046053911cb6f7a6e674ac96bf1d6",
+   "size": 3096
+  },
+  "public/js/presenter.js": {
+   "sha256": "57fd9247b92ea32fc075a1d7e8e362869e413f1632d57c0ff71f48c69b0d2e74",
+   "size": 32073
+  },
+  "public/js/screen.js": {
+   "sha256": "4e45728f249b3d44152dacad81655c8c34e675ab2670aa0f5af446bcb9b05635",
+   "size": 2543
+  },
+  "public/js/store.js": {
+   "sha256": "3e7baad3e7f792c72d77bc371e826bc94a25f5b5861d1c7d0cecac79b735b51c",
+   "size": 7663
+  },
+  "public/output.html": {
+   "sha256": "2bf28e7fba3a3d84fe9eae4f59c93443d151b3a6c52fcf82ad97a8fd8dd65abe",
+   "size": 1348
+  },
+  "public/shared/model.js": {
+   "sha256": "697ac9cba615650863417805746113909477eccd9c8e710b4371a61474bb5a5b",
+   "size": 5034
+  },
+  "public/shared/timer.js": {
+   "sha256": "723a1dc9ff76fe73a94a271a70bb0fddfdb02cec17a94980ba87ce46bfee61e5",
+   "size": 1093
+  },
+  "public/vendor/pdfjs/LEEME.txt": {
+   "sha256": "6154bd5232b861e4378c93d54ecf5546ce11eeb05e7611d28b0e2550eb6e4fb9",
+   "size": 106
+  },
+  "public/vendor/pdfjs/LICENSE": {
+   "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+   "size": 10174
+  },
+  "public/vendor/pdfjs/pdf.min.mjs": {
+   "sha256": "44ec6f011027ee77791386b66c14876a5fc29e20bf0433c07c6726fff7212b72",
+   "size": 398237
+  },
+  "public/vendor/pdfjs/pdf.worker.min.mjs": {
+   "sha256": "bd88805178a26c729db8c0107a5b630cb900ec070f4d8c7529a3e45530afd41d",
+   "size": 1417586
+  },
+  "README.md": {
+   "sha256": "a929cf7cbe264a0bd820b6d2177b64c86e48e149b63142f5988dfaa5899f3d67",
+   "size": 7050
+  },
+  "server.js": {
+   "sha256": "a7132906757d15938102873676f8f13f6f7f80b075e706783abd5660cfb19632",
+   "size": 11695
+  }
+ }
+}

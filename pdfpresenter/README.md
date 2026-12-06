@@ -9,7 +9,7 @@ Está pensado para **computadoras modestas**: el **modo rendimiento viene activa
 
 ## ⬇ Descargar para Windows
 
-**[Descargar PDFPresenter-Setup-1.1.0.exe](https://github.com/sanmiguelyt955/PDFPresenter/raw/main/instaladores/PDFPresenter-Setup-1.1.0.exe)** (23 MB) y ábrelo.
+**[Descargar PDFPresenter-Setup-1.2.1.exe](https://github.com/sanmiguelyt955/PDFPresenter/raw/main/instaladores/PDFPresenter-Setup-1.2.1.exe)** (23 MB) y ábrelo.
 No pide permisos de administrador y **no hace falta instalar nada más** (trae su propio Node.js). Crea un acceso directo en el escritorio y en el menú Inicio.
 
 > Windows puede mostrar «Windows protegió tu PC» porque el instalador no está firmado: pulsa **Más información → Ejecutar de todas formas**.
@@ -58,6 +58,11 @@ El botón de arriba («Modo rendimiento (720p)») abre el selector de calidad:
 
 - La calidad se aplica a los PDF que abras desde ese momento. Para mejorar uno ya guardado, **ábrelo otra vez**: se vuelve a preparar con la nueva calidad y sustituye a la copia anterior. En «Mis PDF» se ve con qué calidad está cada uno (720p, 1080p o 2K).
 
+### Actualizaciones desde la app
+Como en la Play Store o la App Store: al abrir PDFPresenter (y cada 6 horas) se mira si hay una versión nueva. Si la hay, aparece arriba el botón verde **«Actualizar a X»** con las novedades; un clic y se instala sola, se reinicia y vuelve a abrirse. Se descargan solo los archivos que cambiaron (cada uno se comprueba con su huella SHA-256), tus PDF y ajustes no se tocan y se guarda una copia de la versión anterior. También puedes buscar a mano con **«Buscar actualizaciones»**, al pie de «Mis PDF».
+
+> Si tienes la 1.0.0 o la 1.1.0, instala una vez la 1.2.1 con el instalador: a partir de ahí se actualiza sola.
+
 ## Instalar y abrir
 
 En Windows lo más fácil es el **instalador** de arriba. Para desinstalar: menú Inicio → PDFPresenter → Desinstalar (tu historial «Mis PDF» se conserva).
@@ -70,6 +75,9 @@ Sin instalador (Windows, Linux o macOS) necesitas **Node.js 22 o más nuevo** (g
 Se abre en su propia ventana (Edge, Chrome o Brave en modo aplicación). Los datos se guardan en tu carpeta de usuario (`%APPDATA%\PDFPresenter` en Windows, `~/.local/share/pdfpresenter` en Linux). La app se cierra sola al cerrar todas sus ventanas.
 
 Para desarrollo: `npm start` (abre http://localhost:7800) y `npm test`.
+
+Para publicar una versión nueva (las instalaciones la verán en «Actualizar a…»):
+`node tools/make-release.mjs 1.3.0 "Novedad 1" "Novedad 2"` → `npm test` → commit y push a `main`.
 
 Para generar el instalador: `node tools/build-installer.mjs` (necesita `makensis`; en Linux, `apt install nsis`). Descarga Node.js para Windows y comprueba su huella oficial.
 
@@ -87,6 +95,7 @@ Para generar el instalador: `node tools/build-installer.mjs` (necesita `makensis
 | `server.js` | Servidor local, guarda páginas y sincroniza las ventanas |
 | `launcher.mjs` | Abre la app en su propia ventana |
 | `tools/build-installer.mjs` · `tools/installer/` | Instalador de Windows (NSIS) |
+| `lib/update.js` · `tools/make-release.mjs` · `release.json` | Actualizaciones desde la app |
 | `public/js/presenter.js` | Consola del presentador |
 | `public/js/screen.js` · `output.html` | Pantalla del proyector |
 | `public/js/pdf-slides.js` | Convierte el PDF en imágenes |

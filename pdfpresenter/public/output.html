@@ -23,7 +23,7 @@ const store = await createStore('output');
 const screen = createScreen(document.body, { perf: () => !!store.db.settings?.perf });
 const paint = () => { waiting.hidden = !!store.live.pres; screen.update(store.live); };
 paint();
-store.on((what) => { if (what === 'live') paint(); });
+store.on((what) => { if (what === 'live') paint(); else if (what === 'reload') setTimeout(() => location.reload(), 1500); });
 </script>
 </body>
 </html>

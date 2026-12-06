@@ -62,3 +62,16 @@ test('geometría de la página y la lupa', () => {
   assert.match(zoomTransform({ x: .25, y: .25, w: .5, h: .5 }, 16 / 9, 1920, 1080), /scale\(2/);
   assert.equal(zoomTransform(null, 1, 1, 1), '');
 });
+
+test('actualizaciones: comparar versiones', async () => {
+  const { compareVersions } = await import('../lib/update.js');
+  assert.ok(compareVersions('1.10.0', '1.9.9') > 0); assert.equal(compareVersions('1.2.0', '1.2.0'), 0); assert.ok(compareVersions('1.1.9', '1.2.0') < 0);
+});
+test('release.json coincide con los archivos publicados (si no, las instalaciones se actualizarían mal)', async () => {
+  const fs = await import('node:fs'); const path = await import('node:path'); const { fileURLToPath } = await import('node:url');
+  const { listFiles } = await import('../lib/update.js'); const { VERSION } = await import('../public/shared/model.js');
+  const root = path.join(path.dirname(fileURLToPath(import.meta.url)), '..');
+  const rel = JSON.parse(fs.readFileSync(path.join(root, 'release.json'), 'utf8'));
+  assert.equal(rel.version, VERSION, 'Ejecuta: node tools/make-release.mjs <versión> "novedades"');
+  assert.deepEqual(rel.files, await listFiles(root), 'Archivos cambiados sin regenerar release.json: ejecuta tools/make-release.mjs');
+});

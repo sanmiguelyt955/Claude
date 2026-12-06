@@ -1,10 +1,19 @@
 {
   "name": "pdfpresenter",
-  "version": "1.1.0",
+  "version": "1.2.1",
   "description": "Presenta un PDF como si fuera un PowerPoint: consola del presentador en tu pantalla y página limpia en el proyector. Ligero, sin dependencias.",
   "type": "module",
   "license": "MIT",
   "private": true,
-  "engines": { "node": ">=22" },
-  "scripts": { "start": "node server.js", "test": "node --test test/core.test.js" }
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "test": "node --test test/core.test.js",
+    "release": "node tools/make-release.mjs"
+  },
+  "pdfpresenter": {
+    "updateUrl": "https://raw.githubusercontent.com/sanmiguelyt955/PDFPresenter/main/"
+  }
 }

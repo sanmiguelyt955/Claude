@@ -813,7 +813,19 @@ async function checkForUpdate(force = false) {
   return update;
 }
 function openUpdateDialog() {
-  if (!update?.available) return;
+  if (!update) return;
+  // Las dos versiones, una debajo de otra: así se ve que de verdad es distinta (solo se ofrece si la publicada es más nueva).
+  const vers = h('div', { class: 'vers' },
+    h('span', {}, 'Versión actual:'), h('b', {}, update.current),
+    h('span', {}, update.available ? 'Versión de la actualización:' : 'Versión publicada:'),
+    h('b', { class: update.available ? 'new' : '' }, update.latest + (update.available && update.date ? `  (publicada el ${update.date})` : '')));
+  if (!update.available) {
+    $('dlg').replaceChildren(h('div', { class: 'dhead' }, 'Actualizaciones'),
+      h('div', { class: 'dbody' }, vers, h('p', {}, '✔ Son la misma: ya tienes la versión más reciente. No hay nada que actualizar.')),
+      h('div', { class: 'dfoot' }, h('button', { onclick: () => $('dlg').close() }, 'Cerrar')));
+    if (!$('dlg').open) $('dlg').showModal();
+    return;
+  }
   const status = h('p', { class: 'muted' }, update.canInstall
     ? 'Se descargan solo los archivos que cambiaron. Tus canciones, Biblias, medios y ajustes no se tocan, y se guarda una copia de la versión anterior.'
     : 'Para instalarla, abre Proclama en la computadora donde está instalado.');
@@ -832,7 +844,7 @@ function openUpdateDialog() {
   $('dlg').replaceChildren(
     h('div', { class: 'dhead' }, `Proclama ${update.latest} disponible`),
     h('div', { class: 'dbody' },
-      h('p', {}, `Tienes la versión ${update.current}.`, update.date ? ` La nueva se publicó el ${update.date}.` : ''),
+      vers,
       update.notes.length ? [h('h4', {}, 'Novedades'), h('ul', { class: 'notes' }, update.notes.map(n => h('li', {}, n)))] : null,
       status),
     h('div', { class: 'dfoot' }, later, btn));
@@ -873,9 +885,9 @@ $('btnSettings').onclick = async () => {
       store.mode === 'server' ? h('button', { onclick: async (e) => {
         e.target.disabled = true; e.target.textContent = 'Buscando…';
         const u = await checkForUpdate(true);
-        if (u?.available) return openUpdateDialog();
         e.target.disabled = false; e.target.textContent = 'Buscar actualizaciones';
-        toast(u?.error ? 'No se pudo comprobar: ' + u.error : u?.disabled ? 'Las actualizaciones están desactivadas' : 'Ya tienes la última versión');
+        if (u && !u.error && !u.disabled) return openUpdateDialog();
+        toast(!u ? 'No se pudo comprobar. Revisa tu conexión a internet.' : u.error ? 'No se pudo comprobar: ' + u.error : 'Las actualizaciones están desactivadas');
       } }, 'Buscar actualizaciones') : h('span', { class: 'muted' }, 'En modo local la app se actualiza al volver a publicarla.')),
     h('h4', {}, 'Atajos de teclado'),
     h('p', { class: 'muted' }, '→ o espacio: siguiente · ←: anterior · Enter: proyectar la vista previa · B: negro · C: ocultar texto · L: logo'),

@@ -1,9 +1,10 @@
 {
  "name": "Proclama",
- "version": "0.5.0",
+ "version": "0.5.1",
  "date": "2026-12-06",
  "notes": [
-  "Funciones al estilo ProPresenter: quitar por capas (F1–F6), fondo fijo, props, mensajes con datos, música, temporizador hasta una hora y cronómetro, avance automático en bucle y grupos de canción con atajos."
+  "La ventana de actualización muestra la «Versión actual» y la «Versión de la actualización», para confirmar que de verdad es distinta",
+  "«Buscar actualizaciones» enseña las dos versiones también cuando ya tienes la más reciente"
  ],
  "files": {
   ".gitignore": {
@@ -23,7 +24,7 @@
    "size": 5083
   },
   "package.json": {
-   "sha256": "c9d68da86a2e1d07952f468b62e551437a2c00b80b355caf0bd99334af07baa4",
+   "sha256": "e403cfd7253a9188d0e8c557742f2d9ce54048776d0351420bf295e241d2060c",
    "size": 463
   },
   "public/bibles/index.json": {
@@ -39,8 +40,8 @@
    "size": 4003891
   },
   "public/css/app.css": {
-   "sha256": "0100181f19c17395967843b6e53cd10da03b18c0818cdf2cc7a80101f7e5f63d",
-   "size": 30535
+   "sha256": "e7a4cc0c8d5dc8b979e2e6a542d68cab1eaf536d8704b010b2c9e956d4fe4235",
+   "size": 30815
   },
   "public/css/screen.css": {
    "sha256": "33bda86ca9d16c0624c87787c009920e6d591331b39f44454880d2ea143d2811",
@@ -55,8 +56,8 @@
    "size": 8471
   },
   "public/js/app.js": {
-   "sha256": "777cc8aa03ff177e732173ce642c307155ac82dfc218b0cb3eaf5df38b4c88a3",
-   "size": 64640
+   "sha256": "cca9d5ae6538eedee145068fcf79867f25c6ad19329a9d937d089e59ec4b6a01",
+   "size": 65435
   },
   "public/js/extras.js": {
    "sha256": "3f59c9522cf7997d54b029d2c76a4ea3e459bcb0ba8d58a133bfc38f106058f2",
@@ -123,7 +124,7 @@
    "size": 10392
   },
   "public/shared/model.js": {
-   "sha256": "63d0588362aac383a3e4c820defc5e8f7b1a3b0920f39c6fecc4756e9e2fe4f6",
+   "sha256": "f6a64fa6c95baa1f2bd8492c961fca706036cf44f14b8ab0dedb326086c29679",
    "size": 18254
   },
   "public/shared/timer.js": {

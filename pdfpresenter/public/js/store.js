@@ -60,6 +60,8 @@ export async function createStore(role = 'presenter') {
       const msg = JSON.parse(ev.data);
       if (msg.type === 'hello') {
         store.db = msg.data.db; store.live = msg.data.live; store.clients = msg.data.clients ?? {}; sentPres = store.live.pres;
+        if (store.version && msg.data.version && msg.data.version !== store.version) { emit('reload'); return; } // el servidor se actualizó
+        store.version = msg.data.version ?? store.version;
         emit('db'); emit('live'); emit('clients');
       } else if (msg.type === 'live' && msg.keepPres) {
         if (msg.origin === me) return;

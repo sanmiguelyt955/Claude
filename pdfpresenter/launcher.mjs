@@ -63,7 +63,8 @@ for (let p = first; p < first + 10 && !port; p++) {
 if (!port) { log('No hay un puerto libre entre', first, 'y', first + 9); process.exit(1); }
 process.env.PORT = String(port);
 await import('./server.js');
-if (!process.env.PDFPRESENTER_NO_WINDOW) {
+// Tras una actualización el servidor se reinicia solo y las ventanas ya abiertas se recargan: no hace falta otra.
+if (!process.env.PDFPRESENTER_RESTARTED && !process.env.PDFPRESENTER_NO_WINDOW) {
   for (let i = 0; i < 40 && !(await isPDFPresenter(port)); i++) await new Promise(r => setTimeout(r, 150));
   openWindow(`http://localhost:${port}/`);
 }
