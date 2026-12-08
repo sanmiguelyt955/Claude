@@ -1,23 +1,21 @@
 {
-  "version": "5.14",
+  "version": "5.15",
   "fecha": "2026-12-08",
   "novedades": [
-    "Textos por parte: ideas distintas para gancho, cuerpo y showcase (el gancho puede ir sin texto)",
-    "Cada parte reparte sus textos en cadena dentro de su propio tramo",
-    "Las ideas por gatillo dicen en qué parte suelen ir mejor"
+    "Tus ajustes (servidores, conexión, estilos, textos) ahora se guardan por duplicado y se recuperan solos si el iPhone borra uno"
   ],
   "archivos": {
     "index.html": {
-      "sha256": "a26d8da1c029e76086f864196b61fe6966b810367c7e6d92001c473a681fcdf8",
-      "bytes": 27275
+      "sha256": "77d1812e89db140d429cae781fd1d249822ab02f460f402876ee692c94d13453",
+      "bytes": 27303
     },
     "style.css": {
       "sha256": "6aed931c34f789b181c50056d5418d5dfd69c0718638a6e2ed53b06081ff1b09",
       "bytes": 19683
     },
     "app.js": {
-      "sha256": "f75323cacd2acf56cec66a92c20e16b9108054a0ce107a2a0b2d9899a2363914",
-      "bytes": 130491
+      "sha256": "1958b57f63b503226f85ce4a7156fe335a303e5a751cc082cf2e7ddd4428ddca",
+      "bytes": 132516
     },
     "extras.js": {
       "sha256": "74c8581b055195fe282fc05842fa098963d2aefb724b04b08941276fea039c64",
@@ -28,7 +26,7 @@
       "bytes": 9854
     },
     "sw.js": {
-      "sha256": "99e7b4fe1b2c8a702f63007e9f0c766f2ceccf45f038ee1162adf6a6c40a553d",
+      "sha256": "e17e8ccdb2c5e01b9dfa65aeee6941e5a20f806448f79270ebeee284612a91ec",
       "bytes": 1848
     },
     "manifest.webmanifest": {

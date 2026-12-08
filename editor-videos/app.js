@@ -12,7 +12,8 @@ const cv = $('#cv'), cx = cv.getContext('2d');
 /* ---------- utilidades ---------- */
 const fmt = (n) => (Number.isFinite(n) ? n : 0).toFixed(1);
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
-const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) { /* lleno o bloqueado */ } };
+let _espejo = null;
+const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); _espejo?.(); } catch (e) { /* lleno o bloqueado */ } };
 const leer = (k, def) => { try { const v = JSON.parse(localStorage.getItem(k)); return v ?? def; } catch (e) { return def; } };
 const nuevoId = (p) => p + Date.now().toString(36) + Math.random().toString(36).slice(2, 7);
 const ahora = () => Date.now();
@@ -1854,6 +1855,33 @@ $('#btn-pegar-respaldo').onclick = () => {
   try { const n = aplicarRespaldo(t); if (!n) throw new Error(); alert(`Listo: ${n} ajustes recuperados.`); location.reload(); }
   catch (e) { alert('Ese texto no es un enlace de respaldo de la app.'); }
 };
+/* ---------- Espejo de los ajustes ----------
+   Copia los ajustes (servidores, conexión, estilos, textos…) también en IndexedDB, un guardado distinto de localStorage.
+   Si el iPhone borra uno y deja el otro, al abrir la app los recupera solos. No guarda proyectos ni videos. */
+const espejoDB = () => new Promise((ok, mal) => { const q = indexedDB.open('ev_espejo', 1); q.onupgradeneeded = () => q.result.createObjectStore('a'); q.onsuccess = () => ok(q.result); q.onerror = () => mal(q.error); });
+async function espejoGuardar() {
+  try {
+    const db = await espejoDB(), tx = db.transaction('a', 'readwrite'), st = tx.objectStore('a'); const datos = {};
+    for (const k of clavesRespaldo()) datos[k] = localStorage.getItem(k);
+    if (Object.keys(datos).length) st.put(datos, 'ajustes');
+    await new Promise((ok) => { tx.oncomplete = tx.onerror = tx.onabort = ok; }); db.close();
+  } catch (e) { /* sin IndexedDB */ }
+}
+let espejoT = 0; _espejo = () => { clearTimeout(espejoT); espejoT = setTimeout(espejoGuardar, 600); };
+async function espejoRecuperar() {
+  try {
+    const db = await espejoDB(); const datos = await new Promise((ok) => { const r = db.transaction('a').objectStore('a').get('ajustes'); r.onsuccess = () => ok(r.result); r.onerror = () => ok(null); }); db.close();
+    if (!datos) return 0; let n = 0;
+    for (const [k, v] of Object.entries(datos)) if (k.startsWith('ev_') && !NO_RESPALDAR.includes(k) && typeof v === 'string' && localStorage.getItem(k) === null) { try { localStorage.setItem(k, v); n++; } catch (e) { /* lleno */ } }
+    return n;
+  } catch (e) { return 0; }
+}
+window.addEventListener('pagehide', espejoGuardar);
+document.addEventListener('visibilitychange', () => { if (document.visibilityState === 'hidden') espejoGuardar(); });
+setInterval(espejoGuardar, 60000);
+espejoRecuperar().then((n) => {
+  if (n && !sessionStorage.getItem('ev_espejo_ya')) { sessionStorage.setItem('ev_espejo_ya', '1'); location.reload(); } else espejoGuardar();
+});
 if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});
 aplicarTema(leer('ev_tema', 'sistema'));
 cargarAvatares();
@@ -1861,7 +1889,7 @@ mostrar('inicio');
 requestAnimationFrame(cuadro);
 sincronizar(true);
 /* ---------- Actualizaciones desde la app (como las de PDFPresenter): versión visible, novedades y botón ---------- */
-const VERSION_APP = '5.14';
+const VERSION_APP = '5.15';
 const cmpVersion = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) { const d = (x[i] || 0) - (y[i] || 0); if (d) return d; } return 0; };
 let RELEASE = null;
 async function sha256(buf) { return [...new Uint8Array(await crypto.subtle.digest('SHA-256', buf))].map((b) => b.toString(16).padStart(2, '0')).join(''); }
