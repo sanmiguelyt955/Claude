@@ -37,6 +37,11 @@
 <main>
 <!-- ================= INICIO ================= -->
 <section id="v-inicio" class="vista">
+  <div id="aviso-version" class="tarjeta" hidden>
+    <b id="aviso-version-titulo"></b>
+    <span class="nota" id="aviso-version-notas"></span>
+    <div class="fila envolver"><button id="aviso-version-ir" class="btn primario chico">Actualizar</button><button id="aviso-version-luego" class="btn chico">Más tarde</button></div>
+  </div>
   <p class="saludo"><span class="punto"></span><span id="saludo">Hola.</span> ¿Qué video montamos hoy?</p>
   <h1 class="titular">De unos cuantos clips,<br><em>decenas de videos.</em></h1>
   <p class="bajada">Separa tus clips en <b>gancho</b>, <b>cuerpo</b> y <b>showcase</b>, marca el drop de la canción y la app los combina en videos verticales distintos entre sí.</p>
@@ -370,6 +375,15 @@
 <!-- ================= AJUSTES ================= -->
 <section id="v-ajustes" class="vista" hidden>
   <h1>Ajustes</h1>
+  <div class="panel" id="panel-version">
+    <h2>Versión de la app</h2>
+    <p class="nota"><b>Versión actual:</b> <span id="ver-actual"></span></p>
+    <p class="nota"><b>Versión publicada:</b> <span id="ver-publicada">sin comprobar</span></p>
+    <p id="ver-estado" class="nota"></p>
+    <ul id="ver-novedades" class="nota"></ul>
+    <div class="fila envolver"><button id="btn-buscar-act" class="btn chico">Buscar actualizaciones</button><button id="btn-instalar-act" class="btn primario chico" hidden>Actualizar</button></div>
+    <p class="nota">Actualizar solo cambia la app. Tus proyectos, clips, canciones y ajustes no se tocan.</p>
+  </div>
   <div class="panel" id="panel-datos">
     <h2>Tus datos</h2>
     <p id="estado-guardado" class="nota"></p>

@@ -1762,7 +1762,7 @@ const instalada = window.matchMedia('(display-mode: standalone)').matches || nav
    En iPhone se borra todo al salir si la app se abre en modo privado, desde un enlace dentro de otra app (Claude, WhatsApp…)
    o si Safari bloquea el guardado. Abierta desde su ícono de inicio, los datos se quedan. */
 const guardaBien = (() => { try { localStorage.setItem('ev__prueba', '1'); const ok = localStorage.getItem('ev__prueba') === '1'; localStorage.removeItem('ev__prueba'); return ok; } catch (e) { return false; } })();
-const NO_RESPALDAR = ['ev_proyectos', 'ev_tandas', 'ev_publicaciones', 'ev_aviso', 'ev_borrados'];
+const NO_RESPALDAR = ['ev_act_ultima','ev_proyectos', 'ev_tandas', 'ev_publicaciones', 'ev_aviso', 'ev_borrados'];
 function clavesRespaldo() { return Object.keys(localStorage).filter((k) => k.startsWith('ev_') && !NO_RESPALDAR.includes(k)); }
 function crearRespaldo() {
   const datos = {}; for (const k of clavesRespaldo()) datos[k] = localStorage.getItem(k);
@@ -1819,6 +1819,60 @@ cargarAvatares();
 mostrar('inicio');
 requestAnimationFrame(cuadro);
 sincronizar(true);
+/* ---------- Actualizaciones desde la app (como las de PDFPresenter): versión visible, novedades y botón ---------- */
+const VERSION_APP = '5.13';
+const cmpVersion = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) { const d = (x[i] || 0) - (y[i] || 0); if (d) return d; } return 0; };
+let RELEASE = null;
+async function sha256(buf) { return [...new Uint8Array(await crypto.subtle.digest('SHA-256', buf))].map((b) => b.toString(16).padStart(2, '0')).join(''); }
+async function leerRelease() {
+  const r = await fetch(`release.json?red=${Date.now()}`, { cache: 'no-store' });
+  if (!r.ok) throw new Error('No hay release.json');
+  return r.json();
+}
+function pintarVersion(estado) {
+  $('#ver-actual').textContent = VERSION_APP;
+  const nueva = RELEASE && cmpVersion(RELEASE.version, VERSION_APP) > 0;
+  $('#ver-publicada').textContent = RELEASE ? RELEASE.version : 'sin comprobar';
+  $('#ver-estado').textContent = estado || (!RELEASE ? '' : nueva ? `Hay una versión nueva: ${RELEASE.version}.` : '✔ Son la misma: no hay nada que actualizar.');
+  const lista = $('#ver-novedades'); lista.innerHTML = '';
+  if (nueva) for (const n of RELEASE.novedades || []) { const li = document.createElement('li'); li.textContent = n; lista.append(li); }
+  $('#btn-instalar-act').hidden = !nueva; $('#btn-instalar-act').textContent = nueva ? `Actualizar a ${RELEASE.version}` : 'Actualizar';
+  const av = $('#aviso-version');
+  av.hidden = !nueva || sessionStorage.getItem('ev_act_luego') === RELEASE?.version;
+  if (nueva) { $('#aviso-version-titulo').textContent = `Versión nueva: ${RELEASE.version}`; $('#aviso-version-notas').textContent = (RELEASE.novedades || []).slice(0, 3).join(' · '); }
+}
+async function buscarActualizacion(manual) {
+  try { RELEASE = await leerRelease(); localStorage.setItem('ev_act_ultima', String(Date.now())); pintarVersion(); }
+  catch { pintarVersion(manual ? 'No pude comprobarlo: revisa tu conexión e inténtalo otra vez.' : undefined); }
+}
+async function instalarActualizacion() {
+  const btn = $('#btn-instalar-act'); btn.disabled = true;
+  try {
+    pintarVersion('Comprobando los archivos nuevos…');
+    const fresco = await leerRelease();
+    // Cada archivo publicado debe coincidir con su huella (si no, GitHub aún está publicando: se espera).
+    for (const [nombre, d] of Object.entries(fresco.archivos || {})) {
+      const r = await fetch(`${nombre}?red=${Date.now()}`, { cache: 'no-store' });
+      if (!r.ok || (await sha256(await r.arrayBuffer())) !== d.sha256) { pintarVersion('Todavía se está publicando la versión nueva. Espera 1-2 minutos y vuelve a tocar «Actualizar».'); btn.disabled = false; return; }
+    }
+    pintarVersion('Instalando…');
+    const reg = 'serviceWorker' in navigator ? await navigator.serviceWorker.getRegistration() : null;
+    if (reg) {
+      await reg.update();
+      const sw = reg.installing || reg.waiting;
+      if (sw && sw.state !== 'activated') await new Promise((ok) => { sw.addEventListener('statechange', () => sw.state === 'activated' && ok()); setTimeout(ok, 20000); });
+    }
+    location.reload();
+  } catch { pintarVersion('No se pudo actualizar. Inténtalo otra vez con buena conexión.'); btn.disabled = false; }
+}
+$('#btn-buscar-act').onclick = async () => { pintarVersion('Buscando…'); await buscarActualizacion(true); };
+$('#btn-instalar-act').onclick = instalarActualizacion;
+$('#aviso-version-ir').onclick = async () => { await buscarActualizacion(true); mostrar('ajustes'); instalarActualizacion(); };
+$('#aviso-version-luego').onclick = () => { sessionStorage.setItem('ev_act_luego', RELEASE?.version || ''); $('#aviso-version').hidden = true; };
+pintarVersion(); buscarActualizacion(false);
+setInterval(() => buscarActualizacion(false), 6 * 3600 * 1000);
+document.addEventListener('visibilitychange', () => { if (!document.hidden && Date.now() - +(localStorage.getItem('ev_act_ultima') || 0) > 3600 * 1000) buscarActualizacion(false); });
+
 if ('serviceWorker' in navigator && location.protocol === 'https:') {
   // Al llegar una versión nueva, se recarga una vez para usarla (ya quedó guardada: no vuelve a gastar datos).
   const habia = !!navigator.serviceWorker.controller; let recargada = false;

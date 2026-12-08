@@ -782,6 +782,23 @@ function dibujarStats() {
       }
       cont.append(caja);
     }
+    // Mejores horas para subir (lección «Descargar, guardar y ordenar»): vistas promedio por franja de 2 horas, con la hora de cada publicación.
+    const conHora = con.filter((p) => p.fecha && !Number.isNaN(new Date(p.fecha).getTime()));
+    if (conHora.length) {
+      const por = new Map();
+      for (const p of conHora) { const k = Math.floor(new Date(p.fecha).getHours() / 2) * 2, g = por.get(k) || { n: 0, s: 0 }; g.n++; g.s += p.vistas; por.set(k, g); }
+      const hh = (n) => String(n % 24).padStart(2, '0') + ':00';
+      const xs = [...por].map(([k, g]) => ({ nombre: `${hh(k)}–${hh(k + 2)}`, prom: g.s / g.n, n: g.n })).sort((x, y) => y.prom - x.prom);
+      const caja = crear('div', { className: 'panel' }); caja.append(crear('h3', { textContent: 'Mejores horas para subir' }));
+      const max = xs[0].prom || 1;
+      for (const x of xs.slice(0, 8)) {
+        const f = crear('div', { className: 'barra-stat' });
+        f.append(crear('span', { className: 'nombre', textContent: x.nombre }), crear('span', { className: 'barra' }, [crear('i', { style: `width:${Math.max(3, x.prom / max * 100)}%` })]), crear('span', { className: 'valor', textContent: `${miles(x.prom)} · ${x.n} video${x.n === 1 ? '' : 's'}` }));
+        caja.append(f);
+      }
+      caja.append(crear('p', { className: 'nota', textContent: conHora.length < 6 ? `Con ${conHora.length} video${conHora.length === 1 ? '' : 's'} todavía es poco para decidir: sigue anotando la hora y las vistas de cada publicación.` : 'Sube más videos en las primeras franjas y compara: una hora buena de verdad se repite.' }));
+      cont.append(caja);
+    } else cont.append(crear('p', { className: 'nota', textContent: 'Para ver tus mejores horas, pon la fecha y la hora de cada publicación en la pestaña Plan.' }));
   }
   cont.append(crear('p', { className: 'nota', textContent: 'Truco: en Claude di «trae las vistas de mis últimos videos de TikTok y guárdalas en mis publicaciones». Claude las busca (vidIQ o Metricool) y las guarda con el conector.' }));
   const lista = crear('div', { className: 'lista' }); cont.append(crear('h2', { textContent: 'Anotar números' }), lista);

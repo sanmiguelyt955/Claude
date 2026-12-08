@@ -1,0 +1,52 @@
+{
+  "version": "5.13",
+  "fecha": "2026-12-08",
+  "novedades": [
+    "Ahora ves tu versión y puedes actualizar desde Ajustes («Buscar actualizaciones»)",
+    "Textos: estilo «Viral», en cadena según lo que tarda en leerse, ideas por gatillo psicológico y revisión de cada texto",
+    "Estadísticas: mejores horas para subir",
+    "Los videos exportados llevan fecha y hora en el nombre"
+  ],
+  "archivos": {
+    "index.html": {
+      "sha256": "6d615c79e11f9cb66535066393d242fe9406953e4dc0089619f2629345159a07",
+      "bytes": 27229
+    },
+    "style.css": {
+      "sha256": "2f45bac7d2090a6b17b9d1db90a20fa9868f432d999c323acac5cbc8d2dd6790",
+      "bytes": 19498
+    },
+    "app.js": {
+      "sha256": "2bb64a0a2c66fcebd1825e827cc30447288ed6e79342a6fc79a98683a77c0859",
+      "bytes": 126878
+    },
+    "extras.js": {
+      "sha256": "74c8581b055195fe282fc05842fa098963d2aefb724b04b08941276fea039c64",
+      "bytes": 64750
+    },
+    "separador.js": {
+      "sha256": "e9789500406fd3c2daa7a6581ba093e9259946196261e79ccca788e1d22fb3f6",
+      "bytes": 9854
+    },
+    "sw.js": {
+      "sha256": "03c7dbfdd2165e00fe3426d8a050747b0cdbfa062c1d4be44854c4dd06b64edb",
+      "bytes": 1848
+    },
+    "manifest.webmanifest": {
+      "sha256": "6269dda69bfc4607a4be454a5182ec7cd5c28616d660ba397af66ad25e8a2c29",
+      "bytes": 639
+    },
+    "icon-192.png": {
+      "sha256": "507594f115c2d60cc849e72a95dd3dd0b1dbc3aed5458310f859c83cdfbe1ef7",
+      "bytes": 1620
+    },
+    "icon-512.png": {
+      "sha256": "66896579ec472581628fbe69ee4420bc6909e735bf2445d737931a976b696808",
+      "bytes": 4082
+    },
+    "apple-touch-icon.png": {
+      "sha256": "ca8706b9f21452e6385ae7d114beb45ddf31ecd6e9138f0a58ae41a0402c0b75",
+      "bytes": 1553
+    }
+  }
+}
