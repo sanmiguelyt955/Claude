@@ -296,8 +296,10 @@ body.hoja-abierta #v-editor #escenario{max-height:46dvh}
 .muestras{display:flex;flex-wrap:wrap;gap:8px}
 .muestras button{width:28px;height:28px;border-radius:50%;border:2px solid rgba(255,255,255,.35);padding:0}
 .emojis summary{cursor:pointer;font-size:14px}
+.emojis summary img.emo{width:18px;height:18px;vertical-align:-3px}
+.rejilla-emojis img.emo{width:28px;height:28px;display:block;pointer-events:none;-webkit-user-select:none;user-select:none}
 .rejilla-emojis{display:grid;grid-template-columns:repeat(auto-fill,minmax(40px,1fr));gap:4px;max-height:200px;overflow:auto;margin-top:8px}
-.rejilla-emojis button{font-size:24px;line-height:1;padding:6px 0;border:0;border-radius:8px;background:rgba(255,255,255,.05);font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
+.rejilla-emojis button{display:flex;align-items:center;justify-content:center;font-size:24px;line-height:1;padding:6px 0;border:0;border-radius:8px;background:rgba(255,255,255,.05);font-family:"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif}
 /* computadora: vista previa al centro, opciones a la derecha, línea de tiempo abajo a lo ancho */
 @media (min-width:1000px){
   body.en-editor #v-editor:not([hidden]){display:grid;grid-template-columns:minmax(0,1fr) 420px;grid-template-rows:auto minmax(0,1fr) auto auto auto;grid-template-areas:"cab cab" "ver hoja" "trans hoja" "herr herr" "tl tl"}
@@ -450,6 +452,8 @@ body.hoja-abierta .hoja{background:var(--panel)!important;border:0!important;bor
 .et-colores button.activa{transform:scale(1.22);box-shadow:0 0 0 2px rgba(255,255,255,.5)}
 .et-chips{display:flex;gap:8px;overflow-x:auto;scrollbar-width:none;padding:0 14px}
 .et-chips button{background:rgba(255,255,255,.14);font-size:15px}
+.et-emojis button{padding:6px 8px;line-height:0}
+.et-emojis img.emo{width:28px;height:28px;pointer-events:none;-webkit-user-select:none;user-select:none}
 .et-rotulo{flex:none;align-self:center;font-size:12px;color:#c7c7cc;margin-right:2px}
 .et-nota{margin:0;padding:0 16px;font-size:12px;color:#c7c7cc}
 .et-mas{justify-self:center;border:0;background:none;color:#fff;font:inherit;font-size:14px;opacity:.85;padding:6px 12px}

@@ -1,27 +1,23 @@
 {
-  "version": "5.17",
+  "version": "5.18",
   "fecha": "2026-12-08",
   "novedades": [
-    "Toca un clip, texto o canción y queda seleccionado, con su barra de acciones (Dividir, Velocidad, Volumen, Duplicar, Borrar…), como en un editor multipista",
-    "Mueve y agranda los textos tocándolos sobre el video; el texto se imanta al centro",
-    "Nuevo editor de texto a pantalla completa, de estilo video vertical, y una sola fuente por video",
-    "Línea de tiempo con cabezal fijo al centro, regla de segundos, miniaturas y zoom con dos dedos",
-    "Recorta clips y textos arrastrando sus bordes blancos; arrastra un texto para moverlo en el tiempo",
-    "Animaciones de entrada del texto: aparecer, pop, subir, rebote, escribir y acercar",
-    "Subtítulos automáticos con la IA del conector"
+    "Emojis estilo iPhone en cualquier equipo: el selector del texto y el video usan las imágenes de Apple",
+    "Nueva fila de emojis en el editor de texto a pantalla completa",
+    "Los emojis quedan guardados para usarlos sin conexión"
   ],
   "archivos": {
     "index.html": {
-      "sha256": "2611d0d4ae5e7c7ccb92934f6354bc2295216a8a74807fba06046dbcd2f72e23",
-      "bytes": 35086
+      "sha256": "d2f79439fc0212d84c61303f6e96fee755facb599296e45ffab22cb7770e29af",
+      "bytes": 35166
     },
     "style.css": {
-      "sha256": "d6300d1ac858c3548f293ec24d5ea1c01eeda6ad13c43d1c337d767db32dcc32",
-      "bytes": 39974
+      "sha256": "d55005f3925536c1858fee1a6e10e0883c86f08afae234fa97547d97d545aebe",
+      "bytes": 40375
     },
     "app.js": {
-      "sha256": "aa0bf8ab6abf8f408631c32cac7aa05ea65bd0ce6fe8b6f0bfa3d1de84f28e1b",
-      "bytes": 174683
+      "sha256": "7d3e7811145dab4844512745eadf9386bd2feaa535e8b9890229311401ad15ad",
+      "bytes": 180162
     },
     "extras.js": {
       "sha256": "7d0e888ae0093434dd04be6420cab6ee2c48d01a20bf3af70904cad84d441fc7",
@@ -32,8 +28,8 @@
       "bytes": 9854
     },
     "sw.js": {
-      "sha256": "792387960bd45a5e77333a20d97868ce61c2480de894486ea4ca33c1f53d4a75",
-      "bytes": 2351
+      "sha256": "b0aafeeb6f40324fb7bbbcb60538af37d54200ef179f1ef6febefab25dc8a50a",
+      "bytes": 2751
     },
     "manifest.webmanifest": {
       "sha256": "6269dda69bfc4607a4be454a5182ec7cd5c28616d660ba397af66ad25e8a2c29",

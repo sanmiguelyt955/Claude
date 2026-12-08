@@ -31,6 +31,77 @@ const CFG = Object.assign({
 
 /* Fuentes: las del sistema y las libres de la carpeta fuentes/ (ver fuentes/LICENCIAS.md). El último recurso son los emojis del sistema (Apple en el iPhone). */
 const EMOJI = '"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';
+/* Emojis estilo iOS en todos los equipos: imágenes de emoji-datasource-apple (64 px) desde la CDN jsDelivr.
+ * Solo se bajan los emojis que se usan; el service worker los guarda para usarlos sin conexión.
+ * Si una imagen no carga, ese emoji se dibuja con la fuente del sistema. */
+const EMO_CDN = 'https://cdn.jsdelivr.net/npm/emoji-datasource-apple@16.0.0/img/apple/64/';
+const EMO_ESC = 1.08, EMO_AV = 1.18; // tamaño dibujado y avance de cada emoji, en veces el tamaño de la letra
+const EMO = new Map(); // emoji → { img, listo, fallo }
+const SEG = typeof Intl !== 'undefined' && Intl.Segmenter ? new Intl.Segmenter('es', { granularity: 'grapheme' }) : null;
+const ES_PICTO = /\p{Extended_Pictographic}|\p{Regional_Indicator}|⃣/u;
+const ES_GRAFICO = /\p{Emoji_Presentation}|️|⃣|‍|\p{Emoji_Modifier}|\p{Regional_Indicator}/u;
+const grafemas = (s) => (SEG ? Array.from(SEG.segment(s), (x) => x.segment) : Array.from(s));
+const esEmoji = (g) => ES_PICTO.test(g) && ES_GRAFICO.test(g);
+function nombresEmoji(g) { // nombres posibles del archivo: con FE0F, sin FE0F y con FE0F añadido
+  const cps = Array.from(g, (c) => c.codePointAt(0).toString(16).padStart(4, '0'));
+  return [...new Set([cps.join('-'), cps.filter((c) => c !== 'fe0f').join('-'), cps.length === 1 ? cps[0] + '-fe0f' : ''].filter(Boolean))];
+}
+const urlEmoji = (g, i = 0) => EMO_CDN + nombresEmoji(g)[i] + '.png';
+function imgEmoji(g) {
+  let e = EMO.get(g); if (e) return e;
+  const nombres = nombresEmoji(g), img = new Image(); let i = 0;
+  e = { img, listo: false, fallo: false }; EMO.set(g, e);
+  img.crossOrigin = 'anonymous'; img.decoding = 'async'; // CORS: el canvas no queda «contaminado» y se puede exportar
+  img.onload = () => { e.listo = true; };
+  img.onerror = () => { if (++i < nombres.length) img.src = EMO_CDN + nombres[i] + '.png'; else e.fallo = true; };
+  img.src = EMO_CDN + nombres[0] + '.png';
+  return e;
+}
+function trozosTexto(s) { // separa el texto en tramos de letras y emojis sueltos
+  const out = []; let buf = '';
+  for (const g of grafemas(s)) { if (esEmoji(g)) { if (buf) out.push({ t: buf }); buf = ''; out.push({ t: g, emo: true }); } else buf += g; }
+  if (buf) out.push({ t: buf });
+  return out;
+}
+const tamLetra = () => parseFloat((/([\d.]+)px/.exec(cx.font) || [0, 40])[1]);
+/** Ancho de un texto con emojis (los emojis miden lo que su imagen, no lo que la fuente del sistema). */
+function anchoTexto(s) {
+  if (!ES_PICTO.test(s)) return cx.measureText(s).width;
+  const k = tamLetra(); let w = 0;
+  for (const r of trozosTexto(s)) w += r.emo && !imgEmoji(r.t).fallo ? k * EMO_AV : cx.measureText(r.t).width;
+  return w;
+}
+/** fillText/strokeText que pinta los emojis con sus imágenes. Respeta textAlign y textBaseline. */
+function textoConEmojis(s, x, y, modo = 'fill', conEmojis = true) {
+  const letra = (t, px) => (modo === 'stroke' ? cx.strokeText(t, px, y) : cx.fillText(t, px, y));
+  if (!ES_PICTO.test(s)) return letra(s, x);
+  const k = tamLetra(), al = cx.textAlign, bl = cx.textBaseline, w = anchoTexto(s);
+  let px = al === 'center' ? x - w / 2 : al === 'right' || al === 'end' ? x - w : x;
+  const cy = bl === 'middle' ? y : bl === 'top' || bl === 'hanging' ? y + k / 2 : bl === 'bottom' ? y - k / 2 : y - k * 0.36;
+  cx.textAlign = 'left';
+  for (const r of trozosTexto(s)) {
+    const e = r.emo && imgEmoji(r.t);
+    if (e && !e.fallo) {
+      if (conEmojis && modo !== 'stroke' && e.listo) { const d = k * EMO_ESC; cx.imageSmoothingQuality = 'high'; cx.drawImage(e.img, px + (k * EMO_AV - d) / 2, cy - d / 2, d, d); }
+      px += k * EMO_AV;
+    } else { letra(r.t, px); px += cx.measureText(r.t).width; }
+  }
+  cx.textAlign = al;
+}
+/** Antes de exportar: espera a que estén listas las imágenes de los emojis del proyecto (máx. 10 s). */
+async function precargarEmojis() {
+  const es = new Set();
+  for (const L of P?.texts || []) for (const s of [L.text, L.usuario]) for (const g of grafemas(String(s || ''))) if (esEmoji(g)) es.add(imgEmoji(g));
+  const fin = Date.now() + 10000;
+  while ([...es].some((e) => !e.listo && !e.fallo) && Date.now() < fin) await new Promise((r) => setTimeout(r, 60));
+}
+/* El selector usa las mismas imágenes; si una falla, prueba el otro nombre y al final deja el emoji del sistema. */
+document.addEventListener('error', (ev) => {
+  const im = ev.target; if (!(im instanceof HTMLImageElement) || !im.classList.contains('emo')) return;
+  const i = +(im.dataset.i || 0) + 1, nombres = nombresEmoji(im.alt);
+  if (i < nombres.length) { im.dataset.i = i; im.src = EMO_CDN + nombres[i] + '.png'; } else im.replaceWith(document.createTextNode(im.alt));
+}, true);
+const imgEmojiHtml = (g) => `<img class="emo" src="${urlEmoji(g)}" alt="${g}" crossorigin="anonymous" loading="lazy" decoding="async" draggable="false">`;
 const LISTA_FUENTES = [
   ['sans', 'Sistema (moderna)', '-apple-system,"Segoe UI",Roboto,Helvetica,Arial', 800],
   ['tiktok', 'Sans redonda', '"TikTok Sans"', 700], ['tiktok-negra', 'Sans redonda negra', '"TikTok Sans"', 900],
@@ -525,7 +596,7 @@ function partir(texto, maxW) {
     let linea = '';
     for (const w of parrafo.split(/\s+/).filter(Boolean)) {
       const t = linea ? linea + ' ' + w : w;
-      if (cx.measureText(t).width > maxW && linea) { out.push(linea); linea = w; } else linea = t;
+      if (anchoTexto(t) > maxW && linea) { out.push(linea); linea = w; } else linea = t;
     }
     out.push(linea);
   }
@@ -571,7 +642,7 @@ function capaSimple(L, fam, texto) {
   const al = L.alinear || 'center'; cx.textAlign = al;
   const lineas = partir(texto, W * clamp((L.ancho || 84) / 100, 0.3, 0.95)), lh = size * 1.2, bh = lineas.length * lh;
   const yc = clamp(H * L.y / 100, bh / 2 + 20, H - bh / 2 - 20), top = yc - bh / 2;
-  const anchos = lineas.map((l) => cx.measureText(l).width), maxW = Math.max(...anchos);
+  const anchos = lineas.map((l) => anchoTexto(l)), maxW = Math.max(...anchos);
   const xc = al === 'left' ? W / 2 - maxW / 2 : al === 'right' ? W / 2 + maxW / 2 : W / 2;
   const xIzq = (w) => (al === 'left' ? xc : al === 'right' ? xc - w : xc - w / 2);
   R.caja = { x: xIzq(maxW) - size * 0.3, y: top - size * 0.12, w: maxW + size * 0.6, h: bh + size * 0.24 };
@@ -587,10 +658,10 @@ function capaSimple(L, fam, texto) {
   }
   lineas.forEach((l, i) => {
     const y = top + lh * (i + 0.5);
-    if (e === 'contorno' || e === 'fino') { cx.lineJoin = 'round'; cx.lineWidth = size * (e === 'fino' ? 0.1 : 0.2); cx.strokeStyle = L.colorContorno || contraste(L.color); cx.strokeText(l, xc, y); }
-    if (e === 'sombra') { cx.save(); cx.shadowColor = 'rgba(0,0,0,.65)'; cx.shadowBlur = size * 0.18; cx.shadowOffsetY = size * 0.06; cx.fillStyle = L.color; cx.fillText(l, xc, y); cx.restore(); return; }
-    if (e === 'neon') { cx.save(); cx.shadowColor = L.colorContorno || L.color; for (const bl of [size * 0.6, size * 0.3, size * 0.12]) { cx.shadowBlur = bl; cx.fillStyle = L.color; cx.fillText(l, xc, y); } cx.restore(); cx.fillStyle = '#ffffff'; cx.globalAlpha *= 0.85; cx.fillText(l, xc, y); cx.globalAlpha /= 0.85; return; }
-    cx.fillStyle = L.color; cx.fillText(l, xc, y);
+    if (e === 'contorno' || e === 'fino') { cx.lineJoin = 'round'; cx.lineWidth = size * (e === 'fino' ? 0.1 : 0.2); cx.strokeStyle = L.colorContorno || contraste(L.color); textoConEmojis(l, xc, y, 'stroke'); }
+    if (e === 'sombra') { cx.save(); cx.shadowColor = 'rgba(0,0,0,.65)'; cx.shadowBlur = size * 0.18; cx.shadowOffsetY = size * 0.06; cx.fillStyle = L.color; textoConEmojis(l, xc, y); cx.restore(); return; }
+    if (e === 'neon') { cx.save(); cx.shadowColor = L.colorContorno || L.color; for (const bl of [size * 0.6, size * 0.3, size * 0.12]) { cx.shadowBlur = bl; cx.fillStyle = L.color; textoConEmojis(l, xc, y, 'fill', false); } cx.restore(); cx.fillStyle = '#ffffff'; cx.globalAlpha *= 0.85; textoConEmojis(l, xc, y); cx.globalAlpha /= 0.85; return; }
+    cx.fillStyle = L.color; textoConEmojis(l, xc, y);
   });
 }
 function fotoDe(L) {
@@ -608,9 +679,9 @@ function capaComentario(L, fam, texto) {
   cx.font = `500 ${size}px ${fam}`;
   const lineas = partir(texto, W * 0.86 - pad * 3.8 - avD);
   const usuario = L.usuario || 'usuario';
-  cx.font = `700 ${nameS}px ${fam}`; const nameW = cx.measureText(usuario).width;
+  cx.font = `700 ${nameS}px ${fam}`; const nameW = anchoTexto(usuario);
   cx.font = `500 ${size}px ${fam}`;
-  const textW = Math.max(nameW, ...lineas.map((l) => cx.measureText(l).width));
+  const textW = Math.max(nameW, ...lineas.map((l) => anchoTexto(l)));
   const bw = pad + avD + pad * 0.8 + textW + pad, bh = pad + nameS * 1.3 + lineas.length * lh + pad * 0.7;
   const x = (W - bw) / 2, y = clamp(H * L.y / 100 - bh / 2, 20, H - bh - 20); R.caja = { x, y, w: bw, h: bh };
   cx.save(); cx.globalAlpha *= 0.97; rr(x, y, bw, bh, pad); cx.fillStyle = '#ffffff'; cx.fill(); cx.restore();
@@ -623,9 +694,9 @@ function capaComentario(L, fam, texto) {
   }
   cx.restore(); cx.textAlign = 'left';
   const tx = x + pad + avD + pad * 0.8;
-  cx.fillStyle = '#6b7280'; cx.font = `700 ${nameS}px ${fam}`; cx.fillText(usuario, tx, y + pad + nameS * 0.95);
+  cx.fillStyle = '#6b7280'; cx.font = `700 ${nameS}px ${fam}`; textoConEmojis(usuario, tx, y + pad + nameS * 0.95);
   cx.fillStyle = '#111827'; cx.font = `500 ${size}px ${fam}`;
-  lineas.forEach((l, i) => cx.fillText(l, tx, y + pad + nameS * 1.3 + lh * (i + 0.8)));
+  lineas.forEach((l, i) => textoConEmojis(l, tx, y + pad + nameS * 1.3 + lh * (i + 0.8)));
 }
 /* Animaciones de entrada y salida del texto (estilo editor móvil) */
 const ANIM_ENTRADA = [['', 'Ninguna'], ['fade', 'Aparecer'], ['pop', 'Pop'], ['subir', 'Subir'], ['rebote', 'Rebote'], ['maquina', 'Escribir'], ['zoom', 'Acercar']];
@@ -1201,6 +1272,7 @@ function abrirEditorTexto(L, nuevo, foco) {
   if (!$('#et-fuentes').childElementCount) {
     $('#et-colores').innerHTML = PALETA.map((c) => `<button type="button" data-color="${c}" style="background:${c}" aria-label="Color ${c}"></button>`).join('');
     $('#et-fuentes').innerHTML = LISTA_FUENTES.map(([k, n, f, w]) => `<button type="button" data-fuente="${k}" style="font-family:${f.replace(/"/g, "'")};font-weight:${w}">${n.replace(/ \(.*\)/, '')}</button>`).join('');
+    $('#et-emojis').innerHTML = EMOJIS.map((x) => `<button type="button" data-emoji="${x}" aria-label="${x}">${imgEmojiHtml(x)}</button>`).join('');
     $('#et-anim').innerHTML = '<span class="et-rotulo">Animación</span>' + ANIM_ENTRADA.map(([k, n]) => `<button type="button" data-anim="${k}">${n}</button>`).join('');
   }
   $('#et-texto').value = L.text; $('#editor-texto').hidden = false; document.body.classList.add('editando-texto'); pintarPreviaTexto();
@@ -1216,6 +1288,7 @@ function cerrarEditorTexto(guardarCambios) {
 }
 $('#et-texto').addEventListener('input', (e) => { if (ET.L) { ET.L.text = e.target.value; guardarProyecto(); } });
 $('#et-listo').onclick = () => cerrarEditorTexto(true);
+$('#et-emojis').addEventListener('mousedown', (e) => e.preventDefault()); // el teclado no se cierra al tocar un emoji
 $('#et-cancelar').onclick = () => cerrarEditorTexto(false);
 $('#et-estilo').onclick = () => { const L = ET.L, i = ORDEN_ESTILOS.findIndex((x) => x[0] === L.estilo); L.estilo = ORDEN_ESTILOS[(i + 1) % ORDEN_ESTILOS.length][0]; pintarPreviaTexto(); guardarProyecto(); };
 $('#et-alinear').onclick = () => { const L = ET.L, o = ['center', 'left', 'right']; L.alinear = o[(o.indexOf(L.alinear || 'center') + 1) % 3]; pintarPreviaTexto(); guardarProyecto(); };
@@ -1223,6 +1296,7 @@ $('#editor-texto').addEventListener('click', (e) => {
   const L = ET.L; if (!L) return; const b = e.target.closest('button'); if (!b) return;
   if (b.dataset.color) L.color = b.dataset.color;
   else if (b.dataset.fuente) { ponerFuenteVideo(b.dataset.fuente); }
+  else if (b.dataset.emoji) { const ta = $('#et-texto'), i = ta.selectionStart ?? ta.value.length, emo = b.dataset.emoji; ta.value = ta.value.slice(0, i) + emo + ta.value.slice(ta.selectionEnd ?? i); L.text = ta.value; ta.selectionStart = ta.selectionEnd = i + emo.length; }
   else if (b.dataset.anim != null) { L.anim = b.dataset.anim; irA(L.start + 0.01).then(() => { if (!R.playing) reproducir(); setTimeout(() => R.playing && pausar(), 1500); }); }
   else return;
   pintarPreviaTexto(); guardarProyecto();
@@ -1305,7 +1379,7 @@ function opcionesAvatar(sel) {
 const OPCIONES_ESTILO = [['contorno', 'Con contorno'], ['fino', 'Contorno fino'], ['caja', 'Con caja'], ['linea', 'Caja por renglón'], ['semi', 'Caja translúcida'], ['sombra', 'Sombra'], ['neon', 'Neón'], ['plano', 'Sin adorno']].map(([v, n]) => `<option value="${v}">${n}</option>`).join('');
 /* Colores de editor móvil */
 const PALETA = ['#ffffff', '#000000', '#fe2c55', '#25f4ee', '#ffd400', '#ff8a00', '#2ecc71', '#2f7cf6', '#8b5cf6', '#ff5fa2', '#a0522d', '#9ca3af'];
-/* Emojis comunes. En el iPhone se ven como los de Apple (los pinta el sistema). */
+/* Emojis comunes. En el selector y en el video se ven con las imágenes de Apple (estilo iOS) en cualquier equipo. */
 const EMOJIS = [...'😀😂🤣😍🥰😘😎🤩🥳😭😱😳🤯🤔🙄😴🤤😋😏😇🙃😬🫠🫶👏🙌🙏💪👀👇👉👆✌️🤞👌🔥✨⭐🌟💥💯✅❌⚠️❗❓💡🎉🎁🛒💸💰🏷️📦🚚⏰📌📍❤️🧡💛💚💙💜🖤🤍💔💕💖🌈☀️🌙⚡❄️🌸🌹🍀🍕🍔🍟☕🍰🐶🐱🐻🦄🚀🏠🚗📱💻🎧🎵🎶📸🎬🏆👑💎👗👟💄🧴🧼🛏️🎂🎄🎃']
   .reduce((xs, ch) => { if (/\uFE0F/.test(ch) && xs.length) xs[xs.length - 1] += ch; else xs.push(ch); return xs; }, []);
 function dibujarListaTextos() {
@@ -1333,7 +1407,7 @@ function dibujarListaTextos() {
         <label class="campo">Color del contorno<input data-f="colorContorno" type="color"></label>`}
       </div>
       <div class="muestras">${PALETA.map((c) => `<button type="button" data-color="${c}" style="background:${c}" aria-label="Color ${c}"></button>`).join('')}</div>
-      <details class="emojis"><summary>😀 Emojis</summary><div class="rejilla-emojis">${EMOJIS.map((x) => `<button type="button" data-emoji="${x}">${x}</button>`).join('')}</div></details>
+      <details class="emojis"><summary>${imgEmojiHtml('😀')} Emojis</summary><div class="rejilla-emojis">${EMOJIS.map((x) => `<button type="button" data-emoji="${x}" aria-label="${x}">${imgEmojiHtml(x)}</button>`).join('')}</div></details>
       <div class="acciones"><button data-a="dup">Duplicar</button><button data-a="lib">Guardar texto</button><button data-a="estilo">Guardar estilo</button><button data-a="del" class="peligro">Quitar</button></div>`;
     for (const el of $$('[data-f]', d)) el.value = L[el.dataset.f] ?? (el.dataset.f === 'colorCaja' ? (contraste(L.color) === '#000000' ? '#ffffff' : '#000000') : el.dataset.f === 'colorContorno' ? contraste(L.color) : el.dataset.f === 'ancho' ? 84 : el.dataset.f === 'alinear' ? 'center' : ['anim', 'animSalida'].includes(el.dataset.f) ? '' : el.dataset.f === 'fuente' ? 'sans' : '');
     cont.appendChild(d);
@@ -1348,7 +1422,7 @@ $('#lista-textos').addEventListener('input', (e) => {
   guardarProyecto();
 });
 $('#lista-textos').addEventListener('click', (e) => {
-  const tj = e.target.closest('.tarjeta'), col = e.target.dataset.color, emo = e.target.dataset.emoji;
+  const tj = e.target.closest('.tarjeta'), col = e.target.dataset.color, emo = e.target.closest('[data-emoji]')?.dataset.emoji;
   if (tj && (col || emo)) {
     const L = P.texts.find((x) => x.id === tj.dataset.id); if (!L) return;
     if (col) { L.color = col; $('[data-f="color"]', tj).value = col; }
@@ -1865,7 +1939,7 @@ function elegirMime() {
 const claveCombinacion = (segs) => segs.map((s) => s.parte[0] + ':' + s.clipId).join('|');
 /** Graba la secuencia actual y devuelve { blob, nombre } (o null si se canceló). */
 async function grabarVideo(alProgresar = () => {}, base = 'video') {
-  await asegurarFuentes();
+  await asegurarFuentes(); await precargarEmojis();
   pausar(); asegurarAudio(); await actx.resume();
   R.exporting = true; R.cancel = false; R.terminado = false;
   const [w, h, bits] = TAMANOS[P.calidad] || TAMANOS[1080];
@@ -2146,7 +2220,7 @@ mostrar('inicio');
 requestAnimationFrame(cuadro);
 sincronizar(true);
 /* ---------- Actualizaciones desde la app (como las de PDFPresenter): versión visible, novedades y botón ---------- */
-const VERSION_APP = '5.17';
+const VERSION_APP = '5.18';
 const cmpVersion = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) { const d = (x[i] || 0) - (y[i] || 0); if (d) return d; } return 0; };
 let RELEASE = null;
 async function sha256(buf) { return [...new Uint8Array(await crypto.subtle.digest('SHA-256', buf))].map((b) => b.toString(16).padStart(2, '0')).join(''); }
@@ -2257,7 +2331,7 @@ document.addEventListener('keydown', (e) => {
 });
 /* emojis libres (Noto) solo donde no hay emojis de Apple */
 if (!/iphone|ipad|ipod|macintosh/i.test(navigator.userAgent)) document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap' }));
-window.__ev = { R, get P() { return P; }, DB, crearProyecto, abrirProyecto, grabarVideo, combinaciones, leerMoldes, empezarAsistente, irA, reproducir, pausar, fusionar, sincronizar, separar, importarClips, guardarCancionEnLib, mostrar, activarPestana, abrirHoja, cerrarHoja, irAHistoria, HIST };
+window.__ev = { R, get P() { return P; }, EMO, DB, crearProyecto, abrirProyecto, grabarVideo, combinaciones, leerMoldes, empezarAsistente, irA, reproducir, pausar, fusionar, sincronizar, separar, importarClips, guardarCancionEnLib, mostrar, activarPestana, abrirHoja, cerrarHoja, irAHistoria, HIST };
 
 
 /* ---------- Seleccionar y editar como en un editor multipista ----------
