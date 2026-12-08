@@ -40,14 +40,14 @@ const srv = http.createServer((q, r) => {
   // texto, comentario y zona tapada
   await p.click('[data-tab="textos"]'); await p.click('#btn-add-texto'); await p.click('#btn-add-comentario');
   await p.evaluate(() => { const P = window.__ev.P; P.texts[0].text = 'Gancho A||Gancho B||Gancho C'; P.texts[0].end = 9; P.texts[1].start = 3; P.texts[1].end = 6; });
-  await p.click('[data-tab="tapar"]'); await p.click('#btn-tapa-dif');
+  await p.click('.barra-herr [data-a="mas"]'); await p.click('#herr-mas [data-tab="tapar"]'); await p.click('#btn-tapa-dif');
   await p.click('[data-tab="audio"]'); await p.evaluate(() => { document.querySelector('#vol-orig').value = 50; document.querySelector('#vol-orig').dispatchEvent(new Event('input')); });
   await p.evaluate(() => window.__ev.irA(4)); await p.waitForTimeout(300);
   await p.screenshot({ path: DAT + 'editor.png', fullPage: true });
   const notaDrop = await p.textContent('#nota-drop');
 
   // exportar 720p
-  await p.click('[data-tab="exportar"]'); await p.click('#calidad [data-q="720"]');
+  await p.click('.barra-herr [data-a="mas"]'); await p.click('#herr-mas [data-tab="exportar"]'); await p.click('#calidad [data-q="720"]');
   await p.click('#btn-exportar');
   await p.waitForFunction(() => !document.querySelector('#resultado').hidden || /No se pudo/.test(document.querySelector('#estado-exp').textContent), null, { timeout: 60000 });
   const exp = await p.textContent('#estado-exp');
@@ -55,7 +55,7 @@ const srv = http.createServer((q, r) => {
   if (b64) fs.writeFileSync(DAT + 'export.' + b64.n.split('.').pop(), Buffer.from(b64.d, 'base64'));
 
   // multiplicar 3 videos
-  await p.click('[data-tab="multiplicar"]'); await p.waitForTimeout(300);
+  await p.click('.barra-herr [data-a="mas"]'); await p.click('#herr-mas [data-tab="multiplicar"]'); await p.waitForTimeout(300);
   const posibles = await p.textContent('#mult-posibles');
   await p.fill('#mult-n', '3'); await p.selectOption('#mult-cancion', '__actual');
   await p.click('#btn-mult');

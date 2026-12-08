@@ -23,7 +23,7 @@ const srv = http.createServer((q, r) => { let u = q.url.split('?')[0]; if (u ===
   await p.waitForFunction(() => window.__ev.P && window.__ev.R.total > 0, null, { timeout: 15000 });
   // más clips en el gancho para que haya combinaciones
   await p.evaluate((cl) => { const P = window.__ev.P; for (const k of ['gancho', 'cuerpo', 'showcase']) P.pools[k] = [...new Set([...P.pools[k], ...cl])]; }, ids.clips);
-  await p.click('[data-tab="multiplicar"]'); await p.fill('#mult-n', '2'); await p.click('#btn-mult');
+  await p.click('.barra-herr [data-a="mas"]'); await p.click('#herr-mas [data-tab="multiplicar"]'); await p.fill('#mult-n', '2'); await p.click('#btn-mult');
   await p.waitForFunction(() => document.querySelector('#btn-mult').hidden, null, { timeout: 10000 });
   await p.waitForFunction(() => !document.querySelector('#btn-mult').hidden, null, { timeout: 120000 });
   const est = await p.evaluate(() => document.querySelector('#mult-estado')?.textContent || '');

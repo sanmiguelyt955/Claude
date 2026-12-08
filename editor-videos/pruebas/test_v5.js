@@ -39,7 +39,7 @@ const paso = (t) => console.error('· ' + t);
   await p.evaluate(() => window.__ev.irA(1)); await p.waitForTimeout(400);
   await p.screenshot({ path: DAT + 'extras.png', fullPage: true });
   paso('exportar 2K');
-  await p.click('[data-tab="exportar"]'); await p.click('#calidad [data-q="1440"]'); await p.click('#btn-exportar');
+  await p.click('.barra-herr [data-a="mas"]'); await p.click('#herr-mas [data-tab="exportar"]'); await p.click('#calidad [data-q="1440"]'); await p.click('#btn-exportar');
   await p.waitForFunction(() => !document.querySelector('#resultado').hidden || /No se pudo/.test(document.querySelector('#estado-exp').textContent), null, { timeout: 90000 });
   const exp = await p.textContent('#estado-exp');
   const v = await p.evaluate(async () => { const r = window.__ev.R.ultimo; if (!r) return null; const u = new Uint8Array(await r.blob.arrayBuffer()); let s = ''; for (const c of u) s += String.fromCharCode(c); return { n: r.nombre, d: btoa(s) }; });

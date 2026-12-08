@@ -1,11 +1,11 @@
 <!DOCTYPE html>
-<html lang="es" data-tema="claro">
+<html lang="es" data-tema="oscuro">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <title>Editor de videos</title>
 <link rel="manifest" href="manifest.webmanifest">
-<meta name="theme-color" content="#f5f8ff">
+<meta name="theme-color" content="#09090b">
 <meta name="apple-mobile-web-app-capable" content="yes">
 <meta name="mobile-web-app-capable" content="yes">
 <meta name="apple-mobile-web-app-status-bar-style" content="default">
@@ -14,7 +14,7 @@
 <link rel="icon" href="icon-192.png">
 <link rel="stylesheet" href="fuentes.css">
 <link rel="stylesheet" href="style.css">
-<script>(function(){try{var t=JSON.parse(localStorage.getItem('ev_tema'))||'sistema';if(t==='sistema')t=matchMedia('(prefers-color-scheme: dark)').matches?'oscuro':'claro';document.documentElement.dataset.tema=t;document.documentElement.dataset.anim=JSON.parse(localStorage.getItem('ev_animaciones'))||'completas';}catch(e){}})();</script>
+<script>(function(){try{var t=JSON.parse(localStorage.getItem('ev_tema'))||'oscuro';if(t==='sistema')t=matchMedia('(prefers-color-scheme: dark)').matches?'oscuro':'claro';document.documentElement.dataset.tema=t;document.documentElement.dataset.anim=JSON.parse(localStorage.getItem('ev_animaciones'))||'completas';}catch(e){}})();</script>
 </head>
 <body>
 
@@ -126,12 +126,16 @@
       <div id="tl-contenido">
         <div id="tl-regla"></div>
         <div id="tl-textos" class="tl-fila tl-capas"></div>
-        <div id="tl-cancion" class="tl-fila tl-musica"><span class="tl-vacia">Sin canción</span></div>
         <div id="tl-clips" class="tl-fila"></div>
+        <div id="tl-cancion" class="tl-fila tl-musica"><span class="tl-vacia">Sin canción</span></div>
       </div>
     </div>
     <div class="tl-iconos" aria-hidden="true"><i class="ic-texto">Aa</i><i class="ic-musica">♪</i><i class="ic-clips"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></i></div>
     <div id="tl-cabezal"></div>
+    <div id="tl-zoom" class="tl-zoom" role="group" aria-label="Zoom de la línea de tiempo">
+      <button type="button" data-zoom="-1" aria-label="Alejar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M5 12h14"/></svg></button>
+      <button type="button" data-zoom="1" aria-label="Acercar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg></button>
+    </div>
   </div>
 
   <div class="pestanas barra-herr" role="toolbar" aria-label="Herramientas">
@@ -139,14 +143,21 @@
     <button class="herr" type="button" data-a="add-clip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Añadir</span></button>
     <button class="herr" type="button" data-tab="audio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Audio</span></button>
     <button class="herr" type="button" data-tab="textos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></svg><span>Texto</span></button>
-    <button class="herr" type="button" data-tab="extras" data-foco="#sfx-tipo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg><span>Efectos</span></button>
-    <button class="herr" type="button" data-tab="extras" data-foco="#btn-grabar-voz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span>Voz</span></button>
-    <button class="herr" type="button" data-tab="extras" data-foco="#btn-sobre-clip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="12" height="12" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-4"/></svg><span>Superponer</span></button>
     <button class="herr" type="button" data-tab="textos" data-foco="#btn-subtitulos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 10.5a2 2 0 1 0 0 3M17 10.5a2 2 0 1 0 0 3"/></svg><span>Subtítulos</span></button>
-    <button class="herr" type="button" data-tab="tapar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 15l6-6 4 4 3-3 5 5"/></svg><span>Tapar</span></button>
-    <button class="herr" type="button" data-tab="clip" data-foco="#encuadre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/></svg><span>Encuadre</span></button>
-    <button class="herr" type="button" data-tab="multiplicar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16V5a2 2 0 0 1 2-2h11"/></svg><span>Multiplicar</span></button>
-    <button class="herr" type="button" data-tab="exportar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>Exportar</span></button>
+    <button class="herr" type="button" data-tab="extras" data-foco="#btn-grabar-voz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span>Voz</span></button>
+    <button class="herr" type="button" data-tab="extras" data-foco="#sfx-tipo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg><span>Efectos</span></button>
+    <button class="herr" type="button" data-a="mas" aria-expanded="false" aria-controls="herr-mas"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="2"/><rect x="14" y="3" width="7" height="7" rx="2"/><rect x="3" y="14" width="7" height="7" rx="2"/><rect x="14" y="14" width="7" height="7" rx="2"/></svg><span>Más</span></button>
+  </div>
+
+  <div id="herr-mas" class="cajon-herr pestanas" role="toolbar" aria-label="Más herramientas" hidden>
+    <div class="cajon-cab"><b>Más herramientas</b></div>
+    <div class="cajon-rejilla">
+      <button class="herr" type="button" data-tab="extras" data-foco="#btn-sobre-clip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="12" height="12" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-4"/></svg><span>Superponer</span></button>
+      <button class="herr" type="button" data-tab="tapar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 15l6-6 4 4 3-3 5 5"/></svg><span>Tapar</span></button>
+      <button class="herr" type="button" data-tab="clip" data-foco="#encuadre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/></svg><span>Encuadre</span></button>
+      <button class="herr" type="button" data-tab="multiplicar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16V5a2 2 0 0 1 2-2h11"/></svg><span>Multiplicar</span></button>
+      <button class="herr" type="button" data-tab="exportar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>Exportar</span></button>
+    </div>
   </div>
 
   <div id="barra-sel" class="barra-sel" hidden>

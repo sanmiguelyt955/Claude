@@ -383,6 +383,10 @@ function calcular() {
 }
 function segEn(t) { let i = 0; for (let k = 0; k < R.starts.length; k++) if (t >= R.starts[k] - 1e-6) i = k; return i; }
 const inicioShowcase = () => { const i = (P?.segs || []).findIndex((s) => s.parte === 'showcase'); return i < 0 ? null : R.starts[i]; };
+/** Segundo del video donde cae el drop: el inicio del showcase más el ajuste fino del pin (arrastrable en la pista de audio). */
+const inicioDrop = () => { const sc = inicioShowcase(); return sc == null ? null : clamp(sc + (P?.music?.ajusteDrop || 0), 0, Math.max(0, R.total)); };
+/** Desfase canción↔video: segundo de la canción = segundo del video + desfase (el mismo que suena al reproducir y exportar). */
+function desfaseMusica() { const m = R.musica, sd = inicioDrop(); return m?.drop != null && sd != null ? m.drop - sd : (P?.music?.start || 0); }
 /** Carga los clips de la secuencia en sus elementos de video. */
 async function prepararSecuencia() {
   calcular();
@@ -419,7 +423,7 @@ function iniciarAudio(tSalida) {
   const t0 = actx.currentTime + 0.03, resta = R.total - tSalida;
   const m = R.musica;
   if (m && m.buffer) {
-    const sc = inicioShowcase();
+    const sc = inicioDrop();
     let start = P.music.start || 0, delay = 0;
     if (m.drop != null && sc != null) { if (m.drop >= sc) start = m.drop - sc; else { start = 0; delay = sc - m.drop; } }
     const local = tSalida - delay, offset = start + Math.max(0, local);
@@ -529,13 +533,15 @@ function dibujarSobre(t) {
   for (const z of P.sobre || []) {
     const o = R.sobre.get(z.id); if (!o || !activaEn(z, t)) continue;
     const fuente = o.el || o.img; if (o.el && o.el.readyState < 2) continue;
-    const r = rectSobre(z, o);
+    const r = rectSobre(z, o), giro = z.forma === 'completo' ? 0 : (z.rot || 0) * Math.PI / 180;
+    cx.save(); if (giro) { cx.translate(r.x + r.w / 2, r.y + r.h / 2); cx.rotate(giro); cx.translate(-(r.x + r.w / 2), -(r.y + r.h / 2)); }
     cx.save();
     if (z.forma === 'completo') { cx.beginPath(); cx.rect(0, 0, W, H); cx.clip(); }
     else if (z.forma === 'circulo') { cx.beginPath(); cx.arc(r.x + r.w / 2, r.y + r.h / 2, Math.min(r.w, r.h) / 2, 0, Math.PI * 2); cx.clip(); }
     else { rr(r.x, r.y, r.w, r.h, z.forma === 'recto' ? 0 : 18); cx.clip(); }
     cx.drawImage(fuente, r.x, r.y, r.w, r.h); cx.restore();
     if (z.borde && z.forma !== 'completo') { cx.save(); cx.lineWidth = 6; cx.strokeStyle = '#ffffff'; if (z.forma === 'circulo') { cx.beginPath(); cx.arc(r.x + r.w / 2, r.y + r.h / 2, Math.min(r.w, r.h) / 2, 0, Math.PI * 2); } else rr(r.x, r.y, r.w, r.h, z.forma === 'recto' ? 0 : 18); cx.stroke(); cx.restore(); }
+    cx.restore();
   }
 }
 
@@ -728,22 +734,45 @@ function dibujarCapas(t) {
     const an = quieto ? { alfa: 1, esc: 1, dy: 0, texto } : animarCapa(L, t, texto); texto = an.texto;
     cx.save(); cx.globalAlpha = clamp(an.alfa, 0, 1);
     const ox = ((L.x ?? 50) - 50) / 100 * W; if (ox) cx.translate(ox, 0);
+    const pivY = H * L.y / 100 + an.dy, giro = (L.rot || 0) * Math.PI / 180;
+    if (giro) { cx.translate(W / 2, pivY); cx.rotate(giro); cx.translate(-W / 2, -pivY); }
     if (an.esc !== 1 || an.dy) { const cy = H * L.y / 100; cx.translate(W / 2, cy + an.dy); cx.scale(an.esc, an.esc); cx.translate(-W / 2, -cy); }
     const fam = FUENTES[L.fuente] || FUENTES.sans; cargarFuente(L.fuente || 'sans');
     R.caja = null; if (L.kind === 'comentario') capaComentario(L, fam, texto); else capaSimple(L, fam, texto);
     cx.restore();
-    if (R.caja) R.cajas.set(L.id, { x: R.caja.x + ox, y: R.caja.y + an.dy, w: R.caja.w, h: R.caja.h });
+    if (R.caja) R.cajas.set(L.id, { x: R.caja.x + ox, y: R.caja.y + an.dy, w: R.caja.w, h: R.caja.h, rot: giro, px: W / 2 + ox, py: pivY });
   }
   if (R.exporting) return;
-  if (R.guiaV) { cx.save(); cx.strokeStyle = '#25f4ee'; cx.lineWidth = 3; cx.setLineDash([14, 10]); cx.beginPath(); cx.moveTo(W / 2, 0); cx.lineTo(W / 2, H); cx.stroke(); cx.restore(); }
+  if (R.guiaV || R.guiaH) { // guías de centrado magnético
+    cx.save(); cx.strokeStyle = '#25f4ee'; cx.lineWidth = 3; cx.setLineDash([14, 10]); cx.beginPath();
+    if (R.guiaV) { cx.moveTo(W / 2, 0); cx.lineTo(W / 2, H); }
+    if (R.guiaH) { cx.moveTo(0, H / 2); cx.lineTo(W, H / 2); }
+    cx.stroke(); cx.restore();
+  }
   const c = SEL.tipo === 'texto' && R.cajas.get(SEL.id);
-  if (c) {
-    cx.save(); cx.strokeStyle = '#ffffff'; cx.lineWidth = 3; cx.shadowColor = 'rgba(0,0,0,.5)'; cx.shadowBlur = 6;
+  if (c) marcoSeleccion(c);
+}
+const ASA_GIRO = 60;
+/** Marco de lo seleccionado en el visor, girado con el objeto: esquina para escalar y asa de arriba para girar. */
+function marcoSeleccion(c, color = '#ffffff') {
+  {
+    cx.save(); if (c.rot) { cx.translate(c.px, c.py); cx.rotate(c.rot); cx.translate(-c.px, -c.py); }
+    const rx = c.x + c.w / 2, ry = c.y - 10 - ASA_GIRO;
+    cx.strokeStyle = color; cx.lineWidth = 3; cx.shadowColor = 'rgba(0,0,0,.5)'; cx.shadowBlur = 6;
+    cx.beginPath(); cx.moveTo(rx, c.y - 10); cx.lineTo(rx, ry + 18); cx.stroke();
+    cx.fillStyle = '#ffffff'; cx.beginPath(); cx.arc(rx, ry, 18, 0, Math.PI * 2); cx.fill();
+    cx.save(); cx.shadowBlur = 0; cx.strokeStyle = '#000'; cx.lineWidth = 3; cx.beginPath(); cx.arc(rx, ry, 8, -Math.PI * 0.85, Math.PI * 0.55); cx.stroke();
+    const fx = rx + 8 * Math.cos(Math.PI * 0.55), fy = ry + 8 * Math.sin(Math.PI * 0.55); cx.beginPath(); cx.moveTo(fx - 6, fy - 1); cx.lineTo(fx, fy); cx.lineTo(fx + 1, fy - 6); cx.stroke(); cx.restore();
+    cx.strokeStyle = color;
     rr(c.x - 10, c.y - 10, c.w + 20, c.h + 20, 14); cx.stroke();
     cx.fillStyle = '#ffffff'; cx.beginPath(); cx.arc(c.x + c.w + 10, c.y + c.h + 10, 20, 0, Math.PI * 2); cx.fill();
     cx.shadowBlur = 0; cx.strokeStyle = '#000'; cx.lineWidth = 3.5; cx.beginPath();
     const hx = c.x + c.w + 10, hy = c.y + c.h + 10; cx.moveTo(hx - 8, hy - 8); cx.lineTo(hx + 8, hy + 8); cx.moveTo(hx + 1, hy + 8); cx.lineTo(hx + 8, hy + 8); cx.lineTo(hx + 8, hy + 1); cx.moveTo(hx - 1, hy - 8); cx.lineTo(hx - 8, hy - 8); cx.lineTo(hx - 8, hy - 1); cx.stroke();
     cx.restore();
+  }
+  if (R.angulo != null) { // grados mientras se gira
+    const t = `${Math.round(R.angulo)}°`; cx.save(); cx.font = '700 30px -apple-system,system-ui,sans-serif'; cx.textAlign = 'center'; cx.textBaseline = 'middle';
+    const w = cx.measureText(t).width + 28; rr(c.px - w / 2, c.py - 22, w, 44, 22); cx.fillStyle = 'rgba(0,0,0,.72)'; cx.fill(); cx.fillStyle = '#fff'; cx.fillText(t, c.px, c.py + 1); cx.restore();
   }
 }
 let pestana = 'clip';
@@ -755,8 +784,12 @@ function cuadro() {
     const s = P.segs[R.activo], el = R.els[R.activo];
     if (s && el) dibujarVideo(el, s);
     dibujarSobre(R.t); dibujarTapas(R.t); dibujarCapas(R.t);
-    const zs = !R.exporting && pestana === 'extras' && P.sobre?.[R.sobreSel], os = zs && R.sobre.get(zs.id);
-    if (os) { const r = rectSobre(zs, os); cx.strokeStyle = '#2f7cf6'; cx.lineWidth = 4; cx.setLineDash([12, 8]); cx.strokeRect(r.x, r.y, r.w, r.h); cx.setLineDash([]); cx.fillStyle = '#2f7cf6'; cx.fillRect(r.x + r.w - 18, r.y + r.h - 18, 26, 26); }
+    const zs = !R.exporting && (pestana === 'extras' || SEL.tipo === 'sobre') && P.sobre?.[R.sobreSel], os = zs && R.sobre.get(zs.id);
+    if (os) {
+      const r = rectSobre(zs, os);
+      if (zs.forma === 'completo') { cx.strokeStyle = '#2f7cf6'; cx.lineWidth = 4; cx.setLineDash([12, 8]); cx.strokeRect(r.x, r.y, r.w, r.h); cx.setLineDash([]); }
+      else if (activaEn(zs, R.t)) marcoSeleccion({ ...r, rot: (zs.rot || 0) * Math.PI / 180, px: r.x + r.w / 2, py: r.y + r.h / 2 }, '#4c8dff');
+    }
     if (!R.exporting && pestana === 'tapar' && P.tapas[R.tapaSel]) {
       const z = P.tapas[R.tapaSel]; cx.strokeStyle = '#2f7cf6'; cx.lineWidth = 4; cx.setLineDash([12, 8]);
       cx.strokeRect(z.x / 100 * W, z.y / 100 * H, z.w / 100 * W, z.h / 100 * H); cx.setLineDash([]);
@@ -1110,7 +1143,7 @@ function activarPestana(n) {
   if (n === 'multiplicar') dibujarMultiplicar();
   if (n === 'extras') dibujarExtras();
 }
-$$('.pestanas button').forEach((b) => { b.onclick = () => activarPestana(b.dataset.tab); });
+$$('.pestanas button[data-tab]').forEach((b) => { b.onclick = () => activarPestana(b.dataset.tab); });
 const ICONO_PLAY = '<svg viewBox="0 0 24 24" width="26" height="26"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>';
 const ICONO_PAUSA = '<svg viewBox="0 0 24 24" width="26" height="26"><rect x="6" y="4" width="4" height="16" rx="1.2" fill="currentColor"/><rect x="14" y="4" width="4" height="16" rx="1.2" fill="currentColor"/></svg>';
 /* Línea de tiempo de editor multipista: el cabezal queda fijo al centro y las pistas se deslizan por debajo. */
@@ -1122,9 +1155,9 @@ function dibujarEditor() {
   P.segs.forEach((s, i) => {
     const c = R.clips.get(s.clipId), d = document.createElement('div');
     const esSel = SEL.tipo === 'clip' && i === R.sel; d.className = `tl-seg ${s.parte}${esSel ? ' sel' : ''}`; d.dataset.i = i; d.style.width = Math.max(8, durSeg(s) * px) + 'px';
-    if (c?.mini) d.style.backgroundImage = `url(${c.mini})`;
     d.innerHTML = `<span>${NOMBRE_PARTE[s.parte]} · ${fmt(durSeg(s))}s</span>${esSel ? '<i class="asa izq" data-asa="izq"></i><i class="asa der" data-asa="der"></i>' : ''}`;
     fila.appendChild(d);
+    if (!pintarTira(d, s, px)) { if (c?.mini) d.style.backgroundImage = `url(${c.mini})`; if (!R.exporting) pedirTira(s.clipId); }
   });
   const mas = crear('button', { className: 'tl-mas', title: 'Añadir clip', innerHTML: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>' }); mas.type = 'button'; mas.dataset.a = 'add-clip'; fila.append(mas);
   // regla de segundos
@@ -1138,12 +1171,83 @@ function dibujarEditor() {
   const mus = $('#tl-cancion'); mus.innerHTML = ''; mus.style.width = ancho + 'px'; mus.classList.toggle('sel', SEL.tipo === 'musica' && !!R.musica); mus.classList.toggle('vacia', !R.musica);
   if (R.musica) {
     mus.insertAdjacentHTML('beforeend', '<span class="nombre"></span>'); mus.firstChild.textContent = R.musica.nombre;
-    const sc = inicioShowcase();
+    const sc = inicioDrop();
     if (R.musica.drop != null && sc != null && R.total) { const m = document.createElement('div'); m.className = 'drop'; m.style.left = (sc * px) + 'px'; mus.appendChild(m); }
+    if (R.total) { pintarOndaPista(mus, ancho, px); pintarPinDrop(mus, px); }
   } else mus.innerHTML = '<span class="tl-vacia">＋ Agregar canción</span>';
   $('#pos').max = R.total || 1;
   $('#btn-play').disabled = !P.segs.length; $('#btn-exportar').disabled = !P.segs.length; $('#vacio').hidden = P.segs.length > 0;
   dibujarSeg(); requestAnimationFrame(() => sincronizarTimeline(true));
+}
+/* Tira de fotogramas de cada clip: se sacan en segundo plano, uno por clip a la vez, y quedan en memoria. */
+const TIRAS = new Map(), tiraPend = new Set(); let tiraCola = Promise.resolve(), tiraRedibujo = 0;
+function pedirTira(clipId) {
+  if (TIRAS.has(clipId) || tiraPend.has(clipId)) return; tiraPend.add(clipId);
+  tiraCola = tiraCola.then(() => sacarTira(clipId)).catch(() => null).then((t) => {
+    tiraPend.delete(clipId); TIRAS.set(clipId, t || null);
+    if (t && P && document.body.classList.contains('en-editor')) { clearTimeout(tiraRedibujo); tiraRedibujo = setTimeout(() => { if (!R.exporting && P) dibujarEditor(); }, 150); }
+  });
+}
+async function sacarTira(clipId) {
+  const c = await infoClip(clipId); if (!c) return null;
+  const v = document.createElement('video'); v.muted = true; v.playsInline = true; v.preload = 'auto'; v.src = c.url;
+  const espera = (ev, ms) => new Promise((res) => { const ok = () => { clearTimeout(h); v.removeEventListener(ev, ok); res(true); }; const h = setTimeout(() => { v.removeEventListener(ev, ok); res(false); }, ms); v.addEventListener(ev, ok); });
+  try {
+    if (v.readyState < 2 && !(await espera('loadeddata', 6000))) return null;
+    const dur = v.duration || c.dur || 0; if (!dur || !isFinite(dur) || !v.videoWidth) return null;
+    const paso = Math.max(0.5, dur / 36), n = Math.max(1, Math.ceil(dur / paso)), fw = 54, fh = 96, frames = [];
+    for (let i = 0; i < n; i++) {
+      v.currentTime = Math.min(dur - 0.05, i * paso + paso / 2);
+      if (!(await espera('seeked', 2500))) break;
+      const k = document.createElement('canvas'); k.width = fw; k.height = fh; const g = k.getContext('2d');
+      const e = Math.max(fw / v.videoWidth, fh / v.videoHeight), dw = v.videoWidth * e, dh = v.videoHeight * e;
+      g.fillStyle = '#000'; g.fillRect(0, 0, fw, fh); g.drawImage(v, (fw - dw) / 2, (fh - dh) / 2, dw, dh); frames.push(k);
+    }
+    return frames.length ? { frames, paso, dur } : null;
+  } finally { v.removeAttribute('src'); v.load(); URL.revokeObjectURL(c.url); }
+}
+/** Pinta en el clip de la línea de tiempo los fotogramas del tramo que usa (respeta recorte y velocidad). */
+function pintarTira(d, s, px) {
+  const t = TIRAS.get(s.clipId); if (!t) return false;
+  const w = Math.max(8, durSeg(s) * px), h = d.clientHeight || 58, dpr = Math.min(2, devicePixelRatio || 1);
+  const k = document.createElement('canvas'); k.className = 'tl-fotos'; k.width = Math.max(1, Math.min(8192, Math.ceil(w * dpr))); k.height = Math.ceil(h * dpr);
+  const g = k.getContext('2d'); g.scale(k.width / w, dpr);
+  const tw = h * 9 / 16;
+  for (let x = 0; x < w; x += tw) { const ts = s.ini + ((x + tw / 2) / px) * s.vel; g.drawImage(t.frames[clamp(Math.floor(ts / t.paso), 0, t.frames.length - 1)], x, 0, tw + 0.5, h); }
+  d.prepend(k); return true;
+}
+/* Forma de onda de la canción alineada con el video (con el mismo desfase con que suena). */
+function picosCancion(m) {
+  if (m.picosTl) return m.picosTl;
+  const d = m.buffer.getChannelData(0), por = 50, paso = m.buffer.sampleRate / por, n = Math.ceil(m.buffer.duration * por), out = new Float32Array(n);
+  let top = 0;
+  for (let i = 0; i < n; i++) { let mx = 0; const b = Math.min(d.length, Math.floor((i + 1) * paso)); for (let j = Math.floor(i * paso); j < b; j += 8) { const v = Math.abs(d[j]); if (v > mx) mx = v; } out[i] = mx; if (mx > top) top = mx; }
+  if (top > 0) for (let i = 0; i < n; i++) out[i] /= top;
+  return (m.picosTl = out);
+}
+function pintarOndaPista(mus, ancho, px) {
+  const m = R.musica; if (!m?.buffer) return;
+  const pk = picosCancion(m), h = 42, dpr = Math.min(2, devicePixelRatio || 1), des = desfaseMusica(), fin = m.buffer.duration;
+  const k = document.createElement('canvas'); k.className = 'onda'; k.style.width = ancho + 'px';
+  k.width = Math.max(1, Math.min(8192, Math.ceil(ancho * dpr))); k.height = h * dpr;
+  const g = k.getContext('2d'); g.scale(k.width / ancho, dpr); g.fillStyle = 'rgba(94,234,212,.6)';
+  for (let x = 0; x < ancho; x += 4) {
+    const t0 = x / px + des, t1 = (x + 3) / px + des; if (t1 < 0 || t0 > fin) continue;
+    let v = 0; for (let i = Math.max(0, Math.floor(t0 * 50)), b = Math.min(pk.length - 1, Math.ceil(t1 * 50)); i <= b; i++) if (pk[i] > v) v = pk[i];
+    const bh = Math.max(1.5, v * (h - 10)); g.fillRect(x, (h - bh) / 2, 3, bh);
+  }
+  mus.prepend(k);
+}
+/** Pin amarillo del drop: arrastrarlo afina dónde cae; tocarlo lleva ahí; dos toques abren el Drop Editor. Sin drop marcado, un pin hueco invita a marcarlo. */
+function pintarPinDrop(mus, px) {
+  const m = R.musica, sc = inicioShowcase();
+  if (m.drop == null) {
+    const b = crear('button', { className: 'pin-drop fantasma', title: 'Marcar el drop de esta canción en el Drop Editor', innerHTML: '<b>＋ Drop</b>' });
+    b.type = 'button'; b.dataset.pin = 'nuevo'; b.style.left = ((sc ?? 0) * px) + 'px'; mus.append(b); return;
+  }
+  const t = m.drop - desfaseMusica(); if (t < 0 || t > R.total) return;
+  const b = crear('button', { className: 'pin-drop' + (P.music.ajusteDrop ? ' ajustado' : ''), title: 'Drop: arrástralo para afinar dónde cae · tócalo para ir · dos toques abren el Drop Editor', innerHTML: '<b>Drop</b>' });
+  b.type = 'button'; b.dataset.pin = 'drop'; b.style.left = (t * px) + 'px'; mus.append(b);
 }
 const tlScroll = $('#tl-scroll'); let tlProg = -1, tlUsuario = false, tlTimer = 0, tlPend = false;
 function sincronizarTimeline(forzar = false) {
@@ -1157,10 +1261,32 @@ tlScroll.addEventListener('scroll', () => {
   R.tObj = clamp(tlScroll.scrollLeft / R.px, 0, Math.max(0, R.total - 0.01));
   if (!tlPend) { tlPend = true; requestAnimationFrame(async () => { tlPend = false; await irA(R.tObj); }); }
 }, { passive: true });
-$('#tl-cancion').addEventListener('click', () => { if (!R.musica) { activarPestana('audio'); abrirHoja('Audio'); return; } seleccionar(SEL.tipo === 'musica' ? null : 'musica', 'musica'); });
+$('#tl-cancion').addEventListener('pointerdown', (e) => {
+  const b = e.target.closest('.pin-drop'); if (!b || !R.musica || !P) return;
+  e.preventDefault(); e.stopPropagation(); pausar();
+  if (b.dataset.pin === 'nuevo') return; // el clic abre el Drop Editor
+  const x0 = e.clientX, sc = inicioShowcase(), conShowcase = sc != null, base = conShowcase ? (P.music.ajusteDrop || 0) : (P.music.start || 0), t0 = parseFloat(b.style.left) / R.px;
+  let movio = false; b.setPointerCapture(e.pointerId); b.classList.add('arrastrando');
+  const mover = (ev) => {
+    const dx = ev.clientX - x0; if (!movio && Math.abs(dx) < 4) return; movio = true;
+    const ds = dx / R.px;
+    if (conShowcase) { let a = clamp(base + ds, -3, 3); if (Math.abs(a) < 0.06) a = 0; P.music.ajusteDrop = +a.toFixed(2); b.style.left = (clamp(sc + a, 0, R.total) * R.px) + 'px'; b.classList.toggle('ajustado', !!P.music.ajusteDrop); }
+    else { const t = clamp(t0 + ds, 0, Math.min(R.total, R.musica.drop)); P.music.start = +(R.musica.drop - t).toFixed(2); b.style.left = (t * R.px) + 'px'; }
+  };
+  const soltar = () => {
+    b.removeEventListener('pointermove', mover); b.removeEventListener('pointerup', soltar); b.removeEventListener('pointercancel', soltar); b.classList.remove('arrastrando');
+    const irDrop = () => irA(clamp(R.musica.drop - desfaseMusica(), 0, Math.max(0, R.total - 0.01)));
+    if (movio) { guardarProyecto(); dibujarEditor(); if (pestana === 'audio') dibujarAudio(); irDrop(); return; }
+    const ah = Date.now(); if (ah - (R.pinUlt || 0) < 350) { R.pinUlt = 0; abrirEnDrop(R.musica.libId); return; }
+    R.pinUlt = ah; irDrop();
+  };
+  b.addEventListener('pointermove', mover); b.addEventListener('pointerup', soltar); b.addEventListener('pointercancel', soltar);
+}, true);
+$('#tl-cancion').addEventListener('click', (e) => { const pin = e.target.closest('.pin-drop'); if (pin) { if (pin.dataset.pin === 'nuevo' && R.musica) abrirEnDrop(R.musica.libId); return; } if (!R.musica) { activarPestana('audio'); abrirHoja('Audio'); return; } seleccionar(SEL.tipo === 'musica' ? null : 'musica', 'musica'); });
 $('#tl-contenido').addEventListener('click', (e) => { if (e.target.id === 'tl-contenido' || e.target.id === 'tl-regla' || e.target.closest('#tl-regla')) seleccionar(null); });
 // zoom de la línea de tiempo: pellizcar con dos dedos, o Ctrl + rueda en la computadora
 function zoomTimeline(f) { R.zoomTl = clamp((R.zoomTl || 1) * f, 0.2, 4); dibujarEditor(); }
+$('#tl-zoom').addEventListener('click', (e) => { const b = e.target.closest('[data-zoom]'); if (b && P) zoomTimeline(+b.dataset.zoom > 0 ? 1.4 : 1 / 1.4); });
 tlScroll.addEventListener('wheel', (e) => { if (!e.ctrlKey && !e.metaKey) return; e.preventDefault(); zoomTimeline(e.deltaY < 0 ? 1.12 : 1 / 1.12); }, { passive: false });
 let pinza = 0;
 tlScroll.addEventListener('touchstart', (e) => { if (e.touches.length === 2) pinza = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY); }, { passive: true });
@@ -1496,11 +1622,12 @@ async function dibujarAudio() {
   const m = R.musica; $('#caja-musica').hidden = !m;
   if (!m) { $('#info-musica').textContent = 'Sin canción.'; return; }
   $('#info-musica').textContent = `${m.nombre} · ${fmt(m.buffer.duration)} s`;
-  const sc = inicioShowcase();
+  const sc = inicioDrop(), aj = P.music.ajusteDrop || 0;
   let nota = '';
   if (m.drop == null) nota = 'Esta canción no tiene drop marcado: suena desde el segundo que elijas. Márcalo en la sección Drop para sincronizarla.';
   else if (sc == null) nota = 'No hay clip de showcase: la canción suena desde el segundo que elijas.';
-  else nota = `El drop (segundo ${fmt(m.drop)} de la canción) cae justo al empezar el showcase, en el segundo ${fmt(sc)} del video.`;
+  else nota = aj ? `El drop (segundo ${fmt(m.drop)} de la canción) cae en el segundo ${fmt(sc)} del video: ${fmt(Math.abs(aj))} s ${aj > 0 ? 'después' : 'antes'} del showcase (ajustado con el pin amarillo).`
+    : `El drop (segundo ${fmt(m.drop)} de la canción) cae justo al empezar el showcase, en el segundo ${fmt(sc)} del video.`;
   $('#nota-drop').textContent = nota; $('#caja-mus-ini').hidden = m.drop != null && sc != null;
 }
 $('#sel-cancion').onchange = async (e) => { pausar(); await ponerMusica(e.target.value || null); dibujarAudio(); dibujarEditor(); guardarProyecto(); };
@@ -2111,7 +2238,7 @@ function aplicarTema(t) {
   guardar('ev_tema', t);
   const real = t === 'sistema' ? (matchMedia('(prefers-color-scheme: dark)').matches ? 'oscuro' : 'claro') : t;
   document.documentElement.dataset.tema = real;
-  $('meta[name="theme-color"]').content = real === 'oscuro' ? '#0d1017' : '#f5f8ff';
+  $('meta[name="theme-color"]').content = real === 'oscuro' ? '#09090b' : '#f5f8ff';
   for (const b of $$('#tema button')) b.classList.toggle('activa', b.dataset.t === t);
 }
 $('#tema').addEventListener('click', (e) => { if (e.target.dataset.t) aplicarTema(e.target.dataset.t); });
@@ -2216,7 +2343,7 @@ espejoRecuperar().then((n) => {
   if (n && !sessionStorage.getItem('ev_espejo_ya')) { sessionStorage.setItem('ev_espejo_ya', '1'); location.reload(); } else espejoGuardar();
 });
 if (navigator.storage?.persist) navigator.storage.persist().catch(() => {});
-aplicarTema(leer('ev_tema', 'sistema'));
+aplicarTema(leer('ev_tema', 'oscuro'));
 cargarAvatares();
 mostrar('inicio');
 requestAnimationFrame(cuadro);
@@ -2288,17 +2415,25 @@ const esEscritorio = () => matchMedia('(min-width: 1000px)').matches;
 function abrirHoja(titulo) { if (titulo) $('#hoja-titulo').textContent = titulo; document.body.classList.add('hoja-abierta'); }
 function cerrarHoja() { document.body.classList.remove('hoja-abierta'); }
 $('#hoja-cerrar').onclick = cerrarHoja;
-$('.barra-herr').addEventListener('click', (e) => {
+function abrirCajonHerr(si) {
+  $('#herr-mas').hidden = !si; document.body.classList.toggle('cajon-abierto', si);
+  $('.barra-herr [data-a="mas"]')?.setAttribute('aria-expanded', String(si));
+}
+function alTocarHerr(e) {
   const b = e.target.closest('.herr'); if (!b) return;
+  if (b.dataset.a === 'mas') { abrirCajonHerr($('#herr-mas').hidden); return; }
+  abrirCajonHerr(false);
   if (b.dataset.a === 'add-clip') { $('#btn-add-clip').click(); return; }
   if (b.dataset.tab === 'clip' && !b.dataset.foco && P?.segs.length) { const i = Math.max(0, R.starts.findLastIndex((x) => x <= R.t + 1e-3)); R.sel = i; seleccionar('clip', P.segs[i].id); return; }
   if (b.dataset.tab === 'textos' && !b.dataset.foco) { seleccionar('menu-texto', 'menu'); return; }
   activarPestana(b.dataset.tab); abrirHoja($('span', b).textContent);
-  for (const x of $$('.barra-herr .herr')) x.classList.toggle('activa', x === b);
+  for (const x of $$('.barra-herr .herr, .cajon-herr .herr')) x.classList.toggle('activa', x === b);
   const f = b.dataset.foco && $(b.dataset.foco);
   if (f) setTimeout(() => f.scrollIntoView({ block: 'center', behavior: 'smooth' }), 60); else $('#hoja').scrollTop = 0;
-});
-const irAExportar = () => { activarPestana('exportar'); abrirHoja('Exportar'); for (const x of $$('.barra-herr .herr')) x.classList.toggle('activa', x.dataset.tab === 'exportar'); };
+}
+$('.barra-herr').addEventListener('click', alTocarHerr); $('#herr-mas').addEventListener('click', alTocarHerr);
+document.addEventListener('pointerdown', (e) => { if (!$('#herr-mas').hidden && !e.target.closest('#herr-mas, [data-a="mas"]')) abrirCajonHerr(false); }, true);
+const irAExportar = () => { abrirCajonHerr(false); activarPestana('exportar'); abrirHoja('Exportar'); for (const x of $$('.barra-herr .herr, .cajon-herr .herr')) x.classList.toggle('activa', x.dataset.tab === 'exportar'); };
 $('#btn-ed-exportar').onclick = irAExportar; $('#ed-calidad').onclick = irAExportar;
 const NOMBRE_CALIDAD = { 480: '480p', 720: '720p', 1080: '1080p', 1440: '2K', 2160: '4K' };
 setInterval(() => { if (P && document.body.classList.contains('en-editor')) $('#ed-calidad').textContent = NOMBRE_CALIDAD[P.calidad] || (P.calidad + 'p'); }, 700);
@@ -2344,6 +2479,8 @@ const IC = {
   vel: '<path d="M12 14l4-4"/><path d="M3.3 17a9 9 0 1 1 17.4 0"/>',
   vol: '<path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/>',
   dup: '<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16V5a2 2 0 0 1 2-2h11"/>',
+  centrar: '<path d="M12 3v18M3 12h18"/><rect x="7" y="7" width="10" height="10" rx="2"/>',
+  enderezar: '<path d="M3 12a9 9 0 1 0 3-6.7"/><path d="M3 4v5h5"/><path d="M12 8v4l2 2"/>',
   borrar: '<path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14M10 11v5M14 11v5"/>',
   cambiar: '<path d="M17 2l4 4-4 4"/><path d="M3 12v-2a4 4 0 0 1 4-4h14M7 22l-4-4 4-4"/><path d="M21 12v2a4 4 0 0 1-4 4H3"/>',
   parte: '<path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.5"/>',
@@ -2369,13 +2506,14 @@ const ACCIONES = {
   clip: [['dividir', 'Dividir'], ['vel', 'Velocidad'], ['vol', 'Volumen'], ['parte', 'Parte'], ['cambiar', 'Reemplazar'], ['dup', 'Duplicar'], ['zoom', 'Zoom'], ['sonido', 'Sonido'], ['separar', 'Separar voz'], ['izq', 'Mover'], ['der', 'Mover'], ['mas', 'Más'], ['borrar', 'Borrar']],
   texto: [['editar', 'Editar'], ['fuente', 'Fuente'], ['estilo', 'Estilo'], ['anim', 'Animación'], ['tamano', 'Tamaño'], ['dividir', 'Dividir'], ['dup', 'Duplicar'], ['ajustes', 'Ajustes'], ['borrar', 'Borrar']],
   musica: [['vol', 'Volumen'], ['cambiar', 'Reemplazar'], ['inicio', 'Inicio'], ['borrar', 'Quitar']],
+  sobre: [['ajustes', 'Ajustes'], ['centrar', 'Centrar'], ['enderezar', 'Enderezar'], ['borrar', 'Quitar']],
   'menu-texto': [['nuevo', 'Agregar texto'], ['subt', 'Subtítulos'], ['coment', 'Comentario'], ['caption', 'Caption'], ['ideas', 'Ideas y lista']],
 };
 const svgIc = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k] || ''}</svg>`;
 const capaSel = () => (SEL.tipo === 'texto' ? P?.texts.find((x) => x.id === SEL.id) : null);
 function seleccionar(tipo, id = null) {
   if (tipo && !P) return;
-  SEL.tipo = tipo; SEL.id = tipo ? id : null; cerrarAjuste();
+  SEL.tipo = tipo; SEL.id = tipo ? id : null; cerrarAjuste(); if (tipo) abrirCajonHerr(false);
   document.body.classList.toggle('con-sel', !!tipo); $('#barra-sel').hidden = !tipo;
   if (tipo) {
     $('#sel-acciones').innerHTML = ACCIONES[tipo].map(([k, n]) => `<button class="herr${k === 'borrar' ? ' peligro' : ''}" type="button" data-acc="${k}">${svgIc(k)}<span>${n}</span></button>`).join('');
@@ -2447,6 +2585,14 @@ $('#sel-acciones').addEventListener('click', async (e) => {
     if (a === 'borrar') { await ponerMusica(null); dibujarAudio(); guardarProyecto(); seleccionar(null); }
     return;
   }
+  if (SEL.tipo === 'sobre') {
+    const z = P.sobre?.[R.sobreSel]; if (!z) { seleccionar(null); return; }
+    if (a === 'ajustes') { activarPestana('extras'); abrirHoja('Superponer'); dibujarExtras(); }
+    if (a === 'centrar') { const o = R.sobre.get(z.id); if (o) { const r = rectSobre(z, o); z.x = +(50 - z.w / 2).toFixed(1); z.y = +(50 - r.h / H * 50).toFixed(1); } guardarProyecto(); }
+    if (a === 'enderezar') { z.rot = 0; guardarProyecto(); }
+    if (a === 'borrar') { P.sobre.splice(R.sobreSel, 1); R.sobreSel = -1; await prepararSobre(); guardarProyecto(); seleccionar(null); }
+    return;
+  }
   if (SEL.tipo === 'menu-texto') {
     seleccionar(null);
     if (a === 'nuevo') $('#btn-add-texto').click();
@@ -2455,44 +2601,117 @@ $('#sel-acciones').addEventListener('click', async (e) => {
     if (a === 'ideas') { activarPestana('textos'); abrirHoja('Texto'); }
   }
 });
-// Tocar un texto sobre el video: lo selecciona; arrastrarlo lo mueve (se imanta al centro); la esquina lo agranda; tocarlo otra vez lo edita.
+// Visor: tocar un texto o una capa encima del video la selecciona; arrastrarla la mueve (se imanta al centro vertical y horizontal),
+// la esquina la escala, el asa de arriba la gira (se imanta a 0°, 90° y 180°) y con dos dedos se escala y gira a la vez.
+// Con ratón: rueda = tamaño, Mayús + rueda = giro. Tocar otra vez (sin arrastrar) un texto seleccionado lo edita.
 (() => {
-  let drag = null, ultimo = { id: null, t: 0 };
+  const ptrs = new Map(); let g = null;
+  const IMAN = 2.2, IMAN_GIRO = 4, capt = (e) => { try { cv.setPointerCapture(e.pointerId); } catch {} };
   const punto = (e) => { const r = cv.getBoundingClientRect(); return { x: (e.clientX - r.left) / r.width * W, y: (e.clientY - r.top) / r.height * H }; };
+  const aLocal = (p, c) => { if (!c.rot) return p; const sn = Math.sin(-c.rot), co = Math.cos(-c.rot), dx = p.x - c.px, dy = p.y - c.py; return { x: c.px + dx * co - dy * sn, y: c.py + dx * sn + dy * co }; };
+  const dentro = (q, c, m) => q.x >= c.x - m && q.x <= c.x + c.w + m && q.y >= c.y - m && q.y <= c.y + c.h + m;
+  const angulo = (a, b) => Math.atan2(b.y - a.y, b.x - a.x);
+  const normal = (d) => ((d + 180) % 360 + 360) % 360 - 180;
+  const iman = (d) => { for (const k of [-180, -90, 0, 90, 180]) if (Math.abs(d - k) < IMAN_GIRO) return k === -180 ? 180 : k; return d; };
+  function cajaSobre(i) {
+    const z = P?.sobre?.[i], o = z && R.sobre.get(z.id); if (!o || z.forma === 'completo' || !activaEn(z, R.t)) return null;
+    const r = rectSobre(z, o); return { ...r, rot: (z.rot || 0) * Math.PI / 180, px: r.x + r.w / 2, py: r.y + r.h / 2 };
+  }
+  function objeto() {
+    if (SEL.tipo === 'texto') { const L = capaSel(), c = L && R.cajas?.get(L.id); return c ? { tipo: 'texto', L, c } : null; }
+    if (SEL.tipo === 'sobre') { const c = cajaSobre(R.sobreSel); return c ? { tipo: 'sobre', z: P.sobre[R.sobreSel], c } : null; }
+    return null;
+  }
+  const rotDe = (o) => (o.tipo === 'texto' ? o.L.rot : o.z.rot) || 0;
+  const ponerRot = (o, d) => { const v = +normal(d).toFixed(1); if (o.tipo === 'texto') o.L.rot = v; else o.z.rot = v; R.angulo = v; };
+  const tamDe = (o) => (o.tipo === 'texto' ? o.L.size : o.z.w);
+  function ponerTam(o, v) {
+    if (o.tipo === 'texto') { o.L.size = Math.round(clamp(v, 16, 220)); return; }
+    const z = o.z, c = o.c, w = +clamp(v, 8, 100).toFixed(1), hP = w * (c.h / c.w) * W / H; // la capa crece desde su centro
+    z.w = w; z.x = +(c.px / W * 100 - w / 2).toFixed(1); z.y = +(c.py / H * 100 - hP / 2).toFixed(1);
+  }
+  function terminar() {
+    const d = g; g = null; R.guiaV = R.guiaH = false; R.angulo = null; if (!d) return;
+    if (d.modo !== 'mover' || d.movio) { guardarProyecto(); if (d.obj.tipo === 'texto') dibujarListaTextos(); else if (pestana === 'extras') dibujarExtras(); return; }
+    if (d.obj.tipo === 'texto' && d.yaSel) abrirEditorTexto(d.obj.L, false);
+  }
   cv.addEventListener('pointerdown', (e) => {
     if (!P || R.exporting || !R.cajas) return;
-    if (document.body.classList.contains('hoja-abierta') && ['tapar', 'extras'].includes(pestana)) return;
-    const p = punto(e), c0 = SEL.tipo === 'texto' && R.cajas.get(SEL.id);
-    if (c0 && Math.hypot(p.x - (c0.x + c0.w + 10), p.y - (c0.y + c0.h + 10)) < 44) {
-      const L = capaSel(); e.stopImmediatePropagation(); pausar();
-      drag = { modo: 'escala', L, size0: L.size, d0: Math.max(20, Math.hypot(p.x - (c0.x + c0.w / 2), p.y - (c0.y + c0.h / 2))), cx: c0.x + c0.w / 2, cy: c0.y + c0.h / 2 };
-      cv.setPointerCapture(e.pointerId); return;
+    const abierta = document.body.classList.contains('hoja-abierta');
+    if (abierta && pestana === 'tapar') return;
+    const p = punto(e); ptrs.set(e.pointerId, p);
+    if (ptrs.size === 2 && g?.obj) { // segundo dedo: escalar y girar a la vez
+      e.stopImmediatePropagation(); capt(e);
+      const [a, b] = [...ptrs.values()], o = g.obj;
+      g = { modo: 'gesto', obj: o, d0: Math.max(10, Math.hypot(b.x - a.x, b.y - a.y)), a0: angulo(a, b), tam0: tamDe(o), rot0: rotDe(o) }; return;
     }
+    if (ptrs.size > 2) return;
+    const o = objeto();
+    if (o) {
+      const c = o.c, q = aLocal(p, c);
+      if (Math.hypot(q.x - (c.x + c.w + 10), q.y - (c.y + c.h + 10)) < 44) {
+        e.stopImmediatePropagation(); pausar(); capt(e);
+        g = { modo: 'escala', obj: o, tam0: tamDe(o), d0: Math.max(20, Math.hypot(p.x - c.px, p.y - c.py)) }; return;
+      }
+      if (Math.hypot(q.x - (c.x + c.w / 2), q.y - (c.y - 10 - ASA_GIRO)) < 40) {
+        e.stopImmediatePropagation(); pausar(); capt(e);
+        g = { modo: 'rotar', obj: o, a0: angulo({ x: c.px, y: c.py }, p), rot0: rotDe(o) }; R.angulo = rotDe(o); return;
+      }
+    }
+    // ¿qué hay bajo el dedo? Primero los textos (van encima), luego las capas superpuestas
     let hit = null;
-    for (const [id, c] of [...R.cajas].reverse()) if (p.x >= c.x - 14 && p.x <= c.x + c.w + 14 && p.y >= c.y - 14 && p.y <= c.y + c.h + 14) { hit = id; break; }
-    if (!hit) { if (SEL.tipo && !document.body.classList.contains('hoja-abierta')) seleccionar(null); return; }
-    e.stopImmediatePropagation(); pausar();
-    const L = P.texts.find((x) => x.id === hit), yaSel = SEL.tipo === 'texto' && SEL.id === hit;
-    const doble = ultimo.id === hit && Date.now() - ultimo.t < 350; ultimo = { id: hit, t: Date.now() };
-    if (doble) { abrirEditorTexto(L, false); return; }
-    if (!yaSel) seleccionar('texto', hit);
-    drag = { modo: 'mover', L, p0: p, x0: L.x ?? 50, y0: L.y, movio: false, yaSel };
-    cv.setPointerCapture(e.pointerId);
+    for (const [id, c] of [...R.cajas].reverse()) if (dentro(aLocal(p, c), c, 14)) { hit = { tipo: 'texto', id }; break; }
+    if (!hit) for (let i = (P.sobre?.length || 0) - 1; i >= 0; i--) { const c = cajaSobre(i); if (c && dentro(aLocal(p, c), c, 8)) { hit = { tipo: 'sobre', i }; break; } }
+    if (!hit) { ptrs.delete(e.pointerId); if (SEL.tipo && !abierta) seleccionar(null); return; }
+    e.stopImmediatePropagation(); pausar(); capt(e);
+    if (hit.tipo === 'texto') {
+      const L = P.texts.find((x) => x.id === hit.id), yaSel = SEL.tipo === 'texto' && SEL.id === hit.id; // tocarlo ya seleccionado (sin arrastrar) lo edita
+      if (!yaSel) seleccionar('texto', hit.id);
+      g = { modo: 'mover', obj: { tipo: 'texto', L, c: R.cajas.get(hit.id) }, p0: p, x0: L.x ?? 50, y0: L.y, movio: false, yaSel };
+    } else {
+      const z = P.sobre[hit.i], c = cajaSobre(hit.i), yaSel = SEL.tipo === 'sobre' && R.sobreSel === hit.i;
+      R.sobreSel = hit.i; if (!yaSel) seleccionar('sobre', z.id);
+      if (pestana === 'extras' && abierta) dibujarExtras();
+      g = { modo: 'mover', obj: { tipo: 'sobre', z, c }, p0: p, x0: z.x, y0: z.y, movio: false };
+    }
   }, true);
   cv.addEventListener('pointermove', (e) => {
-    if (!drag) return; const p = punto(e), L = drag.L;
-    if (drag.modo === 'escala') { L.size = Math.round(clamp(drag.size0 * Math.hypot(p.x - drag.cx, p.y - drag.cy) / drag.d0, 16, 220)); return; }
-    const dx = (p.x - drag.p0.x) / W * 100, dy = (p.y - drag.p0.y) / H * 100;
-    if (!drag.movio && Math.hypot(dx, dy) < 1.2) return; drag.movio = true;
-    let x = clamp(drag.x0 + dx, 8, 92); R.guiaV = Math.abs(x - 50) < 2.2; if (R.guiaV) x = 50;
-    L.x = +x.toFixed(1); L.y = +clamp(drag.y0 + dy, 4, 96).toFixed(1);
+    if (!ptrs.has(e.pointerId)) return; const p = punto(e); ptrs.set(e.pointerId, p); if (!g) return;
+    const o = g.obj, c = o.c;
+    if (g.modo === 'gesto') {
+      if (ptrs.size < 2) return; const [a, b] = [...ptrs.values()];
+      ponerTam(o, g.tam0 * Math.hypot(b.x - a.x, b.y - a.y) / g.d0);
+      ponerRot(o, iman(normal(g.rot0 + (angulo(a, b) - g.a0) * 180 / Math.PI))); return;
+    }
+    if (g.modo === 'escala') { ponerTam(o, g.tam0 * Math.hypot(p.x - c.px, p.y - c.py) / g.d0); return; }
+    if (g.modo === 'rotar') { ponerRot(o, iman(normal(g.rot0 + (angulo({ x: c.px, y: c.py }, p) - g.a0) * 180 / Math.PI))); return; }
+    const dx = (p.x - g.p0.x) / W * 100, dy = (p.y - g.p0.y) / H * 100;
+    if (!g.movio && Math.hypot(dx, dy) < 1.2) return; g.movio = true;
+    if (o.tipo === 'texto') {
+      let x = clamp(g.x0 + dx, 8, 92), y = clamp(g.y0 + dy, 4, 96);
+      R.guiaV = Math.abs(x - 50) < IMAN; if (R.guiaV) x = 50;
+      R.guiaH = Math.abs(y - 50) < IMAN; if (R.guiaH) y = 50;
+      o.L.x = +x.toFixed(1); o.L.y = +y.toFixed(1);
+    } else {
+      const z = o.z, wP = z.w, hP = c ? c.h / H * 100 : 0; let x = clamp(g.x0 + dx, -20, 95), y = clamp(g.y0 + dy, -10, 95);
+      R.guiaV = Math.abs(x + wP / 2 - 50) < IMAN; if (R.guiaV) x = 50 - wP / 2;
+      R.guiaH = Math.abs(y + hP / 2 - 50) < IMAN; if (R.guiaH) y = 50 - hP / 2;
+      z.x = +x.toFixed(1); z.y = +y.toFixed(1);
+    }
   });
-  const soltar = () => {
-    if (!drag) return; const d = drag; drag = null; R.guiaV = false;
-    if (d.modo === 'escala' || d.movio) { guardarProyecto(); dibujarListaTextos(); return; }
-    if (d.yaSel) abrirEditorTexto(d.L, false);
+  const soltar = (e) => {
+    ptrs.delete(e.pointerId);
+    if (g?.modo === 'gesto' && ptrs.size) { R.angulo = null; guardarProyecto(); g = null; return; } // al levantar un dedo termina el gesto
+    terminar();
   };
   cv.addEventListener('pointerup', soltar); cv.addEventListener('pointercancel', soltar);
+  let ruedaT = 0;
+  cv.addEventListener('wheel', (e) => {
+    const o = P && !R.exporting && objeto(); if (!o) return; e.preventDefault();
+    if (e.shiftKey || e.altKey) ponerRot(o, iman(normal(rotDe(o) + (e.deltaY > 0 ? 3 : -3))));
+    else ponerTam(o, tamDe(o) * (e.deltaY < 0 ? 1.05 : 1 / 1.05));
+    clearTimeout(ruedaT); ruedaT = setTimeout(() => { R.angulo = null; guardarProyecto(); if (o.tipo === 'texto') dibujarListaTextos(); }, 350);
+  }, { passive: false });
 })();
 // tocar el fondo de la vista previa (fuera del video) también quita la selección
 $('#escenario').addEventListener('click', (e) => { if (e.target.id === 'escenario' && SEL.tipo) seleccionar(null); });
