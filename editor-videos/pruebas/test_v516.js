@@ -26,7 +26,7 @@ async function sesion(b, vista, nombre) {
   r.pistaTextos = await p.$$eval('#tl-textos .tl-capa', (xs) => xs.map((x) => x.textContent));
   await p.screenshot({ path: DAT + `v516_${nombre}_editor.png` });
   // Texto: abre la hoja, cambia fuente, estilo, color y añade un emoji
-  await p.click('.barra-herr .herr >> text=Texto'); await p.waitForTimeout(300);
+  await p.click('.barra-herr .herr >> text=Texto'); await p.waitForTimeout(200); await p.click('#sel-acciones [data-acc="ideas"]'); await p.waitForTimeout(300);
   r.hojaVisible = await p.isVisible('#hoja'); r.titulo = await p.textContent('#hoja-titulo');
   await p.selectOption('#lista-textos .tarjeta >> nth=0 >> [data-f="fuente"]', 'tiktok-negra');
   await p.selectOption('#lista-textos .tarjeta >> nth=0 >> [data-f="estilo"]', 'linea');

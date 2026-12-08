@@ -5,6 +5,7 @@
  *  - /{CLAVE}/api/datos  → GET devuelve todo; PUT recibe lo del celular, lo fusiona y devuelve el resultado.
  *  - /{CLAVE}/api/ocr       → POST {imagenes:[dataURL]} → textos que se ven en cada cuadro (Rayos X). IA de Workers AI.
  *  - /{CLAVE}/api/detectar  → POST {audio: WAV en base64} (hasta ~30 s) → letra (Whisper) y canciones candidatas, verificadas con lrclib.net.
+ *  - /{CLAVE}/api/subtitulos → POST {audio: WAV en base64 (hasta ~30 s), idioma?} → frases con su segundo de inicio y fin (Whisper).
  *
  * Datos en KV (binding DATOS, llave "datos"): { moldes: [], textos: [], publicaciones: [], borrados: { id: fecha } }.
  * Binding IA = Workers AI (cuota diaria gratis).
@@ -227,6 +228,26 @@ async function detectarCancion(env, audioB64) {
   return { letra, idioma, candidatos: salida.slice(0, 6) };
 }
 
+/** Subtítulos: Whisper da las frases con su tiempo. Se parten en trozos cortos (máx. ~5 palabras), como los de TikTok. */
+async function subtitular(env, audioB64, idioma) {
+  const pedido = { audio: audioB64, task: 'transcribe', vad_filter: true };
+  if (/^[a-z]{2}$/.test(idioma || '')) pedido.language = idioma;
+  const r = await env.IA.run(MODELO_VOZ, pedido);
+  const out = [];
+  for (const sg of r.segments || []) {
+    const texto = String(sg.text || '').trim(); if (!texto) continue;
+    const palabras = (sg.words || []).filter((w) => String(w.word || '').trim());
+    if (palabras.length > 6) {
+      for (let i = 0; i < palabras.length; i += 5) {
+        const g = palabras.slice(i, i + 5);
+        out.push({ inicio: +g[0].start.toFixed(2), fin: +g[g.length - 1].end.toFixed(2), texto: g.map((w) => String(w.word).trim()).join(' ') });
+      }
+    } else out.push({ inicio: +(+sg.start).toFixed(2), fin: +(+sg.end).toFixed(2), texto });
+  }
+  if (!out.length && String(r.text || '').trim()) out.push({ inicio: 0, fin: 0, texto: String(r.text).trim() });
+  return { texto: String(r.text || '').trim(), idioma: r.transcription_info?.language || idioma || '', segmentos: out };
+}
+
 async function llamar(env, id, nombre, a) {
   const d = await leerDatos(env);
   const buscar = () => { const m = d.moldes.find((x) => x.id === a.id); if (!m) throw new Error(`No existe el molde «${a.id}». Usa listar_moldes.`); return m; };
@@ -318,6 +339,13 @@ export default {
       try { return json(await detectarCancion(env, audio)); } catch (e) { return json({ error: 'No se pudo: ' + String(e.message || e).slice(0, 200) }, 502); }
     }
 
+    if (url.pathname === `${base}/api/subtitulos` && request.method === 'POST') {
+      if (!env.IA) return json({ error: 'Falta la IA en el conector.' }, 501);
+      let b; try { b = await request.json(); } catch { return json({ error: 'JSON no válido' }, 400); }
+      const audio = String(b.audio || '');
+      if (audio.length < 2000 || audio.length > 5_500_000 || !/^[A-Za-z0-9+/=]+$/.test(audio.slice(0, 200))) return json({ error: 'Manda {audio: WAV en base64} de hasta 30 segundos (máx. 4 MB).' }, 400);
+      try { return json(await subtitular(env, audio, b.idioma)); } catch (e) { return json({ error: 'No se pudo: ' + String(e.message || e).slice(0, 200) }, 502); }
+    }
     if (url.pathname !== `${base}/mcp`) return new Response('No encontrado', { status: 404 });
     if (request.method !== 'POST') return new Response('Usa POST (MCP por HTTP)', { status: 405 });
     let body; try { body = await request.json(); } catch { return err(null, 'JSON no válido', -32700); }

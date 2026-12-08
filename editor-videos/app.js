@@ -11,6 +11,7 @@ const cv = $('#cv'), cx = cv.getContext('2d');
 
 /* ---------- utilidades ---------- */
 const fmt = (n) => (Number.isFinite(n) ? n : 0).toFixed(1);
+const reloj = (n) => { n = Math.max(0, Number.isFinite(n) ? n : 0); return `${String(Math.floor(n / 60)).padStart(2, '0')}:${String(Math.floor(n % 60)).padStart(2, '0')}`; };
 const clamp = (v, a, b) => Math.min(b, Math.max(a, v));
 let _espejo = null;
 const guardar = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); _espejo?.(); } catch (e) { /* lleno o bloqueado */ } };
@@ -573,6 +574,7 @@ function capaSimple(L, fam, texto) {
   const anchos = lineas.map((l) => cx.measureText(l).width), maxW = Math.max(...anchos);
   const xc = al === 'left' ? W / 2 - maxW / 2 : al === 'right' ? W / 2 + maxW / 2 : W / 2;
   const xIzq = (w) => (al === 'left' ? xc : al === 'right' ? xc - w : xc - w / 2);
+  R.caja = { x: xIzq(maxW) - size * 0.3, y: top - size * 0.12, w: maxW + size * 0.6, h: bh + size * 0.24 };
   const fondo = L.colorCaja || (contraste(L.color) === '#000000' ? '#ffffff' : '#000000');
   if (e === 'caja' || e === 'semi') {
     const bw = maxW + size * 0.9;
@@ -610,7 +612,7 @@ function capaComentario(L, fam, texto) {
   cx.font = `500 ${size}px ${fam}`;
   const textW = Math.max(nameW, ...lineas.map((l) => cx.measureText(l).width));
   const bw = pad + avD + pad * 0.8 + textW + pad, bh = pad + nameS * 1.3 + lineas.length * lh + pad * 0.7;
-  const x = (W - bw) / 2, y = clamp(H * L.y / 100 - bh / 2, 20, H - bh - 20);
+  const x = (W - bw) / 2, y = clamp(H * L.y / 100 - bh / 2, 20, H - bh - 20); R.caja = { x, y, w: bw, h: bh };
   cx.save(); cx.globalAlpha *= 0.97; rr(x, y, bw, bh, pad); cx.fillStyle = '#ffffff'; cx.fill(); cx.restore();
   const ax = x + pad + avD / 2, ay = y + pad + avD / 2, img = fotoDe(L);
   cx.save(); cx.beginPath(); cx.arc(ax, ay, avD / 2, 0, Math.PI * 2); cx.closePath();
@@ -625,13 +627,51 @@ function capaComentario(L, fam, texto) {
   cx.fillStyle = '#111827'; cx.font = `500 ${size}px ${fam}`;
   lineas.forEach((l, i) => cx.fillText(l, tx, y + pad + nameS * 1.3 + lh * (i + 0.8)));
 }
+/* Animaciones de entrada y salida del texto (como en TikTok/Edits) */
+const ANIM_ENTRADA = [['', 'Ninguna'], ['fade', 'Aparecer'], ['pop', 'Pop'], ['subir', 'Subir'], ['rebote', 'Rebote'], ['maquina', 'Escribir'], ['zoom', 'Acercar']];
+const ANIM_SALIDA = [['', 'Normal'], ['fade', 'Desvanecer'], ['bajar', 'Bajar']];
+const easeOutBack = (x) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * (x - 1) ** 3 + c1 * (x - 1) ** 2; };
+const easeOutCubic = (x) => 1 - (1 - x) ** 3;
+const easeOutBounce = (x) => { const n = 7.5625, d = 2.75; if (x < 1 / d) return n * x * x; if (x < 2 / d) return n * (x -= 1.5 / d) * x + 0.75; if (x < 2.5 / d) return n * (x -= 2.25 / d) * x + 0.9375; return n * (x -= 2.625 / d) * x + 0.984375; };
+function animarCapa(L, t, texto) {
+  const a = L.anim || '', sal = L.animSalida || '', letras = Array.from(texto);
+  const dIn = a === 'maquina' ? clamp(letras.length * 0.045, 0.4, 1.6) : a ? 0.4 : 0.15, dOut = sal ? 0.3 : 0.1;
+  const pi = clamp((t - L.start) / dIn, 0, 1), po = clamp((L.end - t) / dOut, 0, 1);
+  let alfa = a === 'maquina' ? 1 : a === 'pop' || a === 'rebote' || a === 'zoom' ? Math.min(1, pi * 3) : pi, esc = 1, dy = 0;
+  if (a === 'pop') esc = 0.4 + 0.6 * easeOutBack(pi);
+  if (a === 'zoom') esc = 1.6 - 0.6 * easeOutCubic(pi);
+  if (a === 'subir') dy = (1 - easeOutCubic(pi)) * 70;
+  if (a === 'rebote') dy = -(1 - easeOutBounce(pi)) * 110;
+  if (sal === 'bajar') dy += (1 - po) * 70;
+  alfa = Math.min(alfa, po);
+  return { alfa, esc, dy, texto: a === 'maquina' ? letras.slice(0, Math.max(1, Math.ceil(letras.length * pi))).join('') : texto };
+}
+/* Lo seleccionado en el editor (como en CapCut/Edits): un clip, un texto o la canción. */
+const SEL = { tipo: null, id: null };
 function dibujarCapas(t) {
+  R.cajas = new Map();
+  const quieto = !R.playing && !R.exporting; // en pausa el texto se ve entero, para editarlo
   for (const L of P.texts) {
-    const texto = textoDe(L);
+    let texto = textoDe(L);
     if (t < L.start || t >= L.end || !texto) continue;
-    cx.save(); cx.globalAlpha = clamp(Math.min((t - L.start) / 0.15, (L.end - t) / 0.1), 0, 1);
+    const an = quieto ? { alfa: 1, esc: 1, dy: 0, texto } : animarCapa(L, t, texto); texto = an.texto;
+    cx.save(); cx.globalAlpha = clamp(an.alfa, 0, 1);
+    const ox = ((L.x ?? 50) - 50) / 100 * W; if (ox) cx.translate(ox, 0);
+    if (an.esc !== 1 || an.dy) { const cy = H * L.y / 100; cx.translate(W / 2, cy + an.dy); cx.scale(an.esc, an.esc); cx.translate(-W / 2, -cy); }
     const fam = FUENTES[L.fuente] || FUENTES.sans; cargarFuente(L.fuente || 'sans');
-    if (L.kind === 'comentario') capaComentario(L, fam, texto); else capaSimple(L, fam, texto);
+    R.caja = null; if (L.kind === 'comentario') capaComentario(L, fam, texto); else capaSimple(L, fam, texto);
+    cx.restore();
+    if (R.caja) R.cajas.set(L.id, { x: R.caja.x + ox, y: R.caja.y + an.dy, w: R.caja.w, h: R.caja.h });
+  }
+  if (R.exporting) return;
+  if (R.guiaV) { cx.save(); cx.strokeStyle = '#25f4ee'; cx.lineWidth = 3; cx.setLineDash([14, 10]); cx.beginPath(); cx.moveTo(W / 2, 0); cx.lineTo(W / 2, H); cx.stroke(); cx.restore(); }
+  const c = SEL.tipo === 'texto' && R.cajas.get(SEL.id);
+  if (c) {
+    cx.save(); cx.strokeStyle = '#ffffff'; cx.lineWidth = 3; cx.shadowColor = 'rgba(0,0,0,.5)'; cx.shadowBlur = 6;
+    rr(c.x - 10, c.y - 10, c.w + 20, c.h + 20, 14); cx.stroke();
+    cx.fillStyle = '#ffffff'; cx.beginPath(); cx.arc(c.x + c.w + 10, c.y + c.h + 10, 20, 0, Math.PI * 2); cx.fill();
+    cx.shadowBlur = 0; cx.strokeStyle = '#000'; cx.lineWidth = 3.5; cx.beginPath();
+    const hx = c.x + c.w + 10, hy = c.y + c.h + 10; cx.moveTo(hx - 8, hy - 8); cx.lineTo(hx + 8, hy + 8); cx.moveTo(hx + 1, hy + 8); cx.lineTo(hx + 8, hy + 8); cx.lineTo(hx + 8, hy + 1); cx.moveTo(hx - 1, hy - 8); cx.lineTo(hx - 8, hy - 8); cx.lineTo(hx - 8, hy - 1); cx.stroke();
     cx.restore();
   }
 }
@@ -654,11 +694,10 @@ function cuadro() {
   }
   if (!R.exporting) {
     $('#tiempo').textContent = `${fmt(R.t)} / ${fmt(R.total)}`;
+    $('#t-actual').textContent = reloj(R.t); $('#t-total').textContent = reloj(R.total);
     if (document.activeElement !== $('#pos')) $('#pos').value = R.t;
-    $('#btn-play').textContent = R.playing ? '⏸' : '▶';
-    const tl = $('#timeline'), fila = $('#tl-clips');
-    if (R.total > 0 && fila.scrollWidth) $('#tl-cabezal').style.left = (8 + (R.t / R.total) * fila.scrollWidth) + 'px';
-    void tl;
+    if (R.iconoPlay !== R.playing) { R.iconoPlay = R.playing; $('#btn-play').innerHTML = R.playing ? ICONO_PAUSA : ICONO_PLAY; }
+    sincronizarTimeline();
   }
   requestAnimationFrame(cuadro);
 }
@@ -678,7 +717,7 @@ function nuevaCapa(kind = 'texto', extra = {}) {
   return {
     id: nuevoId('l'), kind, text: kind === 'comentario' ? '¿Dónde lo compro? 😍' : kind === 'caption' ? 'Escribe aquí el caption' : 'Tu texto aquí',
     start: 0, end: Math.min(R.total || 3, 3), y: kind === 'comentario' ? 62 : kind === 'caption' ? 80 : 32, size: kind === 'caption' ? 44 : 64, color: '#ffffff',
-    estilo: kind === 'caption' ? 'caja' : 'contorno', ancho: kind === 'caption' ? 80 : 84, fuente: 'sans', usuario: 'maria_82', avatar: kind === 'comentario' ? 'random' : '', ...extra,
+    estilo: kind === 'caption' ? 'caja' : 'contorno', ancho: kind === 'caption' ? 80 : 84, fuente: P?.fuente || P?.texts?.[0]?.fuente || 'sans', usuario: 'maria_82', avatar: kind === 'comentario' ? 'random' : '', ...extra,
   };
 }
 function segDe(clip, parte, molde) {
@@ -1001,55 +1040,194 @@ function activarPestana(n) {
   if (n === 'extras') dibujarExtras();
 }
 $$('.pestanas button').forEach((b) => { b.onclick = () => activarPestana(b.dataset.tab); });
+const ICONO_PLAY = '<svg viewBox="0 0 24 24" width="26" height="26"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>';
+const ICONO_PAUSA = '<svg viewBox="0 0 24 24" width="26" height="26"><rect x="6" y="4" width="4" height="16" rx="1.2" fill="currentColor"/><rect x="14" y="4" width="4" height="16" rx="1.2" fill="currentColor"/></svg>';
+/* Línea de tiempo como CapCut/Edits: el cabezal queda fijo al centro y las pistas se deslizan por debajo. */
+const pxSeg = () => clamp(64 * (R.zoomTl || 1), 12, 260);
 function dibujarEditor() {
   calcular();
+  const px = pxSeg(); R.px = px; const ancho = Math.max(1, R.total * px);
   const fila = $('#tl-clips'); fila.innerHTML = '';
-  const px = Math.max(26, Math.min(90, 620 / Math.max(R.total, 1))); R.px = px;
   P.segs.forEach((s, i) => {
     const c = R.clips.get(s.clipId), d = document.createElement('div');
-    d.className = `tl-seg ${s.parte}${i === R.sel ? ' sel' : ''}`; d.dataset.i = i; d.style.width = Math.max(34, durSeg(s) * px) + 'px';
-    d.innerHTML = `${c?.mini ? `<img alt="" src="${c.mini}">` : ''}<span>${NOMBRE_PARTE[s.parte]} ${fmt(durSeg(s))}s</span>`;
+    const esSel = SEL.tipo === 'clip' && i === R.sel; d.className = `tl-seg ${s.parte}${esSel ? ' sel' : ''}`; d.dataset.i = i; d.style.width = Math.max(8, durSeg(s) * px) + 'px';
+    if (c?.mini) d.style.backgroundImage = `url(${c.mini})`;
+    d.innerHTML = `<span>${NOMBRE_PARTE[s.parte]} · ${fmt(durSeg(s))}s</span>${esSel ? '<i class="asa izq" data-asa="izq"></i><i class="asa der" data-asa="der"></i>' : ''}`;
     fila.appendChild(d);
   });
-  const mas = crear('button', { className: 'tl-mas', textContent: '＋', title: 'Añadir clip' }); mas.type = 'button'; mas.dataset.a = 'add-clip'; fila.append(mas);
+  const mas = crear('button', { className: 'tl-mas', title: 'Añadir clip', innerHTML: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>' }); mas.type = 'button'; mas.dataset.a = 'add-clip'; fila.append(mas);
+  // regla de segundos
+  const regla = $('#tl-regla'); regla.innerHTML = ''; regla.style.width = ancho + 'px';
+  const paso = px >= 50 ? 1 : px >= 25 ? 2 : px >= 12 ? 5 : 10;
+  for (let x = 0; x <= R.total + 0.001; x += paso / 2) {
+    const m = document.createElement('i'), entero = Math.abs(x / paso - Math.round(x / paso)) < 1e-6;
+    m.className = entero ? 'marca-s' : 'marca-m'; m.style.left = (x * px) + 'px'; if (entero && x > 0) m.dataset.s = `${Math.round(x)}s`; regla.append(m);
+  }
   dibujarPistaTextos();
-  const mus = $('#tl-cancion'); mus.innerHTML = '';
-  mus.style.width = Math.max(100, fila.scrollWidth) + 'px';
+  const mus = $('#tl-cancion'); mus.innerHTML = ''; mus.style.width = ancho + 'px'; mus.classList.toggle('sel', SEL.tipo === 'musica' && !!R.musica); mus.classList.toggle('vacia', !R.musica);
   if (R.musica) {
-    mus.insertAdjacentHTML('beforeend', '<span></span>'); mus.firstChild.textContent = '♪ ' + R.musica.nombre;
+    mus.insertAdjacentHTML('beforeend', '<span class="nombre"></span>'); mus.firstChild.textContent = R.musica.nombre;
     const sc = inicioShowcase();
-    if (R.musica.drop != null && sc != null && R.total) { const m = document.createElement('div'); m.className = 'drop'; m.style.left = (sc / R.total * 100) + '%'; mus.appendChild(m); }
-  } else mus.innerHTML = '<span class="tl-vacia">Sin canción</span>';
+    if (R.musica.drop != null && sc != null && R.total) { const m = document.createElement('div'); m.className = 'drop'; m.style.left = (sc * px) + 'px'; mus.appendChild(m); }
+  } else mus.innerHTML = '<span class="tl-vacia">＋ Agregar canción</span>';
   $('#pos').max = R.total || 1;
   $('#btn-play').disabled = !P.segs.length; $('#btn-exportar').disabled = !P.segs.length; $('#vacio').hidden = P.segs.length > 0;
-  dibujarSeg();
+  dibujarSeg(); requestAnimationFrame(() => sincronizarTimeline(true));
 }
+const tlScroll = $('#tl-scroll'); let tlProg = -1, tlUsuario = false, tlTimer = 0, tlPend = false;
+function sincronizarTimeline(forzar = false) {
+  if (!R.px || (tlUsuario && !forzar)) return; const x = R.t * R.px;
+  if (forzar || Math.abs(tlScroll.scrollLeft - x) > 0.5) { tlProg = x; tlScroll.scrollLeft = x; }
+}
+tlScroll.addEventListener('scroll', () => {
+  if (Math.abs(tlScroll.scrollLeft - tlProg) < 1.5 || R.exporting || !P) return;
+  tlProg = -1; tlUsuario = true; clearTimeout(tlTimer); tlTimer = setTimeout(() => { tlUsuario = false; }, 200);
+  if (R.playing) pausar();
+  R.tObj = clamp(tlScroll.scrollLeft / R.px, 0, Math.max(0, R.total - 0.01));
+  if (!tlPend) { tlPend = true; requestAnimationFrame(async () => { tlPend = false; await irA(R.tObj); }); }
+}, { passive: true });
+$('#tl-cancion').addEventListener('click', () => { if (!R.musica) { activarPestana('audio'); abrirHoja('Audio'); return; } seleccionar(SEL.tipo === 'musica' ? null : 'musica', 'musica'); });
+$('#tl-contenido').addEventListener('click', (e) => { if (e.target.id === 'tl-contenido' || e.target.id === 'tl-regla' || e.target.closest('#tl-regla')) seleccionar(null); });
+// zoom de la línea de tiempo: pellizcar con dos dedos, o Ctrl + rueda en la computadora
+function zoomTimeline(f) { R.zoomTl = clamp((R.zoomTl || 1) * f, 0.2, 4); dibujarEditor(); }
+tlScroll.addEventListener('wheel', (e) => { if (!e.ctrlKey && !e.metaKey) return; e.preventDefault(); zoomTimeline(e.deltaY < 0 ? 1.12 : 1 / 1.12); }, { passive: false });
+let pinza = 0;
+tlScroll.addEventListener('touchstart', (e) => { if (e.touches.length === 2) pinza = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY); }, { passive: true });
+tlScroll.addEventListener('touchmove', (e) => {
+  if (e.touches.length !== 2 || !pinza) return;
+  const d = Math.hypot(e.touches[0].clientX - e.touches[1].clientX, e.touches[0].clientY - e.touches[1].clientY);
+  if (Math.abs(d / pinza - 1) > 0.08) { zoomTimeline(d / pinza); pinza = d; }
+}, { passive: true });
+tlScroll.addEventListener('touchend', () => { pinza = 0; }, { passive: true });
+// recortar arrastrando los bordes blancos del clip seleccionado
+$('#tl-clips').addEventListener('pointerdown', (e) => {
+  const asa = e.target.closest('.asa'); if (!asa) return;
+  e.preventDefault(); e.stopPropagation(); pausar();
+  const d = asa.closest('.tl-seg'), i = +d.dataset.i, s = P.segs[i], dur = R.clips.get(s.clipId)?.dur || s.fin;
+  const x0 = e.clientX, ini0 = s.ini, fin0 = s.fin, lado = asa.dataset.asa; asa.setPointerCapture(e.pointerId); d.classList.add('recortando');
+  const mover = (ev) => {
+    const delta = (ev.clientX - x0) / R.px * s.vel;
+    if (lado === 'izq') s.ini = +clamp(ini0 + delta, 0, s.fin - 0.2).toFixed(2); else s.fin = +clamp(fin0 + delta, s.ini + 0.2, dur).toFixed(2);
+    d.style.width = Math.max(8, durSeg(s) * R.px) + 'px'; $('span', d).textContent = `${NOMBRE_PARTE[s.parte]} · ${fmt(durSeg(s))}s`;
+  };
+  const soltar = async () => {
+    asa.removeEventListener('pointermove', mover); asa.removeEventListener('pointerup', soltar); asa.removeEventListener('pointercancel', soltar);
+    calcular(); dibujarEditor(); guardarProyecto(); await irA(lado === 'izq' ? R.starts[i] + 0.01 : R.starts[i] + Math.max(0, durSeg(s) - 0.05));
+  };
+  asa.addEventListener('pointermove', mover); asa.addEventListener('pointerup', soltar); asa.addEventListener('pointercancel', soltar);
+});
 $('#tl-clips').addEventListener('click', async (e) => {
-  if (e.target.dataset.a === 'add-clip') { $('#btn-add-clip').click(); return; }
+  if (e.target.closest('[data-a="add-clip"]')) { $('#btn-add-clip').click(); return; }
+  if (e.target.closest('.asa')) return;
   const d = e.target.closest('.tl-seg'); if (!d) return;
-  R.sel = +d.dataset.i; pausar(); await irA(R.starts[R.sel] + 0.01); activarPestana('clip'); abrirHoja('Editar'); dibujarEditor();
+  const i = +d.dataset.i; pausar();
+  if (SEL.tipo === 'clip' && R.sel === i) { seleccionar(null); return; }
+  R.sel = i; seleccionar('clip', P.segs[i].id);
+  if (R.t < R.starts[i] || R.t >= R.starts[i] + durSeg(P.segs[i])) await irA(R.starts[i] + 0.01);
 });
 /* Pista de textos: cada texto en su tiempo, como en CapCut/Edits. Al tocarlo se abre su tarjeta. */
 function dibujarPistaTextos() {
   const fila = $('#tl-textos'); if (!fila || !P) return; fila.innerHTML = '';
-  const px = R.px || 40, ancho = Math.max($('#tl-clips').scrollWidth, (R.total || 0) * px);
-  fila.style.width = ancho + 'px';
+  const px = R.px || 64; fila.style.width = Math.max(1, (R.total || 0) * px) + 'px';
+  fila.style.height = '';
   if (!P.texts.length) { fila.innerHTML = '<span class="tl-vacia">＋ Agregar texto</span>'; return; }
-  const total = R.total || 1, carriles = [];
+  const carriles = [];
   for (const L of [...P.texts].sort((a, b) => a.start - b.start)) {
     let k = carriles.findIndex((fin) => fin <= L.start + 0.01); if (k < 0) { k = carriles.length; carriles.push(0); } carriles[k] = L.end;
-    const c = crear('button', { className: 'tl-capa', textContent: (textoDe(L) || L.text || '').split('||')[0] || 'Texto' }); c.type = 'button'; c.dataset.id = L.id;
-    c.style.left = (Math.min(L.start, total) / total * ancho) + 'px'; c.style.width = Math.max(28, (Math.min(L.end, total) - Math.min(L.start, total)) / total * ancho) + 'px';
-    c.style.top = (2 + Math.min(k, 2) * 9) + 'px'; fila.append(c);
+    const c = crear('button', { className: 'tl-capa' + (SEL.tipo === 'texto' && SEL.id === L.id ? ' sel' : ''), textContent: (textoDe(L) || L.text || '').split('||')[0] || 'Texto' }); c.type = 'button'; c.dataset.id = L.id;
+    if (c.classList.contains('sel')) c.insertAdjacentHTML('beforeend', '<i class="asa izq" data-asa="izq"></i><i class="asa der" data-asa="der"></i>');
+    c.style.left = (Math.min(L.start, R.total) * px) + 'px'; c.style.width = Math.max(24, (Math.min(L.end, R.total) - Math.min(L.start, R.total)) * px - 2) + 'px';
+    c.style.top = (k * 32) + 'px';
+    fila.append(c);
   }
+  fila.style.height = (Math.max(1, carriles.length) * 32 - 2) + 'px';
 }
 $('#tl-textos').addEventListener('click', async (e) => {
-  activarPestana('textos'); abrirHoja('Texto');
+  if (R.ignorarClic) return;
   const c = e.target.closest('.tl-capa');
-  if (!c) { if (!P.texts.length) $('#btn-add-texto').click(); return; }
-  const L = P.texts.find((x) => x.id === c.dataset.id); if (L) { pausar(); await irA(L.start + 0.01); }
-  const tj = $(`#lista-textos .tarjeta[data-id="${c.dataset.id}"]`); if (tj) { tj.scrollIntoView({ block: 'start', behavior: 'smooth' }); tj.classList.add('resaltada'); setTimeout(() => tj.classList.remove('resaltada'), 1200); }
+  if (!c) { if (!P.texts.length) $('#btn-add-texto').click(); else seleccionar(null); return; }
+  const L = P.texts.find((x) => x.id === c.dataset.id); if (!L) return;
+  pausar();
+  if (SEL.tipo === 'texto' && SEL.id === L.id) { abrirEditorTexto(L, false); return; }
+  seleccionar('texto', L.id);
+  if (R.t < L.start || R.t >= L.end) await irA(L.start + 0.05);
 });
+// un texto seleccionado se arrastra para moverlo en el tiempo, y sus bordes para alargarlo o acortarlo
+$('#tl-textos').addEventListener('pointerdown', (e) => {
+  const c = e.target.closest('.tl-capa.sel'); if (!c) return;
+  const L = P.texts.find((x) => x.id === c.dataset.id); if (!L) return;
+  const modo = e.target.closest('.asa')?.dataset.asa || 'mover', x0 = e.clientX, s0 = L.start, e0 = L.end; let movio = false;
+  e.preventDefault(); pausar(); c.setPointerCapture(e.pointerId);
+  const mover = (ev) => {
+    if (Math.abs(ev.clientX - x0) > 4) movio = true; if (!movio) return;
+    const d = (ev.clientX - x0) / R.px;
+    if (modo === 'izq') L.start = +clamp(s0 + d, 0, L.end - 0.2).toFixed(2);
+    else if (modo === 'der') L.end = +clamp(e0 + d, L.start + 0.2, R.total).toFixed(2);
+    else { const dur = e0 - s0; L.start = +clamp(s0 + d, 0, Math.max(0, R.total - dur)).toFixed(2); L.end = +(L.start + dur).toFixed(2); }
+    c.style.left = (L.start * R.px) + 'px'; c.style.width = Math.max(24, (L.end - L.start) * R.px - 2) + 'px';
+  };
+  const soltar = () => {
+    c.removeEventListener('pointermove', mover); c.removeEventListener('pointerup', soltar); c.removeEventListener('pointercancel', soltar);
+    if (!movio) return; R.ignorarClic = true; setTimeout(() => { R.ignorarClic = false; }, 60);
+    dibujarPistaTextos(); guardarProyecto(); irA(modo === 'der' ? L.end - 0.05 : L.start + 0.05);
+  };
+  c.addEventListener('pointermove', mover); c.addEventListener('pointerup', soltar); c.addEventListener('pointercancel', soltar);
+});
+function irATarjetaTexto(id) {
+  activarPestana('textos'); abrirHoja('Texto');
+  const tj = $(`#lista-textos .tarjeta[data-id="${id}"]`); if (tj) { setTimeout(() => tj.scrollIntoView({ block: 'start', behavior: 'smooth' }), 60); tj.classList.add('resaltada'); setTimeout(() => tj.classList.remove('resaltada'), 1400); }
+}
+/* ---------- Editor de texto a pantalla completa, como el de TikTok/Instagram ---------- */
+const ORDEN_ESTILOS = [['contorno', 'Borde'], ['linea', 'Fondo'], ['caja', 'Caja'], ['semi', 'Translúcido'], ['sombra', 'Sombra'], ['neon', 'Neón'], ['fino', 'Borde fino'], ['plano', 'Simple']];
+const ET = { L: null, copia: null, nuevo: false };
+function pintarPreviaTexto() {
+  const L = ET.L, ta = $('#et-texto'); if (!L) return;
+  const fam = FUENTES[L.fuente || 'sans'], peso = PESO_FUENTE[L.fuente || 'sans'] ?? 800, e = L.estilo, borde = L.colorContorno || contraste(L.color);
+  const fondo = L.colorCaja || (contraste(L.color) === '#000000' ? '#ffffff' : '#000000');
+  Object.assign(ta.style, { fontFamily: fam, fontWeight: e === 'fino' ? Math.min(peso, 600) : peso, color: e === 'neon' ? '#ffffff' : L.color, textAlign: L.alinear || 'center', background: 'transparent', textShadow: 'none', borderRadius: '12px' });
+  if (e === 'contorno' || e === 'fino') { const w = e === 'fino' ? 1.5 : 3; ta.style.textShadow = [[-1, -1], [1, -1], [-1, 1], [1, 1], [0, -1], [0, 1], [-1, 0], [1, 0]].map(([x, y]) => `${x * w}px ${y * w}px 0 ${borde}`).join(','); }
+  if (e === 'caja' || e === 'linea') ta.style.background = fondo;
+  if (e === 'semi') ta.style.background = fondo + '8c';
+  if (e === 'sombra') ta.style.textShadow = '0 3px 10px rgba(0,0,0,.7)';
+  if (e === 'neon') ta.style.textShadow = `0 0 6px ${L.color}, 0 0 16px ${L.color}, 0 0 32px ${L.color}`;
+  $('#et-estilo').textContent = ORDEN_ESTILOS.find((x) => x[0] === e)?.[1] || 'Estilo';
+  $('#et-alinear').textContent = { left: '⇤', right: '⇥' }[L.alinear] || '≡';
+  for (const b of $$('#et-colores button')) b.classList.toggle('activa', b.dataset.color === L.color);
+  for (const b of $$('#et-fuentes button')) b.classList.toggle('activa', b.dataset.fuente === (L.fuente || 'sans'));
+  for (const b of $$('#et-anim button')) b.classList.toggle('activa', b.dataset.anim === (L.anim || ''));
+}
+function abrirEditorTexto(L, nuevo, foco) {
+  ET.L = L; ET.copia = JSON.stringify(L); ET.nuevo = nuevo; pausar();
+  if (!$('#et-fuentes').childElementCount) {
+    $('#et-colores').innerHTML = PALETA.map((c) => `<button type="button" data-color="${c}" style="background:${c}" aria-label="Color ${c}"></button>`).join('');
+    $('#et-fuentes').innerHTML = LISTA_FUENTES.map(([k, n, f, w]) => `<button type="button" data-fuente="${k}" style="font-family:${f.replace(/"/g, "'")};font-weight:${w}">${n.replace(/ \(.*\)/, '')}</button>`).join('');
+    $('#et-anim').innerHTML = '<span class="et-rotulo">Animación</span>' + ANIM_ENTRADA.map(([k, n]) => `<button type="button" data-anim="${k}">${n}</button>`).join('');
+  }
+  $('#et-texto').value = L.text; $('#editor-texto').hidden = false; document.body.classList.add('editando-texto'); pintarPreviaTexto();
+  setTimeout(() => { if (foco) { $(foco)?.scrollIntoView({ inline: 'center', block: 'nearest' }); $(foco)?.classList.add('destello'); setTimeout(() => $(foco)?.classList.remove('destello'), 900); return; } const ta = $('#et-texto'); ta.focus(); if (nuevo) ta.select(); }, 60);
+}
+function cerrarEditorTexto(guardarCambios) {
+  const L = ET.L; if (!L) return;
+  if (!guardarCambios) { const i = P.texts.findIndex((x) => x.id === L.id); if (ET.nuevo) { if (i >= 0) P.texts.splice(i, 1); } else if (i >= 0) P.texts[i] = JSON.parse(ET.copia); }
+  else if (!L.text.trim()) P.texts = P.texts.filter((x) => x.id !== L.id);
+  const id = L.id; ET.L = null; $('#editor-texto').hidden = true; document.body.classList.remove('editando-texto');
+  if (P.texts.some((x) => x.id === id)) seleccionar('texto', id); else if (SEL.id === id) seleccionar(null);
+  dibujarListaTextos(); dibujarPistaTextos(); guardarProyecto();
+}
+$('#et-texto').addEventListener('input', (e) => { if (ET.L) { ET.L.text = e.target.value; guardarProyecto(); } });
+$('#et-listo').onclick = () => cerrarEditorTexto(true);
+$('#et-cancelar').onclick = () => cerrarEditorTexto(false);
+$('#et-estilo').onclick = () => { const L = ET.L, i = ORDEN_ESTILOS.findIndex((x) => x[0] === L.estilo); L.estilo = ORDEN_ESTILOS[(i + 1) % ORDEN_ESTILOS.length][0]; pintarPreviaTexto(); guardarProyecto(); };
+$('#et-alinear').onclick = () => { const L = ET.L, o = ['center', 'left', 'right']; L.alinear = o[(o.indexOf(L.alinear || 'center') + 1) % 3]; pintarPreviaTexto(); guardarProyecto(); };
+$('#editor-texto').addEventListener('click', (e) => {
+  const L = ET.L; if (!L) return; const b = e.target.closest('button'); if (!b) return;
+  if (b.dataset.color) L.color = b.dataset.color;
+  else if (b.dataset.fuente) { ponerFuenteVideo(b.dataset.fuente); }
+  else if (b.dataset.anim != null) { L.anim = b.dataset.anim; irA(L.start + 0.01).then(() => { if (!R.playing) reproducir(); setTimeout(() => R.playing && pausar(), 1500); }); }
+  else return;
+  pintarPreviaTexto(); guardarProyecto();
+});
+$('#et-mas').onclick = () => { const id = ET.L?.id; cerrarEditorTexto(true); if (id) irATarjetaTexto(id); };
 function dibujarSeg() {
   const s = P.segs[R.sel];
   $('#sin-clip').hidden = !!s; $('#caja-clip').hidden = !s; if (!s) return;
@@ -1147,6 +1325,8 @@ function dibujarListaTextos() {
         <label class="campo">Color<input data-f="color" type="color"></label>
         <label class="campo">Estilo<select data-f="estilo">${OPCIONES_ESTILO}</select></label>
         <label class="campo">Fuente<select data-f="fuente">${opcionesFuente(L.fuente || 'sans')}</select></label>
+        <label class="campo">Animación de entrada<select data-f="anim">${ANIM_ENTRADA.map(([k, n]) => `<option value="${k}">${n}</option>`).join('')}</select></label>
+        <label class="campo">Salida<select data-f="animSalida">${ANIM_SALIDA.map(([k, n]) => `<option value="${k}">${n}</option>`).join('')}</select></label>
         ${L.kind === 'comentario' ? '' : '<label class="campo">Alineación<select data-f="alinear"><option value="center">Centro</option><option value="left">Izquierda</option><option value="right">Derecha</option></select></label>'}
         ${L.kind === 'comentario' ? '' : `<label class="campo">Ancho máximo<input data-f="ancho" type="range" min="30" max="95"></label>
         <label class="campo">Color de la caja<input data-f="colorCaja" type="color"></label>
@@ -1155,7 +1335,7 @@ function dibujarListaTextos() {
       <div class="muestras">${PALETA.map((c) => `<button type="button" data-color="${c}" style="background:${c}" aria-label="Color ${c}"></button>`).join('')}</div>
       <details class="emojis"><summary>😀 Emojis</summary><div class="rejilla-emojis">${EMOJIS.map((x) => `<button type="button" data-emoji="${x}">${x}</button>`).join('')}</div></details>
       <div class="acciones"><button data-a="dup">Duplicar</button><button data-a="lib">Guardar texto</button><button data-a="estilo">Guardar estilo</button><button data-a="del" class="peligro">Quitar</button></div>`;
-    for (const el of $$('[data-f]', d)) el.value = L[el.dataset.f] ?? (el.dataset.f === 'colorCaja' ? (contraste(L.color) === '#000000' ? '#ffffff' : '#000000') : el.dataset.f === 'colorContorno' ? contraste(L.color) : el.dataset.f === 'ancho' ? 84 : el.dataset.f === 'alinear' ? 'center' : el.dataset.f === 'fuente' ? 'sans' : '');
+    for (const el of $$('[data-f]', d)) el.value = L[el.dataset.f] ?? (el.dataset.f === 'colorCaja' ? (contraste(L.color) === '#000000' ? '#ffffff' : '#000000') : el.dataset.f === 'colorContorno' ? contraste(L.color) : el.dataset.f === 'ancho' ? 84 : el.dataset.f === 'alinear' ? 'center' : ['anim', 'animSalida'].includes(el.dataset.f) ? '' : el.dataset.f === 'fuente' ? 'sans' : '');
     cont.appendChild(d);
   }
   dibujarBiblioteca(); dibujarEstilos();
@@ -1163,7 +1343,9 @@ function dibujarListaTextos() {
 $('#lista-textos').addEventListener('input', (e) => {
   const f = e.target.dataset.f; if (!f) return;
   const L = P.texts.find((x) => x.id === e.target.closest('.tarjeta').dataset.id); if (!L) return;
-  L[f] = ['start', 'end', 'y', 'size', 'ancho'].includes(f) ? parseFloat(e.target.value) || 0 : e.target.value; guardarProyecto();
+  L[f] = ['start', 'end', 'y', 'size', 'ancho'].includes(f) ? parseFloat(e.target.value) || 0 : e.target.value;
+  if (f === 'fuente') { ponerFuenteVideo(L.fuente); dibujarListaTextos(); }
+  guardarProyecto();
 });
 $('#lista-textos').addEventListener('click', (e) => {
   const tj = e.target.closest('.tarjeta'), col = e.target.dataset.color, emo = e.target.dataset.emoji;
@@ -1204,7 +1386,7 @@ $('#btn-borrar-estilo').onclick = () => {
   if (es[i] && confirm(`¿Borrar el estilo «${es[i].nombre}»?`)) { guardar('ev_estilos', es.filter((_, j) => j !== i)); dibujarEstilos(); }
 };
 $('#btn-add-caption').onclick = () => { P.texts.push(nuevaCapa('caption', { start: R.t, end: Math.min(R.total, R.t + 3) })); dibujarListaTextos(); guardarProyecto(); };
-$('#btn-add-texto').onclick = () => { P.texts.push(nuevaCapa('texto', { start: R.t, end: Math.min(R.total, R.t + 3) })); dibujarListaTextos(); guardarProyecto(); };
+$('#btn-add-texto').onclick = () => { const L = nuevaCapa('texto', { start: Math.min(R.t, Math.max(0, R.total - 0.5)), end: Math.min(R.total, R.t + 3) }); P.texts.push(L); dibujarListaTextos(); guardarProyecto(); abrirEditorTexto(L, true); };
 $('#btn-add-comentario').onclick = () => { P.texts.push(nuevaCapa('comentario', { start: R.t, end: Math.min(R.total, R.t + 3) })); dibujarListaTextos(); guardarProyecto(); };
 function leerTextos() { return leer('ev_textos', []).map((t) => (typeof t === 'string' ? { id: 't:' + t, texto: t, actualizado: 1 } : t)); }
 function guardarTexto(t) {
@@ -1964,7 +2146,7 @@ mostrar('inicio');
 requestAnimationFrame(cuadro);
 sincronizar(true);
 /* ---------- Actualizaciones desde la app (como las de PDFPresenter): versión visible, novedades y botón ---------- */
-const VERSION_APP = '5.16';
+const VERSION_APP = '5.17';
 const cmpVersion = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) { const d = (x[i] || 0) - (y[i] || 0); if (d) return d; } return 0; };
 let RELEASE = null;
 async function sha256(buf) { return [...new Uint8Array(await crypto.subtle.digest('SHA-256', buf))].map((b) => b.toString(16).padStart(2, '0')).join(''); }
@@ -2033,6 +2215,8 @@ $('#hoja-cerrar').onclick = cerrarHoja;
 $('.barra-herr').addEventListener('click', (e) => {
   const b = e.target.closest('.herr'); if (!b) return;
   if (b.dataset.a === 'add-clip') { $('#btn-add-clip').click(); return; }
+  if (b.dataset.tab === 'clip' && !b.dataset.foco && P?.segs.length) { const i = Math.max(0, R.starts.findLastIndex((x) => x <= R.t + 1e-3)); R.sel = i; seleccionar('clip', P.segs[i].id); return; }
+  if (b.dataset.tab === 'textos' && !b.dataset.foco) { seleccionar('menu-texto', 'menu'); return; }
   activarPestana(b.dataset.tab); abrirHoja($('span', b).textContent);
   for (const x of $$('.barra-herr .herr')) x.classList.toggle('activa', x === b);
   const f = b.dataset.foco && $(b.dataset.foco);
@@ -2051,10 +2235,11 @@ function anotarHistoria() {
   if (HIST.pila[HIST.i] === f) return;
   HIST.pila = HIST.pila.slice(0, HIST.i + 1); HIST.pila.push(f); if (HIST.pila.length > 60) HIST.pila.shift(); HIST.i = HIST.pila.length - 1; botonesHistoria();
 }
-function reiniciarHistoria() { HIST.pila = P ? [fotoProyecto()] : []; HIST.i = HIST.pila.length - 1; botonesHistoria(); }
+function reiniciarHistoria() { if (SEL.tipo) seleccionar(null); HIST.pila = P ? [fotoProyecto()] : []; HIST.i = HIST.pila.length - 1; botonesHistoria(); }
 function botonesHistoria() { $('#btn-deshacer').disabled = HIST.i <= 0; $('#btn-rehacer').disabled = HIST.i >= HIST.pila.length - 1; }
 async function irAHistoria(d) {
   const j = HIST.i + d; if (!P || j < 0 || j >= HIST.pila.length) return;
+  seleccionar(null);
   HIST.aplicando = true; pausar();
   try {
     Object.assign(P, JSON.parse(HIST.pila[j])); HIST.i = j;
@@ -2073,3 +2258,171 @@ document.addEventListener('keydown', (e) => {
 /* emojis libres (Noto) solo donde no hay emojis de Apple */
 if (!/iphone|ipad|ipod|macintosh/i.test(navigator.userAgent)) document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap' }));
 window.__ev = { R, get P() { return P; }, DB, crearProyecto, abrirProyecto, grabarVideo, combinaciones, leerMoldes, empezarAsistente, irA, reproducir, pausar, fusionar, sincronizar, separar, importarClips, guardarCancionEnLib, mostrar, activarPestana, abrirHoja, cerrarHoja, irAHistoria, HIST };
+
+
+/* ---------- Seleccionar y editar como en CapCut / Edits / TikTok ----------
+   Tocar un clip, un texto (en la línea de tiempo o sobre el video) o la canción lo deja seleccionado
+   y la barra de abajo cambia a sus acciones. «‹» o tocar fuera quita la selección. */
+const IC = {
+  dividir: '<path d="M6 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8.1 7.9 20 20M8.1 16.1 20 4"/>',
+  vel: '<path d="M12 14l4-4"/><path d="M3.3 17a9 9 0 1 1 17.4 0"/>',
+  vol: '<path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/>',
+  dup: '<rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16V5a2 2 0 0 1 2-2h11"/>',
+  borrar: '<path d="M3 6h18M8 6V4h8v2M6 6l1 14h10l1-14M10 11v5M14 11v5"/>',
+  cambiar: '<path d="M17 2l4 4-4 4"/><path d="M3 12v-2a4 4 0 0 1 4-4h14M7 22l-4-4 4-4"/><path d="M21 12v2a4 4 0 0 1-4 4H3"/>',
+  parte: '<path d="M20.6 13.4l-7.2 7.2a2 2 0 0 1-2.8 0L2 12V2h10l8.6 8.6a2 2 0 0 1 0 2.8z"/><circle cx="7" cy="7" r="1.5"/>',
+  zoom: '<circle cx="11" cy="11" r="7"/><path d="M21 21l-4.3-4.3M11 8v6M8 11h6"/>',
+  sonido: '<path d="M2 12h2M6 8v8M10 4v16M14 7v10M18 10v4M22 12h0"/>',
+  separar: '<path d="M12 3v18M6 8l-4 4 4 4M18 8l4 4-4 4"/>',
+  izq: '<path d="M15 18l-6-6 6-6"/>', der: '<path d="M9 18l6-6-6-6"/>',
+  editar: '<path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4z"/>',
+  fuente: '<path d="M3 19l5.5-14L14 19M5 14h7"/><path d="M16.5 19v-5a2.5 2.5 0 0 1 5 0v5M16.5 16.5h5"/>',
+  estilo: '<rect x="3" y="4" width="18" height="16" rx="3"/><path d="M8 9h8M12 9v7"/>',
+  anim: '<path d="M12 3l2 5 5 2-5 2-2 5-2-5-5-2 5-2z"/><path d="M19 3v4M17 5h4"/>',
+  tamano: '<path d="M15 3h6v6M9 21H3v-6M21 3l-7 7M3 21l7-7"/>',
+  ajustes: '<path d="M4 21v-7M4 10V3M12 21v-9M12 8V3M20 21v-5M20 12V3M1 14h6M9 8h6M17 16h6"/>',
+  inicio: '<circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/>',
+  mas: '<circle cx="5" cy="12" r="1.6"/><circle cx="12" cy="12" r="1.6"/><circle cx="19" cy="12" r="1.6"/>',
+  nuevo: '<path d="M4 7V5h16v2M9 19h6M12 5v14"/><path d="M19 15v6M16 18h6"/>',
+  subt: '<rect x="3" y="5" width="18" height="14" rx="3"/><path d="M7 15h4M13 15h4M7 11h10"/>',
+  coment: '<path d="M21 12a8 8 0 0 1-11.8 7L3 21l2-6A8 8 0 1 1 21 12z"/>',
+  caption: '<path d="M4 6h16M4 12h16M4 18h10"/>',
+  ideas: '<path d="M9 18h6M10 22h4M12 2a7 7 0 0 0-4 12.7V16h8v-1.3A7 7 0 0 0 12 2z"/>',
+};
+const ACCIONES = {
+  clip: [['dividir', 'Dividir'], ['vel', 'Velocidad'], ['vol', 'Volumen'], ['parte', 'Parte'], ['cambiar', 'Reemplazar'], ['dup', 'Duplicar'], ['zoom', 'Zoom'], ['sonido', 'Sonido'], ['separar', 'Separar voz'], ['izq', 'Mover'], ['der', 'Mover'], ['mas', 'Más'], ['borrar', 'Borrar']],
+  texto: [['editar', 'Editar'], ['fuente', 'Fuente'], ['estilo', 'Estilo'], ['anim', 'Animación'], ['tamano', 'Tamaño'], ['dividir', 'Dividir'], ['dup', 'Duplicar'], ['ajustes', 'Ajustes'], ['borrar', 'Borrar']],
+  musica: [['vol', 'Volumen'], ['cambiar', 'Reemplazar'], ['inicio', 'Inicio'], ['borrar', 'Quitar']],
+  'menu-texto': [['nuevo', 'Agregar texto'], ['subt', 'Subtítulos'], ['coment', 'Comentario'], ['caption', 'Caption'], ['ideas', 'Ideas y lista']],
+};
+const svgIc = (k) => `<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">${IC[k] || ''}</svg>`;
+const capaSel = () => (SEL.tipo === 'texto' ? P?.texts.find((x) => x.id === SEL.id) : null);
+function seleccionar(tipo, id = null) {
+  if (tipo && !P) return;
+  SEL.tipo = tipo; SEL.id = tipo ? id : null; cerrarAjuste();
+  document.body.classList.toggle('con-sel', !!tipo); $('#barra-sel').hidden = !tipo;
+  if (tipo) {
+    $('#sel-acciones').innerHTML = ACCIONES[tipo].map(([k, n]) => `<button class="herr${k === 'borrar' ? ' peligro' : ''}" type="button" data-acc="${k}">${svgIc(k)}<span>${n}</span></button>`).join('');
+    $('#sel-acciones').scrollLeft = 0;
+    if (tipo === 'clip') dibujarSeg();
+  }
+  dibujarEditor();
+}
+$('#sel-volver').onclick = () => seleccionar(null);
+function abrirAjuste(titulo, op) {
+  $('#aj-titulo').textContent = titulo; const cu = $('#aj-cuerpo'), val = $('#aj-valor'); cu.innerHTML = ''; val.textContent = '';
+  if (op.chips) {
+    cu.className = 'aj-chips';
+    for (const [v, n] of op.chips) {
+      const b = document.createElement('button'); b.type = 'button'; b.textContent = n; b.classList.toggle('activa', String(v) === String(op.valor));
+      b.onclick = () => { for (const x of cu.children) x.classList.toggle('activa', x === b); op.cambiar(v); }; cu.append(b);
+    }
+  } else {
+    cu.className = 'aj-rango'; const r = document.createElement('input'); r.type = 'range';
+    Object.assign(r, { min: op.min, max: op.max, step: op.step || 1 }); r.value = op.valor;
+    const pinta = () => { val.textContent = op.fmt ? op.fmt(+r.value) : r.value; }; pinta();
+    r.oninput = () => { op.cambiar(+r.value); pinta(); }; r.onchange = () => op.fin?.(+r.value); cu.append(r);
+  }
+  $('#ajuste').hidden = false; document.body.classList.add('ajustando');
+}
+function cerrarAjuste() { $('#ajuste').hidden = true; document.body.classList.remove('ajustando'); }
+$('#aj-listo').onclick = cerrarAjuste;
+/** Una fuente por video: cambiarla en un texto la cambia en todos (se ve más limpio y profesional). */
+function ponerFuenteVideo(k) {
+  if (!P) return; P.fuente = k; cargarFuente(k);
+  for (const x of P.texts) if (x.kind !== 'comentario') x.fuente = k;
+  if (ET.L) pintarPreviaTexto();
+}
+const clicEnAccionClip = (c) => $(`#caja-clip .acciones [data-c="${c}"]`)?.click();
+$('#sel-acciones').addEventListener('click', async (e) => {
+  const b = e.target.closest('[data-acc]'); if (!b || !P) return; const a = b.dataset.acc; pausar();
+  if (SEL.tipo === 'clip') {
+    const s = P.segs[R.sel]; if (!s) { seleccionar(null); return; }
+    if (a === 'dividir') { clicEnAccionClip('cortar'); setTimeout(() => P.segs[R.sel] && seleccionar('clip', P.segs[R.sel].id), 250); return; }
+    if (a === 'dup' || a === 'izq' || a === 'der' || a === 'cambiar') { clicEnAccionClip(a === 'dup' ? 'dup' : a); setTimeout(() => P.segs[R.sel] && seleccionar('clip', P.segs[R.sel].id), 300); return; }
+    if (a === 'separar') { clicEnAccionClip('separar'); activarPestana('clip'); abrirHoja('Editar'); return; }
+    if (a === 'borrar') { clicEnAccionClip('quitar'); seleccionar(null); return; }
+    if (a === 'vel') { abrirAjuste('Velocidad', { chips: [...$('#clip-vel').options].map((o) => [o.value, o.textContent]), valor: String(s.vel), cambiar: (v) => { $('#clip-vel').value = v; $('#clip-vel').dispatchEvent(new Event('change')); } }); return; }
+    if (a === 'vol') { abrirAjuste('Volumen del clip', { min: 0, max: 100, valor: s.vol, cambiar: (v) => { $('#clip-vol').value = v; $('#clip-vol').dispatchEvent(new Event('input')); } }); return; }
+    if (a === 'zoom') { abrirAjuste('Zoom', { min: 1, max: 2.5, step: 0.05, valor: s.zoom, fmt: (v) => Math.round(v * 100) + '%', cambiar: (v) => { $('#clip-zoom').value = v; $('#clip-zoom').dispatchEvent(new Event('input')); } }); return; }
+    if (a === 'parte') { abrirAjuste('Esta parte del video es…', { chips: [['gancho', 'Gancho'], ['cuerpo', 'Cuerpo'], ['showcase', 'Showcase']], valor: s.parte, cambiar: (v) => { $('#clip-parte').value = v; $('#clip-parte').dispatchEvent(new Event('change')); } }); return; }
+    if (a === 'sonido') { abrirAjuste('Qué suena de este clip', { chips: [['original', 'Audio original'], ['voz', 'Solo la voz'], ['musica', 'Solo la música']], valor: s.pista, cambiar: (v) => { $('#clip-pista').value = v; $('#clip-pista').dispatchEvent(new Event('change')); } }); return; }
+    if (a === 'mas') { activarPestana('clip'); abrirHoja('Editar'); return; }
+  }
+  if (SEL.tipo === 'texto') {
+    const L = capaSel(); if (!L) { seleccionar(null); return; }
+    if (a === 'editar') abrirEditorTexto(L, false);
+    if (a === 'fuente') abrirEditorTexto(L, false, '#et-fuentes');
+    if (a === 'estilo') abrirEditorTexto(L, false, '#et-estilo');
+    if (a === 'anim') abrirEditorTexto(L, false, '#et-anim');
+    if (a === 'ajustes') irATarjetaTexto(L.id);
+    if (a === 'tamano') abrirAjuste('Tamaño del texto', { min: 20, max: 200, valor: L.size, cambiar: (v) => { L.size = v; guardarProyecto(); } });
+    if (a === 'dup') { const dur = L.end - L.start, n = { ...structuredClone(L), id: nuevoId('l') }; n.start = +Math.min(L.end, Math.max(0, R.total - dur)).toFixed(2); n.end = +Math.min(R.total, n.start + dur).toFixed(2); if (n.end - n.start < 0.2) { n.start = L.start; n.end = L.end; n.y = clamp(L.y + 8, 5, 95); } P.texts.push(n); dibujarListaTextos(); guardarProyecto(); seleccionar('texto', n.id); await irA(n.start + 0.05); }
+    if (a === 'dividir') {
+      if (R.t <= L.start + 0.1 || R.t >= L.end - 0.1) { abrirAjuste('Para dividir, pon el cabezal blanco dentro del texto', { chips: [], valor: '', cambiar() {} }); return; }
+      const n = { ...structuredClone(L), id: nuevoId('l'), start: +R.t.toFixed(2) }; L.end = n.start; P.texts.push(n); dibujarListaTextos(); guardarProyecto(); seleccionar('texto', n.id);
+    }
+    if (a === 'borrar') { P.texts = P.texts.filter((x) => x.id !== L.id); dibujarListaTextos(); guardarProyecto(); seleccionar(null); }
+    return;
+  }
+  if (SEL.tipo === 'musica') {
+    if (a === 'vol') abrirAjuste('Volumen de la canción', { min: 0, max: 100, valor: P.music.vol, cambiar: (v) => { $('#vol-mus').value = v; $('#vol-mus').dispatchEvent(new Event('input')); } });
+    if (a === 'cambiar' || a === 'inicio') { activarPestana('audio'); abrirHoja('Audio'); dibujarAudio(); if (a === 'inicio') setTimeout(() => $('#mus-ini')?.scrollIntoView({ block: 'center' }), 80); }
+    if (a === 'borrar') { await ponerMusica(null); dibujarAudio(); guardarProyecto(); seleccionar(null); }
+    return;
+  }
+  if (SEL.tipo === 'menu-texto') {
+    seleccionar(null);
+    if (a === 'nuevo') $('#btn-add-texto').click();
+    if (a === 'coment' || a === 'caption') { $(a === 'coment' ? '#btn-add-comentario' : '#btn-add-caption').click(); const L = P.texts.at(-1); if (L) seleccionar('texto', L.id); }
+    if (a === 'subt') { activarPestana('textos'); abrirHoja('Subtítulos'); setTimeout(() => $('#btn-subtitulos')?.scrollIntoView({ block: 'center' }), 60); }
+    if (a === 'ideas') { activarPestana('textos'); abrirHoja('Texto'); }
+  }
+});
+// Tocar un texto sobre el video: lo selecciona; arrastrarlo lo mueve (se imanta al centro); la esquina lo agranda; tocarlo otra vez lo edita.
+(() => {
+  let drag = null, ultimo = { id: null, t: 0 };
+  const punto = (e) => { const r = cv.getBoundingClientRect(); return { x: (e.clientX - r.left) / r.width * W, y: (e.clientY - r.top) / r.height * H }; };
+  cv.addEventListener('pointerdown', (e) => {
+    if (!P || R.exporting || !R.cajas) return;
+    if (document.body.classList.contains('hoja-abierta') && ['tapar', 'extras'].includes(pestana)) return;
+    const p = punto(e), c0 = SEL.tipo === 'texto' && R.cajas.get(SEL.id);
+    if (c0 && Math.hypot(p.x - (c0.x + c0.w + 10), p.y - (c0.y + c0.h + 10)) < 44) {
+      const L = capaSel(); e.stopImmediatePropagation(); pausar();
+      drag = { modo: 'escala', L, size0: L.size, d0: Math.max(20, Math.hypot(p.x - (c0.x + c0.w / 2), p.y - (c0.y + c0.h / 2))), cx: c0.x + c0.w / 2, cy: c0.y + c0.h / 2 };
+      cv.setPointerCapture(e.pointerId); return;
+    }
+    let hit = null;
+    for (const [id, c] of [...R.cajas].reverse()) if (p.x >= c.x - 14 && p.x <= c.x + c.w + 14 && p.y >= c.y - 14 && p.y <= c.y + c.h + 14) { hit = id; break; }
+    if (!hit) { if (SEL.tipo && !document.body.classList.contains('hoja-abierta')) seleccionar(null); return; }
+    e.stopImmediatePropagation(); pausar();
+    const L = P.texts.find((x) => x.id === hit), yaSel = SEL.tipo === 'texto' && SEL.id === hit;
+    const doble = ultimo.id === hit && Date.now() - ultimo.t < 350; ultimo = { id: hit, t: Date.now() };
+    if (doble) { abrirEditorTexto(L, false); return; }
+    if (!yaSel) seleccionar('texto', hit);
+    drag = { modo: 'mover', L, p0: p, x0: L.x ?? 50, y0: L.y, movio: false, yaSel };
+    cv.setPointerCapture(e.pointerId);
+  }, true);
+  cv.addEventListener('pointermove', (e) => {
+    if (!drag) return; const p = punto(e), L = drag.L;
+    if (drag.modo === 'escala') { L.size = Math.round(clamp(drag.size0 * Math.hypot(p.x - drag.cx, p.y - drag.cy) / drag.d0, 16, 220)); return; }
+    const dx = (p.x - drag.p0.x) / W * 100, dy = (p.y - drag.p0.y) / H * 100;
+    if (!drag.movio && Math.hypot(dx, dy) < 1.2) return; drag.movio = true;
+    let x = clamp(drag.x0 + dx, 8, 92); R.guiaV = Math.abs(x - 50) < 2.2; if (R.guiaV) x = 50;
+    L.x = +x.toFixed(1); L.y = +clamp(drag.y0 + dy, 4, 96).toFixed(1);
+  });
+  const soltar = () => {
+    if (!drag) return; const d = drag; drag = null; R.guiaV = false;
+    if (d.modo === 'escala' || d.movio) { guardarProyecto(); dibujarListaTextos(); return; }
+    if (d.yaSel) abrirEditorTexto(d.L, false);
+  };
+  cv.addEventListener('pointerup', soltar); cv.addEventListener('pointercancel', soltar);
+})();
+// tocar el fondo de la vista previa (fuera del video) también quita la selección
+$('#escenario').addEventListener('click', (e) => { if (e.target.id === 'escenario' && SEL.tipo) seleccionar(null); });
+document.addEventListener('keydown', (e) => {
+  if (!document.body.classList.contains('en-editor') || /input|textarea|select/i.test(document.activeElement?.tagName || '') || !$('#editor-texto').hidden) return;
+  if (e.key === 'Escape' && SEL.tipo) { seleccionar(null); return; }
+  if ((e.key === 'Delete' || e.key === 'Backspace') && SEL.tipo && SEL.tipo !== 'menu-texto') { e.preventDefault(); $('#sel-acciones [data-acc="borrar"]')?.click(); }
+});
+Object.assign(window.__ev || {}, { seleccionar, SEL, abrirAjuste, cerrarAjuste, abrirEditorTexto, cerrarEditorTexto, ponerFuenteVideo });

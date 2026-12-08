@@ -102,26 +102,35 @@
 <!-- ================= EDITOR ================= -->
 <section id="v-editor" class="vista" hidden>
   <div class="ed-cab">
-    <button class="volver" data-ir="inicio" aria-label="Salir del editor">✕</button>
+    <button class="volver" data-ir="inicio" aria-label="Salir del editor"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button>
     <input id="ed-nombre" class="nombre-proyecto" type="text" aria-label="Nombre del proyecto">
-    <button id="ed-calidad" class="chip-calidad" type="button" title="Calidad de exportación">1080p</button>
-    <button id="btn-ed-exportar" class="btn primario chico" type="button">Exportar</button>
+    <button id="ed-calidad" class="chip-calidad" type="button" title="Calidad de exportación">HD</button>
+    <button id="btn-ed-exportar" class="btn-blanco" type="button">Exportar <span aria-hidden="true">›</span></button>
   </div>
   <div id="escenario">
     <div id="marco"><canvas id="cv" width="720" height="1280"></canvas><div id="vacio">Añade clips al proyecto</div></div>
   </div>
   <div id="transporte">
     <button id="btn-play" class="redondo" aria-label="Reproducir">▶</button>
-    <span id="tiempo">0.0 / 0.0</span>
-    <input id="pos" type="range" min="0" max="1" step="0.01" value="0" aria-label="Posición">
-    <button id="btn-deshacer" class="icono" type="button" aria-label="Deshacer" title="Deshacer" disabled>↶</button>
-    <button id="btn-rehacer" class="icono" type="button" aria-label="Rehacer" title="Rehacer" disabled>↷</button>
+    <div class="tiempos"><b id="t-actual">00:00</b><span id="t-total">00:00</span></div>
+    <span id="tiempo" hidden>0.0 / 0.0</span>
+    <input id="pos" type="range" min="0" max="1" step="0.01" value="0" aria-label="Posición" hidden>
+    <div class="historia">
+      <button id="btn-deshacer" class="icono" type="button" aria-label="Deshacer" title="Deshacer (Ctrl+Z)" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M9 14L4 9l5-5"/><path d="M4 9h11a5 5 0 0 1 0 10h-3"/></svg></button>
+      <button id="btn-rehacer" class="icono" type="button" aria-label="Rehacer" title="Rehacer (Ctrl+Y)" disabled><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 14l5-5-5-5"/><path d="M20 9H9a5 5 0 0 0 0 10h3"/></svg></button>
+    </div>
   </div>
 
   <div id="timeline">
-    <div id="tl-textos" class="tl-fila tl-capas"></div>
-    <div id="tl-clips" class="tl-fila"></div>
-    <div id="tl-cancion" class="tl-fila tl-musica"><span class="tl-vacia">Sin canción</span></div>
+    <div id="tl-scroll">
+      <div id="tl-contenido">
+        <div id="tl-regla"></div>
+        <div id="tl-textos" class="tl-fila tl-capas"></div>
+        <div id="tl-cancion" class="tl-fila tl-musica"><span class="tl-vacia">Sin canción</span></div>
+        <div id="tl-clips" class="tl-fila"></div>
+      </div>
+    </div>
+    <div class="tl-iconos" aria-hidden="true"><i class="ic-texto">Aa</i><i class="ic-musica">♪</i><i class="ic-clips"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M11 5L6 9H2v6h4l5 4zM15.5 8.5a5 5 0 0 1 0 7M19 5a10 10 0 0 1 0 14"/></svg></i></div>
     <div id="tl-cabezal"></div>
   </div>
 
@@ -130,13 +139,39 @@
     <button class="herr" type="button" data-a="add-clip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Añadir</span></button>
     <button class="herr" type="button" data-tab="audio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Audio</span></button>
     <button class="herr" type="button" data-tab="textos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></svg><span>Texto</span></button>
-    <button class="herr" type="button" data-tab="extras" data-foco="#sfx-tipo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg><span>Efectos de sonido</span></button>
+    <button class="herr" type="button" data-tab="extras" data-foco="#sfx-tipo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg><span>Efectos</span></button>
     <button class="herr" type="button" data-tab="extras" data-foco="#btn-grabar-voz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span>Voz</span></button>
     <button class="herr" type="button" data-tab="extras" data-foco="#btn-sobre-clip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="12" height="12" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-4"/></svg><span>Superponer</span></button>
+    <button class="herr" type="button" data-tab="textos" data-foco="#btn-subtitulos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M10 10.5a2 2 0 1 0 0 3M17 10.5a2 2 0 1 0 0 3"/></svg><span>Subtítulos</span></button>
     <button class="herr" type="button" data-tab="tapar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 15l6-6 4 4 3-3 5 5"/></svg><span>Tapar</span></button>
     <button class="herr" type="button" data-tab="clip" data-foco="#encuadre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/></svg><span>Encuadre</span></button>
     <button class="herr" type="button" data-tab="multiplicar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16V5a2 2 0 0 1 2-2h11"/></svg><span>Multiplicar</span></button>
     <button class="herr" type="button" data-tab="exportar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>Exportar</span></button>
+  </div>
+
+  <div id="barra-sel" class="barra-sel" hidden>
+    <button id="sel-volver" class="sel-volver" type="button" aria-label="Quitar selección"><svg viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M15 18l-6-6 6-6"/></svg></button>
+    <div id="sel-acciones" class="sel-acciones" role="toolbar" aria-label="Acciones"></div>
+  </div>
+  <div id="ajuste" class="ajuste" hidden>
+    <div class="aj-cab"><b id="aj-titulo"></b><span id="aj-valor"></span><button id="aj-listo" type="button" aria-label="Listo"><svg viewBox="0 0 24 24" width="20" height="20" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12l5 5 9-10"/></svg></button></div>
+    <div id="aj-cuerpo"></div>
+  </div>
+
+  <div id="editor-texto" hidden>
+    <div class="et-cab"><button id="et-cancelar" type="button">Cancelar</button><button id="et-listo" type="button">Listo</button></div>
+    <div class="et-centro"><textarea id="et-texto" rows="3" spellcheck="false" aria-label="Texto"></textarea></div>
+    <div class="et-abajo">
+      <div class="et-fila">
+        <button id="et-estilo" class="et-boton" type="button" title="Estilo del texto">A</button>
+        <button id="et-alinear" class="et-boton" type="button" title="Alineación">≡</button>
+        <div id="et-colores" class="et-colores"></div>
+      </div>
+      <div id="et-fuentes" class="et-chips"></div>
+      <div id="et-anim" class="et-chips"></div>
+      <p class="et-nota">Una sola fuente por video: al cambiarla, cambia en todos los textos.</p>
+      <button id="et-mas" class="et-mas" type="button">Tiempo, tamaño y posición ›</button>
+    </div>
   </div>
 
   <div id="hoja" class="hoja">
@@ -170,6 +205,7 @@
 
   <!-- Textos -->
   <div class="panel" data-panel="textos" hidden>
+    <div class="caja-sub"><button id="btn-subtitulos" class="btn primario">Subtítulos automáticos</button><select id="sub-estilo" aria-label="Estilo de los subtítulos"><option value="tiktok">TikTok (blanco, borde negro)</option><option value="linea">Caja por renglón</option><option value="amarillo">Amarillo con borde</option></select><p id="estado-sub" class="nota">Escucha la voz de tus clips y crea un texto por frase (usa la IA del conector con Claude).</p></div>
     <div class="fila"><button id="btn-add-texto" class="btn">＋ Texto</button><button id="btn-add-comentario" class="btn">＋ Comentario TikTok</button><button id="btn-add-caption" class="btn">＋ Caption</button></div>
     <div class="fila"><select id="sel-estilo" aria-label="Estilos guardados"></select><button id="btn-borrar-estilo" class="btn chico" hidden>Borrar un estilo</button></div>
     <p class="nota">Consejo: escribe «opción 1||opción 2» y cada video multiplicado usa una distinta.</p>

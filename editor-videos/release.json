@@ -1,36 +1,38 @@
 {
-  "version": "5.16",
+  "version": "5.17",
   "fecha": "2026-12-08",
   "novedades": [
-    "Editor nuevo estilo CapCut/Edits: barra de herramientas abajo, opciones en una hoja y línea de tiempo con pista de textos",
-    "En la computadora: vista previa al centro, opciones a la derecha y línea de tiempo abajo",
-    "Deshacer y rehacer (también Ctrl+Z / Ctrl+Y)",
-    "24 fuentes nuevas (TikTok Sans, serif elegante tipo Edits, gruesas, manuscritas, pixel…), funcionan sin internet",
-    "Estilos de texto nuevos: caja por renglón (TikTok), caja translúcida, sombra y neón; alineación; colores rápidos y emojis"
+    "Toca un clip, texto o canción y queda seleccionado, con su barra de acciones (Dividir, Velocidad, Volumen, Duplicar, Borrar…), como en CapCut y Edits",
+    "Mueve y agranda los textos tocándolos sobre el video; el texto se imanta al centro",
+    "Nuevo editor de texto a pantalla completa, como el de TikTok, y una sola fuente por video",
+    "Línea de tiempo con cabezal fijo al centro, regla de segundos, miniaturas y zoom con dos dedos",
+    "Recorta clips y textos arrastrando sus bordes blancos; arrastra un texto para moverlo en el tiempo",
+    "Animaciones de entrada del texto: aparecer, pop, subir, rebote, escribir y acercar",
+    "Subtítulos automáticos con la IA del conector"
   ],
   "archivos": {
     "index.html": {
-      "sha256": "3f091637fafecdd70b320d5034aeff83d2ad14850f21579ca2376c9f62a16d38",
-      "bytes": 31315
+      "sha256": "758748e2a389a7dd95834824e23aef46b260709a1efc6e844c9a57c941d76a1c",
+      "bytes": 35071
     },
     "style.css": {
-      "sha256": "0993814b8d9782dccd0bb49dc8f1584d091a5b6da6cf1d3134b268fdec1dffb7",
-      "bytes": 26561
+      "sha256": "63405d527663584289c634159c19b80aaba25a52b730d330bff2707028b3631e",
+      "bytes": 40030
     },
     "app.js": {
-      "sha256": "48489cda30439170ebb35107fafa0adf776b746752aec95abdf479a446549fd2",
-      "bytes": 144441
+      "sha256": "02be161566bbe7cd6ece9960ac83a4affa751390114e2aec319e3ce4b950c8bb",
+      "bytes": 174759
     },
     "extras.js": {
-      "sha256": "74c8581b055195fe282fc05842fa098963d2aefb724b04b08941276fea039c64",
-      "bytes": 64750
+      "sha256": "abc5b78c110b884684e66c688da5c74290ec7ea738b1fa7160664e6e81da6c59",
+      "bytes": 68018
     },
     "separador.js": {
       "sha256": "e9789500406fd3c2daa7a6581ba093e9259946196261e79ccca788e1d22fb3f6",
       "bytes": 9854
     },
     "sw.js": {
-      "sha256": "afe51049c37cdb683d31b62fefaab93ebdc235883eca012ace2487399f576a2b",
+      "sha256": "792387960bd45a5e77333a20d97868ce61c2480de894486ea4ca33c1f53d4a75",
       "bytes": 2351
     },
     "manifest.webmanifest": {

@@ -843,3 +843,42 @@ $('#btn-bajar-modelo').onclick = async () => {
 estadoModelo();
 
 window.__ev = Object.assign(window.__ev || {}, { leerTandas, dibujarTandas, analizarRayos, RX, registrarVideo, leerPubs, dibujarPublicar, bufferSfx, buscarMusica, detectarCancionDe, prepararSobre, prepararPistas });
+
+/* =====================================================================
+ * Subtítulos automáticos (como en CapCut): la IA del conector (Whisper) escucha la voz de cada clip
+ * y la app crea un texto por frase, en su segundo exacto, con la fuente del video.
+ * ===================================================================== */
+const ESTILOS_SUB = { tiktok: { estilo: 'contorno', color: '#ffffff' }, linea: { estilo: 'linea', color: '#000000' }, amarillo: { estilo: 'contorno', color: '#ffd400' } };
+$('#btn-subtitulos').onclick = async () => {
+  const est = (t) => { $('#estado-sub').textContent = t; }, btn = $('#btn-subtitulos');
+  const base = conexion(); if (!base) { est('Para los subtítulos pega la «Conexión con Claude» en Ajustes: usa la IA gratis del conector.'); return; }
+  if (!P?.segs.length) { est('Primero añade clips.'); return; }
+  pausar(); calcular(); btn.disabled = true; const nuevos = [];
+  try {
+    for (let i = 0; i < P.segs.length; i++) {
+      const s = P.segs[i]; if ((s.vol ?? 100) === 0 || s.pista === 'musica') continue;
+      est(`Escuchando el clip ${i + 1} de ${P.segs.length}…`);
+      const c = await infoClip(s.clipId); if (!c?.blob) continue;
+      let buf = R.sep.get(s.clipId)?.voz || null; // si ya separaste la voz, se entiende mejor
+      if (!buf) { try { buf = await decodificar(await c.blob.arrayBuffer()); } catch { continue; } } // clip sin audio
+      for (let a = s.ini; a < s.fin - 0.3; a += 28) {
+        const l = Math.min(28, s.fin - a), sr = 16000, oac = new OfflineAudioContext(1, Math.ceil(l * sr), sr);
+        const src = oac.createBufferSource(); src.buffer = buf; src.connect(oac.destination); src.start(0, a, l);
+        const pcm = await oac.startRendering(), d = pcm.getChannelData(0);
+        let pico = 0; for (let k = 0; k < d.length; k += 40) pico = Math.max(pico, Math.abs(d[k])); if (pico < 0.01) continue; // silencio
+        const r = await fetch(`${base}/api/subtitulos`, { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ audio: await aBase64(bufferAWav(pcm)) }) });
+        const j = await r.json().catch(() => ({ error: 'respuesta rara del conector' })); if (!r.ok) throw new Error(j.error || r.status);
+        for (const g of j.segmentos || []) {
+          const t0 = R.starts[i] + (a - s.ini + g.inicio) / s.vel, t1 = Math.min(R.starts[i] + (a - s.ini + (g.fin || g.inicio + 1.5)) / s.vel, R.starts[i] + durSeg(s));
+          if (t1 - t0 >= 0.15 && g.texto) nuevos.push({ t0, t1, texto: g.texto });
+        }
+      }
+    }
+  } catch (e) { est('No se pudo: ' + e.message + (/404|No encontrado/.test(e.message) ? ' (actualiza el conector)' : '')); btn.disabled = false; return; }
+  btn.disabled = false;
+  if (!nuevos.length) { est('No se oyó voz en los clips.'); return; }
+  P.texts = P.texts.filter((L) => !L.subtitulo); // reemplaza los subtítulos anteriores
+  for (const n of nuevos) P.texts.push(nuevaCapa('texto', { text: n.texto, start: +n.t0.toFixed(2), end: +n.t1.toFixed(2), y: 70, size: 52, ancho: 82, subtitulo: true, ...ESTILOS_SUB[$('#sub-estilo').value] }));
+  dibujarListaTextos(); guardarProyecto(); dibujarEditor();
+  est(`Listo: ${nuevos.length} subtítulos. Toca uno en la línea de tiempo para corregirlo.`);
+};
