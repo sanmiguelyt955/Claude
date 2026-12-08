@@ -462,5 +462,5 @@ V521.exportarRapido = exportarRapido; V521.mezclarAudio = mezclarAudio; V521.mot
   c.onchange = () => { V521.rapida = c.checked; guardar('ev_exp_rapida', c.checked); };
 })();
 
-window.__ev && Object.assign(window.__ev, { V521, seleccionar: (...a) => seleccionar(...a), pintarCuadro: () => pintarCuadro(), calcular: () => calcular(), dibujarEditor: () => dibujarEditor(), guardarProyecto: () => guardarProyecto() });
+window.__ev && Object.assign(window.__ev, { V521, seleccionar: (...a) => seleccionar(...a), pintarCuadro: () => pintarCuadro(), calcular: () => calcular(), prepararSecuencia: () => prepararSecuencia(), dibujarEditor: () => dibujarEditor(), guardarProyecto: () => guardarProyecto() });
 estadoBarra();

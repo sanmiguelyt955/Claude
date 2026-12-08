@@ -63,7 +63,7 @@ async function sesion(b, vista, nombre, exportar) {
   await p.screenshot({ path: DAT + `v521_${nombre}_2ritmo.png` });
   await p.click('#aj-listo'); await p.waitForTimeout(150);
   // dos clips más en el showcase, con duraciones fuera de ritmo
-  await ev(async () => { const { P } = window.__ev, s = P.segs.find((x) => x.parte === 'showcase'); for (const f of [1.37, 2.11]) P.segs.push({ ...structuredClone(s), id: 'g' + f, ini: 0, fin: f }); s.fin = 1.83; window.__ev.calcular(); window.__ev.dibujarEditor(); });
+  await ev(async () => { const { P } = window.__ev, s = P.segs.find((x) => x.parte === 'showcase'); for (const f of [1.37, 2.11]) P.segs.push({ ...structuredClone(s), id: 'g' + f, ini: 0, fin: f }); s.fin = 1.83; await window.__ev.prepararSecuencia(); window.__ev.dibujarEditor(); });
   await ev(() => window.__ev.abrirProyecto ? null : null);
   await p.click('#tl-clips .tl-seg[data-i="2"]'); await p.waitForTimeout(200);
   await p.click('#sel-acciones [data-acc="ritmo"]'); await p.waitForTimeout(200);
