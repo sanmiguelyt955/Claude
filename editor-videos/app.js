@@ -1151,13 +1151,13 @@ const pxSeg = () => clamp(64 * (R.zoomTl || 1), 12, 260);
 function dibujarEditor() {
   calcular();
   const px = pxSeg(); R.px = px; const ancho = Math.max(1, R.total * px);
-  const fila = $('#tl-clips'); fila.innerHTML = '';
+  const fila = $('#tl-clips'), altoFila = fila.clientHeight || 58; fila.innerHTML = ''; // medir antes de vaciar: leer medidas a medio construir recorta el desplazamiento
   P.segs.forEach((s, i) => {
     const c = R.clips.get(s.clipId), d = document.createElement('div');
     const esSel = SEL.tipo === 'clip' && i === R.sel; d.className = `tl-seg ${s.parte}${esSel ? ' sel' : ''}`; d.dataset.i = i; d.style.width = Math.max(8, durSeg(s) * px) + 'px';
     d.innerHTML = `<span>${NOMBRE_PARTE[s.parte]} · ${fmt(durSeg(s))}s</span>${esSel ? '<i class="asa izq" data-asa="izq"></i><i class="asa der" data-asa="der"></i>' : ''}`;
     fila.appendChild(d);
-    if (!pintarTira(d, s, px)) { if (c?.mini) d.style.backgroundImage = `url(${c.mini})`; if (!R.exporting) pedirTira(s.clipId); }
+    if (!pintarTira(d, s, px, altoFila)) { if (c?.mini) d.style.backgroundImage = `url(${c.mini})`; if (!R.exporting) pedirTira(s.clipId); }
   });
   const mas = crear('button', { className: 'tl-mas', title: 'Añadir clip', innerHTML: '<svg viewBox="0 0 24 24" width="22" height="22" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round"><path d="M12 5v14M5 12h14"/></svg>' }); mas.type = 'button'; mas.dataset.a = 'add-clip'; fila.append(mas);
   // regla de segundos
@@ -1189,8 +1189,9 @@ function pedirTira(clipId) {
   });
 }
 async function sacarTira(clipId) {
-  const c = await infoClip(clipId); if (!c) return null;
-  const v = document.createElement('video'); v.muted = true; v.playsInline = true; v.preload = 'auto'; v.src = c.url;
+  const c = await infoClip(clipId); if (!c?.blob) return null;
+  const url = URL.createObjectURL(c.blob); // URL propia: la del clip la comparte el reproductor y no se puede anular
+  const v = document.createElement('video'); v.muted = true; v.playsInline = true; v.preload = 'auto'; v.src = url;
   const espera = (ev, ms) => new Promise((res) => { const ok = () => { clearTimeout(h); v.removeEventListener(ev, ok); res(true); }; const h = setTimeout(() => { v.removeEventListener(ev, ok); res(false); }, ms); v.addEventListener(ev, ok); });
   try {
     if (v.readyState < 2 && !(await espera('loadeddata', 6000))) return null;
@@ -1204,12 +1205,12 @@ async function sacarTira(clipId) {
       g.fillStyle = '#000'; g.fillRect(0, 0, fw, fh); g.drawImage(v, (fw - dw) / 2, (fh - dh) / 2, dw, dh); frames.push(k);
     }
     return frames.length ? { frames, paso, dur } : null;
-  } finally { v.removeAttribute('src'); v.load(); URL.revokeObjectURL(c.url); }
+  } finally { v.removeAttribute('src'); v.load(); URL.revokeObjectURL(url); }
 }
 /** Pinta en el clip de la línea de tiempo los fotogramas del tramo que usa (respeta recorte y velocidad). */
-function pintarTira(d, s, px) {
+function pintarTira(d, s, px, h = 58) {
   const t = TIRAS.get(s.clipId); if (!t) return false;
-  const w = Math.max(8, durSeg(s) * px), h = d.clientHeight || 58, dpr = Math.min(2, devicePixelRatio || 1);
+  const w = Math.max(8, durSeg(s) * px), dpr = Math.min(2, devicePixelRatio || 1);
   const k = document.createElement('canvas'); k.className = 'tl-fotos'; k.width = Math.max(1, Math.min(8192, Math.ceil(w * dpr))); k.height = Math.ceil(h * dpr);
   const g = k.getContext('2d'); g.scale(k.width / w, dpr);
   const tw = h * 9 / 16;
@@ -2349,7 +2350,7 @@ mostrar('inicio');
 requestAnimationFrame(cuadro);
 sincronizar(true);
 /* ---------- Actualizaciones desde la app (como las de PDFPresenter): versión visible, novedades y botón ---------- */
-const VERSION_APP = '5.19';
+const VERSION_APP = '5.20';
 const cmpVersion = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) { const d = (x[i] || 0) - (y[i] || 0); if (d) return d; } return 0; };
 let RELEASE = null;
 async function sha256(buf) { return [...new Uint8Array(await crypto.subtle.digest('SHA-256', buf))].map((b) => b.toString(16).padStart(2, '0')).join(''); }

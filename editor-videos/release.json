@@ -1,23 +1,23 @@
 {
-  "version": "5.19",
+  "version": "5.20",
   "fecha": "2026-12-08",
   "novedades": [
-    "Buscador «Catálogo»: canciones con portada, artista y duración (YouTube, Deezer o iTunes, según lo que responda)",
-    "Al guardar una canción del buscador se abre sola en Drop Editor, lista para marcar el drop",
-    "Si el catálogo solo trae los datos, la app busca el audio completo en SoundCloud, Audius o YouTube"
+    "Interfaz a pantalla completa en 3 zonas, oscura y minimalista",
+    "Gestos en el visor: mover, escalar y girar textos y capas con guías de centrado",
+    "Línea de tiempo con zoom, tira de fotogramas, onda de la canción y pin del drop"
   ],
   "archivos": {
     "index.html": {
-      "sha256": "e7dd2718a2eb90fad3984611e6529bf05cc8633af4e0e69fc81aa4925bf165fa",
-      "bytes": 35210
+      "sha256": "43f0f79b6cf3cea324159829db7da09c04eafc0f0123590d8e4f440f88bfb6aa",
+      "bytes": 36414
     },
     "style.css": {
-      "sha256": "6c9606c0d04f0355fbfa535bb38e81d72c776db96c47aefb97dc3295af552c66",
-      "bytes": 40502
+      "sha256": "2892e668f644b16b49f5cc49b7eba23cb8ada1732184f6523c85ee009423e01d",
+      "bytes": 51777
     },
     "app.js": {
-      "sha256": "7bc1d3ad35e73c1f43d22795192a4c3208b585a89c08ec8b37ee551aea2c71d0",
-      "bytes": 180384
+      "sha256": "f83e119e464a858f21eef70a58f781adff7c181d22bdb6be6ebcbf92affe739f",
+      "bytes": 197370
     },
     "extras.js": {
       "sha256": "a853d0e0eddc5d09f2e1916206fd80bd8a6b0edaffa5221add0f8850b0aa236f",
@@ -28,7 +28,7 @@
       "bytes": 9854
     },
     "sw.js": {
-      "sha256": "85c71ff582e4c38e6e1892f652f69eab5d05ed429482577573be57c65945a9c2",
+      "sha256": "601962c816bb15218638ad9217af1da91d89ddb9591792655cf0ffb4931073f2",
       "bytes": 2751
     },
     "manifest.webmanifest": {
