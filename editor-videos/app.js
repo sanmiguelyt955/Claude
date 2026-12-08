@@ -28,11 +28,31 @@ const CFG = Object.assign({
   modeloUrl: 'https://huggingface.co/aaatmy/uvr-mdx-net-onnx/resolve/main/Kim_Vocal_2.onnx',
 }, leer('ev_cfg', {}));
 
-const FUENTES = {
-  sans: '-apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif',
-  impact: 'Impact, "Arial Narrow Bold", "Arial Black", sans-serif',
-  serif: 'Georgia, "Times New Roman", serif',
-};
+/* Fuentes: las del sistema y las libres de la carpeta fuentes/ (ver fuentes/LICENCIAS.md). El último recurso son los emojis del sistema (Apple en el iPhone). */
+const EMOJI = '"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';
+const LISTA_FUENTES = [
+  ['sans', 'Sistema (moderna)', '-apple-system,"Segoe UI",Roboto,Helvetica,Arial', 800],
+  ['tiktok', 'TikTok Sans', '"TikTok Sans"', 700], ['tiktok-negra', 'TikTok Sans Negra', '"TikTok Sans"', 900],
+  ['montserrat', 'Clásica (Montserrat)', 'Montserrat', 800], ['poppins', 'Redonda (Poppins)', 'Poppins', 800],
+  ['impact', 'Gruesa (Impact)', 'Impact,"Arial Narrow Bold","Arial Black"', 800], ['anton', 'Anton', 'Anton', 400],
+  ['bebas', 'Bebas Neue', '"Bebas Neue"', 400], ['oswald', 'Oswald', 'Oswald', 600], ['bungee', 'Bungee', 'Bungee', 400], ['righteous', 'Righteous', 'Righteous', 400],
+  ['instrument', 'Serif elegante (Instrument)', '"Instrument Serif"', 400], ['dmserif', 'DM Serif Display', '"DM Serif Display"', 400],
+  ['playfair', 'Playfair Display', '"Playfair Display"', 700], ['abril', 'Abril Fatface', '"Abril Fatface"', 400], ['serif', 'Clásica (Georgia)', 'Georgia,"Times New Roman"', 800],
+  ['pacifico', 'Pacifico', 'Pacifico', 400], ['dancing', 'Dancing Script', '"Dancing Script"', 700], ['caveat', 'A mano (Caveat)', 'Caveat', 700], ['lobster', 'Lobster', 'Lobster', 400],
+  ['marker', 'Marcador', '"Permanent Marker"', 400], ['luckiest', 'Cómic (Luckiest Guy)', '"Luckiest Guy"', 400],
+  ['pixel', 'Pixel', '"Press Start 2P"', 400], ['maquina', 'Máquina de escribir', '"Courier Prime"', 700],
+];
+const FUENTES = Object.fromEntries(LISTA_FUENTES.map(([k, , f]) => [k, `${f},${EMOJI}`]));
+const PESO_FUENTE = Object.fromEntries(LISTA_FUENTES.map(([k, , , w]) => [k, w]));
+const fuentesCargadas = new Set();
+/** Carga la fuente antes de dibujarla en el lienzo (si no, el primer cuadro sale con otra letra). */
+function cargarFuente(k) {
+  if (fuentesCargadas.has(k) || !document.fonts?.load) return Promise.resolve();
+  fuentesCargadas.add(k); const f = LISTA_FUENTES.find((x) => x[0] === k); if (!f) return Promise.resolve();
+  return document.fonts.load(`${f[3]} 48px ${f[2].split(',')[0]}`, 'Aa ñ 😀').catch(() => {});
+}
+const asegurarFuentes = () => Promise.all((P?.texts || []).map((L) => cargarFuente(L.fuente || 'sans')));
+const opcionesFuente = (sel) => LISTA_FUENTES.map(([k, n, f]) => `<option value="${k}" style="font-family:${f.replace(/"/g, "'")}"${k === sel ? ' selected' : ''}>${n}</option>`).join('');
 
 /* ---------- base de datos local ---------- */
 const DB = (() => {
@@ -78,6 +98,7 @@ const R = {
 function mostrar(v) {
   if (v !== 'editor' && R.playing) pausar();
   for (const s of $$('.vista')) s.hidden = s.id !== 'v-' + v;
+  document.body.classList.toggle('en-editor', v === 'editor'); if (v !== 'editor') cerrarHoja();
   const menu = { asistente: 'inicio', editor: 'inicio' }[v] || v;
   for (const b of $$('#menu button')) b.classList.toggle('activa', b.dataset.ir === menu);
   window.scrollTo(0, 0);
@@ -542,20 +563,32 @@ function fechaArchivo(d = new Date()) {
   const z = (n) => String(n).padStart(2, '0');
   return `${z(d.getDate())}-${z(d.getMonth() + 1)}-${d.getFullYear()}_${z(d.getHours())}h${z(d.getMinutes())}-${z(d.getSeconds())}`;
 }
+/* Estilos de texto como en TikTok/Edits: contorno, contorno fino, caja, caja por línea, caja translúcida, sombra, neón y sin adorno. */
 function capaSimple(L, fam, texto) {
-  const size = L.size;
-  cx.font = `${L.estilo === 'fino' ? 600 : 800} ${size}px ${fam}`; cx.textAlign = 'center'; cx.textBaseline = 'middle';
+  const size = L.size, peso = PESO_FUENTE[L.fuente || 'sans'] ?? 800, e = L.estilo;
+  cx.font = `${e === 'fino' ? Math.min(peso, 600) : peso} ${size}px ${fam}`; cx.textBaseline = 'middle';
+  const al = L.alinear || 'center'; cx.textAlign = al;
   const lineas = partir(texto, W * clamp((L.ancho || 84) / 100, 0.3, 0.95)), lh = size * 1.2, bh = lineas.length * lh;
   const yc = clamp(H * L.y / 100, bh / 2 + 20, H - bh / 2 - 20), top = yc - bh / 2;
-  if (L.estilo === 'caja') {
-    const bw = Math.max(...lineas.map((l) => cx.measureText(l).width)) + size * 0.9;
-    rr(W / 2 - bw / 2, top - size * 0.3, bw, bh + size * 0.6, size * 0.35);
-    cx.fillStyle = L.colorCaja || (contraste(L.color) === '#000000' ? 'rgba(255,255,255,.85)' : 'rgba(0,0,0,.72)'); cx.fill();
+  const anchos = lineas.map((l) => cx.measureText(l).width), maxW = Math.max(...anchos);
+  const xc = al === 'left' ? W / 2 - maxW / 2 : al === 'right' ? W / 2 + maxW / 2 : W / 2;
+  const xIzq = (w) => (al === 'left' ? xc : al === 'right' ? xc - w : xc - w / 2);
+  const fondo = L.colorCaja || (contraste(L.color) === '#000000' ? '#ffffff' : '#000000');
+  if (e === 'caja' || e === 'semi') {
+    const bw = maxW + size * 0.9;
+    rr(xIzq(maxW) - size * 0.45, top - size * 0.3, bw, bh + size * 0.6, size * 0.35);
+    cx.save(); if (e === 'semi') cx.globalAlpha *= 0.55; cx.fillStyle = L.colorCaja || (contraste(L.color) === '#000000' ? 'rgba(255,255,255,.85)' : 'rgba(0,0,0,.72)'); cx.fill(); cx.restore();
+  }
+  if (e === 'linea') { // una caja por renglón, como el fondo de texto de TikTok
+    cx.fillStyle = fondo;
+    lineas.forEach((l, i) => { const w = anchos[i] + size * 0.6; rr(xIzq(anchos[i]) - size * 0.3, top + lh * i - size * 0.08, w, lh + size * 0.16, size * 0.25); cx.fill(); });
   }
   lineas.forEach((l, i) => {
     const y = top + lh * (i + 0.5);
-    if (L.estilo === 'contorno' || L.estilo === 'fino') { cx.lineJoin = 'round'; cx.lineWidth = size * (L.estilo === 'fino' ? 0.1 : 0.2); cx.strokeStyle = L.colorContorno || contraste(L.color); cx.strokeText(l, W / 2, y); }
-    cx.fillStyle = L.color; cx.fillText(l, W / 2, y);
+    if (e === 'contorno' || e === 'fino') { cx.lineJoin = 'round'; cx.lineWidth = size * (e === 'fino' ? 0.1 : 0.2); cx.strokeStyle = L.colorContorno || contraste(L.color); cx.strokeText(l, xc, y); }
+    if (e === 'sombra') { cx.save(); cx.shadowColor = 'rgba(0,0,0,.65)'; cx.shadowBlur = size * 0.18; cx.shadowOffsetY = size * 0.06; cx.fillStyle = L.color; cx.fillText(l, xc, y); cx.restore(); return; }
+    if (e === 'neon') { cx.save(); cx.shadowColor = L.colorContorno || L.color; for (const bl of [size * 0.6, size * 0.3, size * 0.12]) { cx.shadowBlur = bl; cx.fillStyle = L.color; cx.fillText(l, xc, y); } cx.restore(); cx.fillStyle = '#ffffff'; cx.globalAlpha *= 0.85; cx.fillText(l, xc, y); cx.globalAlpha /= 0.85; return; }
+    cx.fillStyle = L.color; cx.fillText(l, xc, y);
   });
 }
 function fotoDe(L) {
@@ -597,7 +630,7 @@ function dibujarCapas(t) {
     const texto = textoDe(L);
     if (t < L.start || t >= L.end || !texto) continue;
     cx.save(); cx.globalAlpha = clamp(Math.min((t - L.start) / 0.15, (L.end - t) / 0.1), 0, 1);
-    const fam = FUENTES[L.fuente] || FUENTES.sans;
+    const fam = FUENTES[L.fuente] || FUENTES.sans; cargarFuente(L.fuente || 'sans');
     if (L.kind === 'comentario') capaComentario(L, fam, texto); else capaSimple(L, fam, texto);
     cx.restore();
   }
@@ -638,6 +671,7 @@ function guardarProyecto() {
   tGuardar = setTimeout(() => {
     P.actualizado = ahora();
     guardar('ev_proyectos', [P, ...leerProyectos().filter((x) => x.id !== P.id)].slice(0, 60));
+    anotarHistoria(); dibujarPistaTextos();
   }, 300);
 }
 function nuevaCapa(kind = 'texto', extra = {}) {
@@ -684,10 +718,10 @@ async function abrirProyecto(p) {
   pausar(); P = p; R.sel = P.segs.length ? 0 : -1; R.tapaSel = -1; R.t = 0; R.activo = 0; R.variante = 0;
   P.tapas ||= []; P.texts ||= []; P.usados ||= []; P.pools ||= { gancho: [], cuerpo: [], showcase: [] }; P.sobre ||= []; P.pistas ||= [];
   R.sobreSel = -1; R.pistasBuf.clear();
-  mostrar('editor'); activarPestana('clip');
+  mostrar('editor'); activarPestana('clip'); cerrarHoja();
   $('#ed-nombre').value = P.nombre;
   await prepararSecuencia(); await ponerMusica(P.music.libId); await prepararSobre(); await prepararPistas();
-  await irA(0);
+  await irA(0); reiniciarHistoria();
   $('#vacio').hidden = P.segs.length > 0;
   dibujarEditor(); dibujarListaTextos(); dibujarTapasLista(); dibujarAudio(); dibujarMultiplicar(); dibujarCalidad(); dibujarExtras();
 }
@@ -955,7 +989,7 @@ $('#btn-usar-molde').onclick = () => {
 };
 $('#btn-ir-multiplicar').onclick = async () => {
   const p = leerProyectos()[0]; if (!p) { empezarAsistente(); return; }
-  await abrirProyecto(p); activarPestana('multiplicar');
+  await abrirProyecto(p); activarPestana('multiplicar'); abrirHoja('Multiplicar');
 };
 
 /* ---------- editor: línea de tiempo y clip seleccionado ---------- */
@@ -970,13 +1004,15 @@ $$('.pestanas button').forEach((b) => { b.onclick = () => activarPestana(b.datas
 function dibujarEditor() {
   calcular();
   const fila = $('#tl-clips'); fila.innerHTML = '';
-  const px = Math.max(26, Math.min(90, 620 / Math.max(R.total, 1)));
+  const px = Math.max(26, Math.min(90, 620 / Math.max(R.total, 1))); R.px = px;
   P.segs.forEach((s, i) => {
     const c = R.clips.get(s.clipId), d = document.createElement('div');
     d.className = `tl-seg ${s.parte}${i === R.sel ? ' sel' : ''}`; d.dataset.i = i; d.style.width = Math.max(34, durSeg(s) * px) + 'px';
     d.innerHTML = `${c?.mini ? `<img alt="" src="${c.mini}">` : ''}<span>${NOMBRE_PARTE[s.parte]} ${fmt(durSeg(s))}s</span>`;
     fila.appendChild(d);
   });
+  const mas = crear('button', { className: 'tl-mas', textContent: '＋', title: 'Añadir clip' }); mas.type = 'button'; mas.dataset.a = 'add-clip'; fila.append(mas);
+  dibujarPistaTextos();
   const mus = $('#tl-cancion'); mus.innerHTML = '';
   mus.style.width = Math.max(100, fila.scrollWidth) + 'px';
   if (R.musica) {
@@ -989,8 +1025,30 @@ function dibujarEditor() {
   dibujarSeg();
 }
 $('#tl-clips').addEventListener('click', async (e) => {
+  if (e.target.dataset.a === 'add-clip') { $('#btn-add-clip').click(); return; }
   const d = e.target.closest('.tl-seg'); if (!d) return;
-  R.sel = +d.dataset.i; pausar(); await irA(R.starts[R.sel] + 0.01); activarPestana('clip'); dibujarEditor();
+  R.sel = +d.dataset.i; pausar(); await irA(R.starts[R.sel] + 0.01); activarPestana('clip'); abrirHoja('Editar'); dibujarEditor();
+});
+/* Pista de textos: cada texto en su tiempo, como en CapCut/Edits. Al tocarlo se abre su tarjeta. */
+function dibujarPistaTextos() {
+  const fila = $('#tl-textos'); if (!fila || !P) return; fila.innerHTML = '';
+  const px = R.px || 40, ancho = Math.max($('#tl-clips').scrollWidth, (R.total || 0) * px);
+  fila.style.width = ancho + 'px';
+  if (!P.texts.length) { fila.innerHTML = '<span class="tl-vacia">＋ Agregar texto</span>'; return; }
+  const total = R.total || 1, carriles = [];
+  for (const L of [...P.texts].sort((a, b) => a.start - b.start)) {
+    let k = carriles.findIndex((fin) => fin <= L.start + 0.01); if (k < 0) { k = carriles.length; carriles.push(0); } carriles[k] = L.end;
+    const c = crear('button', { className: 'tl-capa', textContent: (textoDe(L) || L.text || '').split('||')[0] || 'Texto' }); c.type = 'button'; c.dataset.id = L.id;
+    c.style.left = (Math.min(L.start, total) / total * ancho) + 'px'; c.style.width = Math.max(28, (Math.min(L.end, total) - Math.min(L.start, total)) / total * ancho) + 'px';
+    c.style.top = (2 + Math.min(k, 2) * 9) + 'px'; fila.append(c);
+  }
+}
+$('#tl-textos').addEventListener('click', async (e) => {
+  activarPestana('textos'); abrirHoja('Texto');
+  const c = e.target.closest('.tl-capa');
+  if (!c) { if (!P.texts.length) $('#btn-add-texto').click(); return; }
+  const L = P.texts.find((x) => x.id === c.dataset.id); if (L) { pausar(); await irA(L.start + 0.01); }
+  const tj = $(`#lista-textos .tarjeta[data-id="${c.dataset.id}"]`); if (tj) { tj.scrollIntoView({ block: 'start', behavior: 'smooth' }); tj.classList.add('resaltada'); setTimeout(() => tj.classList.remove('resaltada'), 1200); }
 });
 function dibujarSeg() {
   const s = P.segs[R.sel];
@@ -1066,6 +1124,12 @@ function opcionesAvatar(sel) {
     ...R.avatares.map((a, i) => [a.id, `Foto ${i + 1} (${a.sexo === 'm' ? 'mujer' : 'hombre'})`])];
   return ops.map(([v, t]) => `<option value="${v}"${v === sel ? ' selected' : ''}>${t}</option>`).join('');
 }
+const OPCIONES_ESTILO = [['contorno', 'Con contorno'], ['fino', 'Contorno fino'], ['caja', 'Con caja'], ['linea', 'Caja por renglón (TikTok)'], ['semi', 'Caja translúcida'], ['sombra', 'Sombra'], ['neon', 'Neón'], ['plano', 'Sin adorno']].map(([v, n]) => `<option value="${v}">${n}</option>`).join('');
+/* Colores como los de TikTok/Edits */
+const PALETA = ['#ffffff', '#000000', '#fe2c55', '#25f4ee', '#ffd400', '#ff8a00', '#2ecc71', '#2f7cf6', '#8b5cf6', '#ff5fa2', '#a0522d', '#9ca3af'];
+/* Emojis comunes. En el iPhone se ven como los de Apple (los pinta el sistema). */
+const EMOJIS = [...'😀😂🤣😍🥰😘😎🤩🥳😭😱😳🤯🤔🙄😴🤤😋😏😇🙃😬🫠🫶👏🙌🙏💪👀👇👉👆✌️🤞👌🔥✨⭐🌟💥💯✅❌⚠️❗❓💡🎉🎁🛒💸💰🏷️📦🚚⏰📌📍❤️🧡💛💚💙💜🖤🤍💔💕💖🌈☀️🌙⚡❄️🌸🌹🍀🍕🍔🍟☕🍰🐶🐱🐻🦄🚀🏠🚗📱💻🎧🎵🎶📸🎬🏆👑💎👗👟💄🧴🧼🛏️🎂🎄🎃']
+  .reduce((xs, ch) => { if (/\uFE0F/.test(ch) && xs.length) xs[xs.length - 1] += ch; else xs.push(ch); return xs; }, []);
 function dibujarListaTextos() {
   const cont = $('#lista-textos'); cont.innerHTML = '';
   if (!P.texts.length) { cont.innerHTML = '<p class="nota">Aún no hay textos.</p>'; dibujarBiblioteca(); return; }
@@ -1081,14 +1145,17 @@ function dibujarListaTextos() {
         <label class="campo">Posición vertical<input data-f="y" type="range" min="5" max="95"></label>
         <label class="campo">Tamaño<input data-f="size" type="range" min="28" max="120"></label>
         <label class="campo">Color<input data-f="color" type="color"></label>
-        <label class="campo">Estilo<select data-f="estilo"><option value="contorno">Con contorno</option><option value="fino">Contorno fino</option><option value="caja">Con caja</option><option value="plano">Sin adorno</option></select></label>
-        <label class="campo">Fuente<select data-f="fuente"><option value="sans">Moderna</option><option value="impact">Gruesa</option><option value="serif">Clásica</option></select></label>
+        <label class="campo">Estilo<select data-f="estilo">${OPCIONES_ESTILO}</select></label>
+        <label class="campo">Fuente<select data-f="fuente">${opcionesFuente(L.fuente || 'sans')}</select></label>
+        ${L.kind === 'comentario' ? '' : '<label class="campo">Alineación<select data-f="alinear"><option value="center">Centro</option><option value="left">Izquierda</option><option value="right">Derecha</option></select></label>'}
         ${L.kind === 'comentario' ? '' : `<label class="campo">Ancho máximo<input data-f="ancho" type="range" min="30" max="95"></label>
         <label class="campo">Color de la caja<input data-f="colorCaja" type="color"></label>
         <label class="campo">Color del contorno<input data-f="colorContorno" type="color"></label>`}
       </div>
+      <div class="muestras">${PALETA.map((c) => `<button type="button" data-color="${c}" style="background:${c}" aria-label="Color ${c}"></button>`).join('')}</div>
+      <details class="emojis"><summary>😀 Emojis</summary><div class="rejilla-emojis">${EMOJIS.map((x) => `<button type="button" data-emoji="${x}">${x}</button>`).join('')}</div></details>
       <div class="acciones"><button data-a="dup">Duplicar</button><button data-a="lib">Guardar texto</button><button data-a="estilo">Guardar estilo</button><button data-a="del" class="peligro">Quitar</button></div>`;
-    for (const el of $$('[data-f]', d)) el.value = L[el.dataset.f] ?? (el.dataset.f === 'colorCaja' ? (contraste(L.color) === '#000000' ? '#ffffff' : '#000000') : el.dataset.f === 'colorContorno' ? contraste(L.color) : el.dataset.f === 'ancho' ? 84 : '');
+    for (const el of $$('[data-f]', d)) el.value = L[el.dataset.f] ?? (el.dataset.f === 'colorCaja' ? (contraste(L.color) === '#000000' ? '#ffffff' : '#000000') : el.dataset.f === 'colorContorno' ? contraste(L.color) : el.dataset.f === 'ancho' ? 84 : el.dataset.f === 'alinear' ? 'center' : el.dataset.f === 'fuente' ? 'sans' : '');
     cont.appendChild(d);
   }
   dibujarBiblioteca(); dibujarEstilos();
@@ -1099,6 +1166,13 @@ $('#lista-textos').addEventListener('input', (e) => {
   L[f] = ['start', 'end', 'y', 'size', 'ancho'].includes(f) ? parseFloat(e.target.value) || 0 : e.target.value; guardarProyecto();
 });
 $('#lista-textos').addEventListener('click', (e) => {
+  const tj = e.target.closest('.tarjeta'), col = e.target.dataset.color, emo = e.target.dataset.emoji;
+  if (tj && (col || emo)) {
+    const L = P.texts.find((x) => x.id === tj.dataset.id); if (!L) return;
+    if (col) { L.color = col; $('[data-f="color"]', tj).value = col; }
+    else { const ta = $('[data-f="text"]', tj), i = ta.selectionStart ?? ta.value.length; ta.value = ta.value.slice(0, i) + emo + ta.value.slice(ta.selectionEnd ?? i); L.text = ta.value; ta.focus(); ta.selectionStart = ta.selectionEnd = i + emo.length; }
+    guardarProyecto(); return;
+  }
   const a = e.target.dataset.a; if (!a) return;
   const i = P.texts.findIndex((x) => x.id === e.target.closest('.tarjeta').dataset.id); if (i < 0) return;
   if (a === 'del') P.texts.splice(i, 1);
@@ -1609,6 +1683,7 @@ function elegirMime() {
 const claveCombinacion = (segs) => segs.map((s) => s.parte[0] + ':' + s.clipId).join('|');
 /** Graba la secuencia actual y devuelve { blob, nombre } (o null si se canceló). */
 async function grabarVideo(alProgresar = () => {}, base = 'video') {
+  await asegurarFuentes();
   pausar(); asegurarAudio(); await actx.resume();
   R.exporting = true; R.cancel = false; R.terminado = false;
   const [w, h, bits] = TAMANOS[P.calidad] || TAMANOS[1080];
@@ -1889,7 +1964,7 @@ mostrar('inicio');
 requestAnimationFrame(cuadro);
 sincronizar(true);
 /* ---------- Actualizaciones desde la app (como las de PDFPresenter): versión visible, novedades y botón ---------- */
-const VERSION_APP = '5.15';
+const VERSION_APP = '5.16';
 const cmpVersion = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) { const d = (x[i] || 0) - (y[i] || 0); if (d) return d; } return 0; };
 let RELEASE = null;
 async function sha256(buf) { return [...new Uint8Array(await crypto.subtle.digest('SHA-256', buf))].map((b) => b.toString(16).padStart(2, '0')).join(''); }
@@ -1949,4 +2024,52 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
   navigator.serviceWorker.register('sw.js', { updateViaCache: 'none' }).catch(() => {});
 }
 
-window.__ev = { R, get P() { return P; }, DB, crearProyecto, abrirProyecto, grabarVideo, combinaciones, leerMoldes, empezarAsistente, irA, reproducir, pausar, fusionar, sincronizar, separar, importarClips, guardarCancionEnLib, mostrar, activarPestana };
+
+/* ---------- editor estilo CapCut/Edits: barra de herramientas abajo y hoja de opciones ---------- */
+const esEscritorio = () => matchMedia('(min-width: 1000px)').matches;
+function abrirHoja(titulo) { if (titulo) $('#hoja-titulo').textContent = titulo; document.body.classList.add('hoja-abierta'); }
+function cerrarHoja() { document.body.classList.remove('hoja-abierta'); }
+$('#hoja-cerrar').onclick = cerrarHoja;
+$('.barra-herr').addEventListener('click', (e) => {
+  const b = e.target.closest('.herr'); if (!b) return;
+  if (b.dataset.a === 'add-clip') { $('#btn-add-clip').click(); return; }
+  activarPestana(b.dataset.tab); abrirHoja($('span', b).textContent);
+  for (const x of $$('.barra-herr .herr')) x.classList.toggle('activa', x === b);
+  const f = b.dataset.foco && $(b.dataset.foco);
+  if (f) setTimeout(() => f.scrollIntoView({ block: 'center', behavior: 'smooth' }), 60); else $('#hoja').scrollTop = 0;
+});
+const irAExportar = () => { activarPestana('exportar'); abrirHoja('Exportar'); for (const x of $$('.barra-herr .herr')) x.classList.toggle('activa', x.dataset.tab === 'exportar'); };
+$('#btn-ed-exportar').onclick = irAExportar; $('#ed-calidad').onclick = irAExportar;
+const NOMBRE_CALIDAD = { 480: '480p', 720: '720p', 1080: '1080p', 1440: '2K', 2160: '4K' };
+setInterval(() => { if (P && document.body.classList.contains('en-editor')) $('#ed-calidad').textContent = NOMBRE_CALIDAD[P.calidad] || (P.calidad + 'p'); }, 700);
+
+/* ---------- deshacer y rehacer ---------- */
+const HIST = { pila: [], i: -1, aplicando: false };
+const fotoProyecto = () => JSON.stringify({ segs: P.segs, texts: P.texts, tapas: P.tapas, sobre: P.sobre, pistas: P.pistas, music: P.music, origVol: P.origVol, fit: P.fit });
+function anotarHistoria() {
+  if (!P || HIST.aplicando) return; const f = fotoProyecto();
+  if (HIST.pila[HIST.i] === f) return;
+  HIST.pila = HIST.pila.slice(0, HIST.i + 1); HIST.pila.push(f); if (HIST.pila.length > 60) HIST.pila.shift(); HIST.i = HIST.pila.length - 1; botonesHistoria();
+}
+function reiniciarHistoria() { HIST.pila = P ? [fotoProyecto()] : []; HIST.i = HIST.pila.length - 1; botonesHistoria(); }
+function botonesHistoria() { $('#btn-deshacer').disabled = HIST.i <= 0; $('#btn-rehacer').disabled = HIST.i >= HIST.pila.length - 1; }
+async function irAHistoria(d) {
+  const j = HIST.i + d; if (!P || j < 0 || j >= HIST.pila.length) return;
+  HIST.aplicando = true; pausar();
+  try {
+    Object.assign(P, JSON.parse(HIST.pila[j])); HIST.i = j;
+    R.sel = Math.min(R.sel, P.segs.length - 1);
+    await prepararSecuencia(); await ponerMusica(P.music.libId); await prepararSobre(); await prepararPistas();
+    dibujarEditor(); dibujarListaTextos(); dibujarTapasLista(); if (pestana === 'extras') dibujarExtras();
+    await irA(Math.min(R.t, R.total));
+    P.actualizado = ahora(); guardar('ev_proyectos', [P, ...leerProyectos().filter((x) => x.id !== P.id)].slice(0, 60));
+  } finally { HIST.aplicando = false; botonesHistoria(); }
+}
+$('#btn-deshacer').onclick = () => irAHistoria(-1); $('#btn-rehacer').onclick = () => irAHistoria(1);
+document.addEventListener('keydown', (e) => {
+  if (!document.body.classList.contains('en-editor') || !(e.ctrlKey || e.metaKey) || /input|textarea|select/i.test(document.activeElement?.tagName || '')) return;
+  if (e.key.toLowerCase() === 'z') { e.preventDefault(); irAHistoria(e.shiftKey ? 1 : -1); } else if (e.key.toLowerCase() === 'y') { e.preventDefault(); irAHistoria(1); }
+});
+/* emojis libres (Noto) solo donde no hay emojis de Apple */
+if (!/iphone|ipad|ipod|macintosh/i.test(navigator.userAgent)) document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap' }));
+window.__ev = { R, get P() { return P; }, DB, crearProyecto, abrirProyecto, grabarVideo, combinaciones, leerMoldes, empezarAsistente, irA, reproducir, pausar, fusionar, sincronizar, separar, importarClips, guardarCancionEnLib, mostrar, activarPestana, abrirHoja, cerrarHoja, irAHistoria, HIST };

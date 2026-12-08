@@ -2,8 +2,8 @@
  * Ahorro de datos: la app se abre siempre desde lo guardado en el teléfono (0 datos).
  * Solo cuando se publica una versión nueva (cambia VERSION) se bajan los archivos otra vez, una sola vez (~200 KB).
  */
-const VERSION = 'editor-v5.15';
-const ARCHIVOS = ['./', './index.html', './style.css', './app.js', './extras.js', './separador.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png'];
+const VERSION = 'editor-v5.16';
+const ARCHIVOS = ['./', './index.html', './style.css', './app.js', './extras.js', './separador.js', './manifest.webmanifest', './icon-192.png', './icon-512.png', './apple-touch-icon.png', './fuentes.css', ...['tiktok-sans-400', 'tiktok-sans-700', 'tiktok-sans-900', 'montserrat-600', 'montserrat-800', 'poppins-600', 'poppins-800', 'anton-400', 'bebas-neue-400', 'oswald-600', 'bungee-400', 'righteous-400', 'instrument-serif-400', 'dm-serif-display-400', 'playfair-display-700', 'abril-fatface-400', 'pacifico-400', 'dancing-script-700', 'caveat-700', 'lobster-400', 'permanent-marker-400', 'luckiest-guy-400', 'press-start-2p-400', 'courier-prime-700'].map((f) => `./fuentes/${f}.woff2`)];
 
 self.addEventListener('install', (e) => {
   // cache: 'reload' para no reutilizar copias viejas del navegador

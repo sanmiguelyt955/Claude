@@ -12,6 +12,7 @@
 <meta name="apple-mobile-web-app-title" content="Editor">
 <link rel="apple-touch-icon" href="apple-touch-icon.png">
 <link rel="icon" href="icon-192.png">
+<link rel="stylesheet" href="fuentes.css">
 <link rel="stylesheet" href="style.css">
 <script>(function(){try{var t=JSON.parse(localStorage.getItem('ev_tema'))||'sistema';if(t==='sistema')t=matchMedia('(prefers-color-scheme: dark)').matches?'oscuro':'claro';document.documentElement.dataset.tema=t;document.documentElement.dataset.anim=JSON.parse(localStorage.getItem('ev_animaciones'))||'completas';}catch(e){}})();</script>
 </head>
@@ -101,34 +102,45 @@
 <!-- ================= EDITOR ================= -->
 <section id="v-editor" class="vista" hidden>
   <div class="ed-cab">
-    <button class="volver" data-ir="inicio">‹</button>
+    <button class="volver" data-ir="inicio" aria-label="Salir del editor">✕</button>
     <input id="ed-nombre" class="nombre-proyecto" type="text" aria-label="Nombre del proyecto">
-    <button id="btn-guardar-molde" class="btn chico">Guardar molde</button>
+    <button id="ed-calidad" class="chip-calidad" type="button" title="Calidad de exportación">1080p</button>
+    <button id="btn-ed-exportar" class="btn primario chico" type="button">Exportar</button>
   </div>
   <div id="escenario">
     <div id="marco"><canvas id="cv" width="720" height="1280"></canvas><div id="vacio">Añade clips al proyecto</div></div>
-    <div id="transporte">
-      <button id="btn-play" class="redondo" aria-label="Reproducir">▶</button>
-      <input id="pos" type="range" min="0" max="1" step="0.01" value="0">
-      <span id="tiempo">0.0 / 0.0</span>
-    </div>
+  </div>
+  <div id="transporte">
+    <button id="btn-play" class="redondo" aria-label="Reproducir">▶</button>
+    <span id="tiempo">0.0 / 0.0</span>
+    <input id="pos" type="range" min="0" max="1" step="0.01" value="0" aria-label="Posición">
+    <button id="btn-deshacer" class="icono" type="button" aria-label="Deshacer" title="Deshacer" disabled>↶</button>
+    <button id="btn-rehacer" class="icono" type="button" aria-label="Rehacer" title="Rehacer" disabled>↷</button>
   </div>
 
   <div id="timeline">
+    <div id="tl-textos" class="tl-fila tl-capas"></div>
     <div id="tl-clips" class="tl-fila"></div>
     <div id="tl-cancion" class="tl-fila tl-musica"><span class="tl-vacia">Sin canción</span></div>
     <div id="tl-cabezal"></div>
   </div>
 
-  <div class="pestanas" role="tablist">
-    <button data-tab="clip" class="activa">Clip</button>
-    <button data-tab="textos">Textos</button>
-    <button data-tab="audio">Audio</button>
-    <button data-tab="tapar">Tapar</button>
-    <button data-tab="extras">Extras</button>
-    <button data-tab="multiplicar">Multiplicar</button>
-    <button data-tab="exportar">Exportar</button>
+  <div class="pestanas barra-herr" role="toolbar" aria-label="Herramientas">
+    <button class="herr" type="button" data-tab="clip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a3 3 0 1 0 0-6 3 3 0 0 0 0 6zm0 12a3 3 0 1 0 0-6 3 3 0 0 0 0 6zM8.1 7.9 20 20M8.1 16.1 20 4"/></svg><span>Editar</span></button>
+    <button class="herr" type="button" data-a="add-clip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 5v14M5 12h14"/></svg><span>Añadir</span></button>
+    <button class="herr" type="button" data-tab="audio"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M9 18V5l11-2v13"/><circle cx="6" cy="18" r="3"/><circle cx="17" cy="16" r="3"/></svg><span>Audio</span></button>
+    <button class="herr" type="button" data-tab="textos"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 7V5h16v2M9 19h6M12 5v14"/></svg><span>Texto</span></button>
+    <button class="herr" type="button" data-tab="extras" data-foco="#sfx-tipo"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v4M12 17v4M3 12h4M17 12h4M5.6 5.6l2.8 2.8M15.6 15.6l2.8 2.8M5.6 18.4l2.8-2.8M15.6 8.4l2.8-2.8"/></svg><span>Efectos de sonido</span></button>
+    <button class="herr" type="button" data-tab="extras" data-foco="#btn-grabar-voz"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="9" y="3" width="6" height="11" rx="3"/><path d="M5 11a7 7 0 0 0 14 0M12 18v3"/></svg><span>Voz</span></button>
+    <button class="herr" type="button" data-tab="extras" data-foco="#btn-sobre-clip"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="7" width="12" height="12" rx="2"/><path d="M9 7V5a2 2 0 0 1 2-2h8a2 2 0 0 1 2 2v8a2 2 0 0 1-2 2h-4"/></svg><span>Superponer</span></button>
+    <button class="herr" type="button" data-tab="tapar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M3 15l6-6 4 4 3-3 5 5"/></svg><span>Tapar</span></button>
+    <button class="herr" type="button" data-tab="clip" data-foco="#encuadre"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="7" y="3" width="10" height="18" rx="2"/></svg><span>Encuadre</span></button>
+    <button class="herr" type="button" data-tab="multiplicar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="8" y="8" width="13" height="13" rx="2"/><path d="M4 16V5a2 2 0 0 1 2-2h11"/></svg><span>Multiplicar</span></button>
+    <button class="herr" type="button" data-tab="exportar"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3v12M7 10l5 5 5-5M5 21h14"/></svg><span>Exportar</span></button>
   </div>
+
+  <div id="hoja" class="hoja">
+  <div class="hoja-cab"><b id="hoja-titulo">Editar</b><button id="hoja-cerrar" type="button" aria-label="Listo">✓</button></div>
 
   <!-- Clip -->
   <div class="panel" data-panel="clip">
@@ -225,6 +237,7 @@
 
   <!-- Exportar -->
   <div class="panel" data-panel="exportar" hidden>
+    <button id="btn-guardar-molde" class="btn chico">Guardar este proyecto como molde</button>
     <label class="campo">Calidad
       <div class="segmentado" id="calidad">
         <button data-q="480">480p</button><button data-q="720">720p</button><button data-q="1080" class="activa">1080p</button><button data-q="1440">2K</button><button data-q="2160">4K</button>
@@ -239,6 +252,7 @@
       <video id="vista-final" controls playsinline></video>
       <div class="fila"><button id="btn-compartir" class="btn primario">Guardar / Compartir</button><a id="btn-descargar" class="btn" download>Descargar</a></div>
     </div>
+  </div>
   </div>
 </section>
 

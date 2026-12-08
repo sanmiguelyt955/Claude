@@ -1,21 +1,25 @@
 {
-  "version": "5.15",
+  "version": "5.16",
   "fecha": "2026-12-08",
   "novedades": [
-    "Tus ajustes (servidores, conexión, estilos, textos) ahora se guardan por duplicado y se recuperan solos si el iPhone borra uno"
+    "Editor nuevo estilo CapCut/Edits: barra de herramientas abajo, opciones en una hoja y línea de tiempo con pista de textos",
+    "En la computadora: vista previa al centro, opciones a la derecha y línea de tiempo abajo",
+    "Deshacer y rehacer (también Ctrl+Z / Ctrl+Y)",
+    "24 fuentes nuevas (TikTok Sans, serif elegante tipo Edits, gruesas, manuscritas, pixel…), funcionan sin internet",
+    "Estilos de texto nuevos: caja por renglón (TikTok), caja translúcida, sombra y neón; alineación; colores rápidos y emojis"
   ],
   "archivos": {
     "index.html": {
-      "sha256": "77d1812e89db140d429cae781fd1d249822ab02f460f402876ee692c94d13453",
-      "bytes": 27303
+      "sha256": "3f091637fafecdd70b320d5034aeff83d2ad14850f21579ca2376c9f62a16d38",
+      "bytes": 31315
     },
     "style.css": {
-      "sha256": "6aed931c34f789b181c50056d5418d5dfd69c0718638a6e2ed53b06081ff1b09",
-      "bytes": 19683
+      "sha256": "0993814b8d9782dccd0bb49dc8f1584d091a5b6da6cf1d3134b268fdec1dffb7",
+      "bytes": 26561
     },
     "app.js": {
-      "sha256": "1958b57f63b503226f85ce4a7156fe335a303e5a751cc082cf2e7ddd4428ddca",
-      "bytes": 132516
+      "sha256": "48489cda30439170ebb35107fafa0adf776b746752aec95abdf479a446549fd2",
+      "bytes": 144441
     },
     "extras.js": {
       "sha256": "74c8581b055195fe282fc05842fa098963d2aefb724b04b08941276fea039c64",
@@ -26,8 +30,8 @@
       "bytes": 9854
     },
     "sw.js": {
-      "sha256": "e17e8ccdb2c5e01b9dfa65aeee6941e5a20f806448f79270ebeee284612a91ec",
-      "bytes": 1848
+      "sha256": "afe51049c37cdb683d31b62fefaab93ebdc235883eca012ace2487399f576a2b",
+      "bytes": 2351
     },
     "manifest.webmanifest": {
       "sha256": "6269dda69bfc4607a4be454a5182ec7cd5c28616d660ba397af66ad25e8a2c29",
@@ -44,6 +48,10 @@
     "apple-touch-icon.png": {
       "sha256": "ca8706b9f21452e6385ae7d114beb45ddf31ecd6e9138f0a58ae41a0402c0b75",
       "bytes": 1553
+    },
+    "fuentes.css": {
+      "sha256": "b0b1c4e71754c0dcbd08c1b1bc59924de69299902027fa8653e9a5f5ef986aff",
+      "bytes": 8029
     }
   }
 }

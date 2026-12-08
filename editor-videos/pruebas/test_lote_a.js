@@ -33,14 +33,14 @@ const srv = http.createServer((q, r) => {
   await p.click('#btn-rx-proyecto'); await p.waitForFunction(() => window.__ev.P && /Rayos X/.test(window.__ev.P.nombre) && window.__ev.R.total > 0, null, { timeout: 15000 }); await p.waitForTimeout(800);
   const antes = await p.evaluate(() => window.__ev.P.segs.map((s) => `${s.ini}-${s.fin}`));
   await p.evaluate(() => window.__ev.irA(1.0)); await p.waitForTimeout(300);
-  await p.evaluate(() => window.__ev.activarPestana('clip'));
+  await p.evaluate(() => (window.__ev.activarPestana('clip'), window.__ev.abrirHoja('clip')));
   const dbg = await p.evaluate(() => ({ t: window.__ev.R.t, sel: window.__ev.R.sel, starts: window.__ev.R.starts, edHidden: document.querySelector('#v-editor').hidden, act: document.activeElement?.tagName + '#' + document.activeElement?.id, btn: !!document.querySelector('#caja-clip .acciones [data-c="cortar"]') }));
   console.error(JSON.stringify(dbg));
   await p.keyboard.press('c'); await p.waitForTimeout(600);
   const despues = await p.evaluate(() => window.__ev.P.segs.map((s) => `${s.ini}-${s.fin}`));
   const total = await p.evaluate(() => window.__ev.R.total);
   // B-roll
-  await p.evaluate(() => window.__ev.activarPestana('extras'));
+  await p.evaluate(() => (window.__ev.activarPestana('extras'), window.__ev.abrirHoja('extras')));
   await p.setInputFiles('#f-sobre-img', DAT + 'rojo.png'); await p.waitForTimeout(800);
   const opB = await p.$$eval('select[data-f="forma"] option', (os) => os.map((o) => o.value)).catch(() => []);
   await p.selectOption('select[data-f="forma"]', 'completo'); await p.waitForTimeout(600);
