@@ -25,10 +25,10 @@ const srv = http.createServer((q, r) => { let u = q.url.split('?')[0]; if (u ===
   for (const i of [0, 1, 2]) { await p.click(`#as-grid .clip[data-id="${ids.clips[i]}"]`); await p.click('#as-sig'); await p.waitForTimeout(400); }
   r.titulo = await p.textContent('#as-titulo'); r.pasos = await p.textContent('#as-pasos');
   r.saltarVisible = await p.isVisible('#as-saltar');
-  await p.click('#as-mas-texto'); await p.fill('#as-lista-textos .tarjeta:nth-of-type(1) textarea', 'Gancho A || Gancho B');
+  await p.click('.grupo-textos[data-g="todo"] b'); await p.click('#as-mas-texto'); await p.fill('#as-lista-textos .tarjeta >> nth=0 >> textarea', 'Gancho A || Gancho B');
   respuesta = 'Uno\nDos\nTres'; await p.click('#as-pegar-textos'); await p.waitForTimeout(200);
-  await p.selectOption('#as-lista-textos .tarjeta:nth-of-type(2) [data-f="estilo"]', 'e:e1');
-  await p.selectOption('#as-lista-textos .tarjeta:nth-of-type(2) [data-f="cuando"]', 'showcase');
+  await p.selectOption('#as-lista-textos .tarjeta >> nth=1 >> [data-f="estilo"]', 'e:e1');
+  await p.selectOption('#as-lista-textos .tarjeta >> nth=1 >> [data-f="cuando"]', 'showcase');
   await p.click('#as-lib-caja summary'); await p.click('#as-lib-textos .chip'); await p.waitForTimeout(200);
   r.variantes = await p.$$eval('#as-lista-textos small', (xs) => xs.map((x) => x.textContent));
   r.ancho = await p.evaluate(() => document.documentElement.scrollWidth);

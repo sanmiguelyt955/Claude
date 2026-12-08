@@ -723,7 +723,7 @@ function estructuraDe(m) {
   return [{ parte: 'cuerpo', dur: m.dur || 15, vel: 1, zoom: 1, vol: 100 }]; // moldes antiguos: un solo clip
 }
 function empezarAsistente(molde = null) {
-  AS.modo = molde ? 'molde' : 'nuevo'; AS.molde = molde; AS.i = 0; AS.cancion = molde?.music?.libId ?? null; AS.textos = [];
+  AS.modo = molde ? 'molde' : 'nuevo'; AS.molde = molde; AS.i = 0; AS.cancion = molde?.music?.libId ?? null; AS.textos = []; AS.grupo = 'cuerpo';
   AS.sel = { gancho: [], cuerpo: [], showcase: [] };
   if (molde) {
     const e = estructuraDe(molde); AS.k = Object.fromEntries(PARTES.map((p) => [p, e.filter((x) => x.parte === p).length]));
@@ -776,32 +776,56 @@ const CUANDO_TEXTO = { cadena: 'En cadena (lo que tarda en leerse)', inicio: 'Al
 function opcionesEstilo() {
   return [['viral', 'Viral: blanco, contorno fino, arriba'], ['texto', 'Texto'], ['caption', 'Caption'], ['comentario', 'Comentario'], ...leerEstilos().map((e) => ['e:' + e.id, '★ ' + e.nombre])];
 }
+/* Los textos se agrupan por parte del video, igual que los clips: cada parte tiene su propio grupo de ideas.
+   El gancho puede quedarse SIN texto (gancho visual); el cuerpo y el showcase llevan las ideas de lectura. */
+const GRUPOS_TEXTO = {
+  gancho: ['Gancho', 'Opcional. Si el gancho es visual (que lo que se ve ya detenga el dedo), déjalo sin texto. Si lo usas: curiosidad o identificación, corto.'],
+  cuerpo: ['Cuerpo', 'Aquí se explica: dolor → alivio, lo concreto, prueba social. Varias ideas en cadena, una tras otra.'],
+  showcase: ['Showcase', 'El producto de cerca y el drop: emoción y cierre (qué hacer después).'],
+  todo: ['Todo el video', 'Un texto que no depende de la parte (por ejemplo, uno fijo arriba todo el tiempo).'],
+};
+AS.grupo = 'cuerpo';
+const gruposVisibles = () => [...PARTES.filter((p) => AS.pasos.includes(p)), 'todo'];
+const CUANDO_PARTE = { cadena: 'En cadena dentro de esta parte', inicio: 'Al inicio de esta parte (3 s)', todo: 'Durante toda esta parte' };
+const avisoGrupo = () => { $('#as-grupo-activo').textContent = `Las ideas y los textos guardados que toques se añaden a: ${GRUPOS_TEXTO[AS.grupo][0]}.`; };
+function tarjetaTexto(t, i) {
+  const d = crear('div', { className: 'tarjeta' }); d.dataset.i = i;
+  const ta = crear('textarea', { rows: 2, value: t.text, placeholder: 'Tu texto… (variantes: uno || otro)' }); ta.dataset.f = 'text';
+  const se = crear('select'); se.dataset.f = 'estilo';
+  for (const [v, n] of opcionesEstilo()) se.append(crear('option', { value: v, textContent: n }));
+  se.value = t.estilo; if (se.value !== t.estilo) se.value = 'viral';
+  const sc = crear('select'); sc.dataset.f = 'cuando';
+  for (const [v, n] of Object.entries((t.parte || 'todo') === 'todo' ? CUANDO_TEXTO : CUANDO_PARTE)) sc.append(crear('option', { value: v, textContent: n }));
+  sc.value = t.cuando; if (sc.value !== t.cuando) { sc.value = 'cadena'; t.cuando = 'cadena'; }
+  const nv = (t.text || '').split('||').filter((x) => x.trim()).length;
+  const fila = crear('div', { className: 'fila' }); fila.append(se, sc);
+  const pie = crear('div', { className: 'fila' });
+  const ac = crear('div', { className: 'acciones' }); ac.append(botonA('Quitar', 'quitar', 'peligro'));
+  pie.append(crear('small', { className: 'suave', textContent: nv > 1 ? `${nv} variantes` : '' }), ac); pie.style.justifyContent = 'space-between';
+  d.append(ta, crear('p', { className: 'nota consejo', textContent: revisarTexto(t.text) }), fila, pie);
+  return d;
+}
 function dibujarAsTextos() {
   const cont = $('#as-lista-textos'); cont.innerHTML = '';
   const base = AS.molde?.texts?.length || 0;
   if (base) cont.append(crear('p', { className: 'nota', textContent: `El molde ya trae ${base} ${base === 1 ? 'texto' : 'textos'}. Los que escribas aquí se suman.` }));
-  if (!AS.textos.length && !base) cont.append(crear('p', { className: 'nota', textContent: 'Sin textos todavía. Puedes saltar este paso y ponerlos después en el editor.' }));
-  AS.textos.forEach((t, i) => {
-    const d = crear('div', { className: 'tarjeta' }); d.dataset.i = i;
-    const ta = crear('textarea', { rows: 2, value: t.text, placeholder: 'Tu texto… (variantes: uno || otro)' }); ta.dataset.f = 'text';
-    const se = crear('select'); se.dataset.f = 'estilo';
-    for (const [v, n] of opcionesEstilo()) se.append(crear('option', { value: v, textContent: n }));
-    se.value = t.estilo; if (se.value !== t.estilo) se.value = 'viral';
-    const sc = crear('select'); sc.dataset.f = 'cuando';
-    for (const [v, n] of Object.entries(CUANDO_TEXTO)) sc.append(crear('option', { value: v, textContent: n }));
-    sc.value = t.cuando;
-    const nv = (t.text || '').split('||').filter((x) => x.trim()).length;
-    const fila = crear('div', { className: 'fila' }); fila.append(se, sc);
-    const pie = crear('div', { className: 'fila' });
-    const ac = crear('div', { className: 'acciones' }); ac.append(botonA('Quitar', 'quitar', 'peligro'));
-    pie.append(crear('small', { className: 'suave', textContent: nv > 1 ? `${nv} variantes` : '' }), ac); pie.style.justifyContent = 'space-between';
-    const rev = crear('p', { className: 'nota consejo', textContent: revisarTexto(t.text) });
-    d.append(ta, rev, fila, pie); cont.append(d);
-  });
+  if (!gruposVisibles().includes(AS.grupo)) AS.grupo = 'todo';
+  for (const g of gruposVisibles()) {
+    const sec = crear('div', { className: 'grupo-textos' + (AS.grupo === g ? ' activo' : '') }); sec.dataset.g = g;
+    const cab = crear('div', { className: 'fila' }); cab.style.justifyContent = 'space-between';
+    cab.append(crear('b', { textContent: GRUPOS_TEXTO[g][0] }));
+    const mas = crear('button', { className: 'btn chico', textContent: '＋ Idea de texto' }); mas.type = 'button'; mas.dataset.a = 'mas-grupo'; cab.append(mas);
+    sec.append(cab, crear('p', { className: 'nota', textContent: GRUPOS_TEXTO[g][1] }));
+    const mios = AS.textos.map((t, i) => [t, i]).filter(([t]) => (t.parte || 'todo') === g);
+    for (const [t, i] of mios) sec.append(tarjetaTexto(t, i));
+    if (!mios.length) sec.append(crear('p', { className: 'nota suave', textContent: g === 'gancho' ? '✓ Sin texto: gancho visual.' : 'Sin textos en esta parte.' }));
+    cont.append(sec);
+  }
+  avisoGrupo();
   const ideas = $('#as-ideas-textos'); ideas.innerHTML = '';
   for (const g of GATILLOS) {
     ideas.append(crear('p', { className: 'nota', innerHTML: '' }));
-    const p = ideas.lastChild; p.append(crear('b', { textContent: g.n + ': ' }), g.p);
+    const p = ideas.lastChild; p.append(crear('b', { textContent: g.n + ': ' }), g.p + (g.va ? ` (Suele ir en: ${g.va}.)` : ''));
     const fila = crear('div', { className: 'chips' });
     for (const t of g.ej) { const c = crear('button', { className: 'chip', textContent: t }); c.type = 'button'; c.dataset.t = t; fila.append(c); }
     ideas.append(fila);
@@ -810,17 +834,17 @@ function dibujarAsTextos() {
   $('#as-lib-caja').hidden = !ts.length;
   for (const { texto } of ts) { const c = crear('button', { className: 'chip', textContent: texto }); c.type = 'button'; c.dataset.t = texto; lib.append(c); }
 }
-function nuevoAsTexto(text = '') { AS.textos.push({ text, estilo: AS.textos.at(-1)?.estilo || 'viral', cuando: 'cadena' }); dibujarAsTextos(); }
+function nuevoAsTexto(text = '', parte = AS.grupo) { AS.grupo = parte; AS.textos.push({ text, parte, estilo: AS.textos.at(-1)?.estilo || 'viral', cuando: 'cadena' }); dibujarAsTextos(); }
 /* Ideas por gatillo psicológico (marketing y neuromarketing). Son EJEMPLOS para adaptar al producto y a su público, no reglas. */
 const GATILLOS = [
-  { n: 'Identificación', p: 'Háblale a alguien concreto: se siente visto («esto es para mí») y el algoritmo sabe a quién enseñarlo.', ej: ['Si tienes [público], mira esto…', 'Para las que [situación concreta]…'] },
-  { n: 'Curiosidad', p: 'Deja algo abierto: el cerebro quiere cerrar lo que queda a medias y se queda a ver.', ej: ['Nadie me dijo que esto existía…', 'Mira lo que pasa cuando [acción]…'] },
-  { n: 'Dolor → alivio', p: 'Evitar un problema mueve más que ganar algo (aversión a la pérdida).', ej: ['Si estás harta de [problema], mira esto…', 'Dejé de [problema] gracias a esto…'] },
-  { n: 'Prueba social', p: 'Si otros lo usan y les gusta, baja el miedo a comprar.', ej: ['Todo el mundo me pregunta dónde lo compré…', 'Mis hijos no paran de usarlo…'] },
-  { n: 'Novedad y sorpresa', p: 'Lo nuevo e inesperado dispara la atención.', ej: ['Esto parece mentira, pero funciona…', 'No sabía que se podía hacer esto…'] },
-  { n: 'Concreto', p: 'Lo específico se cree más que lo general: qué hace, en cuánto tiempo, como se lo contarías a un amigo.', ej: ['Es un [producto] que [lo que hace] en [tiempo]…'] },
-  { n: 'Emoción', p: 'Muestra cómo se siente después: la gente compra el sentimiento, no el objeto.', ej: ['Así reaccionó [persona] cuando lo vio…', '[Persona] no para de reírse con esto…'] },
-  { n: 'Cierre', p: 'Di qué hacer después, sin presión falsa ni promesas que no puedas cumplir.', ej: ['Si quieres el tuyo, está en mi perfil…', 'Te dejo dónde conseguirlo en mi perfil…'] },
+  { n: 'Identificación', va: 'gancho o cuerpo', p: 'Háblale a alguien concreto: se siente visto («esto es para mí») y el algoritmo sabe a quién enseñarlo.', ej: ['Si tienes [público], mira esto…', 'Para las que [situación concreta]…'] },
+  { n: 'Curiosidad', va: 'gancho', p: 'Deja algo abierto: el cerebro quiere cerrar lo que queda a medias y se queda a ver.', ej: ['Nadie me dijo que esto existía…', 'Mira lo que pasa cuando [acción]…'] },
+  { n: 'Dolor → alivio', va: 'cuerpo', p: 'Evitar un problema mueve más que ganar algo (aversión a la pérdida).', ej: ['Si estás harta de [problema], mira esto…', 'Dejé de [problema] gracias a esto…'] },
+  { n: 'Prueba social', va: 'cuerpo', p: 'Si otros lo usan y les gusta, baja el miedo a comprar.', ej: ['Todo el mundo me pregunta dónde lo compré…', 'Mis hijos no paran de usarlo…'] },
+  { n: 'Novedad y sorpresa', va: 'gancho', p: 'Lo nuevo e inesperado dispara la atención.', ej: ['Esto parece mentira, pero funciona…', 'No sabía que se podía hacer esto…'] },
+  { n: 'Concreto', va: 'cuerpo', p: 'Lo específico se cree más que lo general: qué hace, en cuánto tiempo, como se lo contarías a un amigo.', ej: ['Es un [producto] que [lo que hace] en [tiempo]…'] },
+  { n: 'Emoción', va: 'showcase', p: 'Muestra cómo se siente después: la gente compra el sentimiento, no el objeto.', ej: ['Así reaccionó [persona] cuando lo vio…', '[Persona] no para de reírse con esto…'] },
+  { n: 'Cierre', va: 'showcase', p: 'Di qué hacer después, sin presión falsa ni promesas que no puedas cumplir.', ej: ['Si quieres el tuyo, está en mi perfil…', 'Te dejo dónde conseguirlo en mi perfil…'] },
 ];
 /** Revisa un texto con principios de lectura y persuasión, y devuelve consejos cortos. */
 function revisarTexto(texto) {
@@ -848,6 +872,9 @@ $('#as-lista-textos').addEventListener('input', (e) => {
   if (f === 'text') { $('.consejo', d).textContent = revisarTexto(e.target.value); const nv = e.target.value.split('||').filter((x) => x.trim()).length; $('small', d).textContent = nv > 1 ? `${nv} variantes` : ''; }
 });
 $('#as-lista-textos').addEventListener('click', (e) => {
+  if (e.target.dataset.a === 'mas-grupo') { nuevoAsTexto('', e.target.closest('.grupo-textos').dataset.g); return; }
+  const gs = e.target.closest('.grupo-textos');
+  if (gs && gs.dataset.g !== AS.grupo && e.target.dataset.a !== 'quitar') { AS.grupo = gs.dataset.g; avisoGrupo(); document.querySelectorAll('.grupo-textos').forEach((x) => x.classList.toggle('activo', x === gs)); }
   if (e.target.dataset.a !== 'quitar') return; AS.textos.splice(+e.target.closest('.tarjeta').dataset.i, 1); dibujarAsTextos();
 });
 /** Convierte los textos del asistente en capas, con sus tiempos según el video ya montado. */
@@ -857,19 +884,33 @@ function tiempoLectura(texto) {
   const pal = vs.reduce((n, v) => n + v.split(/\s+/).length, 0) / Math.max(1, vs.length);
   return Math.max(1.5, 0.8 + pal * 0.32);
 }
+/** Tramo [inicio, fin] de una parte del video ya montado (null si no tiene clips). */
+function tramoDeParte(parte) {
+  const segs = P?.segs || []; const is = segs.map((s, i) => (s.parte === parte ? i : -1)).filter((i) => i >= 0);
+  if (!is.length) return null;
+  const j = is.at(-1); return [R.starts[is[0]], R.starts[j] + durSeg(segs[j])];
+}
 function capasDelAsistente(textos) {
   const T = R.total || 3, sc = inicioShowcase();
   textos = textos.filter((t) => t.text.trim());
-  // «En cadena»: uno detrás de otro hasta el final, cada uno según lo que tarda en leerse (repartido para cubrir todo el video)
-  const cad = textos.filter((t) => t.cuando === 'cadena'), lect = cad.map((t) => tiempoLectura(t.text));
-  const k = T / (lect.reduce((a, b) => a + b, 0) || 1); let t0 = 0; const tramo = new Map();
-  cad.forEach((t, i) => { const d = lect[i] * k; tramo.set(t, [t0, i === cad.length - 1 ? T : t0 + d]); t0 += d; });
-  return textos.map((t) => {
-    const [a, b] = tramo.get(t) || (t.cuando === 'todo' ? [0, T] : t.cuando === 'showcase' ? [sc ?? 0, T] : t.cuando === 'final' ? [Math.max(0, T - 3), T] : [0, Math.min(T, 3)]);
+  // Cada grupo (una parte o «todo el video») tiene su propio tramo; «en cadena» reparte sus textos uno tras otro dentro de ese tramo según lo que tardan en leerse.
+  const tramo = new Map(), rango = (t) => { const p = t.parte || 'todo'; return p === 'todo' ? [0, T] : tramoDeParte(p); };
+  const grupos = new Map();
+  for (const t of textos) { const r = rango(t); if (!r) continue; const k = (t.parte || 'todo') + (t.cuando === 'cadena' ? ':c' : ''); if (!grupos.has(k)) grupos.set(k, []); grupos.get(k).push(t); }
+  for (const [k, xs] of grupos) {
+    if (!k.endsWith(':c')) continue;
+    const [a0, b0] = rango(xs[0]), lect = xs.map((t) => tiempoLectura(t.text)), kk = (b0 - a0) / (lect.reduce((a, b) => a + b, 0) || 1); let t0 = a0;
+    xs.forEach((t, i) => { const d = lect[i] * kk; tramo.set(t, [t0, i === xs.length - 1 ? b0 : t0 + d]); t0 += d; });
+  }
+  const out = [];
+  for (const t of textos) {
+    const r = rango(t); if (!r) continue; const [r0, r1] = r, parte = (t.parte || 'todo') !== 'todo';
+    const [a, b] = tramo.get(t) || (t.cuando === 'todo' ? [r0, r1] : parte && t.cuando === 'inicio' ? [r0, Math.min(r1, r0 + 3)] : t.cuando === 'showcase' ? [sc ?? 0, T] : t.cuando === 'final' ? [Math.max(0, T - 3), T] : [0, Math.min(T, 3)]);
     const es = t.estilo.startsWith('e:') ? leerEstilos().find((x) => 'e:' + x.id === t.estilo) : null;
     const capa = es ? { ...structuredClone(es.capa) } : t.estilo === 'viral' ? nuevaCapa('texto', { estilo: 'fino', y: 16, size: 52, ancho: 80 }) : nuevaCapa(t.estilo);
-    return { ...capa, id: nuevoId('l'), text: t.text.trim(), start: +a.toFixed(2), end: +b.toFixed(2) };
-  });
+    out.push({ ...capa, id: nuevoId('l'), text: t.text.trim(), start: +a.toFixed(2), end: +b.toFixed(2) });
+  }
+  return out;
 }
 $('#as-grid').addEventListener('click', (e) => {
   const card = e.target.closest('.clip'); if (!card) return;
@@ -1820,7 +1861,7 @@ mostrar('inicio');
 requestAnimationFrame(cuadro);
 sincronizar(true);
 /* ---------- Actualizaciones desde la app (como las de PDFPresenter): versión visible, novedades y botón ---------- */
-const VERSION_APP = '5.13';
+const VERSION_APP = '5.14';
 const cmpVersion = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) { const d = (x[i] || 0) - (y[i] || 0); if (d) return d; } return 0; };
 let RELEASE = null;
 async function sha256(buf) { return [...new Uint8Array(await crypto.subtle.digest('SHA-256', buf))].map((b) => b.toString(16).padStart(2, '0')).join(''); }

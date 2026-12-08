@@ -25,8 +25,8 @@ const srv = http.createServer((q, r) => { let u = q.url.split('?')[0]; if (u ===
   for (const i of [0, 1, 2]) { await p.click(`#as-grid .clip[data-id="${ids.clips[i]}"]`); await p.click('#as-sig'); await p.waitForTimeout(400); }
   r.titulo = await p.textContent('#as-titulo'); r.pasos = await p.textContent('#as-pasos');
   r.saltarVisible = await p.isVisible('#as-saltar');
-  await p.evaluate(() => document.querySelector('#as-ideas-textos').closest('details').open = true); await p.click('#as-ideas-textos .chip'); await p.click('#as-mas-texto');
-  await p.fill('#as-lista-textos .tarjeta:nth-of-type(2) textarea', 'Es un papá Noel de decoración que saca burbujas por el trasero');
+  await p.click('.grupo-textos[data-g="todo"] b'); await p.evaluate(() => document.querySelector('#as-ideas-textos').closest('details').open = true); await p.click('#as-ideas-textos .chip'); await p.click('.grupo-textos[data-g="todo"] b'); await p.click('#as-mas-texto');
+  await p.fill('#as-lista-textos .tarjeta >> nth=1 >> textarea', 'Es un papá Noel de decoración que saca burbujas por el trasero');
   await p.click('#as-ideas-textos .chip >> text=Si quieres el tuyo');
   r.consejos = await p.$$eval('#as-lista-textos .consejo', (xs) => xs.map((x) => x.textContent));
   r.defectos = await p.$$eval('#as-lista-textos .tarjeta', (xs) => xs.map((d) => d.querySelector('[data-f=estilo]').value + '/' + d.querySelector('[data-f=cuando]').value));

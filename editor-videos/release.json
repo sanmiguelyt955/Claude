@@ -1,24 +1,23 @@
 {
-  "version": "5.13",
+  "version": "5.14",
   "fecha": "2026-12-08",
   "novedades": [
-    "Ahora ves tu versión y puedes actualizar desde Ajustes («Buscar actualizaciones»)",
-    "Textos: estilo «Viral», en cadena según lo que tarda en leerse, ideas por gatillo psicológico y revisión de cada texto",
-    "Estadísticas: mejores horas para subir",
-    "Los videos exportados llevan fecha y hora en el nombre"
+    "Textos por parte: ideas distintas para gancho, cuerpo y showcase (el gancho puede ir sin texto)",
+    "Cada parte reparte sus textos en cadena dentro de su propio tramo",
+    "Las ideas por gatillo dicen en qué parte suelen ir mejor"
   ],
   "archivos": {
     "index.html": {
-      "sha256": "6d615c79e11f9cb66535066393d242fe9406953e4dc0089619f2629345159a07",
-      "bytes": 27229
+      "sha256": "a26d8da1c029e76086f864196b61fe6966b810367c7e6d92001c473a681fcdf8",
+      "bytes": 27275
     },
     "style.css": {
-      "sha256": "2f45bac7d2090a6b17b9d1db90a20fa9868f432d999c323acac5cbc8d2dd6790",
-      "bytes": 19498
+      "sha256": "6aed931c34f789b181c50056d5418d5dfd69c0718638a6e2ed53b06081ff1b09",
+      "bytes": 19683
     },
     "app.js": {
-      "sha256": "2bb64a0a2c66fcebd1825e827cc30447288ed6e79342a6fc79a98683a77c0859",
-      "bytes": 126878
+      "sha256": "f75323cacd2acf56cec66a92c20e16b9108054a0ce107a2a0b2d9899a2363914",
+      "bytes": 130491
     },
     "extras.js": {
       "sha256": "74c8581b055195fe282fc05842fa098963d2aefb724b04b08941276fea039c64",
@@ -29,7 +28,7 @@
       "bytes": 9854
     },
     "sw.js": {
-      "sha256": "03c7dbfdd2165e00fe3426d8a050747b0cdbfa062c1d4be44854c4dd06b64edb",
+      "sha256": "99e7b4fe1b2c8a702f63007e9f0c766f2ceccf45f038ee1162adf6a6c40a553d",
       "bytes": 1848
     },
     "manifest.webmanifest": {

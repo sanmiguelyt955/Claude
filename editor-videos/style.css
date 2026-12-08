@@ -244,3 +244,6 @@ html[data-anim="rendimiento"] *, html[data-anim="rendimiento"] *::before, html[d
 .fila-analisis .acciones { grid-column: 2; }
 .etiquetas-cancion { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .etiquetas-cancion select { min-width: 0; font-size: 14px; }
+
+.grupo-textos{border:1px solid var(--linea);border-radius:14px;padding:10px;margin:0 0 12px}
+.grupo-textos.activo{border-color:var(--acento);box-shadow:0 0 0 2px rgba(47,123,255,.15)}
