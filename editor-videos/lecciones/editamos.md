@@ -1,0 +1,83 @@
+# Lección «Editamos el video»: transcripción (faster-whisper small, con tiempos)
+
+- 00:00.6 Vamos con la edición de los vídeos. Esta sección es para editar, aunque casi casi no vas a tener que
+- 00:05.2 hacer nada porque la idea te los da ya bastante limpios, pero tienes que añadir el texto, la música,
+- 00:09.4 pero antes, recuerda, si no has hecho los vídeos, si no has creado las cuentas, no deberías de estar,
+- 00:15.0 no deberías de estar viendo esta sección. Esta sección la ves cuando tienes los vídeos hechos,
+- 00:20.8 las cuentas creadas, etcétera, etcétera, ¿vale? Vemos, aplicamos, vemos, aplicamos, no lo veas
+- 00:25.9 todo porque estás perdiendo el tiempo, estás paralizándote y es muy fácil de seguir.
+- 00:29.6 Bien, empezamos. Como digo, cuando tú haces un vídeo con la inteligencia artificial, o sea,
+- 00:33.7 cuando tú haces un vídeo te lo da ya todo, o sea, es la copia de un vídeo viral o de un vídeo con
+- 00:38.6 visitas. Ese vídeo con visitas, ese vídeo viral ya está editado, o sea, ya está recortado,
+- 00:44.2 ya lo han quitado el relleno, ya lo han quitado cosas, entonces no vas a tener que editar nada,
+- 00:48.5 pero tienes que poner el texto, tienes que poner la música o puedes quitarle alguna
+- 00:52.4 imperfección. Bien, yo lo que recomiendo son dos cosas, dos cosas, ¿vale? Una, Capcat desde el ordenador
+- 01:00.3 y Capcat desde el móvil. Eso es una cosa, es decir, Capcat, ¿vale? Móvil ordenador, bien. Te voy a
+- 01:06.2 ser 100% honesto. Yo no sé por qué motivo, prueba lo tuvo, ojalá te pase, yo no pago Capcat
+- 01:13.7 en ordenador y me deja descargarlo en 4K, en 2K y en 1080, es decir, me deja descargarlo a
+- 01:19.8 máxima calidad y no pago. Mucha gente me dice, mar, yo me lo descargo y me hace pagar, mucha gente me dice,
+- 01:24.2 mar, a mí tampoco me cobra, no sé, Capcat está loco, ¿vale? Entonces te vas a Capcat en Google,
+- 01:29.4 te lo descargas, lo tienes en tu ordenador y entonces te sale así, perdón por el corte que se me ha
+- 01:33.6 ido, ¿vale? Entonces te sale así como te está, tal cual lo tienes, le das a crear proyecto,
+- 01:38.3 bastante sencillo, ¿vale? Y aquí en importar, le das a importar desde el dispositivo,
+- 01:43.5 seleccionas el vídeo que te has descargado de la ella, vamos a poner que es el de Papá Noel
+- 01:47.0 con las niñas o este, por ejemplo, ¿vale? Que este ya lo tenía hecho, lo arrastras hasta aquí,
+- 01:53.4 ya que tienes esto, dirás, vale, mar, pero ¿y qué hago? Bien, por ejemplo, aquí lo que puedes
+- 01:57.7 hacer es ponerle texto, ¿cómo le pones texto? Bien, sencillo, le das aquí arriba donde pones
+- 02:02.5 texto, lo pones, le das a añadir texto predeterminado, lo arrastras y si quieres poner en el gancho,
+- 02:07.7 por ejemplo, quieres poner todo fan de la Navidad y le das un enter para bajar, es decir,
+- 02:15.5 para que no se te vaya a la línea entera, todo fan de la Navidad tiene que ver esto sencillo,
+- 02:22.1 me refiero, no hay mucho misterio, ¿vale? Entonces yo recomiendo que las letras, fijaros,
+- 02:26.1 que así están en blanco, ¿vale? Yo recomiendo que las letras las pongáis esta,
+- 02:30.7 veis que tiene como un relieve, ¿no? Como una sombra, como un borde, dilo como quieras,
+- 02:36.5 este, siempre, no marques con mí, esto me gusta mucho más, es este, siempre, no es que
+- 02:41.2 este, siempre, vuelvo a repetir, este, siempre, siempre, siempre, creo que ha quedado claro, ¿vale?
+- 02:49.4 Entonces ponemos este, entonces ahora lo que hacemos es pues pones así y yo lo que hago es leerlo,
+- 02:56.3 ¿por qué? Todo fan de la Navidad tiene que ver esto y hago un stop, ¿por qué? Porque más o
+- 03:02.4 menos dura hasta aquí lo que tarda la gente leerlo, entonces aquí le voy a meter el siguiente
+- 03:06.6 texto, es decir, si lo hago más corto a la gente no le va a dar tiempo a leerlo, si lo hago más largo
+- 03:11.8 a la gente se le va a aburrir, entonces yo leo más o menos todo fan de la Navidad tiene que ver esto,
+- 03:16.7 vea ahora lo he leído más rápido, entonces un intermedio, ¿vale? Todo fan de la Navidad tiene
+- 03:21.4 que ver esto, pues por ejemplo hasta aquí, ¿vale? Entonces tú leelo, no importa si fallas o no fallas,
+- 03:26.1 pero leelo a un ritmo normal al cual tú leerías si te sale un vídeo y listo,
+- 03:30.0 bastante sencillo, ¿vale? Entonces ahora os explico cómo pensar en qué texto poner,
+- 03:34.1 ¿vale? Entonces así es cómo se pondría el texto, entonces tú solo tienes que ir,
+- 03:37.8 le das copia y pega para que se copie, copia y pega, control c control v, incluso le puedes dar
+- 03:43.9 botón derecho, perdón, la estoy liando, le puedes dar botón derecho, puedes dar copiar y luego pegar,
+- 03:49.9 ¿vale? Yo lo hago control c control v, ¿bien? Lo vas poniendo así, todos los textos que quieras,
+- 03:53.8 hasta que acabes el vídeo. Bien, en el caso de que te equivoques, le puedes dar para aquí,
+- 03:57.7 a deshacer y vas para atrás, en el caso de que tengas sonido, le puedes quitar el sonido,
+- 04:01.1 es muy fácil, es muy intuitivo, ¿vale? Entonces te estoy explicando cómo editarlo,
+- 04:06.2 o sea, perdón, ¿dónde lo puedes editar? Ahora te voy a explicar cómo editarlo,
+- 04:09.4 cómo pensar qué texto poner, cómo añadir la música, no te preocupes, ¿vale? Entonces opción
+- 04:13.8 número uno, capcat en el ordenador, que lo único que vamos a tener que hacer es poner el texto
+- 04:17.9 y la música. Bien, opción dos, capcat en el móvil, es exactamente lo mismo, fíjate,
+- 04:23.6 aquí lo tienes, yo tengo capcat, le doy, me sale esto, le doy a vídeo nuevo,
+- 04:27.7 selecciono cualquier vídeo que tenga, ¿vale? Por ejemplo, este es una captura de pantalla, ¿vale?
+- 04:33.1 O sea, esto no es un vídeo como tal, pero fíjate, entonces me sale aquí y,
+- 04:37.3 mira, fíjate que te pone abajo, agrega, audio, agrega textos, si quieres agregar texto,
+- 04:40.5 le das a agregar texto, más texto, en plantilla y fuentes pones el predeterminado y escribes,
+- 04:46.6 hola, cómo estás, lo hace más pequeño con los dos dedos y lo pones donde toca. Entonces,
+- 04:51.9 en fuentes le das, dejas la de system, que es la de por defecto, le das a estilos y vuelves a
+- 04:57.6 seleccionar el que te he dicho que es obligatorio, ¿vale? Así de sencillo. Entonces, cuando tengas
+- 05:01.7 este texto, le das aquí, entonces fíjate que te sale igual, solo tienes que arrastrar, ¿vale?
+- 05:06.4 Tienes que arrastrar hasta donde quieres, por lo mismo que en ordenador. ¿Por qué es más fácil
+- 05:09.9 en ordenador? Porque vas a hacer los vídeos con la IA en ordenador, o sea, es así de sencillo,
+- 05:16.2 entonces los metes en ordenador, es mucho más fácil, mucho más rápido, marques,
+- 05:19.1 que a mí me gusta más en móvil. Bueno, no pasa nada, solo tienes que editarlo en el sentido de
+- 05:22.9 poner texto y música, no tienes que editar el vídeo como tal. Y en el caso de que te haga pagar si o si
+- 05:27.4 para descargarlo a 4K, para descargarlo a 2K, para descargarlo a 1.080, otra opción que puedes
+- 05:32.5 utilizar es edits. Edits, esto es de cap... o sea, TikTok, Capcat, son lo mismo. Capcat es el editor
+- 05:38.4 de TikTok y edits es el editor de Instagram. Entonces, fíjate, tú vas a la app store,
+- 05:43.9 a la app store donde sea, te descargas edits, E, D, I, T, S, la de arriba a la izquierda, edits,
+- 05:49.2 sin más, ¿vale? Le das a edits y entonces fíjate, yo le doy al más, le doy a galería,
+- 05:54.8 selecciono el vídeo que quiero seleccionar, le doy aquí, entonces fíjate que es un editor
+- 05:59.1 súper fácil. Fíjate que yo aquí le pongo texto y me deja añadirle texto. Si quiero añadirle
+- 06:05.1 otra cosa, le ha añadido otra cosa, o sea, es muy fácil, solo vas a tener que añadir
+- 06:08.5 texto y música. Entonces, añadir audio tiene canciones dentro de Instagram porque está
+- 06:13.8 vinculado con Instagram. Capcat tiene pocas canciones, ahora te explico cómo tenerlas, ¿vale? Entonces,
+- 06:18.4 fíjate que es muy sencillo. Edits, yo no lo he probado en el ordenador, no sé ni si se
+- 06:22.3 pueden ni lo he probado la verdad. Entonces, a mí haciendo vídeos con IA me gusta más
+- 06:26.3 Capcat desde el ordenador. Si te hace pagar utiliza edits desde el móvil. Muy fácil,
+- 06:30.5 solo vas a tener que poner el texto y la música. No tienes que editar nada más.
+- 06:35.6 Entonces, seguimos.

@@ -14,6 +14,24 @@ No usa Gemini ni APIs de pago: modelos abiertos en nuestro servidor (Whisper, AS
 - **Local (este repo):** `.mcp.json` arranca `servidor_nube.py` por stdio y acepta rutas locales.
 - Si el servidor del Space está dormido, la primera llamada tarda 1-3 min en despertarlo; reintenta.
 
+## 0b. Método local: SIEMPRE que Sanmi pida ver un video (dic-2026)
+Lo que pide Sanmi: **mirar a 30 fps (todos los cuadros) y escuchar segundo a segundo (1000 ms)**, sin perder detalle.
+Si el video está en Drive (compartido con enlace), en el chat o es un archivo directo, hazlo en local con un solo comando:
+```bash
+python3 -I .claude/skills/video-claude/scripts/ver_local.py "<enlace de Drive o ruta>" [otro…] --salida <scratchpad>/vistos
+```
+- **Imagen:** lee TODOS los cuadros a los fps reales, detecta cada cambio de pantalla (clics, menús, textos) y arma
+  hojas 3x2 con `MM:SS.cc` en `vistos/<video>/hojas/`. Léelas con Read; para un detalle, saca el cuadro a tamaño
+  completo con `ffmpeg -ss <s> -i video -frames:v 1 -vf crop=…` y amplíalo.
+- **Audio:** `volumen.json`, dB y proporción de graves por cada segundo (silencios, música, cortes).
+- **Voz:** `transcripcion.txt` con faster-whisper (CPU, int8, modelo ya bajado → no consulta internet).
+- Las tres partes corren en paralelo. En el contenedor de la nube va a ~4 min por minuto de video (CPU limitada):
+  lánzalo en segundo plano (`run_in_background`) y mientras tanto ve leyendo lo que ya salió.
+  Más rápido: `--modelo base`, o `--sin-voz` si ya hay transcripción (YTAPI/Firecrawl).
+- **No uses el conector video-nube para videos de >5 min:** se corta a los 900 s.
+- Separa siempre lo que **se ve**, lo que **se dice** y lo que **suena**, con `MM:SS`.
+- Para YouTube sigue la jerarquía de §1b (no se saltan bloqueos).
+
 ## 1. Herramientas
 | Herramienta | Para qué |
 |---|---|

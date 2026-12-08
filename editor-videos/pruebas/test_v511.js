@@ -1,0 +1,44 @@
+const { chromium } = require('playwright');
+const http = require('http'), fs = require('fs'), path = require('path');
+const APP = '/home/user/Claude/editor-videos/', DAT = __dirname + '/';
+const tipos = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webm': 'video/webm', '.wav': 'audio/wav', '.png': 'image/png' };
+const srv = http.createServer((q, r) => { let u = q.url.split('?')[0]; if (u === '/') u = '/index.html';
+  const f = u.startsWith('/datos/') ? path.join(DAT, u.slice(7)) : path.join(APP, u);
+  fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'content-type': tipos[path.extname(f)] || 'application/octet-stream' }); r.end(d); }); }).listen(8811);
+(async () => {
+  const b = await chromium.launch({ args: ['--autoplay-policy=no-user-gesture-required'] });
+  const ctx = await b.newContext({ viewport: { width: 390, height: 844 }, deviceScaleFactor: 2, isMobile: true, hasTouch: true });
+  await ctx.route(/workers\.dev|onrender/, (rt) => rt.abort());
+  const p = await ctx.newPage(); const err = []; p.on('pageerror', (e) => err.push(e.message));
+  let respuesta = '';
+  p.on('dialog', (d) => d.accept(d.type() === 'prompt' ? respuesta : undefined));
+  await p.goto('http://localhost:8811/'); await p.waitForTimeout(400); if (await p.isVisible('#cerrar-aviso')) await p.click('#cerrar-aviso');
+  const ids = await p.evaluate(async () => {
+    const files = await Promise.all([1, 2, 3].map(async (i) => new File([await (await fetch(`/datos/clip${i}.webm`)).blob()], `clip${i}.webm`, { type: 'video/webm' })));
+    const ids = await window.__ev.importarClips(files, 'General');
+    localStorage.setItem('ev_estilos', JSON.stringify([{ id: 'e1', nombre: 'Rosa', creado: 1, capa: { kind: 'caption', text: 'x', y: 80, size: 44, color: '#ffffff', estilo: 'caja', colorCaja: '#ff0066', ancho: 60, fuente: 'sans' } }]));
+    localStorage.setItem('ev_textos', JSON.stringify(['Esto me cambió la vida']));
+    return { clips: ids };
+  });
+  const r = {};
+  await p.click('#btn-nuevo'); await p.waitForTimeout(600);
+  for (const i of [0, 1, 2]) { await p.click(`#as-grid .clip[data-id="${ids.clips[i]}"]`); await p.click('#as-sig'); await p.waitForTimeout(400); }
+  r.titulo = await p.textContent('#as-titulo'); r.pasos = await p.textContent('#as-pasos');
+  r.saltarVisible = await p.isVisible('#as-saltar');
+  await p.evaluate(() => document.querySelector('#as-ideas-textos').closest('details').open = true); await p.click('#as-ideas-textos .chip'); await p.click('#as-mas-texto');
+  await p.fill('#as-lista-textos .tarjeta:nth-of-type(2) textarea', 'Es un papá Noel de decoración que saca burbujas por el trasero');
+  await p.click('#as-ideas-textos .chip:nth-of-type(5)');
+  r.defectos = await p.$$eval('#as-lista-textos .tarjeta', (xs) => xs.map((d) => d.querySelector('[data-f=estilo]').value + '/' + d.querySelector('[data-f=cuando]').value));
+  r.variantes = await p.$$eval('#as-lista-textos small', (xs) => xs.map((x) => x.textContent));
+  r.ancho = await p.evaluate(() => document.documentElement.scrollWidth);
+  await p.screenshot({ path: DAT + 'v511_textos.png', fullPage: true });
+  await p.click('#as-sig'); await p.waitForTimeout(300);
+  r.tituloCancion = await p.textContent('#as-titulo');
+  await p.click('#as-sig');
+  await p.waitForFunction(() => window.__ev.P && window.__ev.R.total > 0 && window.__ev.P.texts.length > 0, null, { timeout: 15000 });
+  r.total = await p.evaluate(() => +window.__ev.R.total.toFixed(2));
+  r.capas = await p.evaluate(() => window.__ev.P.texts.map((t) => `${t.estilo} y${t.y} s${t.size} «${t.text}» ${t.start}-${t.end}`));
+  await p.evaluate(() => { const v = window.__ev; if (v.irA) v.irA(0.5); }); await p.waitForTimeout(500);
+  await p.screenshot({ path: DAT + 'v511_editor.png' });
+  console.log(JSON.stringify({ ...r, err }, null, 1)); await b.close(); srv.close();
+})().catch((e) => { console.error('FALLO', e.message); process.exit(1); });

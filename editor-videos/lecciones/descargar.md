@@ -1,0 +1,63 @@
+# Lección «Descargar, guardar y ordenar»: transcripción (faster-whisper small, con tiempos)
+
+- 00:00.2 Una vez lo tengas editado revisa que todo esté bien y ahora llegaría el momento de descargarlo y
+- 00:05.8 guardarlo bien. Vamos primero con descargarlo. Descargártelo a la máxima calidad y a los máximos
+- 00:10.9 fps aunque lo hayas generado a 480. Le das arriba derecha exportar aquí donde pones resolución,
+- 00:17.0 pones 4k y pones esta configuración casi lo tengo yo. Vale 30 fps puedes poner 60 tampoco
+- 00:22.0 importa mucho. Le pones el nombre, pones Papá Noel 1 y pones el día por 18 del 10.
+- 00:28.9 Vale, yo qué sé, bújate tu organización. Entonces le das a exportar y lo exportas desde
+- 00:34.7 el móvil sería así. Te das arriba derecha donde pones 1080 seleccionas aquí lo que haces es lo pones
+- 00:40.4 en 1080 o 2k a 4k normalmente la mejor calidad pero si no estás pagando no te va a dejar a tanto.
+- 00:45.7 fps lo pones a 30 como mínimo si puedes 60 bien y la tasa de bits está bien. El smart HDR
+- 00:54.0 desactíbalo porque a veces cambia los colores por mierda. Entonces haces así, le das a
+- 00:58.6 exportar y fíjate que se está exportando así de sencillo y en el caso de que sea en edits tienes
+- 01:04.0 que venir aquí, aquí no tienes que pagar es completamente gratis por eso te da esta opción.
+- 01:08.3 En el caso de que no tengas que pagar le das a si a perdón donde pone alta definición seleccionas
+- 01:13.5 4k en los 30 le quitas lo de HDR lo dejas en sdr le das a siguiente entonces fíjate que me dice
+- 01:20.8 alta definición es la mejor opción para este vídeo pues le haces caso vale le haces caso
+- 01:26.6 se procesa se exporta y momento que le quito volumen y como ves abajo derecha pone descargar
+- 01:33.0 le doy a descargar y se guarda en mi galería el igual que el capcat se guardará en tu galería o
+- 01:36.8 en tu ordenador si lo haces desde el ordenador así de sencillo entonces tú lo descargas y
+- 01:41.4 ese vídeo te lo vas a guardar vale mar si claro lo tengo en la galería sí lo sé pero cuando
+- 01:46.3 hayas subido 300 mil vídeos te vas te vas a olvidar no sabes que cual subiste cual no subiste
+- 01:53.3 cuál está editado cual no está editado no sabes absolutamente nada entonces yo lo que te recomiendo
+- 01:58.5 es que te crees una carpeta por producto y haces esto mira tú imagínate que yo tengo todos estos
+- 02:04.5 vídeos entonces me creo una carpeta y aquí le pongo por ejemplo papa noel vale así de sencillo
+- 02:09.4 entonces aquí en papa noel si lo empiezo a subir hoy le doy a nuevo carpeta y pongo 18 del 10
+- 02:15.7 vale luego creo otra carpeta y pongo 19 del 10 y luego pongo otra carpeta y pongo 20 del 10 y
+- 02:24.0 pongo los días en los cuales estoy subiendo sus vídeos es decir imagínate que estos tres vídeos
+- 02:29.1 estos cuatro vídeos los he subido hoy vale y estos cuatro vídeos los he subido lo voy a
+- 02:34.7 subir mañana bien pues estos cuatro vídeos irían en el 18 y estos tres vídeos irían en el 19
+- 02:41.0 porque hacemos esto porque así una te lo ordenas y dos los tienes porque tú imagínate que subes un
+- 02:46.7 vídeo hoy y de aquí tres días te empieza a viralizar si has subido tres vídeos bastante similares no
+- 02:51.5 sabes dónde está en la galería no sabes si está editado vas a tardar mucho en cambio y dices vale
+- 02:55.1 voy a mi móvil digo ok el vídeo me viralizó que día lo subí el día 18 vengo aquí lo tengo tengo
+- 03:02.7 el vídeo aquí es así de sencillo entonces ordena teló porque porque de esta manera no lo
+- 03:07.8 pierdes lo puedes reutilizar en el caso de que te haya funcionado puedes utilizar este vídeo para
+- 03:11.8 irte a pimar aguantres punto cero y empezar a hacerle variaciones a ese vídeo ganador lo tienes todo
+- 03:17.2 ordenadito y no te cuesta nada mar pero yo las carpetas me las hago en el móvil mira me da igual
+- 03:20.7 hazte lo donde quieras pero ordena teló limpia la galería no tengas ahí todo mezclado te lo
+- 03:25.6 divides por días si puedes poner hasta las horas a la que lo has subido sería ideal por
+- 03:30.1 ejemplo vale mar que este lo subí a las 18 a las 18 vale mar que este lo subí a las 17 45 este
+- 03:39.1 mar lo subí a las 9 de la noche y este mar lo subí a la 1 de la madrugada una madrugada
+- 03:47.1 pero estoy inventando porque porque de esta manera imagínate que tú sabes que el vídeo cuando vas
+- 03:54.2 se explica me explico perdón te viraliza el vídeo del 18 tres días después vas a la
+- 03:59.7 garpeta y ves que pone a las 18 de la tarde y coño a lo mejor subilo a 18 tiene sentido
+- 04:05.1 entonces te da información que si no perderías entonces yo lo hago así yo me preparo las
+- 04:10.0 cuando los tengo los hubo y me apunto vale este lo subía tal hora este tal día esta tal hora
+- 04:14.6 este tal día y lo tengo ahí y no normalmente ni lo ni lo miro ni lo uso pero lo tengo ahí
+- 04:19.1 y el día que viralizo digo vale van viralizados cinco vídeos coño todos me viralizaron
+- 04:22.8 entre las tres de la tarde y las cinco de la tarde pues a esa hora tengo que subir los vídeos y
+- 04:27.6 tienes información que si uno veis esto no tendrías y que tardes un minuto y encima para
+- 04:32.0 tenerlo ordenado y todo ahí bien puestecito entonces esto es lo que tienes que hacer muy
+- 04:37.0 importante muy importante una cap cat desde ordenador desde teléfono si no quieres pagar o te
+- 04:43.3 hace pagar édits es completamente gratis gratis en édits sí que es verdad que la letra es la
+- 04:48.1 de instran pero no importa viraliza igual dos para poner la música tienes que hacer lo de
+- 04:52.6 grabar pantalla y ponerlo vale muy sencillo tienes diferentes maneras y todas son gratis vale tres
+- 04:58.2 el texto copiate de lo que ya está viral si no tiene texto no se lo pongas y en el caso de que no
+- 05:03.5 te quieras copiar piensan las palabras clave y hay haz como una conversación humana que no sea
+- 05:09.0 como muy robótico vale si ves que te colapsas te saturas no te preocupes copia y ya está exportas
+- 05:15.4 a máxima calidad si capcan no te lo permite por no pagar lo haces con édits y listo te haces
+- 05:20.6 las carpetas te lo guardas lo tienes todo ordenadito y claro ya estarían listos para subir así que en
+- 05:26.5 la siguiente sección te explico cuántos vídeos subir a qué hora subirlos cómo subirlos cómo
+- 05:31.3 no tal bueno todo el rollo así que vamos a ello

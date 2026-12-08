@@ -536,9 +536,14 @@ function dibujarTapas(t) {
     cx.drawImage(lienzoTapa, 0, 0, sw, sh, x - 4, y - 4, w + 8, h + 8); cx.restore();
   }
 }
+/** Día y hora locales para el nombre del archivo (lección «Descargar, guardar y ordenar»: carpeta por producto y por día, con la hora). */
+function fechaArchivo(d = new Date()) {
+  const z = (n) => String(n).padStart(2, '0');
+  return `${z(d.getDate())}-${z(d.getMonth() + 1)}-${d.getFullYear()}_${z(d.getHours())}h${z(d.getMinutes())}-${z(d.getSeconds())}`;
+}
 function capaSimple(L, fam, texto) {
   const size = L.size;
-  cx.font = `800 ${size}px ${fam}`; cx.textAlign = 'center'; cx.textBaseline = 'middle';
+  cx.font = `${L.estilo === 'fino' ? 600 : 800} ${size}px ${fam}`; cx.textAlign = 'center'; cx.textBaseline = 'middle';
   const lineas = partir(texto, W * clamp((L.ancho || 84) / 100, 0.3, 0.95)), lh = size * 1.2, bh = lineas.length * lh;
   const yc = clamp(H * L.y / 100, bh / 2 + 20, H - bh / 2 - 20), top = yc - bh / 2;
   if (L.estilo === 'caja') {
@@ -548,7 +553,7 @@ function capaSimple(L, fam, texto) {
   }
   lineas.forEach((l, i) => {
     const y = top + lh * (i + 0.5);
-    if (L.estilo === 'contorno') { cx.lineJoin = 'round'; cx.lineWidth = size * 0.2; cx.strokeStyle = L.colorContorno || contraste(L.color); cx.strokeText(l, W / 2, y); }
+    if (L.estilo === 'contorno' || L.estilo === 'fino') { cx.lineJoin = 'round'; cx.lineWidth = size * (L.estilo === 'fino' ? 0.1 : 0.2); cx.strokeStyle = L.colorContorno || contraste(L.color); cx.strokeText(l, W / 2, y); }
     cx.fillStyle = L.color; cx.fillText(l, W / 2, y);
   });
 }
@@ -730,8 +735,8 @@ const AYUDAS = {
   gancho: ['Escoge los ganchos', 'Lo que se ve en el primer segundo. Elige varios: al multiplicar, cada video usa uno distinto.'],
   cuerpo: ['Escoge los clips de cuerpo', 'El producto en uso. Puedes elegirlos de varias carpetas.'],
   showcase: ['Escoge los clips de showcase', 'El producto de cerca: aquí cae el drop de la canción.'],
-  textos: ['Escribe los textos', 'Opcional. Cada texto puede tener variantes: escríbelas separadas con «||» o pega una lista (una por línea) y cada video usará una distinta.'],
-  cancion: ['Elige la canción', 'Su drop caerá justo al empezar el showcase. Puedes cambiarla después.'],
+  textos: ['Escribe los textos', 'Copia el texto del video viral (traducido a tu idioma). Si no hay, usa palabras clave: para quién es y de qué va. Cada texto puede tener variantes: escríbelas separadas con «||» o pega una lista (una por línea) y cada video usará una distinta.'],
+  cancion: ['Elige la canción', 'Usa la misma canción del video viral. Si la cambias, que sea del mismo género y transmita la misma emoción. Su drop caerá al empezar el showcase.'],
 };
 async function pasoAsistente() {
   const paso = AS.pasos[AS.i], esParte = PARTES.includes(paso);
@@ -767,9 +772,9 @@ async function pasoAsistente() {
 }
 $('#as-carpeta').onchange = pasoAsistente;
 /* Paso «Textos» (como el de Viralipy): textos con variantes, su estilo y cuándo salen. Se ponen al crear el proyecto. */
-const CUANDO_TEXTO = { inicio: 'Al inicio (3 s)', todo: 'Todo el video', showcase: 'Desde el showcase', final: 'Al final (3 s)' };
+const CUANDO_TEXTO = { cadena: 'En cadena (lo que tarda en leerse)', inicio: 'Al inicio (3 s)', todo: 'Todo el video', showcase: 'Desde el showcase', final: 'Al final (3 s)' };
 function opcionesEstilo() {
-  return [['texto', 'Texto'], ['caption', 'Caption'], ['comentario', 'Comentario'], ...leerEstilos().map((e) => ['e:' + e.id, '★ ' + e.nombre])];
+  return [['viral', 'Viral: blanco, contorno fino, arriba'], ['texto', 'Texto'], ['caption', 'Caption'], ['comentario', 'Comentario'], ...leerEstilos().map((e) => ['e:' + e.id, '★ ' + e.nombre])];
 }
 function dibujarAsTextos() {
   const cont = $('#as-lista-textos'); cont.innerHTML = '';
@@ -781,7 +786,7 @@ function dibujarAsTextos() {
     const ta = crear('textarea', { rows: 2, value: t.text, placeholder: 'Tu texto… (variantes: uno || otro)' }); ta.dataset.f = 'text';
     const se = crear('select'); se.dataset.f = 'estilo';
     for (const [v, n] of opcionesEstilo()) se.append(crear('option', { value: v, textContent: n }));
-    se.value = t.estilo; if (se.value !== t.estilo) se.value = 'texto';
+    se.value = t.estilo; if (se.value !== t.estilo) se.value = 'viral';
     const sc = crear('select'); sc.dataset.f = 'cuando';
     for (const [v, n] of Object.entries(CUANDO_TEXTO)) sc.append(crear('option', { value: v, textContent: n }));
     sc.value = t.cuando;
@@ -792,18 +797,28 @@ function dibujarAsTextos() {
     pie.append(crear('small', { className: 'suave', textContent: nv > 1 ? `${nv} variantes` : '' }), ac); pie.style.justifyContent = 'space-between';
     d.append(ta, fila, pie); cont.append(d);
   });
+  const ideas = $('#as-ideas-textos'); ideas.innerHTML = '';
+  for (const t of IDEAS_TEXTO) { const c = crear('button', { className: 'chip', textContent: t }); c.type = 'button'; c.dataset.t = t; ideas.append(c); }
   const lib = $('#as-lib-textos'); lib.innerHTML = ''; const ts = leerTextos();
   $('#as-lib-caja').hidden = !ts.length;
   for (const { texto } of ts) { const c = crear('button', { className: 'chip', textContent: texto }); c.type = 'button'; c.dataset.t = texto; lib.append(c); }
 }
-function nuevoAsTexto(text = '') { AS.textos.push({ text, estilo: AS.textos.at(-1)?.estilo || 'texto', cuando: AS.textos.length ? 'todo' : 'inicio' }); dibujarAsTextos(); }
+function nuevoAsTexto(text = '') { AS.textos.push({ text, estilo: AS.textos.at(-1)?.estilo || 'viral', cuando: 'cadena' }); dibujarAsTextos(); }
+/* Lección «Qué texto poner»: gancho con público + palabra clave, frase que explica, y cierre hacia el perfil. */
+const IDEAS_TEXTO = [
+  'Si tienes hijos amantes de la Navidad, mira esto…',
+  'Si tienes [público] y te gusta [palabra clave], mira esto…',
+  'Es un [producto] que [lo que hace]…',
+  'Mis hijos se divierten muchísimo…',
+  'Si quieres conseguir el tuyo, lo tienes en mi perfil…',
+];
 $('#as-mas-texto').onclick = () => nuevoAsTexto();
 $('#as-pegar-textos').onclick = () => {
   const s = prompt('Pega tus textos, uno por línea. Se guardan como variantes de un mismo texto: cada video usará uno distinto.'); if (!s) return;
   const xs = s.split(/\r?\n/).map((x) => x.replace(/\|\|/g, ' ').trim()).filter(Boolean); if (!xs.length) return;
   nuevoAsTexto(xs.join(' || '));
 };
-$('#as-lib-textos').addEventListener('click', (e) => { if (e.target.dataset.t) nuevoAsTexto(e.target.dataset.t); });
+for (const id of ['#as-lib-textos', '#as-ideas-textos']) $(id).addEventListener('click', (e) => { if (e.target.dataset.t) nuevoAsTexto(e.target.dataset.t); });
 $('#as-lista-textos').addEventListener('input', (e) => {
   const d = e.target.closest('.tarjeta'), f = e.target.dataset.f; if (!d || !f) return;
   AS.textos[+d.dataset.i][f] = e.target.value;
@@ -813,12 +828,23 @@ $('#as-lista-textos').addEventListener('click', (e) => {
   if (e.target.dataset.a !== 'quitar') return; AS.textos.splice(+e.target.closest('.tarjeta').dataset.i, 1); dibujarAsTextos();
 });
 /** Convierte los textos del asistente en capas, con sus tiempos según el video ya montado. */
+/** Segundos que tarda en leerse un texto a ritmo normal (con variantes «||», la media). */
+function tiempoLectura(texto) {
+  const vs = texto.split('||').map((x) => x.trim()).filter(Boolean);
+  const pal = vs.reduce((n, v) => n + v.split(/\s+/).length, 0) / Math.max(1, vs.length);
+  return Math.max(1.5, 0.8 + pal * 0.32);
+}
 function capasDelAsistente(textos) {
   const T = R.total || 3, sc = inicioShowcase();
-  return textos.filter((t) => t.text.trim()).map((t) => {
-    const [a, b] = t.cuando === 'todo' ? [0, T] : t.cuando === 'showcase' ? [sc ?? 0, T] : t.cuando === 'final' ? [Math.max(0, T - 3), T] : [0, Math.min(T, 3)];
+  textos = textos.filter((t) => t.text.trim());
+  // «En cadena»: uno detrás de otro hasta el final, cada uno según lo que tarda en leerse (repartido para cubrir todo el video)
+  const cad = textos.filter((t) => t.cuando === 'cadena'), lect = cad.map((t) => tiempoLectura(t.text));
+  const k = T / (lect.reduce((a, b) => a + b, 0) || 1); let t0 = 0; const tramo = new Map();
+  cad.forEach((t, i) => { const d = lect[i] * k; tramo.set(t, [t0, i === cad.length - 1 ? T : t0 + d]); t0 += d; });
+  return textos.map((t) => {
+    const [a, b] = tramo.get(t) || (t.cuando === 'todo' ? [0, T] : t.cuando === 'showcase' ? [sc ?? 0, T] : t.cuando === 'final' ? [Math.max(0, T - 3), T] : [0, Math.min(T, 3)]);
     const es = t.estilo.startsWith('e:') ? leerEstilos().find((x) => 'e:' + x.id === t.estilo) : null;
-    const capa = es ? { ...structuredClone(es.capa) } : nuevaCapa(t.estilo);
+    const capa = es ? { ...structuredClone(es.capa) } : t.estilo === 'viral' ? nuevaCapa('texto', { estilo: 'fino', y: 16, size: 52, ancho: 80 }) : nuevaCapa(t.estilo);
     return { ...capa, id: nuevoId('l'), text: t.text.trim(), start: +a.toFixed(2), end: +b.toFixed(2) };
   });
 }
@@ -990,7 +1016,7 @@ function dibujarListaTextos() {
         <label class="campo">Posición vertical<input data-f="y" type="range" min="5" max="95"></label>
         <label class="campo">Tamaño<input data-f="size" type="range" min="28" max="120"></label>
         <label class="campo">Color<input data-f="color" type="color"></label>
-        <label class="campo">Estilo<select data-f="estilo"><option value="contorno">Con contorno</option><option value="caja">Con caja</option><option value="plano">Sin adorno</option></select></label>
+        <label class="campo">Estilo<select data-f="estilo"><option value="contorno">Con contorno</option><option value="fino">Contorno fino</option><option value="caja">Con caja</option><option value="plano">Sin adorno</option></select></label>
         <label class="campo">Fuente<select data-f="fuente"><option value="sans">Moderna</option><option value="impact">Gruesa</option><option value="serif">Clásica</option></select></label>
         ${L.kind === 'comentario' ? '' : `<label class="campo">Ancho máximo<input data-f="ancho" type="range" min="30" max="95"></label>
         <label class="campo">Color de la caja<input data-f="colorCaja" type="color"></label>
@@ -1543,7 +1569,7 @@ async function grabarVideo(alProgresar = () => {}, base = 'video') {
     const tipo = (rec.mimeType || mime || 'video/webm').split(';')[0], ext = tipo.includes('mp4') ? 'mp4' : 'webm';
     guardar('ev_n_videos', leer('ev_n_videos', 0) + 1);
     const limpio = base.replace(/[^\w\-áéíóúñÁÉÍÓÚÑ ]+/g, '').trim().replace(/\s+/g, '-') || 'video';
-    return { blob: new Blob(trozos, { type: tipo }), nombre: `${limpio}-${new Date().toISOString().slice(0, 19).replace(/[:T]/g, '-')}.${ext}` };
+    return { blob: new Blob(trozos, { type: tipo }), nombre: `${limpio}_${fechaArchivo()}.${ext}` };
   } finally {
     try { bus.disconnect(); bus.connect(actx.destination); } catch (e) { /* nada */ }
     pausar(); R.exporting = false; cv.width = W; cv.height = H;

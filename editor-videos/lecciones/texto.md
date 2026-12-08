@@ -1,0 +1,102 @@
+# Lección «Qué texto poner»: transcripción (faster-whisper small, con tiempos)
+
+- 00:00.5 El texto es una de las cosas, el igual que la canción, es un pilar, es decir, es una de las cosas más importantes.
+- 00:06.2 ¿Por qué? Porque puedes conectar mucho o conectar poco emocionalmente con las personas.
+- 00:10.8 Por ejemplo, yo este producto, si yo le pongo, si eres fan de la Navidad, vale, voy a poner aquí, voy a poner texto,
+- 00:17.8 vale, voy a poner aquí, perdón, voy a poner texto, si yo pongo, si eres fan de la Navidad,
+- 00:25.7 mira esto, está mal, Marc, eso yo lo pondría, no, no, no está mal, o sea, lo pones aquí,
+- 00:31.6 ahora explico lo de las posiciones, no os preocupéis, lo pones aquí, está bien,
+- 00:36.5 sí, no está mal, pero cualquiera pondría esto, o sea, cualquier persona pondría esto. Entonces,
+- 00:42.2 con los textos, lo primero, tienen que ir palabras clave, ¿qué son las palabras clave? Bien, Navidad
+- 00:48.5 es una palabra clave, padre es una palabra clave, es decir, es una palabra que tiene motor de búsqueda.
+- 00:54.6 Si tú buscas si eres, no es una palabra clave, si eres qué, en cambio, Navidad es una palabra clave,
+- 01:00.6 mucha gente busca Navidad, comida, macarrones, fútbol, son palabras clave, palabras que la
+- 01:05.3 gente busca, palabras clave. Entonces, tienes que intentar poner las máximas palabras, palabras
+- 01:10.8 clave durante todo el vídeo, dirás, vale, Marc, pero palabras clave, ¿en qué? ¿De visitas? ¿Para
+- 01:17.6 viralizar? No, de lo que vaya tu vídeo, es decir, este producto, vamos a pensar con lógica,
+- 01:22.7 aquí es donde quiero que prestes atención, ¿vale? Vamos a pensar con lógica. ¿Para quién es este
+- 01:26.8 producto? Yo tengo 31 años, yo compraría esto, no. Si tuviese niños compraría esto, seguramente
+- 01:34.1 sí. Si mi sobrina que tiene 6 años viene a mi casa en Navidad, seguramente compré esto. Entonces,
+- 01:40.3 ¿para quién es? Para niños, los niños no lo van a comprar, pero ¿para quién es? Para casas
+- 01:44.9 que tengan niños, porque es divertido, o para alguien que quiera hacerse gracioso. Entonces,
+- 01:48.9 si eres fan de la Navidad, mira esto, está muy bien, no pasa absolutamente nada y te puede viralizar,
+- 01:55.6 pero por ejemplo, si vamos un paso más allá y pones si tienes niños o hijos, si tienes hijos,
+- 02:06.0 amantes de la Navidad, mira esto, y esto lo ponemos aquí, ¿vale? Y esto aquí, ¿vale? Entonces,
+- 02:12.8 lo ponemos así. Entonces, fíjate que hemos añadido palabras clave y hemos segmentado,
+- 02:17.4 si tienes hijos, amantes de la Navidad, mira esto. Le estamos diciendo, ¿para quién es el producto?
+- 02:22.5 Estamos segmentando por palabras clave y estamos conectando emocionalmente. En cambio,
+- 02:26.3 si eres fan de la Navidad, mira esto, es demasiado amplio. Es como digo, si se te cae el pelo,
+- 02:29.5 mira esto. En cambio, pongo, si tienes entre 20 y 30 años y eres hombre y se te cae el pelo,
+- 02:33.2 mira esto. Toda persona que tenga ese problema lo va a ver. Entonces, regla número uno,
+- 02:39.8 intentar poner palabras clave y atacar, atacar un poquito para no hacer los general.
+- 02:46.0 Pasa algo si lo haces general, por supuesto que no. Es decir, si tú pones, le doy control z, ¿vale?
+- 02:52.0 Vaya gallo. Si tú pones, a ver un momento, un momento, un momento, vamos para atrás. Si tú pones,
+- 02:56.3 si eres fan de la Navidad, mira esto, no está mal, no está mal, te va a viralizar si el vídeo
+- 03:01.2 está bien. O sea, vas a viralizar ahora bien. Si quieres por millones de visitas vender lo
+- 03:06.5 máximo posible, tienes que segmentar un poquito más el texto. Entonces, prueba lo todo. Incluso
+- 03:11.1 puedes no poner texto. Hombre, Mar, pero no, no puedes no poner texto, ponerlo vago, así,
+- 03:16.2 abierto y segmentar mucho. Yo, con mi experiencia que no es poca, me he dado cuenta que los vídeos
+- 03:21.6 con el texto más segmentado pueden viralizar un poco menos, pero dan muchas más ventas.
+- 03:27.2 Entonces, me dirás, ¿vale, Mar? Entonces, ¿qué hago? Todo, prueba lo todo. Pero al principio de
+- 03:32.9 la cuenta, cuando empiezas a subir vídeos, intenta poner el máximo de palabras clave
+- 03:37.1 que puedas para decirle a la cuenta a los algoritmos de qué va tu cuenta.
+- 03:40.1 Me explico, no te quiero liar. Cuando tú te creas una cuenta nueva, TikTok, Instagram, Facebook,
+- 03:45.2 no saben de qué va tu cuenta, no saben qué vas a promocionar, no saben de qué van tus vídeos.
+- 03:49.0 Entonces, no sabe quién enseñárselo. Entonces, si pones palabras clave como si eres aquí,
+- 03:55.0 momento, si pones el máximo de palabras clave como hemos puesto de, a ver, esto va a su ritmo,
+- 04:03.1 si tienes hijos amantes de la Navidad, mira esto, si tienes hijos, Navidad,
+- 04:06.9 le estás dando más información que si pones si eres fan de Navidad. Entonces,
+- 04:10.2 sabe a quién enseñárselo. Entonces, le das como esa yudita para que enfoque el contenido
+- 04:14.9 a quien se lo tiene que enfocar. Importa, si el vídeo bueno va a viralizar igual, pero le das
+- 04:19.1 una yudita. Entonces, cuentan nuevas, intenta poner palabras clave, ¿vale? Mar, no sé qué
+- 04:23.1 palabras clave poner, pues no las pongas, plantas, poco te colapses, no te preocupes, ¿vale? Si sabes
+- 04:27.9 que poner, lo pones. Y si no sabes que poner, no pongas ni texto. Ahora bien, escúchame,
+- 04:33.0 esto es una réplica de un vídeo viral. Mira que ha hecho el vídeo viral y haz lo mismo,
+- 04:36.1 Mar que se está en inglés, pues tradúcello al español y adapta lo a como lo dirías tú en español.
+- 04:40.6 Mar que es que lo voy a poner en alemán, pues vas a echar GPT, dices, hazmelo en alemán nativo y
+- 04:44.4 haces listo. O sea, de verdad, te lo estoy explicando para que aprenda, pero es que es muy fácil. Vale,
+- 04:48.8 Mar, entonces, ok, esto es el gancho y me has dicho que lo leas. Si tienes hijos amantes de la
+- 04:53.2 Navidad, mira esto, vale, y aquí, entonces, ¿qué hago al final? Dejo el mismo texto, ¿qué hago,
+- 04:59.6 Mar? Que en plan pongo otro, bien, por ejemplo, aquí tienes que explicar algo, es decir, con lo visual
+- 05:06.8 se entiende de qué va el producto. Hombre, si Mar, me refiero a eso, se echarle agua y que eche
+- 05:11.5 burbuja por el culo, claramente se entiende. Vale, no hace falta que pongas más texto,
+- 05:15.6 puedes dejar este todo el vídeo literal. O no, Mar, pues mira, me gustaría explicarlo,
+- 05:20.8 bien, pues entonces, lo que haces es, lo explicas, es decir, perdón, que la estoy liando,
+- 05:26.1 esto lo pones aquí y aquí ponés otra frase. ¿Qué frase pongo? Lo que tú, como tú lo dirías,
+- 05:31.4 o sea, como tú personas se lo explicarías a tu mejor amigo. Imagínate que te compras un
+- 05:36.0 producto que te encanta. ¿Cómo se lo explicarías a tu amigo? Sin malas palabras y sin cosas raras.
+- 05:39.9 Bien, pues, si tienes hijos amantes de la Navidad, mira esto, es un papá Noel de decoración,
+- 05:46.3 tres puntos, vale, entonces es un papá Noel de decoración, doración, no,
+- 05:54.2 decoración, vale, es un papá Noel de decoración que saca burbujas por el trasero,
+- 06:05.5 por ejemplo, vale, copió otro y aquí pongo, mis hijos se ríen muchísimo,
+- 06:14.3 yo que sé, me lo estoy inventando, en plan, se ríen muchísimo, a ver, se ríen muchísimo,
+- 06:21.3 o se divierten muchísimo, se divierten muchísimo. Y aquí pongo algo como si, si quieres conseguir el
+- 06:29.9 tuyo, ya veis por donde voy, vale, entonces vas haciendo el texto y entonces llegará el momento
+- 06:34.1 que tú, si reproduces el vídeo, si tienes hijos amantes de la Navidad, mira esto,
+- 06:38.4 es un papá Noel de decoración que saca burbujas por el trasero, si quieres conseguir el tuyo,
+- 06:42.1 más enlace, o sea, información en el perfil o lo tienes en mi perfil, dilo como quieras,
+- 06:47.4 vale, entonces uno, si dices, vale, mar, lo he entendido, lo voy a aplicar, top, aplicalo y
+- 06:53.0 ves curtiéndote, vale, luego te lo explicaremos más en profundidad, dos, te acabo de colapsar,
+- 06:57.1 dices, mierda, qué coño hago, vale, replica, ¿cuál era el vídeo original? ¿en qué ponían el
+- 07:03.4 vídeo original? Ostia Mar, pues no había texto, pues no pongas texto, Ostia Mar pues tenía
+- 07:06.7 cierre fan de la Navidad, mira esto, pues tú pones lo mismo, están habilitados en inglés,
+- 07:09.5 vale mar, pues lo pones en español, es que voy alemán y aposo en alemán, vale mar, que tenía
+- 07:12.8 tres textos, pues tú igual, es decir, copiate, copiate, pero en tu idioma, así de sencillo,
+- 07:18.2 entonces resumen, yo te explico todo esto para que lo entiendas, porque me has pagado,
+- 07:22.0 sí, para ganar dinero, pero también para aprender, ¿por qué? Porque hay que aprender,
+- 07:25.3 coño, entonces yo te podría decir, mira, haz esto, ya, copiate y ya, pero prefiero
+- 07:28.7 explicártelo, pero no te lo explico para que te lies, te lo explico para que lo entiendas,
+- 07:32.9 entonces no te colapses, si no sabes qué poner, copia lo que ya has visto del vídeo viral en el
+- 07:40.3 cual has hecho, o sea, tú este vídeo lo has hecho de un vídeo viral, pues copia el texto, si está
+- 07:45.0 en inglés por lo mismo, si está en alemán, pues lo traduce, si está en inglés y lo crees en
+- 07:48.4 español, lo traduces, en el caso de que lo hayas entendido, prueba, en el caso de que te
+- 07:52.8 cueste mucho, hazlo general, cierre fan de la Navidad, mira esto, punto, vale, también
+- 07:56.6 puedes contar historias en plan, le compré esto a mis hijos y ahora tal, o sea, inventa,
+- 08:01.8 prueba, sin miedo, ves probando cosas, sé diferente, creativo, marques, con eso creativo,
+- 08:06.1 cloud, marques, que cloud tampoco me da, pues copia, atoma por culo, volumen, no te compliques,
+- 08:11.1 así que ponemos todo el texto durante todo el vídeo, como te he dicho, con la negrita,
+- 08:15.3 así, esta es la posición donde lo tenéis que poner, una, porque es donde la gente,
+- 08:21.6 cuando ve un vídeo a principio donde mira, es ahí y lo segundo, porque así no tapas
+- 08:25.4 nada, es zona segura donde no tapas absolutamente nada, si el vídeo viral que has replicado,
+- 08:30.6 estaba aquí abajo, tú lo pones abajo y luego lo pones arriba, ves probando, no importa nada,
+- 08:36.7 lo único que importa es que trabajes, vamos con lo siguiente.

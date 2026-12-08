@@ -1,0 +1,71 @@
+# Lección «Qué música poner»: transcripción (faster-whisper small, con tiempos)
+
+- 00:00.1 Bien, ahora vamos a qué música poner y qué texto poner. Vamos con la música, luego te explico el texto, ¿vale?
+- 00:06.8 La música es súper importante, ¿por qué? Porque con la música
+- 00:10.2 transmitimos la emoción que queremos transmitir. Los vídeos viralizan porque conectan
+- 00:15.4 emocionalmente con las personas. Hace una película, te gusta más o te gusta menos, por la conexión emocional que te hace, ¿vale?
+- 00:21.1 Entonces, ¿qué música ponemos?
+- 00:23.9 La que hayas encontrado en el vídeo. Hostia, Mar, pero me gustaría cambiar un poco. Bien,
+- 00:28.2 alguna que transmita lo mismo. Es decir, este vídeo, el de la Navidad, la canción que tiene, ¿vale?
+- 00:35.1 Bueno, no la voy a reproducir de igual. La canción que tiene es la típica de Navidad. Bien, pon la misma.
+- 00:40.7 Vale, Mar, no. Me gustaría cambiar. Bien, pues pon otra de Navidad.
+- 00:45.5 Vale, tiene sentido, Mar. Bien, hasta aquí todo bien, pero claro, este es muy fácil, este es de Navidad, este es súper fácil. Bien, tú imagínate
+- 00:52.0 que tienes un producto donde se escucha hip-hop o rap o reggaeton. Yo que sé lo que sea, ¿no? Y tiene la canción de una de Drake,
+- 01:00.6 de rap. Yo que sé de lo que sea, ¿vale? Ok, tú dices, vale, Mar, quiero cambiar la canción.
+- 01:05.4 Yo no te lo recomiendo, de hecho, por la misma canción, porque por las canciones no capa.
+- 01:08.9 Así que capa por los fondos y tal igual, pero por la canción no, pero en el caso de que quieras
+- 01:13.4 cambiarla, piensa.
+- 01:14.6 Escucha la canción y piensa. ¿Qué me transmite?
+- 01:17.1 Felicidad. Me transmite energía. Me transmite tristeza. Me transmite ansiedad. Me transmite gracia. Piensa. ¿Qué me transmite?
+- 01:25.7 Viendo el vídeo, dices,
+- 01:26.8 me transmite como buen rollo. Bien, pues tienes que buscar una canción de hip-hop, de rap, que transmite buen rollo. ¿Cuál? No importa.
+- 01:34.6 Mar, pero es más viral, menos viral. No importa.
+- 01:37.2 Lo importante es que transmitas. Si encuentras una muy viral que transmite, pues obviamente mucho mejor. Pero no te compliques,
+- 01:43.0 no te colapses. Pon la misma y en el caso de que quieras cambiar,
+- 01:47.8 busca una canción del mismo género que transmita lo mismo. Punto, se acabó.
+- 01:51.4 Entonces, muchas veces vas a replicar el vídeo y ya va a tener la canción puesta, como es este caso.
+- 01:56.8 Entonces, no vas a necesitar ponerle la canción porque ya la tiene puesta, pero muchas otras veces no vas a tener la canción o te va a
+- 02:03.1 gustar ponerla. Entonces, o sea, te gustaría ponerla tú, la quieres cambiar, lo que sea, ¿no? Entonces le das aquí a
+- 02:09.0 silenciar, ¿vale? Y lo que tienes que hacer es un poco tedioso, ¿vale? Pero desde edit, sí que a veces hay canciones, ¿vale?
+- 02:15.4 Pero lo que tienes que hacer y es muy fácil, tienes diferentes estrategias, es lo siguiente. Mira, voy a grabar pantalla, voy a abrir TikTok, momento, ¿vale?
+- 02:23.4 Fíjate, esta es una canción de Navidad, ¿vale? La de Jingle Bell Rock, ¿vale? La típica de Navidad que creo que es la misma que tiene este vídeo.
+- 02:29.8 Bien, lo que tienes que hacer, fíjate, estoy en TikTok, ¿vale? En TikTok. Lo que tienes que hacer es
+- 02:35.3 le das, ves donde sale el iconito abajo que pone ver original y pone Jingle Bell Rock. Lo que tienes que hacer es le das un click y fíjate, se te abre.
+- 02:43.4 Se te abre esto. Bien, lo que tienes que hacer es grabar pantalla, grabas la pantalla de tu teléfono y le das donde pone el play, le das a reproducir.
+- 02:52.6 Entonces, dejas que se reproduzca, cuando se acaba de reproducir, la tienes guardada como captura. Entonces, esa captura lo que haces es te la pasas a tu WhatsApp, ¿vale?
+- 03:02.9 Te pasas ese vídeo a tu WhatsApp, te lo envías por mail, lo que sea, lo metes aquí, metes el archivo y lo tienes. Mira, me lo he pasado por WhatsApp,
+- 03:09.9 vengo aquí, le doy a importar desde el dispositivo, le doy a descargas porque me lo acabo de descargar y entonces lo que hago, fíjate, que aquí tengo esto aquí, ¿vale?
+- 03:18.4 Entonces, ¿dónde le doy botón derecho, extraer audio, borró esto y aquí pues selecciono, ¿vale? Empieza aquí la canción.
+- 03:27.2 No sé por dónde empieza, ¿vale? Porque no tengo los cascos puestos, pero si empieza por aquí, recortas, lo pones aquí, luego pues mira, por ejemplo, es demasiado corto, ¿vale?
+- 03:37.0 Pues hasta aquí y esto hasta aquí, ¿vale? Ah, Marque, está muy alto, pues lo bajas un poquito. Es decir, copias, la pones la captura, le extraes el audio, ¿vale?
+- 03:46.7 Para que no haya ningún visual raro, le extraes el audio y lo pones. Así de sencillo, opción número uno para tener la canción que quieras, irte a TikTok,
+- 03:54.7 darle encima, grabar pantalla, reproducirlo y listo. Opción número dos y muy fácil, si el vídeo no tiene sonido original, me explico.
+- 04:04.0 Imagínate que estamos descargando un vídeo de TikTok, vemos un vídeo de TikTok donde abre la caja y se escucha el ruido de la caja.
+- 04:11.2 Es decir, se escucha el... ¿Cómo abre? ¿Vale? Perdón por eso, no soy ASMR, ¿vale?
+- 04:17.4 Si se abre, si se escucha en cosas, no te sirve el audio del vídeo porque se van a escuchar cosas. Ahora bien.
+- 04:23.2 Si el vídeo no tiene sonido original, como abre la caja, como abre una puerta, como le da un golpe, si no tiene sonido original,
+- 04:34.5 lo único que tienes que hacer es descargarte el vídeo, lo pones, clic derecho, le das a extraer audio y ya tienes el audio.
+- 04:43.0 Así de sencillo porque no hay sonido original, es solo la canción. Así de sencillo.
+- 04:47.4 Y en el caso de que no te lo quieras descargar porque estás en el móvil y te da pereza, graba pantalla al móvil,
+- 04:53.3 viéndose ese vídeo y cuando grabes pantalla haces lo mismo que con esto, vienes aquí, lo pones, botón derecho, extraer audio y listo.
+- 05:01.0 En móvil se puede hacer igual, y en edits también, ¿vale? Es de verdad, es muy fácil.
+- 05:05.9 Entonces, la manera de poner la canción es grabando la pantalla con la canción en TikTok que la has encontrado
+- 05:13.1 o descargando el vídeo y extrayendo el audio o grabando pantalla al vídeo siempre y cuando no tengas sonido original.
+- 05:18.5 Ya. Entonces para elegir canciones recuerda, ¿vale? Escucha con las orejas bien abiertas, pon la misma,
+- 05:25.2 la misma, no te compliques, Marques, que me gustaría cambiar para probar diferentes cosas, está bien,
+- 05:30.4 no pasa nada porque tú las puestas por Navidad y sale niño y a lo mejor tú lo haces por adultos,
+- 05:35.3 pues te gustaría poner una canción más antigua para que recuerden la Navidad cuando eran pequeños, por ejemplo,
+- 05:40.1 no? Bien, no pasa nada, pero de Navidad. O sea, rap, pues rap, o si tal, es decir, no te compliques,
+- 05:45.8 vale, muy fácil. Entonces, así se ponen las canciones. Vas a TikTok, le das, reproducir, grabas pantalla
+- 05:51.4 y luego vienes aquí, extraes el audio y lo pones. También puedes grabar la captura, la pantalla del vídeo
+- 05:57.4 mientras se reproduce y haces lo mismo o lo que puedes hacer es descargarte el vídeo literal,
+- 06:01.6 como te descargar los otros para replicarlos, lo extraes el audio y listo. En el caso de que no quieras
+- 06:06.4 extraerle el audio, también lo que puedes hacer es, fíjate, que aquí lo pone por encima,
+- 06:10.5 si yo pongo esto por encima, no se ve, vale, o sea, aquí sí porque se acaba, pero fíjate que no se ve,
+- 06:18.0 entonces se escucharía y no se ve, pero para eso extraes el audio, está. En el caso de que no te dejes
+- 06:22.6 extraer el audio porque estás en teléfono, ponlo encima para que se solape como superposición,
+- 06:27.2 listo, vale, entonces espero no haber teleado, te hago un resumen de nuevo, muy fácil,
+- 06:32.4 te vas a TikTok y se reproduce la canción mientras grabas pantalla, listo. En el caso de que no
+- 06:37.4 pueda grabar pantalla, busca un vídeo que no tenga sonido original, como abre la caja, la bolsa,
+- 06:41.4 di lo como quieras, como da un golpe, te descargas el vídeo y ya tienes la canción,
+- 06:44.8 y en el caso de que no, graba pantalla y lo mismo. Así de sencillo, vamos con los textos.
