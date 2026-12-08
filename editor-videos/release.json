@@ -2,9 +2,9 @@
   "version": "5.17",
   "fecha": "2026-12-08",
   "novedades": [
-    "Toca un clip, texto o canción y queda seleccionado, con su barra de acciones (Dividir, Velocidad, Volumen, Duplicar, Borrar…), como en CapCut y Edits",
+    "Toca un clip, texto o canción y queda seleccionado, con su barra de acciones (Dividir, Velocidad, Volumen, Duplicar, Borrar…), como en un editor multipista",
     "Mueve y agranda los textos tocándolos sobre el video; el texto se imanta al centro",
-    "Nuevo editor de texto a pantalla completa, como el de TikTok, y una sola fuente por video",
+    "Nuevo editor de texto a pantalla completa, de estilo video vertical, y una sola fuente por video",
     "Línea de tiempo con cabezal fijo al centro, regla de segundos, miniaturas y zoom con dos dedos",
     "Recorta clips y textos arrastrando sus bordes blancos; arrastra un texto para moverlo en el tiempo",
     "Animaciones de entrada del texto: aparecer, pop, subir, rebote, escribir y acercar",
@@ -12,20 +12,20 @@
   ],
   "archivos": {
     "index.html": {
-      "sha256": "758748e2a389a7dd95834824e23aef46b260709a1efc6e844c9a57c941d76a1c",
-      "bytes": 35071
+      "sha256": "2611d0d4ae5e7c7ccb92934f6354bc2295216a8a74807fba06046dbcd2f72e23",
+      "bytes": 35086
     },
     "style.css": {
-      "sha256": "63405d527663584289c634159c19b80aaba25a52b730d330bff2707028b3631e",
-      "bytes": 40030
+      "sha256": "d6300d1ac858c3548f293ec24d5ea1c01eeda6ad13c43d1c337d767db32dcc32",
+      "bytes": 39974
     },
     "app.js": {
-      "sha256": "02be161566bbe7cd6ece9960ac83a4affa751390114e2aec319e3ce4b950c8bb",
-      "bytes": 174759
+      "sha256": "aa0bf8ab6abf8f408631c32cac7aa05ea65bd0ce6fe8b6f0bfa3d1de84f28e1b",
+      "bytes": 174683
     },
     "extras.js": {
-      "sha256": "abc5b78c110b884684e66c688da5c74290ec7ea738b1fa7160664e6e81da6c59",
-      "bytes": 68018
+      "sha256": "7d0e888ae0093434dd04be6420cab6ee2c48d01a20bf3af70904cad84d441fc7",
+      "bytes": 67925
     },
     "separador.js": {
       "sha256": "e9789500406fd3c2daa7a6581ba093e9259946196261e79ccca788e1d22fb3f6",

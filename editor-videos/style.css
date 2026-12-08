@@ -207,7 +207,7 @@ main,.panel,.tarjeta,.vista{min-width:0;max-width:100%}
 .cab-clip b{flex:1;min-width:0;font-size:14px;overflow-wrap:anywhere;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
 .cab-clip select{flex:none;max-width:45%}
 .pestanas{flex-wrap:wrap;overflow-x:visible}
-/* ---------- v5.5: buscador de canciones como Viralipy ---------- */
+/* ---------- v5.5: buscador de audio ---------- */
 .segmentado.envolver{flex-wrap:wrap;height:auto}
 .segmentado.envolver button{flex:1 1 auto}
 .res-texto{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
@@ -248,7 +248,7 @@ html[data-anim="rendimiento"] *, html[data-anim="rendimiento"] *::before, html[d
 .grupo-textos{border:1px solid var(--linea);border-radius:14px;padding:10px;margin:0 0 12px}
 .grupo-textos.activo{border-color:var(--acento);box-shadow:0 0 0 2px rgba(47,123,255,.15)}
 
-/* ===================== v5.16 · Editor estilo CapCut / Edits =====================
+/* ===================== v5.16 · Editor multipista =====================
    Celular: vista previa grande, línea de tiempo por pistas y barra de herramientas horizontal abajo.
    Al tocar una herramienta sus opciones suben en una hoja. Computadora: vista previa al centro, opciones a la derecha. */
 #v-editor{--fondo:#0b0d12;--fondo2:#12151d;--panel:#171b25;--linea:#272d3b;--texto:#eef2f8;--suave:#98a2b5;--acento:#4c8dff;--acento-suave:#1b2840;--sombra:none;color:var(--texto)}
@@ -321,7 +321,7 @@ body.hoja-abierta #v-editor #escenario{max-height:46dvh}
 .barra-herr .herr.activa{color:var(--acento)!important;background:var(--acento-suave)!important}
 .barra-herr .herr span{display:block;max-width:100%;overflow-wrap:normal}
 
-/* ===================== v5.17 · Diseño pro estilo TikTok / Edits / CapCut =====================
+/* ===================== v5.17 · Diseño pro de editor multipista =====================
    Negro profundo, tipografía del sistema, iconos finos, mucho aire y la selección en blanco. */
 #v-editor{--fondo:#000;--fondo2:#0e0e10;--panel:#1c1c1e;--panel2:#2c2c2e;--linea:#232326;--texto:#fff;--suave:#8e8e93;--acento:#fe2c55;--cian:#25f4ee;--acento-suave:rgba(254,44,85,.14);font-family:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;-webkit-font-smoothing:antialiased}
 body.en-editor{background:#000}
@@ -433,7 +433,7 @@ body.hoja-abierta .hoja{background:var(--panel)!important;border:0!important;bor
   #v-editor #timeline{grid-area:tl;min-height:170px}
   #tl-clips,#v-editor .tl-seg{height:64px}
 }
-/* editor de texto a pantalla completa (como al escribir en TikTok o Instagram) */
+/* editor de texto a pantalla completa (estilo video vertical) */
 #editor-texto{position:fixed;inset:0;z-index:80;display:flex;flex-direction:column;background:rgba(0,0,0,.66);-webkit-backdrop-filter:blur(14px);backdrop-filter:blur(14px);padding:env(safe-area-inset-top) 0 env(safe-area-inset-bottom);color:#fff}
 #editor-texto[hidden]{display:none}
 .et-cab{display:flex;justify-content:space-between;align-items:center;padding:10px 16px}

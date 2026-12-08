@@ -185,7 +185,7 @@ async function buscarMusica(q, fuente) {
 }
 async function duracionDe(blob) { try { return (await decodificar(await blob.arrayBuffer())).duration; } catch (e) { return 0; } }
 const mmss = (d) => (d ? `${Math.floor(d / 60)}:${String(Math.round(d % 60)).padStart(2, '0')}` : '');
-/** Baja un enlace por el servidor mostrando el avance (como la barra de Viralipy). */
+/** Baja un enlace por el servidor mostrando el avance (barra de avance). */
 async function bajarConAvance(url, alAvanzar) {
   const r = await pedirServidores(`/descargar?url=${encodeURIComponent(url)}`, { url });
   const total = +r.headers.get('content-length') || 0, lector = r.body.getReader(), trozos = []; let n = 0;
@@ -220,7 +220,7 @@ async function bajarUno(x, avance) {
 async function guardarResultado(x, b, barra) {
   const avance = (v) => { barra.hidden = false; barra.value = v; };
   let res, aviso = '';
-  if (x.yt) { // primero directo de YouTube (el servidor usa yt-dlp con motor de JavaScript, como Viralipy)
+  if (x.yt) { // primero directo de YouTube (el servidor usa yt-dlp con motor de JavaScript)
     b.textContent = 'Descargando…';
     try { res = await bajarConAvance(x.url, avance); } catch (err) { console.warn('YouTube directo:', err.message); }
   }
@@ -452,7 +452,7 @@ async function analizarRayos(blob, nombre, clipId = null) {
     est(`Listo: ${RX.partes.length} ${RX.partes.length === 1 ? "parte" : "partes"}, ${RX.textos.length} ${RX.textos.length === 1 ? "texto" : "textos"}${RX.cancion?.candidatos?.length ? ', canción encontrada' : ''}. Revisa y corrige lo que haga falta.`);
   } catch (err) { est('Falló el análisis: ' + err.message); } finally { prog.hidden = true; v.removeAttribute('src'); v.load(); }
 }
-/* Historial de análisis (como rayosx:listar/borrar de Viralipy): los últimos 10, con su video, para volver a ellos sin bajarlos otra vez. */
+/* Historial de análisis (listar y borrar): los últimos 10, con su video, para volver a ellos sin bajarlos otra vez. */
 const MAX_ANALISIS = 10;
 async function guardarAnalisis() {
   const id = RX.id || nuevoId('x'); RX.id = id;
@@ -517,7 +517,7 @@ $('#rx-textos').addEventListener('input', (e) => {
   L[f] = f === 'text' ? e.target.value : parseFloat(e.target.value) || 0;
 });
 $('#rx-textos').addEventListener('click', (e) => { if (e.target.dataset.a === 'del') { RX.textos.splice(+e.target.closest('.tarjeta').dataset.i, 1); pintarRayos(); } });
-/** «A la biblioteca…» (como Viralipy): guarda un corte como clip suelto. Es el mismo video con su inicio y su fin, sin recomprimir. */
+/** «A la biblioteca…»: guarda un corte como clip suelto. Es el mismo video con su inicio y su fin, sin recomprimir. */
 async function corteABiblioteca(i, b) {
   const p = RX.partes[i]; if (!p) return;
   const lista = carpetas(), carpeta = prompt(`¿En qué carpeta lo guardo?\n(${lista.join(', ')})`, lista.includes('Rayos X') ? 'Rayos X' : 'Rayos X'); if (!carpeta) return;
@@ -607,7 +607,7 @@ async function registrarVideo(r) {
 }
 
 /* =====================================================================
- * Tandas: historial de cada «Multiplicar» (como las tandas de Viralipy, hechas a nuestra manera)
+ * Tandas: historial de cada «Multiplicar» (hechas a nuestra manera)
  * Una tanda = { id, nombre, proyectoId, creado, trabajos: [{ nombre, estado, videoId, piezas, segs, cancionId }] }
  * estado: pendiente · haciendo · hecho · error · cancelado. Borrar una tanda no borra los videos de Publicar.
  * ===================================================================== */
@@ -800,7 +800,7 @@ function dibujarStats() {
       cont.append(caja);
     } else cont.append(crear('p', { className: 'nota', textContent: 'Para ver tus mejores horas, pon la fecha y la hora de cada publicación en la pestaña Plan.' }));
   }
-  cont.append(crear('p', { className: 'nota', textContent: 'Truco: en Claude di «trae las vistas de mis últimos videos de TikTok y guárdalas en mis publicaciones». Claude las busca (vidIQ o Metricool) y las guarda con el conector.' }));
+  cont.append(crear('p', { className: 'nota', textContent: 'Truco: en Claude di «trae las vistas de mis últimos videos de TikTok y guárdalas en mis publicaciones». Claude las busca (con tu herramienta de analítica) y las guarda con el conector.' }));
   const lista = crear('div', { className: 'lista' }); cont.append(crear('h2', { textContent: 'Anotar números' }), lista);
   for (const p of todas) {
     const d = crear('div', { className: 'tarjeta' }); d.dataset.id = p.id;
@@ -845,10 +845,10 @@ estadoModelo();
 window.__ev = Object.assign(window.__ev || {}, { leerTandas, dibujarTandas, analizarRayos, RX, registrarVideo, leerPubs, dibujarPublicar, bufferSfx, buscarMusica, detectarCancionDe, prepararSobre, prepararPistas });
 
 /* =====================================================================
- * Subtítulos automáticos (como en CapCut): la IA del conector (Whisper) escucha la voz de cada clip
+ * Subtítulos automáticos: la IA del conector (Whisper) escucha la voz de cada clip
  * y la app crea un texto por frase, en su segundo exacto, con la fuente del video.
  * ===================================================================== */
-const ESTILOS_SUB = { tiktok: { estilo: 'contorno', color: '#ffffff' }, linea: { estilo: 'linea', color: '#000000' }, amarillo: { estilo: 'contorno', color: '#ffd400' } };
+const ESTILOS_SUB = { clasico: { estilo: 'contorno', color: '#ffffff' }, linea: { estilo: 'linea', color: '#000000' }, amarillo: { estilo: 'contorno', color: '#ffd400' } };
 $('#btn-subtitulos').onclick = async () => {
   const est = (t) => { $('#estado-sub').textContent = t; }, btn = $('#btn-subtitulos');
   const base = conexion(); if (!base) { est('Para los subtítulos pega la «Conexión con Claude» en Ajustes: usa la IA gratis del conector.'); return; }

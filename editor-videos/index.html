@@ -205,8 +205,8 @@
 
   <!-- Textos -->
   <div class="panel" data-panel="textos" hidden>
-    <div class="caja-sub"><button id="btn-subtitulos" class="btn primario">Subtítulos automáticos</button><select id="sub-estilo" aria-label="Estilo de los subtítulos"><option value="tiktok">TikTok (blanco, borde negro)</option><option value="linea">Caja por renglón</option><option value="amarillo">Amarillo con borde</option></select><p id="estado-sub" class="nota">Escucha la voz de tus clips y crea un texto por frase (usa la IA del conector con Claude).</p></div>
-    <div class="fila"><button id="btn-add-texto" class="btn">＋ Texto</button><button id="btn-add-comentario" class="btn">＋ Comentario TikTok</button><button id="btn-add-caption" class="btn">＋ Caption</button></div>
+    <div class="caja-sub"><button id="btn-subtitulos" class="btn primario">Subtítulos automáticos</button><select id="sub-estilo" aria-label="Estilo de los subtítulos"><option value="clasico">Clásico (blanco, borde negro)</option><option value="linea">Caja por renglón</option><option value="amarillo">Amarillo con borde</option></select><p id="estado-sub" class="nota">Escucha la voz de tus clips y crea un texto por frase (usa la IA del conector con Claude).</p></div>
+    <div class="fila"><button id="btn-add-texto" class="btn">＋ Texto</button><button id="btn-add-comentario" class="btn">＋ Comentario en pantalla</button><button id="btn-add-caption" class="btn">＋ Caption</button></div>
     <div class="fila"><select id="sel-estilo" aria-label="Estilos guardados"></select><button id="btn-borrar-estilo" class="btn chico" hidden>Borrar un estilo</button></div>
     <p class="nota">Consejo: escribe «opción 1||opción 2» y cada video multiplicado usa una distinta.</p>
     <div id="lista-textos" class="lista"></div>
@@ -406,7 +406,7 @@
     <div id="lista-tandas" class="lista"></div>
   </div>
   <div id="pub-stats" hidden>
-    <p class="bajada">Apunta las vistas de cada video (o pídele a Claude que las traiga con vidIQ o Metricool) y aquí verás qué gancho, cuerpo, showcase y canción funcionan mejor.</p>
+    <p class="bajada">Apunta las vistas de cada video (o pídele a Claude que las traiga con tu herramienta de analítica) y aquí verás qué gancho, cuerpo, showcase y canción funcionan mejor.</p>
     <div id="stats-res"></div>
   </div>
 </section>
@@ -414,7 +414,7 @@
 <!-- ================= FOTOS ================= -->
 <section id="v-fotos" class="vista" hidden>
   <h1>Fotos de perfil</h1>
-  <p class="bajada">Las fotos de tus comentarios estilo TikTok, separadas en hombre y mujer. En un comentario puedes elegir una o «al azar».</p>
+  <p class="bajada">Las fotos de tus comentarios en pantalla, separadas en hombre y mujer. En un comentario puedes elegir una o «al azar».</p>
   <div class="fila">
     <label class="btn">＋ Fotos de mujer<input id="f-fotos-m" type="file" accept="image/*" multiple hidden></label>
     <label class="btn">＋ Fotos de hombre<input id="f-fotos-h" type="file" accept="image/*" multiple hidden></label>
@@ -462,7 +462,7 @@
   </div>
   <div class="panel">
     <h2>Fotos de perfil</h2>
-    <p class="nota">Las fotos de los comentarios estilo TikTok.</p>
+    <p class="nota">Las fotos de los comentarios en pantalla.</p>
     <button class="btn chico" data-ir="fotos">Abrir fotos</button>
   </div>
   <div class="panel">

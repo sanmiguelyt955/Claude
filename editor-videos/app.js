@@ -33,7 +33,7 @@ const CFG = Object.assign({
 const EMOJI = '"Apple Color Emoji","Segoe UI Emoji","Noto Color Emoji",sans-serif';
 const LISTA_FUENTES = [
   ['sans', 'Sistema (moderna)', '-apple-system,"Segoe UI",Roboto,Helvetica,Arial', 800],
-  ['tiktok', 'TikTok Sans', '"TikTok Sans"', 700], ['tiktok-negra', 'TikTok Sans Negra', '"TikTok Sans"', 900],
+  ['tiktok', 'Sans redonda', '"TikTok Sans"', 700], ['tiktok-negra', 'Sans redonda negra', '"TikTok Sans"', 900],
   ['montserrat', 'Clásica (Montserrat)', 'Montserrat', 800], ['poppins', 'Redonda (Poppins)', 'Poppins', 800],
   ['impact', 'Gruesa (Impact)', 'Impact,"Arial Narrow Bold","Arial Black"', 800], ['anton', 'Anton', 'Anton', 400],
   ['bebas', 'Bebas Neue', '"Bebas Neue"', 400], ['oswald', 'Oswald', 'Oswald', 600], ['bungee', 'Bungee', 'Bungee', 400], ['righteous', 'Righteous', 'Righteous', 400],
@@ -162,7 +162,7 @@ function cuadricula(cont, clips, { marcados = [], botones = false } = {}) {
     cont.appendChild(d);
   }
 }
-/* ---------- papelera (como la de Viralipy: borrar no es para siempre) ---------- */
+/* ---------- papelera (borrar no es para siempre) ---------- */
 const DIAS_PAPELERA = 30;
 async function aPapelera(tipo, id) {
   const item = await DB.uno(tipo, id); if (!item) return;
@@ -564,7 +564,7 @@ function fechaArchivo(d = new Date()) {
   const z = (n) => String(n).padStart(2, '0');
   return `${z(d.getDate())}-${z(d.getMonth() + 1)}-${d.getFullYear()}_${z(d.getHours())}h${z(d.getMinutes())}-${z(d.getSeconds())}`;
 }
-/* Estilos de texto como en TikTok/Edits: contorno, contorno fino, caja, caja por línea, caja translúcida, sombra, neón y sin adorno. */
+/* Estilos de texto de editor móvil: contorno, contorno fino, caja, caja por línea, caja translúcida, sombra, neón y sin adorno. */
 function capaSimple(L, fam, texto) {
   const size = L.size, peso = PESO_FUENTE[L.fuente || 'sans'] ?? 800, e = L.estilo;
   cx.font = `${e === 'fino' ? Math.min(peso, 600) : peso} ${size}px ${fam}`; cx.textBaseline = 'middle';
@@ -581,7 +581,7 @@ function capaSimple(L, fam, texto) {
     rr(xIzq(maxW) - size * 0.45, top - size * 0.3, bw, bh + size * 0.6, size * 0.35);
     cx.save(); if (e === 'semi') cx.globalAlpha *= 0.55; cx.fillStyle = L.colorCaja || (contraste(L.color) === '#000000' ? 'rgba(255,255,255,.85)' : 'rgba(0,0,0,.72)'); cx.fill(); cx.restore();
   }
-  if (e === 'linea') { // una caja por renglón, como el fondo de texto de TikTok
+  if (e === 'linea') { // una caja por renglón, como un fondo de texto por renglón
     cx.fillStyle = fondo;
     lineas.forEach((l, i) => { const w = anchos[i] + size * 0.6; rr(xIzq(anchos[i]) - size * 0.3, top + lh * i - size * 0.08, w, lh + size * 0.16, size * 0.25); cx.fill(); });
   }
@@ -627,7 +627,7 @@ function capaComentario(L, fam, texto) {
   cx.fillStyle = '#111827'; cx.font = `500 ${size}px ${fam}`;
   lineas.forEach((l, i) => cx.fillText(l, tx, y + pad + nameS * 1.3 + lh * (i + 0.8)));
 }
-/* Animaciones de entrada y salida del texto (como en TikTok/Edits) */
+/* Animaciones de entrada y salida del texto (estilo editor móvil) */
 const ANIM_ENTRADA = [['', 'Ninguna'], ['fade', 'Aparecer'], ['pop', 'Pop'], ['subir', 'Subir'], ['rebote', 'Rebote'], ['maquina', 'Escribir'], ['zoom', 'Acercar']];
 const ANIM_SALIDA = [['', 'Normal'], ['fade', 'Desvanecer'], ['bajar', 'Bajar']];
 const easeOutBack = (x) => { const c1 = 1.70158, c3 = c1 + 1; return 1 + c3 * (x - 1) ** 3 + c1 * (x - 1) ** 2; };
@@ -646,7 +646,7 @@ function animarCapa(L, t, texto) {
   alfa = Math.min(alfa, po);
   return { alfa, esc, dy, texto: a === 'maquina' ? letras.slice(0, Math.max(1, Math.ceil(letras.length * pi))).join('') : texto };
 }
-/* Lo seleccionado en el editor (como en CapCut/Edits): un clip, un texto o la canción. */
+/* Lo seleccionado en el editor (como en un editor multipista): un clip, un texto o la canción. */
 const SEL = { tipo: null, id: null };
 function dibujarCapas(t) {
   R.cajas = new Map();
@@ -845,7 +845,7 @@ async function pasoAsistente() {
   }
 }
 $('#as-carpeta').onchange = pasoAsistente;
-/* Paso «Textos» (como el de Viralipy): textos con variantes, su estilo y cuándo salen. Se ponen al crear el proyecto. */
+/* Paso «Textos»: textos con variantes, su estilo y cuándo salen. Se ponen al crear el proyecto. */
 const CUANDO_TEXTO = { cadena: 'En cadena (lo que tarda en leerse)', inicio: 'Al inicio (3 s)', todo: 'Todo el video', showcase: 'Desde el showcase', final: 'Al final (3 s)' };
 function opcionesEstilo() {
   return [['viral', 'Viral: blanco, contorno fino, arriba'], ['texto', 'Texto'], ['caption', 'Caption'], ['comentario', 'Comentario'], ...leerEstilos().map((e) => ['e:' + e.id, '★ ' + e.nombre])];
@@ -1042,7 +1042,7 @@ function activarPestana(n) {
 $$('.pestanas button').forEach((b) => { b.onclick = () => activarPestana(b.dataset.tab); });
 const ICONO_PLAY = '<svg viewBox="0 0 24 24" width="26" height="26"><path d="M7 4.5v15a1 1 0 0 0 1.5.86l12-7.5a1 1 0 0 0 0-1.72l-12-7.5A1 1 0 0 0 7 4.5z" fill="currentColor"/></svg>';
 const ICONO_PAUSA = '<svg viewBox="0 0 24 24" width="26" height="26"><rect x="6" y="4" width="4" height="16" rx="1.2" fill="currentColor"/><rect x="14" y="4" width="4" height="16" rx="1.2" fill="currentColor"/></svg>';
-/* Línea de tiempo como CapCut/Edits: el cabezal queda fijo al centro y las pistas se deslizan por debajo. */
+/* Línea de tiempo de editor multipista: el cabezal queda fijo al centro y las pistas se deslizan por debajo. */
 const pxSeg = () => clamp(64 * (R.zoomTl || 1), 12, 260);
 function dibujarEditor() {
   calcular();
@@ -1125,7 +1125,7 @@ $('#tl-clips').addEventListener('click', async (e) => {
   R.sel = i; seleccionar('clip', P.segs[i].id);
   if (R.t < R.starts[i] || R.t >= R.starts[i] + durSeg(P.segs[i])) await irA(R.starts[i] + 0.01);
 });
-/* Pista de textos: cada texto en su tiempo, como en CapCut/Edits. Al tocarlo se abre su tarjeta. */
+/* Pista de textos: cada texto en su tiempo, como en un editor multipista. Al tocarlo se abre su tarjeta. */
 function dibujarPistaTextos() {
   const fila = $('#tl-textos'); if (!fila || !P) return; fila.innerHTML = '';
   const px = R.px || 64; fila.style.width = Math.max(1, (R.total || 0) * px) + 'px';
@@ -1177,7 +1177,7 @@ function irATarjetaTexto(id) {
   activarPestana('textos'); abrirHoja('Texto');
   const tj = $(`#lista-textos .tarjeta[data-id="${id}"]`); if (tj) { setTimeout(() => tj.scrollIntoView({ block: 'start', behavior: 'smooth' }), 60); tj.classList.add('resaltada'); setTimeout(() => tj.classList.remove('resaltada'), 1400); }
 }
-/* ---------- Editor de texto a pantalla completa, como el de TikTok/Instagram ---------- */
+/* ---------- Editor de texto a pantalla completa, estilo video vertical ---------- */
 const ORDEN_ESTILOS = [['contorno', 'Borde'], ['linea', 'Fondo'], ['caja', 'Caja'], ['semi', 'Translúcido'], ['sombra', 'Sombra'], ['neon', 'Neón'], ['fino', 'Borde fino'], ['plano', 'Simple']];
 const ET = { L: null, copia: null, nuevo: false };
 function pintarPreviaTexto() {
@@ -1302,8 +1302,8 @@ function opcionesAvatar(sel) {
     ...R.avatares.map((a, i) => [a.id, `Foto ${i + 1} (${a.sexo === 'm' ? 'mujer' : 'hombre'})`])];
   return ops.map(([v, t]) => `<option value="${v}"${v === sel ? ' selected' : ''}>${t}</option>`).join('');
 }
-const OPCIONES_ESTILO = [['contorno', 'Con contorno'], ['fino', 'Contorno fino'], ['caja', 'Con caja'], ['linea', 'Caja por renglón (TikTok)'], ['semi', 'Caja translúcida'], ['sombra', 'Sombra'], ['neon', 'Neón'], ['plano', 'Sin adorno']].map(([v, n]) => `<option value="${v}">${n}</option>`).join('');
-/* Colores como los de TikTok/Edits */
+const OPCIONES_ESTILO = [['contorno', 'Con contorno'], ['fino', 'Contorno fino'], ['caja', 'Con caja'], ['linea', 'Caja por renglón'], ['semi', 'Caja translúcida'], ['sombra', 'Sombra'], ['neon', 'Neón'], ['plano', 'Sin adorno']].map(([v, n]) => `<option value="${v}">${n}</option>`).join('');
+/* Colores de editor móvil */
 const PALETA = ['#ffffff', '#000000', '#fe2c55', '#25f4ee', '#ffd400', '#ff8a00', '#2ecc71', '#2f7cf6', '#8b5cf6', '#ff5fa2', '#a0522d', '#9ca3af'];
 /* Emojis comunes. En el iPhone se ven como los de Apple (los pinta el sistema). */
 const EMOJIS = [...'😀😂🤣😍🥰😘😎🤩🥳😭😱😳🤯🤔🙄😴🤤😋😏😇🙃😬🫠🫶👏🙌🙏💪👀👇👉👆✌️🤞👌🔥✨⭐🌟💥💯✅❌⚠️❗❓💡🎉🎁🛒💸💰🏷️📦🚚⏰📌📍❤️🧡💛💚💙💜🖤🤍💔💕💖🌈☀️🌙⚡❄️🌸🌹🍀🍕🍔🍟☕🍰🐶🐱🐻🦄🚀🏠🚗📱💻🎧🎵🎶📸🎬🏆👑💎👗👟💄🧴🧼🛏️🎂🎄🎃']
@@ -2039,7 +2039,7 @@ function aplicarTema(t) {
   for (const b of $$('#tema button')) b.classList.toggle('activa', b.dataset.t === t);
 }
 $('#tema').addEventListener('click', (e) => { if (e.target.dataset.t) aplicarTema(e.target.dataset.t); });
-/* Animaciones: tres niveles, como en Viralipy (Completas · Equilibradas · Máximo rendimiento) */
+/* Animaciones: tres niveles (Completas · Equilibradas · Máximo rendimiento) */
 const NIVELES_ANIM = {
   completas: 'Toda la experiencia: las pantallas entran suaves, las tarjetas aparecen y los botones responden al tocarlos.',
   equilibradas: 'Más ligero: transiciones cortas, sin desenfoques ni efectos de entrada.',
@@ -2207,7 +2207,7 @@ if ('serviceWorker' in navigator && location.protocol === 'https:') {
 }
 
 
-/* ---------- editor estilo CapCut/Edits: barra de herramientas abajo y hoja de opciones ---------- */
+/* ---------- editor multipista: barra de herramientas abajo y hoja de opciones ---------- */
 const esEscritorio = () => matchMedia('(min-width: 1000px)').matches;
 function abrirHoja(titulo) { if (titulo) $('#hoja-titulo').textContent = titulo; document.body.classList.add('hoja-abierta'); }
 function cerrarHoja() { document.body.classList.remove('hoja-abierta'); }
@@ -2260,7 +2260,7 @@ if (!/iphone|ipad|ipod|macintosh/i.test(navigator.userAgent)) document.head.appe
 window.__ev = { R, get P() { return P; }, DB, crearProyecto, abrirProyecto, grabarVideo, combinaciones, leerMoldes, empezarAsistente, irA, reproducir, pausar, fusionar, sincronizar, separar, importarClips, guardarCancionEnLib, mostrar, activarPestana, abrirHoja, cerrarHoja, irAHistoria, HIST };
 
 
-/* ---------- Seleccionar y editar como en CapCut / Edits / TikTok ----------
+/* ---------- Seleccionar y editar como en un editor multipista ----------
    Tocar un clip, un texto (en la línea de tiempo o sobre el video) o la canción lo deja seleccionado
    y la barra de abajo cambia a sus acciones. «‹» o tocar fuera quita la selección. */
 const IC = {
