@@ -1,7 +1,7 @@
 """Despliega el servidor en un Space de Hugging Face (lo crea si no existe).
 
 Variables: HF_TOKEN (obligatoria, permiso write), HF_SPACE (opcional, por defecto <usuario>/video-nube),
-MCP_CLAVE (opcional pero recomendada: clave secreta de la URL). --dry-run solo lista lo que subiría.
+MCP_CLAVE (opcional pero recomendada: clave secreta de la URL), HF_PRIVADO (1 por defecto: Space privado). --dry-run solo lista lo que subiría.
 """
 import os
 import shutil
@@ -17,6 +17,7 @@ DE_NUBE = ["Dockerfile", "README.md", "requirements-nube.txt"]
 def preparar(destino):
     for f in ARCHIVOS:
         shutil.copy2(RAIZ / f, destino / f)
+    shutil.copy2(RAIZ / ".claude/skills/video-claude/scripts/ver_video.py", destino / "ver_video.py")
     for f in DE_NUBE:
         shutil.copy2(RAIZ / "nube" / f, destino / f)
     return sorted(p.name for p in destino.iterdir())
@@ -48,7 +49,8 @@ def main():
         api = HfApi(token=token)
         usuario = api.whoami()["name"]
         space = os.environ.get("HF_SPACE") or f"{usuario}/video-nube"
-        api.create_repo(space, repo_type="space", space_sdk="docker", exist_ok=True)
+        api.create_repo(space, repo_type="space", space_sdk="docker", exist_ok=True,
+                        private=os.environ.get("HF_PRIVADO", "1") == "1")   # privado por defecto (pedido de Sanmi)
         clave = os.environ.get("MCP_CLAVE", "").strip()
         if clave:
             api.add_space_secret(space, "MCP_CLAVE", clave)

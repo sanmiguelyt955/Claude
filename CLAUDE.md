@@ -12,10 +12,18 @@
 
 - Usa la skill `video-claude`: `python3 -I .claude/skills/video-claude/scripts/ver_video.py "<Drive o ruta>"`.
 - Jerarquía: **primero la nube** (voz con Cloudflare Whisper; YouTube con vidIQ/YTAPI/Firecrawl), **después local** (faster-whisper).
+- «Local» = la máquina donde corre Claude (en Claude Code en la nube, el contenedor de la nube; en la laptop, la laptop).
+- Cuota de Cloudflare: se cobra por **minutos de audio** (46,6 neuronas por minuto) de 10.000 neuronas gratis al día
+  (~214 min de audio), compartidas con todo Workers AI de la cuenta (p. ej. imágenes FLUX).
 - Mira **todos los cuadros (30 fps)** y escucha **cada segundo (1000 ms)**: hojas de cambios con MM:SS, volumen por segundo y transcripción.
 - Lee las hojas y amplía los cuadros clave a tamaño completo.
 - Separa lo que se ve, lo que se dice y lo que suena. YouTube: jerarquía de la skill, sin saltarse bloqueos.
 - Para buscar herramientas nuevas usa los Sommeliers (RepoSommelier, MCPSommelier, SkillSommelier) antes de inventar.
+
+## Cómo pensar (pedido de Sanmi)
+
+- Piensa con psicología, marketing y neuromarketing en todo lo que tenga que ver con contenido y ventas.
+- **Corrige e instruye a Sanmi:** si algo que pide o hace se puede mejorar, díselo con el porqué y cómo hacerlo mejor.
 
 ## Textos de los videos
 

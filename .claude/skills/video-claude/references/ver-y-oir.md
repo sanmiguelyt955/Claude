@@ -33,7 +33,11 @@ python3 -I .claude/skills/video-claude/scripts/ver_video.py "<enlace de Drive o 
 - **Audio:** `volumen.json`, dB y graves por cada segundo (silencios, música, cortes).
 - Todo corre en paralelo. Prueba (1 min, 1280x720 a 30 fps): **15 s** con la nube; ~4 min solo en local.
 - El conector `video-nube` de este repo corre en la misma máquina (stdio) y se corta a los 900 s: úsalo solo para
-  tramos cortos o para lo que solo él hace (`oir`, `preguntar_audio`). El Space de Hugging Face ya no existe.
+  tramos cortos o para lo que solo él hace (`oir`, `preguntar_audio`). Para videos largos usa su herramienta
+  `ver_a_fondo` (trabajo en segundo plano) + `ver_a_fondo_resultado(id, pagina)`.
+- **Hugging Face ya no hospeda gratis Spaces de Docker** (desde 2026 piden PRO: error 402). Por eso el Space
+  `video-nube` desapareció. Opciones gratis para un servidor propio: Oracle Cloud Always Free (4 núcleos ARM, 24 GB;
+  `nube/oracle_generar.py`) o la laptop. Render gratis tiene 0,1 CPU: demasiado lento para leer todos los cuadros.
 - Separa siempre lo que **se ve**, lo que **se dice** y lo que **suena**, con `MM:SS`.
 
 ## 1. Herramientas

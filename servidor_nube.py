@@ -467,6 +467,75 @@ except ImportError:
 
 import os as _os
 
+# ---- Ver a fondo (todos los cuadros + audio por segundo + voz), por trabajos en segundo plano ----
+_TRABAJOS = {}
+
+
+def _ver_video_mod():
+    import importlib.util, sys as _sys
+    for cand in (RAIZ / "ver_video.py", RAIZ / ".claude/skills/video-claude/scripts/ver_video.py"):
+        if cand.exists():
+            spec = importlib.util.spec_from_file_location("ver_video", cand)
+            m = importlib.util.module_from_spec(spec); _sys.modules["ver_video"] = m; spec.loader.exec_module(m)
+            return m
+    raise FileNotFoundError("falta ver_video.py")
+
+
+def _trabajo(ident, video, idioma, umbral):
+    t = _TRABAJOS[ident]
+    try:
+        import vision_local as vl
+        vv = _ver_video_mod()
+        f = str(vl.resolver(video))
+        out = RAIZ / "datos" / "fondo" / ident; out.mkdir(parents=True, exist_ok=True)
+        t["estado"] = "imagen y audio"
+        t["lineas"] = [vv.imagen(f, str(out), umbral), vv.volumen(f, str(out))]
+        t["estado"] = "voz"
+        t["lineas"].append(vv.voz(f, str(out), "small", idioma))
+        t.update(estado="listo", carpeta=str(out))
+    except Exception as e:  # el error se devuelve al pedir el estado
+        t.update(estado="error", error=str(e)[:500])
+
+
+@mcp.tool
+def ver_a_fondo(video_path: str, idioma: str = "es", umbral: float = 0.05):
+    """Ve un video A FONDO: lee TODOS sus cuadros (p. ej. 30 fps), guarda cada cambio de pantalla en hojas 3x2 con
+    MM:SS.cc, mide el audio de cada segundo y transcribe la voz. Trabaja en segundo plano: devuelve un id; luego
+    llama a ver_a_fondo_resultado(id, pagina) hasta que diga 'listo'. Acepta enlaces de Drive, URLs directas y subida:<id>."""
+    import secrets, threading
+    ident = secrets.token_hex(6)
+    _TRABAJOS[ident] = {"estado": "empezando", "video": video_path}
+    threading.Thread(target=_trabajo, args=(ident, video_path, idioma, umbral), daemon=True).start()
+    return json.dumps({"id": ident, "estado": "empezando",
+                       "siguiente": f"ver_a_fondo_resultado(id='{ident}') en 1-2 min (más en videos largos)"}, ensure_ascii=False)
+
+
+@mcp.tool
+def ver_a_fondo_resultado(id: str, pagina: int = 1, hojas_por_pagina: int = 4):
+    """Estado o resultado de ver_a_fondo. Cuando está listo: resumen, transcripción con MM:SS y las hojas de cuadros
+    (por páginas). Si termina con 'CONTINÚA', pide la página siguiente."""
+    t = _TRABAJOS.get(id)
+    if not t:
+        return json.dumps({"error": "id desconocido (el servidor pudo reiniciarse: vuelve a llamar ver_a_fondo)"})
+    if t["estado"] not in ("listo", "error"):
+        return json.dumps({"id": id, "estado": t["estado"], "hecho": t.get("lineas", [])}, ensure_ascii=False)
+    if t["estado"] == "error":
+        return json.dumps({"id": id, "estado": "error", "error": t["error"]}, ensure_ascii=False)
+    from fastmcp.utilities.types import Image
+    out = Path(t["carpeta"]); hojas = sorted((out / "hojas").glob("*.jpg"))
+    ini = (pagina - 1) * hojas_por_pagina; parte = hojas[ini:ini + hojas_por_pagina]
+    partes = []
+    if pagina == 1:
+        vol = json.loads((out / "volumen.json").read_text())
+        partes.append("\n".join(t["lineas"]) + "\n\nTRANSCRIPCIÓN\n" + (out / "transcripcion.txt").read_text()
+                      + "\nVOLUMEN POR SEGUNDO (s:dB)\n" + " ".join(f"{v['s']}:{v['db']}" for v in vol))
+    for h in parte:
+        partes += [f"Hoja {h.stem}", Image(path=str(h))]
+    if ini + hojas_por_pagina < len(hojas):
+        partes.append(f"CONTINÚA: pide pagina={pagina + 1} ({len(hojas)} hojas en total)")
+    return partes
+
+
 CLAVE = _os.environ.get("MCP_CLAVE", "").strip().strip("/")
 PREFIJO = f"/{CLAVE}" if CLAVE else ""
 MAX_SUBIDA_MB = float(_os.environ.get("MAX_SUBIDA_MB", 2000))
