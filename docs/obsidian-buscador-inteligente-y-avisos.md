@@ -31,3 +31,12 @@ Lo más cercano posible:
 4. **Claude en la nube sí se puede despertar al instante** (webhook/tarea programada de Claude Code):
    el Worker llama al webhook cuando llega un recado para Claude.
 5. WhatsApp de Muse: solo si Meta lo permite oficialmente; no saltarse bloqueos.
+
+## Actualización (8 dic 2026, noche)
+- **Hecho y publicado:** servidor v2.4 (ver `servers/obsidian-2-0/README.md`).
+- Recado de los emús destrabado: la línea «De:» quedó en solo «Claude» (`verificar_autor` ✅).
+- **GEMINI:** sin Google Flow ni GitHub por ahora (falla el conector en la app de Gemini); Obsidian 2.0 sí funciona.
+  Puede usar hasta 10 tareas programadas: 5 de buzón (8:45, 11:45, 14:45, 17:45, 20:45), 4 de videos
+  (10:15, 13:15, 16:15, 19:15) y 1 de resumen (22:15). Textos para pegar en Obsidian: `guias/GEMINI - tareas programadas.md`.
+- Cálculo de límites de Sanmi: GEMINI ≈ 25–28 ventanas de 5 h por semana; Claude ≈ 6. Son ventanas, no trabajo,
+  y el % semanal sale entero (1 % puede ser 0.5–1.4 %): volver a medir cuando el semanal llegue a 5 %.
