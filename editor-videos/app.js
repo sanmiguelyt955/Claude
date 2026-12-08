@@ -1733,9 +1733,11 @@ $('#btn-buscar').onclick = async () => {
 };
 
 /* ---------- drop editor ---------- */
-let dropAct = null, dropSrc = null;
+let dropAct = null, dropSrc = null, dropPendiente = null;
+/** Abre una canción en Drop Editor (forma de onda) en cuanto se guarda desde el buscador. */
+function abrirEnDrop(id) { dropPendiente = id; mostrar('drop'); }
 async function dibujarSelectDrop() {
-  const sel = $('#drop-cancion'), act = sel.value; sel.innerHTML = '';
+  const sel = $('#drop-cancion'), act = dropPendiente || sel.value; dropPendiente = null; sel.innerHTML = '';
   const cs = (await DB.todos('canciones')).sort((a, b) => b.fecha - a.fecha);
   sel.add(new Option(cs.length ? 'Elige una canción' : 'Añade canciones en la sección Canciones', ''));
   for (const c of cs) sel.add(new Option(`${c.drop == null ? '○' : '●'} ${c.nombre}`, c.id));
@@ -2220,7 +2222,7 @@ mostrar('inicio');
 requestAnimationFrame(cuadro);
 sincronizar(true);
 /* ---------- Actualizaciones desde la app (como las de PDFPresenter): versión visible, novedades y botón ---------- */
-const VERSION_APP = '5.18';
+const VERSION_APP = '5.19';
 const cmpVersion = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) { const d = (x[i] || 0) - (y[i] || 0); if (d) return d; } return 0; };
 let RELEASE = null;
 async function sha256(buf) { return [...new Uint8Array(await crypto.subtle.digest('SHA-256', buf))].map((b) => b.toString(16).padStart(2, '0')).join(''); }

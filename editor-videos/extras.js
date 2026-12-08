@@ -149,7 +149,7 @@ $('#btn-grabar-voz').onclick = async () => {
 /* =====================================================================
  * Música: Audius, SoundCloud (servidor) y Openverse (licencias libres)
  * ===================================================================== */
-let fuenteBusqueda = leer('ev_fuente2', 'youtube');
+let fuenteBusqueda = leer('ev_fuente2', 'catalogo');
 function pintarFuente() {
   for (const b of $$('#fuente-busqueda button')) b.classList.toggle('activa', b.dataset.f === fuenteBusqueda);
   const enlace = fuenteBusqueda === 'enlace', q = $('#buscar-q');
@@ -159,12 +159,30 @@ function pintarFuente() {
 $('#fuente-busqueda').addEventListener('click', (e) => { if (!e.target.dataset.f) return; fuenteBusqueda = e.target.dataset.f; guardar('ev_fuente2', fuenteBusqueda); pintarFuente(); $('#resultados-busqueda').innerHTML = ''; });
 pintarFuente();
 const AUDIUS = 'https://api.audius.co/v1', APP = 'app_name=editor-videos';
+const idYouTube = (u) => /(?:v=|youtu\.be\/|shorts\/)([\w-]{11})/.exec(String(u || ''))?.[1] || '';
+/** Catálogo: metadatos del conector (YouTube Data API → Deezer → iTunes). Si el conector no responde, YouTube por el servidor y luego Audius. */
+async function buscarCatalogo(q) {
+  const base = conexion();
+  if (base) {
+    try {
+      const r = await fetch(`${base}/api/buscar?n=15&q=${encodeURIComponent(q)}`);
+      if (r.ok) {
+        const d = await r.json();
+        if (d.resultados?.length) return d.resultados.map((x) => ({ titulo: x.titulo, artista: x.canal || '', dur: x.dur, miniatura: x.miniatura, fuente: x.fuente, oir: x.oir || null, url: x.url || null, yt: x.fuente === 'YouTube' && !!x.url, meta: !x.url }));
+        if (d.avisos?.length) console.warn('Catálogo:', d.avisos.join(' · '));
+      } // 404 = el conector todavía no tiene el buscador: se sigue con las otras fuentes
+    } catch (e) { console.warn('Catálogo del conector:', e.message); }
+  }
+  if (servidor() || servidorCasa()) { try { const xs = await buscarMusica(q, 'youtube'); if (xs.length) return xs; } catch (e) { console.warn('YouTube por el servidor:', e.message); } }
+  return buscarMusica(q, 'audius');
+}
 async function buscarMusica(q, fuente) {
+  if (fuente === 'catalogo') return buscarCatalogo(q);
   if (fuente === 'audius') {
     const r = await fetch(`${AUDIUS}/tracks/search?query=${encodeURIComponent(q)}&${APP}`); if (!r.ok) throw new Error('Audius respondió ' + r.status);
     return ((await r.json()).data || []).filter((x) => x.is_streamable !== false).slice(0, 12).map((x) => {
       const u = `${AUDIUS}/tracks/${x.id}/stream?${APP}`;
-      return { titulo: x.title, artista: x.user?.name || '', dur: x.duration, fuente: 'Audius', oir: u, bajar: () => fetch(u).then((y) => { if (!y.ok) throw new Error('no se pudo bajar'); return y.blob(); }) };
+      return { titulo: x.title, artista: x.user?.name || '', dur: x.duration, fuente: 'Audius', oir: u, miniatura: x.artwork?.['150x150'] || null, bajar: () => fetch(u).then((y) => { if (!y.ok) throw new Error('no se pudo bajar'); return y.blob(); }) };
     });
   }
   if (fuente === 'openverse') {
@@ -181,7 +199,7 @@ async function buscarMusica(q, fuente) {
   }
   if (!servidor() && !servidorCasa()) throw new Error(`Para ${fuente === 'youtube' ? 'YouTube' : 'SoundCloud'}, configura el servidor de canciones en Ajustes.`);
   const r = await pedirServidores(`/buscar?fuente=${fuente === 'youtube' ? 'youtube' : 'soundcloud'}&q=${encodeURIComponent(q)}`, { youtube: fuente === 'youtube' });
-  return (await r.json()).map((x) => ({ titulo: x.titulo, artista: x.autor || '', dur: x.dur, fuente: x.fuente || 'SoundCloud', oir: null, url: x.url, yt: (x.fuente || '') === 'YouTube' }));
+  return (await r.json()).map((x) => { const yt = (x.fuente || '') === 'YouTube', id = yt && idYouTube(x.url); return { titulo: x.titulo, artista: x.autor || '', dur: x.dur, fuente: x.fuente || 'SoundCloud', oir: null, url: x.url, yt, miniatura: id ? `https://i.ytimg.com/vi/${id}/mqdefault.jpg` : null }; });
 }
 async function duracionDe(blob) { try { return (await decodificar(await blob.arrayBuffer())).duration; } catch (e) { return 0; } }
 const mmss = (d) => (d ? `${Math.floor(d / 60)}:${String(Math.round(d % 60)).padStart(2, '0')}` : '');
@@ -195,13 +213,15 @@ async function bajarConAvance(url, alAvanzar) {
 }
 const palabrasDe = (t) => normalizar(t).split(' ').filter((w) => w.length > 1 && !['the', 'feat', 'ft', 'official', 'video', 'audio', 'lyrics', 'letra'].includes(w));
 const VERSIONES = /\b(cover|remix|sped|slowed|8d|karaoke|instrumental|nightcore|reverb|acapella|live|en vivo|mashup)\b/i;
-/** Busca en SoundCloud y Audius la misma canción que un resultado de YouTube (por si YouTube no deja bajarla en ese momento). */
-async function buscarEquivalente(x) {
+/** Busca en SoundCloud y Audius (y en YouTube si se pide) la misma canción que un resultado: para cuando YouTube no deja bajarla
+ *  o cuando el resultado del catálogo solo trae los datos (Deezer, iTunes). */
+async function buscarEquivalente(x, conYouTube = false) {
   const base = limpiarTitulo(x.titulo), autor = String(x.artista || '').replace(/\s*-\s*Topic$|VEVO$/i, '').trim();
   // «Artista – Canción» ya trae el artista: el canal suele ser de letras o de fans, no se añade
   const q = !autor || /\s[-–—]\s/.test(base) || normalizar(base).includes(normalizar(autor)) ? base : `${autor} ${base}`;
   const quiere = palabrasDe(q), versionOriginal = VERSIONES.test(x.titulo);
-  const fuentes = await Promise.allSettled([servidor() || servidorCasa() ? buscarMusica(q, 'soundcloud') : Promise.resolve([]), buscarMusica(q, 'audius')]);
+  const hayServidor = !!(servidor() || servidorCasa());
+  const fuentes = await Promise.allSettled([hayServidor ? buscarMusica(q, 'soundcloud') : Promise.resolve([]), buscarMusica(q, 'audius'), conYouTube && hayServidor ? buscarMusica(q, 'youtube') : Promise.resolve([])]);
   const cands = fuentes.flatMap((f) => f.value || []).map((c) => {
     const tiene = new Set(palabrasDe(`${c.titulo} ${c.artista}`));
     let p = quiere.length ? quiere.filter((w) => tiene.has(w)).length / quiere.length : 0;
@@ -237,14 +257,29 @@ async function guardarResultado(x, b, barra) {
       const e = new Error(`YouTube no la dejó bajar ahora, y no pude bajar «${q}» igual de SoundCloud ni Audius${fallos.some((f) => /DRM/i.test(f)) ? ' (la copia de SoundCloud está protegida)' : ''}. Abajo tienes lo más parecido.`);
       e.cands = cands.slice(0, 6); throw e;
     }
+  } else if (x.meta && !res) { // del catálogo solo vienen los datos: se busca el audio completo donde se pueda bajar
+    b.textContent = 'Buscando el audio…';
+    const { q, cands } = await buscarEquivalente(x, true);
+    const buenos = cands.filter((c) => c.puntos >= 0.6).slice(0, 5); const fallos = [];
+    b.textContent = 'Descargando…';
+    for (const c of buenos) {
+      try { res = await bajarUno(c, avance); aviso = ` Audio desde ${c.fuente} («${c.titulo}${c.artista ? ' – ' + c.artista : ''}»).`; break; }
+      catch (e) { fallos.push(e.message); }
+    }
+    if (!res) {
+      const e = new Error(`no encontré «${q}» completa para bajar${buenos.length ? '' : ' (ningún resultado se parece lo suficiente)'}${(servidor() || servidorCasa()) ? '' : '. Con el servidor de canciones (Ajustes) también se busca en YouTube y SoundCloud'}. Abajo tienes lo más parecido.`);
+      e.cands = cands.slice(0, 6); throw e;
+    }
   } else if (!res) { b.textContent = 'Descargando…'; res = await bajarUno(x, avance); }
   avance(1);
-  await guardarCancionEnLib(res.blob, res.nombre, await duracionDe(res.blob), null); dibujarCanciones();
-  return 'Canción guardada. Márcale el drop en Drop Editor.' + aviso;
+  const c = await guardarCancionEnLib(res.blob, res.nombre, await duracionDe(res.blob), null); dibujarCanciones();
+  abrirEnDrop(c.id); // lista para marcarle el drop en la forma de onda
+  return 'Canción guardada y abierta en Drop Editor.' + aviso;
 }
 function pintarResultados(cont, xs, conFuente = true) {
   for (const x of xs) {
     const fila = crear('div', { className: 'resultado' });
+    if (x.miniatura) fila.append(crear('img', { className: 'res-mini', src: x.miniatura, alt: '', loading: 'lazy', decoding: 'async', referrerPolicy: 'no-referrer' }));
     const info = crear('div', { className: 'res-texto' });
     info.append(crear('b', { textContent: x.titulo }), crear('small', { textContent: [x.artista, mmss(x.dur), x.licencia, conFuente ? x.fuente : ''].filter(Boolean).join(' · ') }));
     const barra = crear('progress', { max: 1, value: 0, hidden: true });
@@ -299,7 +334,7 @@ $('#btn-buscar').onclick = async () => {
     if (esYouTube(q)) { buscarDesdeYouTube(q); return; }
     cont.innerHTML = ''; traerCancion(q); return;
   }
-  const nombreF = { youtube: 'YouTube', audius: 'Audius', soundcloud: 'SoundCloud', openverse: 'música libre' }[fuenteBusqueda] || 'YouTube';
+  const nombreF = { catalogo: 'el catálogo', youtube: 'YouTube', audius: 'Audius', soundcloud: 'SoundCloud', openverse: 'música libre' }[fuenteBusqueda] || 'YouTube';
   cont.innerHTML = `<p class="nota">Buscando en ${nombreF}…${['youtube', 'soundcloud'].includes(fuenteBusqueda) ? ' (si el servidor dormía, tarda ~1 min)' : ''}</p>`;
   try {
     const xs = await buscarMusica(q, fuenteBusqueda); cont.innerHTML = xs.length ? '' : '<p class="nota">Sin resultados.</p>';

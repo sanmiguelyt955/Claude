@@ -211,6 +211,7 @@ main,.panel,.tarjeta,.vista{min-width:0;max-width:100%}
 .segmentado.envolver{flex-wrap:wrap;height:auto}
 .segmentado.envolver button{flex:1 1 auto}
 .res-texto{flex:1;min-width:0;display:flex;flex-direction:column;gap:2px}
+.res-mini{flex:none;width:52px;height:52px;border-radius:10px;object-fit:cover;background:var(--panel2,rgba(127,127,127,.15))}
 .res-texto b{font-size:14px;font-weight:600;overflow-wrap:anywhere}
 .res-texto small{color:var(--suave);font-size:12px}
 .res-texto progress{width:100%;height:6px;margin-top:4px}

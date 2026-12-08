@@ -6,10 +6,15 @@
  *  - /{CLAVE}/api/ocr       → POST {imagenes:[dataURL]} → textos que se ven en cada cuadro (Rayos X). IA de Workers AI.
  *  - /{CLAVE}/api/detectar  → POST {audio: WAV en base64} (hasta ~30 s) → letra (Whisper) y canciones candidatas, verificadas con lrclib.net.
  *  - /{CLAVE}/api/subtitulos → POST {audio: WAV en base64 (hasta ~30 s), idioma?} → frases con su segundo de inicio y fin (Whisper).
+ *  - /{CLAVE}/api/buscar    → GET ?q=…&n=12 → canciones con miniatura, título, canal y duración (solo metadatos, no baja audio).
+ *       Orden: YouTube Data API v3 (si hay YT_API_KEY) → Deezer → iTunes. Si una falla o no da nada, se usa la siguiente.
+ *       Los resultados se guardan 6 h en la caché de Cloudflare (ahorra cuota de YouTube y responde al instante).
  *
  * Datos en KV (binding DATOS, llave "datos"): { moldes: [], textos: [], publicaciones: [], borrados: { id: fecha } }.
  * Binding IA = Workers AI (cuota diaria gratis).
  * La CLAVE es un secreto del Worker (no está en este archivo). Quien no la sepa recibe 404.
+ * Secretos opcionales: AUDD (huella de canciones) y YT_API_KEY (búsqueda en YouTube Data API v3).
+ * El audio no se baja aquí: lo baja el servidor de canciones (yt-dlp), que es donde se configura PROXY_URL.
  */
 
 const json = (d, s = 200) => new Response(JSON.stringify(d), { status: s, headers: { 'content-type': 'application/json; charset=utf-8', 'access-control-allow-origin': '*' } });
@@ -248,6 +253,84 @@ async function subtitular(env, audioB64, idioma) {
   return { texto: String(r.text || '').trim(), idioma: r.transcription_info?.language || idioma || '', segmentos: out };
 }
 
+/* ---------- buscador de audio: metadatos con respaldo (YouTube Data API v3 → Deezer → iTunes) ---------- */
+const AGENTE = { 'user-agent': 'editor-videos (https://github.com/sanmiguelyt955/claude)' };
+const ESPERA_MS = 8000;
+const deHtml = (t) => String(t || '').replace(/&(#\d+|#x[0-9a-f]+|amp|lt|gt|quot|apos);/gi, (m, c) => {
+  const k = c.toLowerCase(); if (k[0] === '#') return String.fromCodePoint(k[1] === 'x' ? parseInt(k.slice(2), 16) : parseInt(k.slice(1), 10));
+  return { amp: '&', lt: '<', gt: '>', quot: '"', apos: "'" }[k];
+});
+/** «PT1H2M3S» → 3723 segundos (duración ISO 8601 de YouTube). */
+function isoASegundos(d) {
+  const m = /^P(?:(\d+)D)?(?:T(?:(\d+)H)?(?:(\d+)M)?(?:(\d+)S)?)?$/.exec(String(d || ''));
+  return m && d !== 'P0D' ? (+m[1] || 0) * 86400 + (+m[2] || 0) * 3600 + (+m[3] || 0) * 60 + (+m[4] || 0) : null;
+}
+async function pedirJSON(u, extra = {}) {
+  const r = await fetch(u, { headers: AGENTE, signal: AbortSignal.timeout(ESPERA_MS), ...extra });
+  if (!r.ok) { const e = new Error(`respondió ${r.status}`); e.status = r.status; throw e; }
+  return r.json();
+}
+async function buscarYouTubeAPI(clave, q, n) {
+  const api = 'https://www.googleapis.com/youtube/v3/';
+  let d;
+  try { d = await pedirJSON(api + 'search?' + new URLSearchParams({ part: 'snippet', type: 'video', maxResults: String(n), q, key: clave })); }
+  catch (e) { throw new Error(e.status === 403 ? 'cuota diaria agotada o clave sin permiso (403)' : e.status === 400 ? 'clave no válida (400)' : e.message); }
+  const items = (d.items || []).filter((i) => i.id?.videoId); if (!items.length) return [];
+  // La búsqueda no trae la duración: una segunda llamada (1 unidad de cuota) la pide para todos a la vez.
+  const v = await pedirJSON(api + 'videos?' + new URLSearchParams({ part: 'contentDetails', id: items.map((i) => i.id.videoId).join(','), key: clave })).catch(() => ({ items: [] }));
+  const dur = Object.fromEntries((v.items || []).map((x) => [x.id, isoASegundos(x.contentDetails?.duration)]));
+  return items.map((i) => {
+    const id = i.id.videoId, s = i.snippet || {}, t = s.thumbnails || {};
+    return { id: 'yt:' + id, titulo: deHtml(s.title), canal: deHtml(s.channelTitle), dur: dur[id] ?? null,
+      miniatura: (t.high || t.medium || t.default || {}).url || `https://i.ytimg.com/vi/${id}/hqdefault.jpg`,
+      fuente: 'YouTube', url: `https://www.youtube.com/watch?v=${id}`, oir: null };
+  });
+}
+async function buscarDeezer(q, n) {
+  const d = await pedirJSON('https://api.deezer.com/search?' + new URLSearchParams({ q, limit: String(n) }));
+  if (d.error) throw new Error(d.error.message || 'error de Deezer');
+  return (d.data || []).filter((x) => x.readable !== false).map((x) => ({
+    id: 'dz:' + x.id, titulo: x.title, canal: x.artist?.name || '', dur: x.duration || null,
+    miniatura: x.album?.cover_medium || x.album?.cover || x.artist?.picture_medium || null,
+    fuente: 'Deezer', url: null, oir: x.preview || null, // la vista previa dura 30 s: solo para escuchar, no se guarda
+  }));
+}
+async function buscarITunes(q, n) {
+  const d = await pedirJSON('https://itunes.apple.com/search?' + new URLSearchParams({ term: q, media: 'music', entity: 'song', limit: String(n) }));
+  return (d.results || []).filter((x) => x.trackName).map((x) => ({
+    id: 'it:' + x.trackId, titulo: x.trackName, canal: x.artistName || '', dur: x.trackTimeMillis ? Math.round(x.trackTimeMillis / 1000) : null,
+    miniatura: x.artworkUrl100 ? x.artworkUrl100.replace(/\/\d+x\d+bb\./, '/300x300bb.') : null,
+    fuente: 'iTunes', url: null, oir: x.previewUrl || null,
+  }));
+}
+/** Prueba cada fuente en orden y devuelve la primera que da resultados. Nunca lanza error: lo que falló va en «avisos». */
+async function buscarAudio(env, q, n) {
+  const fuentes = [];
+  if (env.YT_API_KEY) fuentes.push(['YouTube', () => buscarYouTubeAPI(env.YT_API_KEY, q, n)]);
+  fuentes.push(['Deezer', () => buscarDeezer(q, n)], ['iTunes', () => buscarITunes(q, n)]);
+  const avisos = [];
+  for (const [nombre, buscar] of fuentes) {
+    try {
+      const xs = (await buscar()).filter((x) => x.titulo).slice(0, n);
+      if (xs.length) return { origen: nombre, resultados: xs, avisos };
+      avisos.push(`${nombre}: sin resultados`);
+    } catch (e) { avisos.push(`${nombre}: ${String(e.message || e).slice(0, 160)}`); }
+  }
+  return { origen: null, resultados: [], avisos };
+}
+/** Caché de 6 h en Cloudflare (la llave no lleva la CLAVE). */
+async function buscarConCache(env, q, n, ctx) {
+  const cache = typeof caches !== 'undefined' ? caches.default : null;
+  const llave = new Request(`https://cache.editor-videos.invalid/buscar?${new URLSearchParams({ q: q.toLowerCase(), n: String(n), yt: env.YT_API_KEY ? '1' : '0' })}`);
+  if (cache) { const g = await cache.match(llave).catch(() => null); if (g) return g.json(); }
+  const res = await buscarAudio(env, q, n);
+  if (cache && res.resultados.length) {
+    const guardar = cache.put(llave, new Response(JSON.stringify(res), { headers: { 'content-type': 'application/json', 'cache-control': 'public, max-age=21600' } })).catch(() => {});
+    if (ctx?.waitUntil) ctx.waitUntil(guardar); else await guardar;
+  }
+  return res;
+}
+
 async function llamar(env, id, nombre, a) {
   const d = await leerDatos(env);
   const buscar = () => { const m = d.moldes.find((x) => x.id === a.id); if (!m) throw new Error(`No existe el molde «${a.id}». Usa listar_moldes.`); return m; };
@@ -305,7 +388,7 @@ async function llamar(env, id, nombre, a) {
 }
 
 export default {
-  async fetch(request, env) {
+  async fetch(request, env, ctx) {
     const url = new URL(request.url);
     if (request.method === 'OPTIONS') return new Response(null, { headers: { 'access-control-allow-origin': '*', 'access-control-allow-methods': 'GET, PUT, POST, OPTIONS', 'access-control-allow-headers': 'content-type, authorization, mcp-protocol-version, mcp-session-id', 'access-control-max-age': '86400' } });
     if (request.method === 'GET' && url.pathname === '/') return json({ servicio: 'editor-videos', estado: 'ok' });
@@ -346,6 +429,11 @@ export default {
       if (audio.length < 2000 || audio.length > 5_500_000 || !/^[A-Za-z0-9+/=]+$/.test(audio.slice(0, 200))) return json({ error: 'Manda {audio: WAV en base64} de hasta 30 segundos (máx. 4 MB).' }, 400);
       try { return json(await subtitular(env, audio, b.idioma)); } catch (e) { return json({ error: 'No se pudo: ' + String(e.message || e).slice(0, 200) }, 502); }
     }
+    if (url.pathname === `${base}/api/buscar` && request.method === 'GET') {
+      const q = (url.searchParams.get('q') || '').trim(), n = num(url.searchParams.get('n') ?? undefined, 12, 1, 25); // sin «n», 12 (Number(null) sería 0)
+      if (!q || q.length > 120) return json({ error: 'Escribe qué buscar (hasta 120 letras).' }, 400);
+      return json(await buscarConCache(env, q, n, ctx));
+    }
     if (url.pathname !== `${base}/mcp`) return new Response('No encontrado', { status: 404 });
     if (request.method !== 'POST') return new Response('Usa POST (MCP por HTTP)', { status: 405 });
     let body; try { body = await request.json(); } catch { return err(null, 'JSON no válido', -32700); }
@@ -362,4 +450,4 @@ export default {
   },
 };
 
-export { fusionar, limpiarMolde, coincidencia, sacarJSON };
+export { fusionar, limpiarMolde, coincidencia, sacarJSON, buscarAudio, isoASegundos, deHtml };

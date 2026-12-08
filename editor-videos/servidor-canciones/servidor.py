@@ -11,6 +11,10 @@ Variables de entorno:
   CLAVE   (obligatoria) texto largo y secreto.
   PORT    puerto (lo pone el servicio de hosting; por defecto 8080).
   MAX_MB  tamaño máximo del audio (por defecto 40).
+  PROXY_URL (opcional) proxy para TODAS las peticiones salientes de yt-dlp (buscar, bajar y diagnóstico).
+          Formatos estándar: http://host:puerto, https://host:puerto, socks5://host:puerto (o socks5h://),
+          con usuario y contraseña si hace falta: http://usuario:contraseña@host:puerto.
+          Úsalo con una conexión tuya (por ejemplo tu internet de casa). Vacío = conexión directa.
 
 Importante: descarga solo audio que tengas derecho a usar. Algunas plataformas no lo permiten en sus términos.
 """
@@ -28,6 +32,18 @@ CLAVE = os.environ.get("CLAVE", "")
 # yt-dlp resuelve los retos de JavaScript de YouTube con Node (como Viralipy); sin él, YouTube no da los formatos
 JS = ["--js-runtimes", "node"] if shutil.which("node") else []
 MAX_MB = int(os.environ.get("MAX_MB", "40"))
+PROXY_URL = os.environ.get("PROXY_URL", "").strip()
+if PROXY_URL and not re.match(r"^(https?|socks5h?|socks4a?)://[^\s/]+(:\d+)?/?$", PROXY_URL):
+    raise SystemExit("PROXY_URL no es válida: usa http://, https://, socks5:// o socks5h:// seguido de host:puerto.")
+RED = ["--proxy", PROXY_URL] if PROXY_URL else []
+
+
+def proxy_sin_contrasena():
+    """Para el diagnóstico: muestra el proxy sin usuario ni contraseña."""
+    if not PROXY_URL:
+        return "no (conexión directa)"
+    p = urllib.parse.urlparse(PROXY_URL)
+    return f"sí: {p.scheme}://{p.hostname}{':' + str(p.port) if p.port else ''}"
 TIPOS = {".mp4": "video/mp4", ".m4a": "audio/mp4", ".mp3": "audio/mpeg", ".webm": "audio/webm", ".opus": "audio/ogg", ".ogg": "audio/ogg", ".wav": "audio/wav", ".aac": "audio/aac"}
 
 
@@ -68,7 +84,7 @@ class Manejador(BaseHTTPRequestHandler):
                    if video else "bestaudio[ext=m4a]/bestaudio/best")
         with tempfile.TemporaryDirectory() as tmp:
             orden = [
-                "yt-dlp", *JS, "--no-playlist", "--no-progress", "-f", formato, *(["--merge-output-format", "mp4"] if video else []),
+                "yt-dlp", *JS, *RED, "--no-playlist", "--no-progress", "-f", formato, *(["--merge-output-format", "mp4"] if video else []),
                 "--max-filesize", f"{MAX_MB}M", "--socket-timeout", "20",
                 "-o", str(Path(tmp) / "%(title).80B.%(ext)s"), "--", url,
             ]
@@ -100,7 +116,7 @@ class Manejador(BaseHTTPRequestHandler):
         # como Viralipy: ytsearch / scsearch con --flat-playlist (solo la lista; buscar en YouTube no está bloqueado)
         fuente = "youtube" if (qs.get("fuente") or [""])[0] == "youtube" else "soundcloud"
         prefijo, nombre = ("ytsearch10", "YouTube") if fuente == "youtube" else ("scsearch10", "SoundCloud")
-        orden = ["yt-dlp", *JS, "--flat-playlist", "-J", "--no-warnings", "--socket-timeout", "20", "--", f"{prefijo}:{q}"]
+        orden = ["yt-dlp", *JS, *RED, "--flat-playlist", "-J", "--no-warnings", "--socket-timeout", "20", "--", f"{prefijo}:{q}"]
         try:
             r = subprocess.run(orden, capture_output=True, text=True, timeout=60)
         except subprocess.TimeoutExpired:
@@ -133,10 +149,10 @@ class Manejador(BaseHTTPRequestHandler):
             except Exception as e:  # noqa: BLE001
                 return f"error: {e}"
         lineas = [f"node: {shutil.which('node')} {correr(['node', '--version'], 10) if shutil.which('node') else ''}",
-                  f"yt-dlp: {correr(['yt-dlp', '--version'], 20)}", f"js: {JS}"]
+                  f"yt-dlp: {correr(['yt-dlp', '--version'], 20)}", f"js: {JS}", f"proxy: {proxy_sin_contrasena()}"]
         url = (urllib.parse.parse_qs(p.query).get("url") or [""])[0].strip()
         if re.match(r"^https?://[^\s]{4,2000}$", url):
-            lineas.append(correr(["yt-dlp", *JS, "-v", "--simulate", "--no-playlist", "--", url], 120)[-4000:])
+            lineas.append(correr(["yt-dlp", *JS, *RED, "-v", "--simulate", "--no-playlist", "--", url], 120)[-4000:])
         return self._texto(200, "\n".join(lineas))
 
     def log_message(self, formato, *args):  # no guardar enlaces en los registros
