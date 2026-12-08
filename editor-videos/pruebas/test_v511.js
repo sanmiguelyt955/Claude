@@ -27,9 +27,11 @@ const srv = http.createServer((q, r) => { let u = q.url.split('?')[0]; if (u ===
   r.saltarVisible = await p.isVisible('#as-saltar');
   await p.evaluate(() => document.querySelector('#as-ideas-textos').closest('details').open = true); await p.click('#as-ideas-textos .chip'); await p.click('#as-mas-texto');
   await p.fill('#as-lista-textos .tarjeta:nth-of-type(2) textarea', 'Es un papá Noel de decoración que saca burbujas por el trasero');
-  await p.click('#as-ideas-textos .chip:nth-of-type(5)');
+  await p.click('#as-ideas-textos .chip >> text=Si quieres el tuyo');
+  r.consejos = await p.$$eval('#as-lista-textos .consejo', (xs) => xs.map((x) => x.textContent));
   r.defectos = await p.$$eval('#as-lista-textos .tarjeta', (xs) => xs.map((d) => d.querySelector('[data-f=estilo]').value + '/' + d.querySelector('[data-f=cuando]').value));
   r.variantes = await p.$$eval('#as-lista-textos small', (xs) => xs.map((x) => x.textContent));
+  await p.evaluate(() => document.querySelector('#as-ideas-textos').scrollIntoView()); await p.screenshot({ path: DAT + 'v512_ideas.png' });
   r.ancho = await p.evaluate(() => document.documentElement.scrollWidth);
   await p.screenshot({ path: DAT + 'v511_textos.png', fullPage: true });
   await p.click('#as-sig'); await p.waitForTimeout(300);

@@ -10,8 +10,15 @@
 
 ## Ver videos (siempre que Sanmi lo pida)
 
-- Usa la skill `video-claude` y su método local: `python3 -I .claude/skills/video-claude/scripts/ver_local.py "<Drive o ruta>"`.
+- Usa la skill `video-claude`: `python3 -I .claude/skills/video-claude/scripts/ver_video.py "<Drive o ruta>"`.
+- Jerarquía: **primero la nube** (voz con Cloudflare Whisper; YouTube con vidIQ/YTAPI/Firecrawl), **después local** (faster-whisper).
 - Mira **todos los cuadros (30 fps)** y escucha **cada segundo (1000 ms)**: hojas de cambios con MM:SS, volumen por segundo y transcripción.
-- Lánzalo en segundo plano y ve leyendo las hojas; amplía los cuadros clave a tamaño completo.
+- Lee las hojas y amplía los cuadros clave a tamaño completo.
 - Separa lo que se ve, lo que se dice y lo que suena. YouTube: jerarquía de la skill, sin saltarse bloqueos.
 - Para buscar herramientas nuevas usa los Sommeliers (RepoSommelier, MCPSommelier, SkillSommelier) antes de inventar.
+
+## Textos de los videos
+
+- Los ejemplos de las lecciones son ejemplos, no reglas. Aplica psicología, marketing y neuromarketing
+  (identificación, curiosidad, dolor → alivio, prueba social, novedad, lo concreto, emoción y cierre claro), sin
+  promesas falsas ni presión engañosa.

@@ -14,23 +14,27 @@ No usa Gemini ni APIs de pago: modelos abiertos en nuestro servidor (Whisper, AS
 - **Local (este repo):** `.mcp.json` arranca `servidor_nube.py` por stdio y acepta rutas locales.
 - Si el servidor del Space está dormido, la primera llamada tarda 1-3 min en despertarlo; reintenta.
 
-## 0b. Método local: SIEMPRE que Sanmi pida ver un video (dic-2026)
+## 0b. Método para ver a fondo: SIEMPRE que Sanmi pida ver un video (dic-2026)
 Lo que pide Sanmi: **mirar a 30 fps (todos los cuadros) y escuchar segundo a segundo (1000 ms)**, sin perder detalle.
-Si el video está en Drive (compartido con enlace), en el chat o es un archivo directo, hazlo en local con un solo comando:
+**Jerarquía: primero la nube, después local.**
 ```bash
-python3 -I .claude/skills/video-claude/scripts/ver_local.py "<enlace de Drive o ruta>" [otro…] --salida <scratchpad>/vistos
+python3 -I .claude/skills/video-claude/scripts/ver_video.py "<enlace de Drive o ruta>" [otro…] --salida <scratchpad>/vistos
 ```
-- **Imagen:** lee TODOS los cuadros a los fps reales, detecta cada cambio de pantalla (clics, menús, textos) y arma
-  hojas 3x2 con `MM:SS.cc` en `vistos/<video>/hojas/`. Léelas con Read; para un detalle, saca el cuadro a tamaño
-  completo con `ffmpeg -ss <s> -i video -frames:v 1 -vf crop=…` y amplíalo.
-- **Audio:** `volumen.json`, dB y proporción de graves por cada segundo (silencios, música, cortes).
-- **Voz:** `transcripcion.txt` con faster-whisper (CPU, int8, modelo ya bajado → no consulta internet).
-- Las tres partes corren en paralelo. En el contenedor de la nube va a ~4 min por minuto de video (CPU limitada):
-  lánzalo en segundo plano (`run_in_background`) y mientras tanto ve leyendo lo que ya salió.
-  Más rápido: `--modelo base`, o `--sin-voz` si ya hay transcripción (YTAPI/Firecrawl).
-- **No uses el conector video-nube para videos de >5 min:** se corta a los 900 s.
+1. **Nube (primero):**
+   - **Voz:** Whisper large-v3-turbo de Cloudflare Workers AI, en trozos de 30 s en paralelo, con tiempos por palabra
+     → frases de ≤8 s. 1 min de audio en ~5 s, mejor que el modelo local. Cuota gratis ~200 min/día.
+     Credenciales: en Claude Code en la nube las pone el proxy; fuera, `CLOUDFLARE_API_TOKEN`.
+   - Para YouTube: la jerarquía de §1b (vidIQ, YTAPI, Firecrawl). Nunca saltarse bloqueos.
+2. **Local (respaldo):** faster-whisper en CPU si la nube falla o no hay credenciales (`--local` lo fuerza).
+- **Imagen (todos los cuadros):** se decodifica en la máquina donde corre Claude (en Claude Code en la nube, el
+  contenedor de la nube): ningún servicio en la nube devuelve TODOS los cuadros; los que hay ven ~1 fps.
+  Detecta cada cambio de pantalla y arma hojas 3x2 con `MM:SS.cc` en `vistos/<video>/hojas/`. Léelas con Read y
+  amplía los cuadros clave a tamaño completo (`ffmpeg -ss <s> -i video -frames:v 1 -vf crop=…`).
+- **Audio:** `volumen.json`, dB y graves por cada segundo (silencios, música, cortes).
+- Todo corre en paralelo. Prueba (1 min, 1280x720 a 30 fps): **15 s** con la nube; ~4 min solo en local.
+- El conector `video-nube` de este repo corre en la misma máquina (stdio) y se corta a los 900 s: úsalo solo para
+  tramos cortos o para lo que solo él hace (`oir`, `preguntar_audio`). El Space de Hugging Face ya no existe.
 - Separa siempre lo que **se ve**, lo que **se dice** y lo que **suena**, con `MM:SS`.
-- Para YouTube sigue la jerarquía de §1b (no se saltan bloqueos).
 
 ## 1. Herramientas
 | Herramienta | Para qué |

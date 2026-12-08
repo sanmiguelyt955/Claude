@@ -735,7 +735,7 @@ const AYUDAS = {
   gancho: ['Escoge los ganchos', 'Lo que se ve en el primer segundo. Elige varios: al multiplicar, cada video usa uno distinto.'],
   cuerpo: ['Escoge los clips de cuerpo', 'El producto en uso. Puedes elegirlos de varias carpetas.'],
   showcase: ['Escoge los clips de showcase', 'El producto de cerca: aquí cae el drop de la canción.'],
-  textos: ['Escribe los textos', 'Copia el texto del video viral (traducido a tu idioma). Si no hay, usa palabras clave: para quién es y de qué va. Cada texto puede tener variantes: escríbelas separadas con «||» o pega una lista (una por línea) y cada video usará una distinta.'],
+  textos: ['Escribe los textos', 'Piensa en quién lo compraría y qué siente. Mezcla gatillos (abre «Ideas»: son ejemplos para adaptar, no reglas) y usa palabras que tu público busca. El texto del viral, traducido, es un buen punto de partida. Cada texto puede tener variantes: escríbelas separadas con «||» o pega una lista (una por línea) y cada video usará una distinta.'],
   cancion: ['Elige la canción', 'Usa la misma canción del video viral. Si la cambias, que sea del mismo género y transmita la misma emoción. Su drop caerá al empezar el showcase.'],
 };
 async function pasoAsistente() {
@@ -795,23 +795,46 @@ function dibujarAsTextos() {
     const pie = crear('div', { className: 'fila' });
     const ac = crear('div', { className: 'acciones' }); ac.append(botonA('Quitar', 'quitar', 'peligro'));
     pie.append(crear('small', { className: 'suave', textContent: nv > 1 ? `${nv} variantes` : '' }), ac); pie.style.justifyContent = 'space-between';
-    d.append(ta, fila, pie); cont.append(d);
+    const rev = crear('p', { className: 'nota consejo', textContent: revisarTexto(t.text) });
+    d.append(ta, rev, fila, pie); cont.append(d);
   });
   const ideas = $('#as-ideas-textos'); ideas.innerHTML = '';
-  for (const t of IDEAS_TEXTO) { const c = crear('button', { className: 'chip', textContent: t }); c.type = 'button'; c.dataset.t = t; ideas.append(c); }
+  for (const g of GATILLOS) {
+    ideas.append(crear('p', { className: 'nota', innerHTML: '' }));
+    const p = ideas.lastChild; p.append(crear('b', { textContent: g.n + ': ' }), g.p);
+    const fila = crear('div', { className: 'chips' });
+    for (const t of g.ej) { const c = crear('button', { className: 'chip', textContent: t }); c.type = 'button'; c.dataset.t = t; fila.append(c); }
+    ideas.append(fila);
+  }
   const lib = $('#as-lib-textos'); lib.innerHTML = ''; const ts = leerTextos();
   $('#as-lib-caja').hidden = !ts.length;
   for (const { texto } of ts) { const c = crear('button', { className: 'chip', textContent: texto }); c.type = 'button'; c.dataset.t = texto; lib.append(c); }
 }
 function nuevoAsTexto(text = '') { AS.textos.push({ text, estilo: AS.textos.at(-1)?.estilo || 'viral', cuando: 'cadena' }); dibujarAsTextos(); }
-/* Lección «Qué texto poner»: gancho con público + palabra clave, frase que explica, y cierre hacia el perfil. */
-const IDEAS_TEXTO = [
-  'Si tienes hijos amantes de la Navidad, mira esto…',
-  'Si tienes [público] y te gusta [palabra clave], mira esto…',
-  'Es un [producto] que [lo que hace]…',
-  'Mis hijos se divierten muchísimo…',
-  'Si quieres conseguir el tuyo, lo tienes en mi perfil…',
+/* Ideas por gatillo psicológico (marketing y neuromarketing). Son EJEMPLOS para adaptar al producto y a su público, no reglas. */
+const GATILLOS = [
+  { n: 'Identificación', p: 'Háblale a alguien concreto: se siente visto («esto es para mí») y el algoritmo sabe a quién enseñarlo.', ej: ['Si tienes [público], mira esto…', 'Para las que [situación concreta]…'] },
+  { n: 'Curiosidad', p: 'Deja algo abierto: el cerebro quiere cerrar lo que queda a medias y se queda a ver.', ej: ['Nadie me dijo que esto existía…', 'Mira lo que pasa cuando [acción]…'] },
+  { n: 'Dolor → alivio', p: 'Evitar un problema mueve más que ganar algo (aversión a la pérdida).', ej: ['Si estás harta de [problema], mira esto…', 'Dejé de [problema] gracias a esto…'] },
+  { n: 'Prueba social', p: 'Si otros lo usan y les gusta, baja el miedo a comprar.', ej: ['Todo el mundo me pregunta dónde lo compré…', 'Mis hijos no paran de usarlo…'] },
+  { n: 'Novedad y sorpresa', p: 'Lo nuevo e inesperado dispara la atención.', ej: ['Esto parece mentira, pero funciona…', 'No sabía que se podía hacer esto…'] },
+  { n: 'Concreto', p: 'Lo específico se cree más que lo general: qué hace, en cuánto tiempo, como se lo contarías a un amigo.', ej: ['Es un [producto] que [lo que hace] en [tiempo]…'] },
+  { n: 'Emoción', p: 'Muestra cómo se siente después: la gente compra el sentimiento, no el objeto.', ej: ['Así reaccionó [persona] cuando lo vio…', '[Persona] no para de reírse con esto…'] },
+  { n: 'Cierre', p: 'Di qué hacer después, sin presión falsa ni promesas que no puedas cumplir.', ej: ['Si quieres el tuyo, está en mi perfil…', 'Te dejo dónde conseguirlo en mi perfil…'] },
 ];
+/** Revisa un texto con principios de lectura y persuasión, y devuelve consejos cortos. */
+function revisarTexto(texto) {
+  const t = (texto.split('||')[0] || '').trim(); if (!t) return '';
+  const pal = t.split(/\s+/).length, low = t.toLowerCase(), out = [];
+  if (/\[[^\]]*\]/.test(t)) return '⚠ cambia lo que está entre [corchetes] por tu producto y tu público';
+  if (/\b(tú|tu|tienes|eres|estás|te|quieres|puedes|si)\b/.test(low)) out.push('✓ le habla a alguien');
+  if (/(…|\.\.\.|\bmira\b|\besto\b|nadie|no sab[ií]a|as[ií]|lo que pasa)/.test(low)) out.push('✓ deja curiosidad');
+  if (/\d/.test(t)) out.push('✓ concreto');
+  if (/\b(incre[ií]ble|el mejor|la mejor|producto|calidad|perfecto)\b/.test(low)) out.push('⚠ palabras vacías: di qué hace');
+  if (t.length > 6 && t === t.toUpperCase()) out.push('⚠ todo en mayúsculas cansa');
+  out.push(pal > 14 ? `⚠ ${pal} palabras: ~${tiempoLectura(t).toFixed(1)} s de lectura, recórtalo` : `~${tiempoLectura(t).toFixed(1)} s de lectura`);
+  return out.join(' · ');
+}
 $('#as-mas-texto').onclick = () => nuevoAsTexto();
 $('#as-pegar-textos').onclick = () => {
   const s = prompt('Pega tus textos, uno por línea. Se guardan como variantes de un mismo texto: cada video usará uno distinto.'); if (!s) return;
@@ -822,7 +845,7 @@ for (const id of ['#as-lib-textos', '#as-ideas-textos']) $(id).addEventListener(
 $('#as-lista-textos').addEventListener('input', (e) => {
   const d = e.target.closest('.tarjeta'), f = e.target.dataset.f; if (!d || !f) return;
   AS.textos[+d.dataset.i][f] = e.target.value;
-  if (f === 'text') { const nv = e.target.value.split('||').filter((x) => x.trim()).length; $('small', d).textContent = nv > 1 ? `${nv} variantes` : ''; }
+  if (f === 'text') { $('.consejo', d).textContent = revisarTexto(e.target.value); const nv = e.target.value.split('||').filter((x) => x.trim()).length; $('small', d).textContent = nv > 1 ? `${nv} variantes` : ''; }
 });
 $('#as-lista-textos').addEventListener('click', (e) => {
   if (e.target.dataset.a !== 'quitar') return; AS.textos.splice(+e.target.closest('.tarjeta').dataset.i, 1); dibujarAsTextos();

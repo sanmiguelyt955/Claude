@@ -1,15 +1,21 @@
 #!/usr/bin/env python3
-"""Ver y oír un video EN LOCAL, sin cuotas ni conectores (lo que se usó con las lecciones de edición, dic-2026).
+"""Ver y oír un video a fondo: primero en la NUBE y, si no se puede, en LOCAL (dic-2026).
+
+Jerarquía:
+  1. Nube: la voz la transcribe Whisper large-v3-turbo de Cloudflare Workers AI (60 s de audio en ~5 s; cuota gratis
+     diaria de ~200 min). Credenciales: en Claude Code en la nube las pone el proxy; fuera, CLOUDFLARE_API_TOKEN
+     (y opcional CLOUDFLARE_ACCOUNT_ID) en el entorno.
+  2. Local: faster-whisper en CPU si la nube falla o no hay credenciales (o con --local).
 
 Un solo comando hace todo en paralelo:
   1. Imagen: lee TODOS los cuadros (a los fps reales del video, p. ej. 30), mide qué cambia entre cada uno
      y guarda cada estado de pantalla distinto en hojas 3x2 con su MM:SS.cc (para que Claude las lea con Read).
   2. Audio: volumen en dB y proporción de graves por segundo (1000 ms), para ver silencios, música y cortes.
-  3. Voz: transcripción con faster-whisper (CPU, int8) con tiempos por frase.
+  3. Voz: transcripción con tiempos por frase (nube primero; local de respaldo).
 
 Uso:
-  python3 -I ver_local.py VIDEO [VIDEO ...] [--salida CARPETA] [--umbral 0.05] [--modelo small] [--idioma es]
-  python3 -I ver_local.py "https://drive.google.com/file/d/ID/view"     # Drive público: lo baja primero
+  python3 -I ver_video.py VIDEO [VIDEO ...] [--salida CARPETA] [--umbral 0.05] [--modelo small] [--idioma es]
+  python3 -I ver_video.py "https://drive.google.com/file/d/ID/view"     # Drive público: lo baja primero
 
 Salida por video (en CARPETA/<nombre>/): transcripcion.json y .txt, volumen.json, cambios.json, hojas/*.jpg, resumen.txt
 """
@@ -97,7 +103,64 @@ def volumen(f, out):
     return f'audio: {len(res)} s · media {np.mean(dbs):.1f} dB · silencios (<-45 dB): {sum(d < -45 for d in dbs)} s' if dbs else 'audio: sin pista'
 
 
-def voz(f, out, modelo, idioma):
+CF = 'https://api.cloudflare.com/client/v4'
+
+
+def _cf(ruta, datos=None):
+    h = {'Content-Type': 'application/json'}
+    if os.environ.get('CLOUDFLARE_API_TOKEN'): h['Authorization'] = 'Bearer ' + os.environ['CLOUDFLARE_API_TOKEN']
+    q = urllib.request.Request(CF + ruta, data=json.dumps(datos).encode() if datos is not None else None, headers=h)
+    return json.load(urllib.request.urlopen(q, timeout=120))
+
+
+def frases(palabras, desde=0.0, max_s=8.0):
+    """Une palabras con tiempo en frases: corta en . ? ! (o en , si ya pasa de 4 s) y nunca deja más de max_s."""
+    res, act = [], []
+    for w in palabras:
+        act.append(w); txt = w['word'].strip(); dur = w['end'] - act[0]['start']
+        if txt.endswith(('.', '?', '!', '…')) or (txt.endswith(',') and dur > 4) or dur > max_s:
+            res.append(act); act = []
+    if act: res.append(act)
+    return [{'i': round(desde + a[0]['start'], 1), 'f': round(desde + a[-1]['end'], 1), 't': ''.join(w['word'] for w in a).strip()}
+            for a in res]
+
+
+def voz_nube(f, idioma, trozo=30):
+    """Whisper de Cloudflare por trozos de 30 s en paralelo (tiempos finos y sin pasar el límite de tamaño)."""
+    import base64
+    from concurrent.futures import ThreadPoolExecutor
+    cuenta = os.environ.get('CLOUDFLARE_ACCOUNT_ID') or _cf('/accounts')['result'][0]['id']
+    dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f],
+                               capture_output=True, text=True).stdout.strip() or 0)
+
+    def uno(i):
+        mp3 = subprocess.run(['ffmpeg', '-v', 'error', '-ss', str(i), '-t', str(trozo), '-i', f, '-vn', '-ac', '1', '-ar', '16000',
+                              '-b:a', '32k', '-f', 'mp3', '-'], capture_output=True).stdout
+        if len(mp3) < 2000: return []
+        d = _cf(f'/accounts/{cuenta}/ai/run/@cf/openai/whisper-large-v3-turbo',
+                {'audio': base64.b64encode(mp3).decode(), 'language': idioma, 'vad_filter': True})
+        if not d.get('success'): raise RuntimeError(d.get('errors'))
+        return frases([w for s in d['result'].get('segments') or [] for w in s.get('words') or []], i)
+    with ThreadPoolExecutor(6) as ex:
+        return [s for parte in ex.map(uno, range(0, int(dur) + 1, trozo)) for s in parte]
+
+
+def voz(f, out, modelo, idioma, local=False):
+    res = None; donde = 'local (faster-whisper)'
+    if not local:
+        try:
+            res = voz_nube(f, idioma); donde = 'nube (Cloudflare Whisper turbo)'
+        except Exception as e:
+            print(f'  aviso: la nube no transcribió ({str(e)[:120]}); sigo en local', flush=True)
+    if res is None:
+        res = voz_local(f, modelo, idioma)
+    json.dump(res, open(os.path.join(out, 'transcripcion.json'), 'w'), ensure_ascii=False)
+    with open(os.path.join(out, 'transcripcion.txt'), 'w') as t:
+        t.writelines(f'{mmss(s["i"])} {s["t"]}\n' for s in res)
+    return f'voz: {len(res)} frases · {donde}'
+
+
+def voz_local(f, modelo, idioma):
     from faster_whisper import WhisperModel   # se pasa el audio ya decodificado: evita fallos de PyAV con algunos mp4
     kw = dict(device='cpu', compute_type='int8', cpu_threads=max(2, (os.cpu_count() or 4) // 2))
     try:
@@ -105,11 +168,7 @@ def voz(f, out, modelo, idioma):
     except Exception:
         m = WhisperModel(modelo, **kw)
     segs, _ = m.transcribe(audio_crudo(f), language=idioma, vad_filter=True, beam_size=1)
-    res = [{'i': round(s.start, 1), 'f': round(s.end, 1), 't': s.text.strip()} for s in segs]
-    json.dump(res, open(os.path.join(out, 'transcripcion.json'), 'w'), ensure_ascii=False)
-    with open(os.path.join(out, 'transcripcion.txt'), 'w') as t:
-        t.writelines(f'{mmss(s["i"])} {s["t"]}\n' for s in res)
-    return f'voz: {len(res)} frases'
+    return [{'i': round(s.start, 1), 'f': round(s.end, 1), 't': s.text.strip()} for s in segs]
 
 
 def main():
@@ -117,7 +176,7 @@ def main():
     ap.add_argument('videos', nargs='+'); ap.add_argument('--salida', default='vistos')
     ap.add_argument('--umbral', type=float, default=0.05, help='cuánto debe cambiar la pantalla para una imagen nueva en la hoja')
     ap.add_argument('--modelo', default='small'); ap.add_argument('--idioma', default='es')
-    ap.add_argument('--sin-voz', action='store_true')
+    ap.add_argument('--sin-voz', action='store_true'); ap.add_argument('--local', action='store_true', help='no usar la nube')
     a = ap.parse_args()
     os.makedirs(a.salida, exist_ok=True)
     videos = [bajar(v, a.salida) if v.startswith('http') else v for v in a.videos]
@@ -126,7 +185,7 @@ def main():
         for v in videos:
             out = os.path.join(a.salida, os.path.splitext(os.path.basename(v))[0]); os.makedirs(out, exist_ok=True)
             tareas.append((v, out, [ex.submit(imagen, v, out, a.umbral), ex.submit(volumen, v, out)]
-                           + ([] if a.sin_voz else [ex.submit(voz, v, out, a.modelo, a.idioma)])))
+                           + ([] if a.sin_voz else [ex.submit(voz, v, out, a.modelo, a.idioma, a.local)])))
         for v, out, fs in tareas:
             lineas = [x.result() for x in fs]
             open(os.path.join(out, 'resumen.txt'), 'w').write('\n'.join(lineas) + '\n')
