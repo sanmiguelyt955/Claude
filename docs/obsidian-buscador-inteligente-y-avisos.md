@@ -40,3 +40,7 @@ Lo más cercano posible:
   (10:15, 13:15, 16:15, 19:15) y 1 de resumen (22:15). Textos para pegar en Obsidian: `guias/GEMINI - tareas programadas.md`.
 - Cálculo de límites de Sanmi: GEMINI ≈ 25–28 ventanas de 5 h por semana; Claude ≈ 6. Son ventanas, no trabajo,
   y el % semanal sale entero (1 % puede ser 0.5–1.4 %): volver a medir cuando el semanal llegue a 5 %.
+- **Cambio (8 dic, más tarde):** se crean las 10 tareas de GEMINI de una vez. GEMINI no ve su % semanal ni el de 5 h:
+  lo mide Sanmi. Nueva **prueba de largo** (5 videos de 1 min a 2 h, marcados `PRUEBA DE LARGO` en `videos/fila.md`):
+  GEMINI los analiza y Claude compara con el método actual (llegó al final, MM:SS, cortes rápidos, voz, inventos, costo).
+  Las Muses no generan imágenes de los emús hasta que Sanmi se los diga en su chat.
