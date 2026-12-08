@@ -23,7 +23,7 @@ const cambiar = (archivo, de, a) => {
 cambiar('sw.js', /const VERSION = 'editor-v[\d.]+';/, `const VERSION = 'editor-v${version}';`);
 cambiar('app.js', /const VERSION_APP = '[\d.]+';/, `const VERSION_APP = '${version}';`);
 
-const ARCHIVOS = ['index.html', 'style.css', 'app.js', 'extras.js', 'separador.js', 'sw.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'fuentes.css'];
+const ARCHIVOS = ['index.html', 'style.css', 'app.js', 'extras.js', 'separador.js', 'sw.js', 'manifest.webmanifest', 'icon-192.png', 'icon-512.png', 'apple-touch-icon.png', 'fuentes.css', 'v521.js', 'lib/mp4-muxer.js'];
 const archivos = {};
 for (const a of ARCHIVOS) { const b = readFileSync(join(raiz, a)); archivos[a] = { sha256: createHash('sha256').update(b).digest('hex'), bytes: b.length }; }
 writeFileSync(join(raiz, 'release.json'), JSON.stringify({ version, fecha: new Date().toISOString().slice(0, 10), novedades, archivos }, null, 2) + '\n');

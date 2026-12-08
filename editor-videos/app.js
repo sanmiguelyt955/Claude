@@ -776,7 +776,8 @@ function marcoSeleccion(c, color = '#ffffff') {
   }
 }
 let pestana = 'clip';
-function cuadro() {
+/** Dibuja el cuadro del tiempo R.t en el lienzo (lo usan la vista previa y la exportación cuadro a cuadro). */
+function pintarCuadro() {
   const k = cv.width / W;
   cx.setTransform(k, 0, 0, k, 0, 0);
   cx.fillStyle = '#000'; cx.fillRect(0, 0, W, H);
@@ -796,6 +797,10 @@ function cuadro() {
       cx.fillStyle = '#2f7cf6'; cx.fillRect((z.x + z.w) / 100 * W - 18, (z.y + z.h) / 100 * H - 18, 26, 26);
     }
   }
+}
+function cuadro() {
+  if (R.rapido) { requestAnimationFrame(cuadro); return; } // la exportación rápida dibuja ella misma cada cuadro
+  pintarCuadro();
   if (!R.exporting) {
     $('#tiempo').textContent = `${fmt(R.t)} / ${fmt(R.total)}`;
     $('#t-actual').textContent = reloj(R.t); $('#t-total').textContent = reloj(R.total);

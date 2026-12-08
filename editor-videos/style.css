@@ -591,3 +591,54 @@ main{padding-bottom:0}
 main::after{content:"";display:block;height:calc(96px + env(safe-area-inset-bottom))}
 @media (min-width:900px){main::after{height:40px}}
 body.en-editor main::after{display:none}
+/* v5.21 · barra inferior contextual de 3 estados (base · clip · capa): una sola fila que se desliza, cuadro «‹» fijo a la izquierda y grupos separados */
+#v-editor .barra-sel{align-items:center;padding:6px 4px calc(6px + env(safe-area-inset-bottom))!important}
+#v-editor .sel-volver{width:46px;height:46px;margin:0 6px 0 2px;border:0;border-radius:12px;background:#1c1c1e;align-self:center}
+#v-editor .sel-acciones{display:flex;flex-wrap:nowrap;align-items:stretch;gap:0;overflow-x:auto;overflow-y:hidden;scroll-snap-type:x proximity;-webkit-mask-image:linear-gradient(90deg,#000 88%,transparent);mask-image:linear-gradient(90deg,#000 88%,transparent)}
+#v-editor .barra-sel .herr{flex:none;width:62px!important;min-width:62px!important;padding:6px 0!important;gap:5px;font-size:10.5px!important;scroll-snap-align:start}
+#v-editor .barra-sel .herr svg{width:22px;height:22px}
+#v-editor .barra-sel .herr.activa svg{color:var(--acento)}
+#v-editor .sel-acciones .sep{flex:none;width:1px;margin:10px 4px;background:#2c2c2e}
+body[data-barra="clip"] #v-editor .sel-volver{color:var(--acento)}
+body[data-barra="capa"] #v-editor .sel-volver{color:#fff}
+/* panel deslizable limpio: contenido arriba y pie con el título centrado y ✓ a la derecha */
+#v-editor .ajuste{display:flex;flex-direction:column;padding:14px 14px calc(8px + env(safe-area-inset-bottom))}
+#v-editor .ajuste[hidden]{display:none}
+#v-editor .ajuste .aj-cab{order:2;position:relative;justify-content:center;margin:12px -14px 0;padding:10px 14px 0;border-top:1px solid #2c2c2e;min-height:44px}
+#v-editor .ajuste .aj-cab b{font-size:15px;font-weight:600}
+#v-editor .ajuste .aj-cab span{flex:none;position:absolute;left:16px;font-size:13px}
+#v-editor .ajuste #aj-listo{position:absolute;right:12px;top:6px;width:36px;height:36px;background:none;color:#fff}
+#v-editor .ajuste #aj-listo svg{width:24px;height:24px}
+#v-editor .ajuste #aj-cuerpo{order:1}
+.aj-panel{display:grid;gap:12px}
+.aj-panel .aj-chips{padding-bottom:4px}
+.aj-nota{margin:0;font-size:13px;color:var(--suave);line-height:1.4}.aj-nota b{color:#fff}
+.chips-trans button{display:flex;flex-direction:column;align-items:center;gap:6px;min-width:84px;border-radius:14px!important;padding:10px 8px!important}
+.chips-trans .chip-ic{font-style:normal;font-size:20px;width:46px;height:46px;border-radius:10px;display:grid;place-items:center;background:#000}
+.chips-trans button.activa .chip-ic{background:var(--acento);color:#fff}
+.chips-trans button span{font-size:12px}
+.aj-fila{display:grid;grid-template-columns:auto 1fr 52px;align-items:center;gap:12px;font-size:13px;color:var(--suave)}
+.aj-fila input{width:100%;accent-color:#fff}.aj-fila b{color:#fff;text-align:right;font-variant-numeric:tabular-nums}
+.aj-accion{border:0;border-radius:12px;padding:12px;background:var(--acento);color:#fff;font:inherit;font-weight:700;font-size:15px}
+.aj-accion.secundaria{background:#2c2c2e;font-weight:600;font-size:14px}
+/* botón de transición en cada corte de la línea de tiempo */
+#tl-clips{position:relative}
+.tl-corte{position:absolute;top:50%;z-index:5;width:22px;height:22px;margin:-11px 0 0 -11px;padding:0;border:0;border-radius:6px;background:#fff;color:#000;display:grid;place-items:center;box-shadow:0 1px 4px rgba(0,0,0,.6);cursor:pointer}
+.tl-corte b{font-size:15px;line-height:1}
+.tl-corte svg{width:14px;height:14px}
+.tl-corte.con{background:var(--acento);color:#fff}
+/* golpes de la canción (puntos) y diamantes de fotogramas clave */
+#tl-cancion .golpes{position:absolute;left:0;bottom:3px;height:6px;pointer-events:none;z-index:2}
+#tl-cancion .golpes i{position:absolute;bottom:0;width:4px;height:4px;margin-left:-2px;border-radius:50%;background:rgba(255,255,255,.55)}
+#tl-cancion .golpes i.fuerte{width:6px;height:6px;margin-left:-3px;background:#ffd400}
+#tl-textos .tl-capa .kf-diamante{position:absolute;top:50%;width:10px;height:10px;margin-top:-5px;background:#fff;transform:rotate(45deg);border:1.5px solid #000;pointer-events:none}
+#v-editor .historia #btn-kf.tiene svg{color:#fff}
+#v-editor .historia #btn-kf.activa svg{color:var(--acento);fill:var(--acento)}
+#v-editor .historia #btn-zona.activa svg{color:var(--acento)}
+#v-editor .historia .icono:disabled{opacity:.35}
+.interruptor-rapida{display:flex;gap:10px;align-items:flex-start;font-size:13px;color:var(--suave);margin:8px 0}
+.interruptor-rapida input{margin-top:2px;accent-color:var(--acento);width:18px;height:18px;flex:none}.interruptor-rapida b{color:var(--texto,#fff)}
+@media (min-width:1000px){
+  #v-editor .sel-acciones{flex:1;flex-wrap:nowrap;justify-content:center;-webkit-mask-image:none;mask-image:none}
+  #v-editor .barra-sel .herr{width:74px!important;min-width:74px!important}
+}

@@ -291,7 +291,7 @@
         <button data-q="480">480p</button><button data-q="720">720p</button><button data-q="1080" class="activa">1080p</button><button data-q="1440">2K</button><button data-q="2160">4K</button>
       </div>
     </label>
-    <p class="nota">Vertical 9:16, sin marca de agua ni datos de ubicación. Se graba en tiempo real: no salgas de la app ni apagues la pantalla. 2K y 4K pesan mucho y en iPhones viejos pueden saltarse cuadros.</p>
+    <p class="nota">Vertical 9:16, sin marca de agua ni datos de ubicación. Con la exportación rápida cada cuadro se dibuja y se codifica uno por uno (MP4, sin saltos). Si el navegador no puede, se graba en tiempo real: no salgas de la app ni apagues la pantalla. 2K y 4K pesan mucho.</p>
     <button id="btn-exportar" class="btn primario grande">Exportar video</button>
     <button id="btn-cancelar" class="btn peligro" hidden>Cancelar</button>
     <progress id="progreso" max="1" value="0" hidden></progress>
@@ -508,5 +508,6 @@
 <video id="vid-tmp" muted playsinline hidden></video>
 <script src="app.js"></script>
 <script src="extras.js"></script>
+<script src="v521.js"></script>
 </body>
 </html>
