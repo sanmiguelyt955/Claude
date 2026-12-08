@@ -2355,7 +2355,7 @@ mostrar('inicio');
 requestAnimationFrame(cuadro);
 sincronizar(true);
 /* ---------- Actualizaciones desde la app (como las de PDFPresenter): versión visible, novedades y botón ---------- */
-const VERSION_APP = '5.20';
+const VERSION_APP = '5.21';
 const cmpVersion = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) { const d = (x[i] || 0) - (y[i] || 0); if (d) return d; } return 0; };
 let RELEASE = null;
 async function sha256(buf) { return [...new Uint8Array(await crypto.subtle.digest('SHA-256', buf))].map((b) => b.toString(16).padStart(2, '0')).join(''); }

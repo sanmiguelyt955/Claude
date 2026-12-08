@@ -1,23 +1,25 @@
 {
-  "version": "5.20",
+  "version": "5.21",
   "fecha": "2026-12-08",
   "novedades": [
-    "Interfaz a pantalla completa en 3 zonas, oscura y minimalista",
-    "Gestos en el visor: mover, escalar y girar textos y capas con guías de centrado",
-    "Línea de tiempo con zoom, tira de fotogramas, onda de la canción y pin del drop"
+    "Barra inferior contextual (Base · Clip · Texto/Capa) en una sola fila y paneles limpios con ✓",
+    "Golpes (BPM) de la canción en la línea de tiempo y botón «Ajustar clips al ritmo» desde el Drop",
+    "Transiciones en cada corte: Flash blanco, Zoom rápido, Desenfoque y Disolución",
+    "Fotogramas clave ◆ de posición, tamaño y giro, y guía de zona segura 9:16",
+    "Exportación rápida cuadro a cuadro (WebCodecs + MP4) con respaldo automático al modo en tiempo real"
   ],
   "archivos": {
     "index.html": {
-      "sha256": "43f0f79b6cf3cea324159829db7da09c04eafc0f0123590d8e4f440f88bfb6aa",
-      "bytes": 36414
+      "sha256": "95daaca5d82b66afae2f0d5e81be56eb83fc2dbaf33165b88bf78619548859d7",
+      "bytes": 36523
     },
     "style.css": {
-      "sha256": "2892e668f644b16b49f5cc49b7eba23cb8ada1732184f6523c85ee009423e01d",
-      "bytes": 51777
+      "sha256": "8e26c1f34b3107de723b023f841cfe045499c8af8798619b0bbde380de06f4b7",
+      "bytes": 56478
     },
     "app.js": {
-      "sha256": "f83e119e464a858f21eef70a58f781adff7c181d22bdb6be6ebcbf92affe739f",
-      "bytes": 197370
+      "sha256": "f992361d683f694ddf29b49f0d1eefc161363864c54ad97ed40b563f5f3bca3f",
+      "bytes": 197645
     },
     "extras.js": {
       "sha256": "a853d0e0eddc5d09f2e1916206fd80bd8a6b0edaffa5221add0f8850b0aa236f",
@@ -28,8 +30,8 @@
       "bytes": 9854
     },
     "sw.js": {
-      "sha256": "601962c816bb15218638ad9217af1da91d89ddb9591792655cf0ffb4931073f2",
-      "bytes": 2751
+      "sha256": "39106932b6db0c07052c7489dcf643330fcc5263cc612f6fb2b757c2b90c4af2",
+      "bytes": 2786
     },
     "manifest.webmanifest": {
       "sha256": "6269dda69bfc4607a4be454a5182ec7cd5c28616d660ba397af66ad25e8a2c29",
@@ -50,6 +52,14 @@
     "fuentes.css": {
       "sha256": "b0b1c4e71754c0dcbd08c1b1bc59924de69299902027fa8653e9a5f5ef986aff",
       "bytes": 8029
+    },
+    "v521.js": {
+      "sha256": "b56ff0a6f571e84a79ca6db4ba1c0ff0494acaac7c65c6019ca3319bef1d99bf",
+      "bytes": 32157
+    },
+    "lib/mp4-muxer.js": {
+      "sha256": "a939e5b70b0c3f8a4971b6ac4138f998f5801340b21a94f4e14570aa2d6a28c4",
+      "bytes": 74114
     }
   }
 }
