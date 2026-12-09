@@ -13,17 +13,17 @@ const CANCIONES = {
   fire: { archivo: 'fire.wav', nombre: 'Everything On Fire – Maia Toakley', dur: 227.8, drop: 61.8 }, // n.º 1 en el nicho bebés: ternura
 };
 
-const CTA = 'Más info en mi perfil 👆';
+const CTA = 'Más info en mi perfil 🔗';
 // Cortes (segundos del clip original) elegidos tras ver los clips cuadro por cuadro. Showcase en dos tomas: lavado y sonrisa.
 const VIDEOS = [
-  // Fórmula de la lección «Qué texto poner»: gancho = «Si tienes [público + palabra clave], mira esto» (segmenta y conecta);
-  // cuerpo = testimonio en primera persona; showcase = beneficio; cierre = un solo paso.
-  { n: 1, cancion: 'boomclap', segs: [['gancho', 0.0, 4.0], ['cuerpo', 4.4, 9.6], ['showcase', 10.2, 11.6], ['showcase', 11.8, 14.6]],
-    textos: ['Si tienes un bebé y te da miedo bañarlo, mira esto 👶', 'Yo ya tengo las dos manos libres para lavarlo 🙌', 'Así de fácil ✨'] },
-  { n: 2, cancion: 'fire', segs: [['gancho', 0.0, 4.2], ['cuerpo', 5.0, 10.4], ['showcase', 10.8, 11.9], ['showcase', 12.0, 14.8]],
-    textos: ['Si eres mamá y bañar a tu bebé te estresa, mira esto 😩', 'Yo lo siento aquí y lo lavo tranquila', 'Ahora el baño es nuestro momento favorito 🥰'] },
-  { n: 3, cancion: 'boomclap', segs: [['gancho', 0.0, 4.2], ['cuerpo', 4.4, 7.0], ['showcase', 7.0, 8.0], ['showcase', 8.1, 10.0]],
-    textos: ['Si tienes un bebé resbaloso en la bañera, mira esto 👀', 'Yo ya no lo sostengo con una sola mano 🙌', 'Así de fácil ✨'] },
+  // Un video por PÚBLICO (segmentado): el gancho nombra a quién le hablo con la palabra clave que esa persona busca.
+  // Los ejemplos de las lecciones/referencias son ejemplos, no reglas. Mismo CTA en los 3 para que la prueba mida el público.
+  { n: 1, pub: 'etapa', cancion: 'boomclap', segs: [['gancho', 0.0, 4.0], ['cuerpo', 4.4, 9.6], ['showcase', 10.2, 11.6], ['showcase', 11.8, 14.6]],
+    textos: ['Si tu bebé ya se para en la bañera, mira esto 😮‍💨', 'Yo ya lo lavo con las dos manos libres 🙌', 'Firme y feliz en su baño 🥰'] },
+  { n: 2, pub: 'primeriza', cancion: 'fire', segs: [['gancho', 0.0, 4.2], ['cuerpo', 5.0, 10.4], ['showcase', 10.8, 11.9], ['showcase', 12.0, 14.8]],
+    textos: ['Mamá primeriza con miedo a bañar a su bebé, mira esto 😮‍💨', 'Yo temía que se me resbalara… hasta que lo senté aquí', 'Ahora el baño es nuestro momento favorito 🥰'] },
+  { n: 3, pub: 'una-mano', cancion: 'boomclap', segs: [['gancho', 0.0, 4.2], ['cuerpo', 4.4, 7.0], ['showcase', 7.0, 8.0], ['showcase', 8.1, 10.0]],
+    textos: ['Si bañas a tu bebé con una sola mano, mira esto 🙌', 'Yo ya tengo las dos manos libres para lavarlo', 'Hasta el cabello se lava sin lío 🫧'] },
 ];
 
 const tipos = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webm': 'video/webm', '.wav': 'audio/wav', '.png': 'image/png', '.woff2': 'font/woff2', '.json': 'application/json' };
@@ -88,7 +88,7 @@ const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split
     await p.waitForFunction(() => !document.querySelector('#resultado').hidden || /No se pudo/.test(document.querySelector('#estado-exp').textContent), null, { timeout: 600000 });
     const res = await ev(() => ({ metodo: window.__ev.V521.ultimoMetodo, motivo: window.__ev.V521.ultimoError || '', estado: document.querySelector('#estado-exp').textContent }));
     const b64 = await ev(async () => { const u = window.__ev.R.ultimo; const a = new Uint8Array(await u.blob.arrayBuffer()); let s = ''; for (let i = 0; i < a.length; i += 0x8000) s += String.fromCharCode(...a.subarray(i, i + 0x8000)); return btoa(s); });
-    const out = path.join(SAL, `Firmo_${V.n}_editado.mp4`); fs.writeFileSync(out, Buffer.from(b64, 'base64'));
+    const out = path.join(SAL, `Firmo_${V.n}_${V.pub}.mp4`); fs.writeFileSync(out, Buffer.from(b64, 'base64'));
     console.log(JSON.stringify({ video: V.n, ritmo, ...info, metodo: res.metodo, motivo: res.motivo, cancion: V.cancion, archivo: out, textos: capas.map((c) => `${c.start.toFixed(2)}-${c.end.toFixed(2)} ${c.text}`) }));
     await ctx.close();
   }
