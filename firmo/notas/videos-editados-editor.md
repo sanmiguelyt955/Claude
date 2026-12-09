@@ -85,3 +85,11 @@ Sanmi va a pasar videos de referencia para entrenar el estilo: guardar cada aná
 - El 4 repite el clip del 1: **solo prueba, no se sube** (las redes detectan videos repetidos).
 - Revisión: todos los cuadros a 30 fps (12 cambios de texto, todos instantáneos) y volumen cada 1000 ms.
 - Derechos: al subir, quitar volumen y añadir la misma canción desde la biblioteca de TikTok/Reels.
+
+## Canciones extra que Sanmi subió a Drive (carpeta «Música para los videos», 9 dic 2026)
+Medidas con librosa + Whisper palabra a palabra (no se usan en ningún video todavía; sin cambios en los 4 videos):
+| Canción | BPM | Duración | Dónde cae la frase clave | Lectura |
+|---|---|---|---|---|
+| Golden Hour – JVKE | ~89 | 230 s | estribillo «She's got glitter for skin» a los ~35,6 s; «golden hour» ~54 s | Cálida y soñadora, famosa; la letra habla de pareja («love of my life»). Encaja mejor con primerizo (ternura) que con los demás. |
+| Can't Help Falling in Love – Elvis | ~103 (balada lenta) | 179 s | «I can't help falling in love with you» a los ~21–31 s | La más tierna de todas, pero sin drop ni subida de energía: arriesgada para retención en 13 s. |
+Pistas guardadas solo en el scratchpad de la sesión (los .wav pesan 30–40 MB); el original está en Drive.
