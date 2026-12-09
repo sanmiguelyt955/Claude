@@ -9,6 +9,32 @@ Ritmo de cortes por video: `ritmo_cortes.txt`.
 **Límite honesto:** son ejemplos que Sanmi eligió. No tengo vistas, retención ni ventas de ninguno, así que esto
 describe **qué repiten**, no **qué convirtió mejor**. Los conteos son a ojo sobre las láminas.
 
+> **Cómo usar este documento (corrección de Sanmi, 9-dic-2026):** todo lo de abajo son **ejemplos de lo que otros hacen, no reglas**.
+> Las fórmulas, longitudes y tiempos son inspiración. Lo que manda en cada video de Firmo es **segmentar**:
+> el texto debe hablarle a **un tipo de persona concreto** y llevar **palabras clave** que esa persona busca, para vender más.
+> Ver la sección 0.
+
+## 0. Lo que sí es regla: segmentar (público + palabra clave)
+
+Una referencia como «Every dog mom NEEDS this» funciona porque nombra **a quién** le habla. Lo que hay que copiar es esa idea,
+no la frase. (Misma lección de `editor-videos/lecciones/texto.md`: «Si tienes [público + palabra clave], mira esto»; las
+palabras clave son lo que la gente **busca** —bebé, bañera, bañar—, no «si eres…».)
+
+Para Firmo, **un video por público**, con su gancho propio:
+
+| Público (a quién le hablo) | Palabras clave que busca | Gancho de ejemplo (no fijo) |
+|---|---|---|
+| Papás/mamás primerizos con bebé de 6–12 meses | bebé, bañar, bañera, primerizo | «Mamá primeriza con bebé en la bañera, mira esto 👶» |
+| Bebé que ya se sienta o se para (resbala más) | bebé resbaloso, ya se para, bañito | «Si tu bebé ya se para en la bañera, mira esto 😮‍💨» |
+| Quien baña al bebé **sola/solo** | dos manos libres, bañar sola | «Mamás que bañan solas a su bebé, miren esto 🙌» |
+| Dolor de espalda de rodillas junto a la bañera | espalda, bañera, bebé | «Si te duele la espalda al bañar a tu bebé, mira esto» |
+| Abuelos/niñeras que cuidan al bebé | abuela, cuidar bebé, bañar | «Abuelos que bañan a su nieto, miren esto» |
+| Regalo para baby shower | regalo, baby shower, recién nacido | «Regalo para una mamá primeriza: mira esto 🎁» |
+
+Cada fila cambia **el gancho, los textos del cuerpo y a veces el clip que abre**; el producto es el mismo.
+Qué palabras busca de verdad cada público **no lo he verificado**: se puede comprobar con búsqueda de TikTok/YouTube
+(vidIQ, YTAPI) antes de grabar.
+
 ## 1. Lo medido
 
 | Dato | Valor |
@@ -71,7 +97,7 @@ Mismo metraje, 3 versiones de texto (A/B casi gratis):
 - Es testimonio real y lento: la emoción la vende el bebé sonriendo, no el ritmo de cortes.
 - Lo que no promete: «seguro» aparece como «held safe», nunca «100 % seguro».
 
-## 7. Cómo aplicarlo a Firmo (en español) sin chocar con lo que pidió Sanmi
+## 7. Ejemplos para Firmo (en español; son ejemplos, segmenta con la sección 0)
 
 Se respeta: **letra Sistema, blanca con contorno negro, sin cajas, texto arriba y centrado y pequeño, sin transiciones de luz ni efectos entre clips.**
 
