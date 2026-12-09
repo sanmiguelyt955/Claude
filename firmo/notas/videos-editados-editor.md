@@ -86,6 +86,8 @@ Sanmi va a pasar videos de referencia para entrenar el estilo: guardar cada aná
 - Revisión: todos los cuadros a 30 fps (12 cambios de texto, todos instantáneos) y volumen cada 1000 ms.
 - Derechos: al subir, quitar volumen y añadir la misma canción desde la biblioteca de TikTok/Reels.
 
+## Ronda 5: cada texto se queda solo lo que se tarda en leerlo (VEL_VISTA 4,2 pal/s, mín. 1,5 s); el hueco hasta el siguiente queda sin texto; el cierre llega al final.
+
 ## Canciones extra que Sanmi subió a Drive (carpeta «Música para los videos», 9 dic 2026)
 Medidas con librosa + Whisper palabra a palabra (no se usan en ningún video todavía; sin cambios en los 4 videos):
 | Canción | BPM | Duración | Dónde cae la frase clave | Lectura |

@@ -41,6 +41,7 @@ const VIDEOS = [
 // (VEL_LECTURA palabras por segundo + reacción) y el sobrante lo recibe el cierre (hasta CIERRE_EXTRA s) y, si aún sobra, los demás.
 // Los cortes caen donde cambia el texto; las tomas son continuas (no se salta ni se repite imagen).
 const DUR_CLIP = { 1: 15.031, 2: 15.031, 3: 10.039 };
+const VEL_VISTA = 4.2; // palabras/s con que se calcula cuánto se QUEDA visible cada texto (el hueco hasta el siguiente queda sin texto)
 const VEL_LECTURA = 3.4, REACCION = 0.3, MIN_TEXTO = 1.8, CIERRE_EXTRA = 1.8;
 const palabras = (t) => t.trim().split(/\s+/).length;
 const minimo = (t) => Math.max(MIN_TEXTO, REACCION + palabras(t) / VEL_LECTURA);
@@ -103,7 +104,7 @@ const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split
     }, V.need);
     // 5) textos: dolor → alivio → beneficio en el Drop → un solo siguiente paso. Cada texto dura exactamente su toma.
     const T = info.total, st = [...info.starts, T];
-    const estilo = (text, i, size) => ({ text, start: st[i], end: st[i + 1], y: 20, size, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' });
+    const estilo = (text, i, size) => ({ text, start: st[i], end: i === 3 ? st[i + 1] : Math.min(st[i + 1], st[i] + Math.max(1.5, REACCION + palabras(text) / VEL_VISTA)), y: 20, size, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' });
     const capas = [estilo(V.textos[0], 0, 50), estilo(V.textos[1], 1, 46), estilo(V.textos[2], 2, 54), estilo(V.cta || CTA, 3, 46)];
     const sc = st[2];
     capas.forEach((c, i) => { const dur = c.end - c.start; if (dur < V.need[i] - 0.05) console.log(`AVISO: texto ${i + 1} dura ${dur.toFixed(2)} s y necesita ${V.need[i]} s`); });
