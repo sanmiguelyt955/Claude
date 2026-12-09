@@ -113,3 +113,15 @@ Ronda 1: ~4 palabras/s en los cierres → muy rápido. Ronda 2: ~2,4 palabras/s 
 | 2 sola | 16,6 s | 5,2 · 4,4 · 3,3 · 3,7 |
 | 3 primerizo | 12,3 s | 4,0 · 3,3 · 2,0 · 3,0 |
 | 4 prueba | 17,8 s | 5,0 · 4,8 · 4,4 · 3,6 |
+
+## REGLA FIJA (Sanmi, 9 dic): duración original del video — ronda 4
+- El video **siempre dura lo mismo que el clip original** (15,03 s los clips 1 y 2, 10,04 s el clip 3): velocidad 1×, sin cámara lenta, sin recortar ni alargar. Lo que se ajusta es **cuánto dura cada texto**.
+- Los textos se reparten el tiempo del clip según lo que cuesta leerlos (`VEL_LECTURA` 3,4 palabras/s + 0,3 s de reacción, mínimo 1,8 s); el sobrante va al cierre (hasta +1,8 s) y, si aún sobra, a los demás. Si no caben, se comprimen parejo y se avisa.
+- Tomas continuas (sin saltar imagen) y sin ajuste al ritmo, que rompería la continuidad.
+| Video | Duración | Tiempo de cada texto (s) | Palabras/s |
+|---|---|---|---|
+| 1 espalda | 15,0 s | 4,7 · 3,8 · 1,8 · 4,7 | 3,2 · 3,1 · 2,8 · 1,9 |
+| 2 sola | 15,0 s | 4,7 · 3,8 · 2,9 · 3,5 | ≈3,1 |
+| 3 primerizo | 10,0 s | 3,3 · 2,7 · 1,7 · 2,4 | ≈3,4 (copy recortado: no cabe el original en 10 s) |
+| 4 prueba | 15,0 s | 3,8 · 3,2 · 3,8 · 4,1 | ≈3,1 · 2,4 |
+Error corregido: un paso de «reparar» alargaba tomas y subía el video 3 a 10,7 s repitiendo imagen; se quitó.

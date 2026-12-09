@@ -94,14 +94,10 @@ const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split
     await p.waitForFunction(() => window.__ev.R.musica?.buffer, null, { timeout: 15000 }); await p.waitForTimeout(400);
     // 4) sin ajuste al ritmo (rompería la continuidad); sin Flash ni transiciones
     const ritmo = 'sin ajuste: tomas continuas y duración original';
-    // el ajuste al ritmo puede acortar una toma: si un texto quedó sin tiempo de leerse, se alarga la toma (nunca se recorta lectura)
+    // las tomas son continuas y a 1×: la duración total es la del clip original (no se alarga nada)
     const info = await ev((need) => {
       const { P, R } = window.__ev; window.__ev.calcular();
       for (const g of P.segs) delete g.trans; // sin transiciones ni efectos de luz (pedido de Sanmi)
-      P.segs.forEach((g, i) => {
-        const dur = R.clips.get(g.clipId)?.dur || g.fin, actual = (g.fin - g.ini) / g.vel;
-        if (actual < need[i] - 0.02) g.fin = +Math.min(dur, g.ini + need[i] * g.vel).toFixed(3);
-      });
       window.__ev.calcular();
       return { starts: R.starts.map((x) => +x.toFixed(2)), total: +R.total.toFixed(2), k0: P.segs.findIndex((s) => s.parte === 'showcase') };
     }, V.need);
