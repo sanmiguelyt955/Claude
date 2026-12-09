@@ -1,12 +1,8 @@
 {
-  "version": "5.21",
-  "fecha": "2026-12-08",
+  "version": "5.21.1",
+  "fecha": "2026-12-09",
   "novedades": [
-    "Barra inferior contextual (Base · Clip · Texto/Capa) en una sola fila y paneles limpios con ✓",
-    "Golpes (BPM) de la canción en la línea de tiempo y botón «Ajustar clips al ritmo» desde el Drop",
-    "Transiciones en cada corte: Flash blanco, Zoom rápido, Desenfoque y Disolución",
-    "Fotogramas clave ◆ de posición, tamaño y giro, y guía de zona segura 9:16",
-    "Exportación rápida cuadro a cuadro (WebCodecs + MP4) con respaldo automático al modo en tiempo real"
+    "El primer cuadro (la portada) ya muestra el texto del gancho entero, y el texto del final no se apaga en el último cuadro"
   ],
   "archivos": {
     "index.html": {
@@ -18,8 +14,8 @@
       "bytes": 56478
     },
     "app.js": {
-      "sha256": "f992361d683f694ddf29b49f0d1eefc161363864c54ad97ed40b563f5f3bca3f",
-      "bytes": 197645
+      "sha256": "595aef88e299418637e3e95f0c0bd57ec7a686665ffd82167b0b932103054237",
+      "bytes": 197877
     },
     "extras.js": {
       "sha256": "a853d0e0eddc5d09f2e1916206fd80bd8a6b0edaffa5221add0f8850b0aa236f",
@@ -30,8 +26,8 @@
       "bytes": 9854
     },
     "sw.js": {
-      "sha256": "39106932b6db0c07052c7489dcf643330fcc5263cc612f6fb2b757c2b90c4af2",
-      "bytes": 2786
+      "sha256": "cae46d276ab2ef7fceb2bad071f866021cd46ea1bc7b715e70d30f9934999e2f",
+      "bytes": 2788
     },
     "manifest.webmanifest": {
       "sha256": "6269dda69bfc4607a4be454a5182ec7cd5c28616d660ba397af66ad25e8a2c29",

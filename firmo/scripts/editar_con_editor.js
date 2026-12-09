@@ -1,0 +1,94 @@
+// Edita los 3 videos de Firmo con el Editor de videos (v5.21) manejado por Playwright, como lo haría Sanmi en el iPhone:
+// proyecto Gancho → Cuerpo → Showcase, canción del buscador (SoundCloud) con su Drop en el showcase, cortes al ritmo,
+// Flash blanco en el Drop, textos con psicología de compra, zona segura y exportación rápida a 1080p.
+// Uso: node firmo/scripts/editar_con_editor.js <carpeta con v1.webm v2.webm v3.webm cancion.wav> <carpeta de salida>
+const { chromium } = require('playwright');
+const http = require('http'), fs = require('fs'), path = require('path');
+const APP = path.join(__dirname, '../../editor-videos/');
+const [DAT, SAL] = process.argv.slice(2);
+// Canciones: primero famosas (tendencia TikTok, vidIQ 24-nov→7-dic) y solo si encajan con la emoción (miedo → alivio → alegría).
+// drop = segundo donde entra el estribillo; la app lo pone al empezar el showcase.
+const CANCIONES = {
+  boomclap: { archivo: 'boomclap.wav', nombre: 'Boom Clap – Charli XCX', dur: 169.3, drop: 34.6 },   // n.º 1 en TikTok: alegre, amor
+  fire: { archivo: 'fire.wav', nombre: 'Everything On Fire – Maia Toakley', dur: 227.8, drop: 61.8 }, // n.º 1 en el nicho bebés: ternura
+};
+
+const CTA = 'Más info en mi perfil 👆';
+// Cortes (segundos del clip original) elegidos tras ver los clips cuadro por cuadro. Showcase en dos tomas: lavado y sonrisa.
+const VIDEOS = [
+  { n: 1, cancion: 'boomclap', segs: [['gancho', 0.0, 3.2], ['cuerpo', 4.4, 9.6], ['showcase', 10.2, 11.6], ['showcase', 11.8, 14.6]],
+    textos: ['Bañar a un bebé resbaloso era mi mayor miedo 😰', 'Ahora tengo las dos manos libres para lavarlo 🙌', 'Así de fácil ✨'] },
+  { n: 2, cancion: 'fire', segs: [['gancho', 0.0, 3.4], ['cuerpo', 5.0, 10.4], ['showcase', 10.8, 11.9], ['showcase', 12.0, 14.8]],
+    textos: ['Nadie me dijo que bañar a un bebé fuera tan difícil 😩', 'Con esto se queda sentadito y yo lo lavo tranquila', 'Ahora el baño es nuestro momento favorito 🥰'] },
+  { n: 3, cancion: 'boomclap', segs: [['gancho', 0.0, 3.4], ['cuerpo', 4.4, 7.0], ['showcase', 7.0, 8.0], ['showcase', 8.1, 10.0]],
+    textos: ['¿Te da miedo que se te resbale en el baño? 👀', 'Se queda sentadito y tú tienes las manos libres 🙌', 'Así de fácil ✨'] },
+];
+
+const tipos = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webm': 'video/webm', '.wav': 'audio/wav', '.png': 'image/png', '.woff2': 'font/woff2', '.json': 'application/json' };
+const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split('?')[0]); if (u === '/') u = '/index.html';
+  const f = u.startsWith('/datos/') ? path.join(DAT, u.slice(7)) : path.join(APP, u);
+  fs.readFile(f, (e, d) => { if (e) { r.writeHead(404); r.end(); return; } r.writeHead(200, { 'content-type': tipos[path.extname(f)] || 'application/octet-stream' }); r.end(d); }); }).listen(8831);
+
+(async () => {
+  const b = await chromium.launch();
+  for (const V of VIDEOS.filter((v) => !process.env.SOLO || process.env.SOLO.split(',').includes(String(v.n)))) {
+    const ctx = await b.newContext({ viewport: { width: 430, height: 932 }, deviceScaleFactor: 1 });
+    await ctx.route(/workers\.dev|onrender|googleapis|jsdelivr/, (rt) => rt.abort());
+    const p = await ctx.newPage(); p.on('pageerror', (e) => console.log('ERR', e.message));
+    await p.goto('http://localhost:8831/'); await p.waitForTimeout(500); if (await p.isVisible('#cerrar-aviso')) await p.click('#cerrar-aviso');
+    const ev = (f, a) => p.evaluate(f, a);
+    // 1) importar el clip y guardar la canción en la biblioteca con su Drop
+    const id = await ev(async ({ n, c }) => {
+      const f = new File([await (await fetch(`/datos/v${n}.webm`)).blob()], `Firmo video ${n}.webm`, { type: 'video/webm' });
+      const [id] = await window.__ev.importarClips([f], 'Firmo');
+      const wav = await (await fetch('/datos/' + c.archivo)).blob();
+      await window.__ev.guardarCancionEnLib(wav, c.nombre, c.dur, c.drop);
+      return id;
+    }, { n: V.n, c: CANCIONES[V.cancion] });
+    // 2) proyecto y estructura Gancho → Cuerpo → Showcase
+    await ev(async ({ id, n }) => window.__ev.crearProyecto({ nombre: `Firmo ${n}`, sel: { gancho: [id], cuerpo: [id], showcase: [id] }, k: { gancho: 1, cuerpo: 1, showcase: 1 } }), { id, n: V.n });
+    await p.waitForFunction(() => window.__ev.P && window.__ev.R.total > 0, null, { timeout: 20000 });
+    await ev(async (segs) => {
+      const { P } = window.__ev, base = P.segs[0];
+      P.segs = segs.map(([parte, ini, fin], i) => ({ ...structuredClone(base), id: 'g' + i, parte, ini, fin, vel: 1, zoom: 1, vol: 100 }));
+      P.origVol = 0; P.calidad = 1080; P.music.vol = 90;
+      await window.__ev.prepararSecuencia(); window.__ev.calcular(); window.__ev.dibujarEditor();
+    }, V.segs);
+    // 3) canción: el Drop cae solo al empezar el showcase
+    await ev(async () => { const c = (await window.__ev.DB.todos('canciones'))[0]; const s = document.querySelector('#sel-cancion'); s.innerHTML = `<option value="${c.id}">x</option>`; s.value = c.id; s.dispatchEvent(new Event('change')); });
+    await p.waitForFunction(() => window.__ev.R.musica?.buffer, null, { timeout: 15000 }); await p.waitForTimeout(400);
+    // 4) cortes del showcase al ritmo (golpe más cercano) y Flash blanco en el Drop
+    const ritmo = await ev(() => { const r = window.__ev.V521.ajustarAlRitmo(0); return r; });
+    const info = await ev(() => {
+      const { P, R } = window.__ev; window.__ev.calcular();
+      const k0 = P.segs.findIndex((s) => s.parte === 'showcase');
+      P.segs[k0].trans = { tipo: 'flash', dur: 0.3 };
+      return { starts: R.starts.map((x) => +x.toFixed(2)), total: +R.total.toFixed(2), k0 };
+    });
+    // 5) textos: dolor → alivio → beneficio en el Drop → un solo siguiente paso
+    const T = info.total, sc = info.starts[info.k0], cu = info.starts[1], cta = +Math.max(sc + 1.3, T - 2).toFixed(2);
+    const capas = [
+      { text: V.textos[0], start: 0, end: cu, y: 30, size: 62, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' },
+      { text: V.textos[1], start: cu, end: sc, y: 30, size: 58, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'fade' },
+      { text: V.textos[2], start: sc, end: cta, y: 30, size: 70, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'pop' },
+      { text: CTA, start: cta, end: T, y: 66, size: 56, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'subir' },
+    ];
+    await ev(async (capas) => {
+      const { P } = window.__ev;
+      P.texts = capas.map((c, i) => ({ id: 'lf' + i, kind: 'texto', fuente: 'sans' /* Sistema */, usuario: '', x: 47, ancho: 76, alinear: 'center', ...c, start: +c.start.toFixed(2), end: +c.end.toFixed(2) }));
+      window.__ev.guardarProyecto(); window.__ev.dibujarEditor();
+    }, capas);
+    // captura con la zona segura para revisar que nada quede tapado
+    await p.click('#btn-zona'); await ev(async (t) => { await window.__ev.irA(t); window.__ev.pintarCuadro(); }, sc + 0.6); await p.waitForTimeout(300);
+    await p.screenshot({ path: path.join(SAL, `firmo${V.n}_editor_zona.png`) }); await p.click('#btn-zona');
+    // 6) exportar 1080p (rápida con WebCodecs; si no, tiempo real)
+    await ev(() => { window.__ev.seleccionar(null); window.__ev.activarPestana('exportar'); document.querySelector('#btn-exportar').click(); });
+    await p.waitForFunction(() => !document.querySelector('#resultado').hidden || /No se pudo/.test(document.querySelector('#estado-exp').textContent), null, { timeout: 600000 });
+    const res = await ev(() => ({ metodo: window.__ev.V521.ultimoMetodo, motivo: window.__ev.V521.ultimoError || '', estado: document.querySelector('#estado-exp').textContent }));
+    const b64 = await ev(async () => { const u = window.__ev.R.ultimo; const a = new Uint8Array(await u.blob.arrayBuffer()); let s = ''; for (let i = 0; i < a.length; i += 0x8000) s += String.fromCharCode(...a.subarray(i, i + 0x8000)); return btoa(s); });
+    const out = path.join(SAL, `Firmo_${V.n}_editado.mp4`); fs.writeFileSync(out, Buffer.from(b64, 'base64'));
+    console.log(JSON.stringify({ video: V.n, ritmo, ...info, metodo: res.metodo, motivo: res.motivo, cancion: V.cancion, archivo: out, textos: capas.map((c) => `${c.start.toFixed(2)}-${c.end.toFixed(2)} ${c.text}`) }));
+    await ctx.close();
+  }
+  await b.close(); srv.close();
+})();
