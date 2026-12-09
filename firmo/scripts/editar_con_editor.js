@@ -23,16 +23,30 @@ const VIDEOS = [
   // 4 públicos de Sanmi (9-dic-2026), en su orden. Texto en 2.ª persona (tú/tu/te) y en BENEFICIOS para quien ve el video:
   // gancho directo o indirecto según el caso; el giro siempre habla directo de lo que él va a ganar.
   // Sin promesas médicas ni «100 % seguro». Todos cierran con CTA al perfil. clip = qué clip de Drive usa (el 1 se usa dos veces).
-  { n: 1, pub: 'espalda', clip: 1, cancion: 'sunrise', segs: [['gancho', 0.0, 4.0], ['cuerpo', 4.4, 9.6], ['showcase', 10.2, 11.6], ['showcase', 11.8, 14.6]],
+  // cortes = 5 segundos del clip original (inicio, 3 cortes y final): cada texto dura lo que su toma, y cada toma se ajusta
+  // (velocidad 0,55–1×) para que el texto dure SIEMPRE lo que se tarda en leer (0,5 s + palabras/3 por segundo, +0,3 s de margen).
+  { n: 1, pub: 'espalda', clip: 1, cancion: 'sunrise', cortes: [0, 5.5, 10.0, 12.2, 15.0],
     textos: ['Si te duele la espalda cada vez que bañas a tu bebé, mira esto 😩', 'Deja de cargar todo su peso con un brazo mientras lo lavas', 'Tú solo lo lavas 🫧'], cta: 'Cuida tu espalda: más info en mi perfil 🔗' },
-  { n: 2, pub: 'sola', clip: 2, cancion: 'countonme', segs: [['gancho', 0.0, 4.2], ['cuerpo', 5.0, 10.4], ['showcase', 10.8, 11.9], ['showcase', 12.0, 14.8]],
-    textos: ['Si bañas a tu bebé tú sola, esto te va a salvar el baño 🙌', 'Ya no lo sostienes con un brazo: tus dos manos quedan libres', 'Tú lo lavas tranquila y él lo disfruta 🥰'], cta: 'Consigue tus dos manos libres: más info en mi perfil 🔗' },
-  { n: 3, pub: 'primerizo', clip: 3, cancion: 'fire', segs: [['gancho', 0.0, 4.2], ['cuerpo', 4.4, 7.0], ['showcase', 7.0, 8.0], ['showcase', 8.1, 10.0]],
-    textos: ['Nadie avisa a las mamás primerizas del miedo de bañar a un bebé 😮‍💨', 'Tú lo pones aquí, él queda firme y tú por fin respiras', 'Disfruta el baño en vez de sufrirlo 🥰'], cta: 'Tu primer baño con menos miedo: más info en mi perfil 🔗' },
+  { n: 2, pub: 'sola', clip: 2, cancion: 'countonme', cortes: [0, 5.2, 9.6, 12.2, 15.0],
+    textos: ['Si bañas a tu bebé tú sola, esto te va a salvar el baño 🙌', 'Ya no lo sostienes con un brazo: tus dos manos quedan libres', 'Tú lo lavas tranquila y él lo disfruta 🥰'], cta: 'Tus dos manos libres: más info en mi perfil 🔗' },
+  // El clip 3 dura solo 10 s: para que se alcance a leer, el texto de este video es más corto (mismo mensaje).
+  { n: 3, pub: 'primerizo', clip: 3, cancion: 'fire', cortes: [0, 4.0, 6.6, 8.0, 10.0],
+    textos: ['Nadie avisa a las mamás primerizas del miedo al baño 😮‍💨', 'Aquí él queda firme y tú por fin respiras', 'Disfruta el baño 🥰'], cta: 'Menos miedo: más info en mi perfil 🔗' },
   // El 4 repite el clip 1: SOLO PRUEBA, no se sube (el algoritmo detecta videos repetidos).
-  { n: 4, pub: 'se-para_PRUEBA-no-subir', clip: 1, cancion: 'imyours', segs: [['gancho', 0.0, 4.0], ['cuerpo', 4.4, 9.6], ['showcase', 10.2, 11.6], ['showcase', 11.8, 14.6]],
+  { n: 4, pub: 'se-para_PRUEBA-no-subir', clip: 1, cancion: 'imyours', cortes: [0, 5.0, 9.8, 12.2, 15.0],
     textos: ['Tu bebé ya se para… y bañarlo ya es una pelea 😅', 'Báñalo de pie, firme, y tú con las manos libres', 'Él disfruta de pie y tú ya no peleas por lavarlo 🥰'], cta: 'Tu bebé ya creció: más info en mi perfil 🔗' },
 ];
+// Tiempo mínimo para leer un texto: 0,5 s de reacción + 3 palabras por segundo (y nunca menos de 1,8 s), más 0,3 s de margen.
+const MARGEN = 0.3;
+const necesita = (t) => +(Math.max(1.8, 0.5 + t.trim().split(/\s+/).length / 3, 0.6 + [...t].length / 15) + MARGEN).toFixed(2);
+for (const V of VIDEOS) {
+  V.need = [...V.textos, V.cta || CTA].map(necesita);
+  V.segs = ['gancho', 'cuerpo', 'showcase', 'showcase'].map((parte, k) => {
+    const ini = V.cortes[k], fin = V.cortes[k + 1], vel = +Math.min(1, Math.max(0.55, (fin - ini) / V.need[k])).toFixed(3);
+    return [parte, ini, fin, vel];
+  });
+}
+
 
 const tipos = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webm': 'video/webm', '.wav': 'audio/wav', '.png': 'image/png', '.woff2': 'font/woff2', '.json': 'application/json' };
 const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split('?')[0]); if (u === '/') u = '/index.html';
@@ -60,7 +74,7 @@ const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split
     await p.waitForFunction(() => window.__ev.P && window.__ev.R.total > 0, null, { timeout: 20000 });
     await ev(async (segs) => {
       const { P } = window.__ev, base = P.segs[0];
-      P.segs = segs.map(([parte, ini, fin], i) => ({ ...structuredClone(base), id: 'g' + i, parte, ini, fin, vel: 1, zoom: 1, vol: 100 }));
+      P.segs = segs.map(([parte, ini, fin, vel], i) => ({ ...structuredClone(base), id: 'g' + i, parte, ini, fin, vel, zoom: 1, vol: 100 }));
       P.origVol = 0; P.calidad = 1080; P.music.vol = 90;
       await window.__ev.prepararSecuencia(); window.__ev.calcular(); window.__ev.dibujarEditor();
     }, V.segs);
@@ -69,20 +83,23 @@ const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split
     await p.waitForFunction(() => window.__ev.R.musica?.buffer, null, { timeout: 15000 }); await p.waitForTimeout(400);
     // 4) cortes del showcase al ritmo (golpe más cercano) y Flash blanco en el Drop
     const ritmo = await ev(() => { const r = window.__ev.V521.ajustarAlRitmo(0); return r; });
-    const info = await ev(() => {
+    // el ajuste al ritmo puede acortar una toma: si un texto quedó sin tiempo de leerse, se alarga la toma (nunca se recorta lectura)
+    const info = await ev((need) => {
       const { P, R } = window.__ev; window.__ev.calcular();
-      const k0 = P.segs.findIndex((s) => s.parte === 'showcase');
       for (const g of P.segs) delete g.trans; // sin transiciones ni efectos de luz (pedido de Sanmi)
-      return { starts: R.starts.map((x) => +x.toFixed(2)), total: +R.total.toFixed(2), k0 };
-    });
-    // 5) textos: dolor → alivio → beneficio en el Drop → un solo siguiente paso
-    const T = info.total, sc = info.starts[info.k0], cu = info.starts[1], cta = +Math.max(sc + 1.3, T - 2).toFixed(2);
-    const capas = [
-      { text: V.textos[0], start: 0, end: cu, y: 20, size: 50, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' },
-      { text: V.textos[1], start: cu, end: sc, y: 20, size: 46, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' },
-      { text: V.textos[2], start: sc, end: cta, y: 20, size: 54, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' },
-      { text: V.cta || CTA, start: cta, end: T, y: 20, size: 46, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' },
-    ];
+      P.segs.forEach((g, i) => {
+        const dur = R.clips.get(g.clipId)?.dur || g.fin, actual = (g.fin - g.ini) / g.vel;
+        if (actual < need[i] - 0.02) g.fin = +Math.min(dur, g.ini + need[i] * g.vel).toFixed(3);
+      });
+      window.__ev.calcular();
+      return { starts: R.starts.map((x) => +x.toFixed(2)), total: +R.total.toFixed(2), k0: P.segs.findIndex((s) => s.parte === 'showcase') };
+    }, V.need);
+    // 5) textos: dolor → alivio → beneficio en el Drop → un solo siguiente paso. Cada texto dura exactamente su toma.
+    const T = info.total, st = [...info.starts, T];
+    const estilo = (text, i, size) => ({ text, start: st[i], end: st[i + 1], y: 20, size, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' });
+    const capas = [estilo(V.textos[0], 0, 50), estilo(V.textos[1], 1, 46), estilo(V.textos[2], 2, 54), estilo(V.cta || CTA, 3, 46)];
+    const sc = st[2];
+    capas.forEach((c, i) => { const dur = c.end - c.start; if (dur < V.need[i] - 0.05) console.log(`AVISO: texto ${i + 1} dura ${dur.toFixed(2)} s y necesita ${V.need[i]} s`); });
     await ev(async (capas) => {
       const { P } = window.__ev;
       P.texts = capas.map((c, i) => ({ id: 'lf' + i, kind: 'texto', fuente: 'sans' /* Sistema */, usuario: '', x: 50, ancho: 78, alinear: 'center', ...c, start: +c.start.toFixed(2), end: +c.end.toFixed(2) }));
