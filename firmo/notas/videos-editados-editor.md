@@ -127,3 +127,8 @@ Ronda 1: ~4 palabras/s en los cierres → muy rápido. Ronda 2: ~2,4 palabras/s 
 | 3 primerizo | 10,0 s | 3,3 · 2,7 · 1,7 · 2,4 | ≈3,4 (copy recortado: no cabe el original en 10 s) |
 | 4 prueba | 15,0 s | 3,8 · 3,2 · 3,8 · 4,1 | ≈3,1 · 2,4 |
 Error corregido: un paso de «reparar» alargaba tomas y subía el video 3 a 10,7 s repitiendo imagen; se quitó.
+
+## Ronda 6: textos sincronizados con la letra (música intacta)
+- Sanmi aprobó los tiempos de la ronda 5. Se movió solo el texto del beneficio y el cierre a las frases de la canción (diccionario `SYNC` del script).
+- v1: beneficio 8,30–11,40 («Here comes the sun»), cierre 11,60. v2: beneficio 8,00–10,60 («You can count on me»), cierre 10,84 («like one, two, three»). v4 (prueba): beneficio 6,66–10,26 («I won't hesitate»), cierre 10,90. v3 sin cambios.
+- Comprobado a 30 fps: el texto entra de golpe en el cuadro exacto. Duraciones originales: 15,04 / 15,04 / 10,06 / 15,04 s.
