@@ -21,7 +21,7 @@ const VIDEOS = [
   { n: 1, pub: 'etapa', cancion: 'boomclap', segs: [['gancho', 0.0, 4.0], ['cuerpo', 4.4, 9.6], ['showcase', 10.2, 11.6], ['showcase', 11.8, 14.6]],
     textos: ['Si tu bebé ya se para en la bañera, mira esto 😮‍💨', 'Yo ya lo lavo con las dos manos libres 🙌', 'Firme y feliz en su baño 🥰'] },
   { n: 2, pub: 'primeriza', cancion: 'fire', segs: [['gancho', 0.0, 4.2], ['cuerpo', 5.0, 10.4], ['showcase', 10.8, 11.9], ['showcase', 12.0, 14.8]],
-    textos: ['Mamá primeriza con miedo a bañar a su bebé, mira esto 😮‍💨', 'Yo temía que se me resbalara… hasta que lo senté aquí', 'Ahora el baño es nuestro momento favorito 🥰'] },
+    textos: ['Mamá primeriza con miedo a bañar a su bebé, mira esto 😮‍💨', 'Yo temía que se me resbalara… hasta que lo puse aquí', 'Ahora el baño es nuestro momento favorito 🥰'] },
   { n: 3, pub: 'una-mano', cancion: 'boomclap', segs: [['gancho', 0.0, 4.2], ['cuerpo', 4.4, 7.0], ['showcase', 7.0, 8.0], ['showcase', 8.1, 10.0]],
     textos: ['Si bañas a tu bebé con una sola mano, mira esto 🙌', 'Yo ya tengo las dos manos libres para lavarlo', 'Hasta el cabello se lava sin lío 🫧'] },
 ];
