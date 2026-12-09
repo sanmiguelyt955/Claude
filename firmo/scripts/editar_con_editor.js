@@ -122,14 +122,14 @@ const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split
     await ev(async (capas) => {
       const { P } = window.__ev;
       P.texts = capas.map((c, i) => ({ id: 'lf' + i, kind: 'texto', fuente: 'sans' /* Sistema */, usuario: '', x: 50, ancho: 78, alinear: 'center', ...c, start: +c.start.toFixed(2), end: +c.end.toFixed(2) }));
-      // MISMA altura y SIN moverse: un solo tamaño para todos, máximo 2 líneas, y la ORILLA SUPERIOR de cada texto en el mismo punto (zona segura).
+      // MISMA altura y SIN moverse: un solo tamaño para todos, máximo 3 líneas (tamaño 42-44 pedido por Sanmi; con 2 se veía apretado y pegado a los bordes), y la ORILLA SUPERIOR de cada texto en el mismo punto (zona segura).
       const { R } = window.__ev, cv = document.querySelector('canvas'), H = cv.height, ARRIBA = 12; // % desde arriba: pasa el 8 % de la zona segura
       const lineas = async (t) => { await window.__ev.irA((t.start + t.end) / 2); window.__ev.pintarCuadro(); return Math.round((R.caja.h - t.size * 0.24) / (t.size * 1.2)); };
-      for (const t of P.texts) { t.ancho = 86; t.y = ARRIBA; }
+      for (const t of P.texts) { t.ancho = 76; t.y = ARRIBA; }
       let elegido = 34;
-      for (let sz = 48; sz >= 34; sz -= 2) {
+      for (let sz = 44; sz >= 34; sz -= 2) {
         P.texts.forEach((t) => { t.size = sz; });
-        let ok = true; for (const t of P.texts) { if ((await lineas(t)) > 2) { ok = false; break; } }
+        let ok = true; for (const t of P.texts) { if ((await lineas(t)) > 3) { ok = false; break; } }
         if (ok) { elegido = sz; break; }
       }
       P.texts.forEach((t) => { t.size = elegido; });

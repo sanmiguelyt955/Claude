@@ -141,3 +141,6 @@ Error corregido: un paso de «reparar» alargaba tomas y subía el video 3 a 10,
 ## Ronda 8: posición fija y máximo 2 líneas
 - La orilla superior de cada texto queda en el 12 % de la altura (zona segura desde el 8 %), el mismo punto en todos los textos de un video; el texto de 1 línea baja su centro para no mover el primer renglón.
 - Un solo tamaño por video, el mayor que deje todos los textos en 2 líneas o menos: 36 / 38 / 38 / 46. Ancho 86 %.
+
+## Ronda 9: hasta 3 líneas, tamaño 44
+- Sanmi: con 2 líneas se veía apretado; el tamaño correcto es 42–44. Ahora: tamaño 44, ancho 76 %, hasta 3 líneas, orilla superior fija en el 12 %.
