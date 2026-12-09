@@ -1760,6 +1760,39 @@ async function guardarCancionEnLib(blob, nombre, dur, drop = null) {
   const c = { id: nuevoId('s'), nombre, dur, drop, fecha: ahora(), blob };
   await DB.poner('canciones', c); return c;
 }
+/* Respaldo de canciones (v5.22): compartir con la hoja nativa o guardar en el dispositivo.
+   Todo sale del Blob guardado en IndexedDB, así que funciona sin conexión. */
+const EXT_POR_MIME = { 'audio/mpeg': 'mp3', 'audio/mp3': 'mp3', 'audio/mpeg3': 'mp3', 'audio/x-mpeg': 'mp3', 'audio/mp4': 'm4a', 'audio/m4a': 'm4a',
+  'audio/x-m4a': 'm4a', 'audio/aac': 'm4a', 'audio/webm': 'webm', 'video/webm': 'webm', 'audio/ogg': 'ogg', 'application/ogg': 'ogg', 'audio/opus': 'ogg',
+  'audio/wav': 'wav', 'audio/wave': 'wav', 'audio/x-wav': 'wav', 'audio/vnd.wave': 'wav', 'audio/flac': 'flac', 'audio/x-flac': 'flac' };
+const MIME_POR_EXT = { mp3: 'audio/mpeg', m4a: 'audio/mp4', aac: 'audio/aac', webm: 'audio/webm', ogg: 'audio/ogg', opus: 'audio/ogg', wav: 'audio/wav', flac: 'audio/flac', mp4: 'audio/mp4' };
+function archivoDeCancion(c) {
+  const blob = c.blob instanceof Blob ? c.blob : new Blob([c.blob || '']);
+  const tipo = (blob.type || '').split(';')[0].trim().toLowerCase();
+  let base = String(c.nombre || '').trim();
+  const m = base.match(/\.([a-z0-9]{2,4})$/i), extNombre = m && MIME_POR_EXT[m[1].toLowerCase()] ? m[1].toLowerCase() : '';
+  if (extNombre) base = base.slice(0, -m[0].length);
+  const ext = EXT_POR_MIME[tipo] || extNombre || (tipo.split('/')[1] || '').replace(/^x-/, '').replace(/[^a-z0-9]/g, '').slice(0, 5) || 'bin';
+  base = base.replace(/[\\/:*?"<>|\u0000-\u001f]/g, ' ').replace(/\s+/g, ' ').trim().replace(/[. ]+$/, '').slice(0, 120) || 'cancion';
+  const nombre = `${base}.${ext}`;
+  return { nombre, base, archivo: new File([blob], nombre, { type: tipo || MIME_POR_EXT[ext] || 'application/octet-stream', lastModified: c.fecha || Date.now() }) };
+}
+function descargarArchivo(file) {
+  const url = URL.createObjectURL(file), a = document.createElement('a');
+  a.href = url; a.download = file.name; a.rel = 'noopener'; a.style.display = 'none';
+  document.body.appendChild(a); a.click(); a.remove();
+  setTimeout(() => URL.revokeObjectURL(url), 4000); // se libera en cuanto el navegador tomó la descarga
+}
+async function compartirCancion(c) {
+  const { archivo, base } = archivoDeCancion(c);
+  if (navigator.share && navigator.canShare?.({ files: [archivo] })) {
+    try { await navigator.share({ files: [archivo], title: base }); return 'compartida'; }
+    catch (e) { if (e.name === 'AbortError') return 'cancelada'; }
+  }
+  descargarArchivo(archivo); return 'descargada';
+}
+const ICO_COMPARTIR = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 8 5-5 5 5"/><path d="M5 13v6a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2v-6"/></svg>';
+const ICO_DESCARGAR = '<svg viewBox="0 0 24 24" aria-hidden="true" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12"/><path d="m7 10 5 5 5-5"/><path d="M5 21h14"/></svg>';
 const GENEROS = ['Pop', 'Hip hop', 'Electrónica', 'Reggaetón', 'Rock', 'Lo-fi', 'Cinemática', 'Otro'];
 const SENTIMIENTOS = ['Energía', 'Calma', 'Épico', 'Triste', 'Divertido', 'Romántico', 'Misterio'];
 const carpetasCanciones = () => leer('ev_carpetas_canciones', []);
@@ -1783,7 +1816,7 @@ async function dibujarCanciones() {
     const d = document.createElement('div'); d.className = 'tarjeta'; d.dataset.id = c.id;
     d.innerHTML = `<div class="cab"><b></b><span>${fmt(c.dur)} s · ${c.drop == null ? 'sin drop' : 'drop ' + fmt(c.drop) + ' s'}${c.genero ? ' · ' + c.genero : ''}${c.sentimiento ? ' · ' + c.sentimiento : ''}</span></div>
       <div class="dos etiquetas-cancion"><select data-a="carpeta" aria-label="Carpeta">${opciones(carpetasCanciones(), c.carpeta, 'Sin carpeta')}</select><select data-a="genero" aria-label="Género">${opciones(GENEROS, c.genero, 'Género')}</select><select data-a="sentimiento" aria-label="Sentimiento">${opciones(SENTIMIENTOS, c.sentimiento, 'Sentimiento')}</select></div>
-      <div class="acciones"><button data-a="oir">▶ Escuchar</button><button data-a="drop">Abrir en Drop Editor</button><button data-a="borrar" class="peligro">Borrar</button></div>`;
+      <div class="acciones"><button data-a="oir">▶ Escuchar</button><button data-a="drop">Abrir en Drop Editor</button><button data-a="compartir" class="ico-accion" title="Compartir / exportar" aria-label="Compartir o exportar">${ICO_COMPARTIR}</button><button data-a="descargar" class="ico-accion" title="Guardar en el dispositivo" aria-label="Guardar en el dispositivo">${ICO_DESCARGAR}</button><button data-a="borrar" class="peligro">Borrar</button></div>`;
     $('b', d).textContent = c.nombre; cont.appendChild(d);
   }
 }
@@ -1801,8 +1834,10 @@ $('#btn-carpeta-canciones').onclick = () => {
   dibujarCanciones();
 };
 $('#lista-canciones').addEventListener('click', async (e) => {
-  const a = e.target.dataset.a; if (!a) return;
-  const id = e.target.closest('.tarjeta').dataset.id; const c = await DB.uno('canciones', id); if (!c) return;
+  const bt = e.target.closest('[data-a]'), a = bt?.dataset.a; if (!a || !bt.closest('.tarjeta')) return;
+  const id = bt.closest('.tarjeta').dataset.id; const c = await DB.uno('canciones', id); if (!c) return;
+  if (a === 'compartir') { await compartirCancion(c); return; }
+  if (a === 'descargar') { descargarArchivo(archivoDeCancion(c).archivo); return; }
   const aud = $('#aud-prev');
   if (a === 'oir') { if (!aud.paused && aud.dataset.id === id) { aud.pause(); return; } if (aud.src) URL.revokeObjectURL(aud.src); aud.src = URL.createObjectURL(c.blob); aud.dataset.id = id; aud.play(); }
   if (a === 'drop') { mostrar('drop'); $('#drop-cancion').value = id; abrirDrop(id); }
@@ -2358,7 +2393,7 @@ mostrar('inicio');
 requestAnimationFrame(cuadro);
 sincronizar(true);
 /* ---------- Actualizaciones desde la app (como las de PDFPresenter): versión visible, novedades y botón ---------- */
-const VERSION_APP = '5.21.2';
+const VERSION_APP = '5.22';
 const cmpVersion = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) { const d = (x[i] || 0) - (y[i] || 0); if (d) return d; } return 0; };
 let RELEASE = null;
 async function sha256(buf) { return [...new Uint8Array(await crypto.subtle.digest('SHA-256', buf))].map((b) => b.toString(16).padStart(2, '0')).join(''); }
@@ -2477,7 +2512,7 @@ document.addEventListener('keydown', (e) => {
 });
 /* emojis libres (Noto) solo donde no hay emojis de Apple */
 if (!/iphone|ipad|ipod|macintosh/i.test(navigator.userAgent)) document.head.append(Object.assign(document.createElement('link'), { rel: 'stylesheet', href: 'https://fonts.googleapis.com/css2?family=Noto+Color+Emoji&display=swap' }));
-window.__ev = { R, get P() { return P; }, EMO, DB, crearProyecto, abrirProyecto, grabarVideo, combinaciones, leerMoldes, empezarAsistente, irA, reproducir, pausar, fusionar, sincronizar, separar, importarClips, guardarCancionEnLib, mostrar, activarPestana, abrirHoja, cerrarHoja, irAHistoria, HIST };
+window.__ev = { archivoDeCancion, compartirCancion, R, get P() { return P; }, EMO, DB, crearProyecto, abrirProyecto, grabarVideo, combinaciones, leerMoldes, empezarAsistente, irA, reproducir, pausar, fusionar, sincronizar, separar, importarClips, guardarCancionEnLib, mostrar, activarPestana, abrirHoja, cerrarHoja, irAHistoria, HIST };
 
 
 /* ---------- Seleccionar y editar como en un editor multipista ----------

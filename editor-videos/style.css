@@ -96,6 +96,8 @@ details summary{cursor:pointer;color:var(--suave);font-size:14px}
 .acciones{display:flex;gap:6px;flex-wrap:wrap}
 .acciones button{flex:1 1 auto;padding:8px 10px;border-radius:10px;border:1px solid var(--linea);background:var(--fondo2);color:var(--texto);font-size:13px}
 .acciones .peligro{color:var(--peligro)}
+.acciones .ico-accion{flex:0 0 auto;width:40px;display:inline-flex;align-items:center;justify-content:center;padding:8px}
+.acciones .ico-accion svg{width:18px;height:18px;pointer-events:none}
 
 /* asistente */
 .pasos{color:var(--acento);font-weight:600;font-size:13px;margin:4px 0}

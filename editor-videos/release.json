@@ -1,8 +1,8 @@
 {
-  "version": "5.21.2",
+  "version": "5.22",
   "fecha": "2026-12-09",
   "novedades": [
-    "Texto sin animación cambia de golpe (sin fundidos entre textos)"
+    "Canciones: botón Compartir / exportar (hoja nativa del iPhone para Drive, AirDrop o Archivos) y Guardar en el dispositivo, con su nombre y formato original"
   ],
   "archivos": {
     "index.html": {
@@ -10,12 +10,12 @@
       "bytes": 36523
     },
     "style.css": {
-      "sha256": "8e26c1f34b3107de723b023f841cfe045499c8af8798619b0bbde380de06f4b7",
-      "bytes": 56478
+      "sha256": "3b127c3ac59f082852eae80951c92103453011d36190f5b286f38a09eba25e2f",
+      "bytes": 56670
     },
     "app.js": {
-      "sha256": "5b828fe4bec408d98ba2a0090a4255b61d32f0887ecebee51757f932fb766417",
-      "bytes": 197944
+      "sha256": "f653a8acdc867abe696820e49fc1dd002433410346b1bc9577a7da633d9bbf69",
+      "bytes": 201378
     },
     "extras.js": {
       "sha256": "a853d0e0eddc5d09f2e1916206fd80bd8a6b0edaffa5221add0f8850b0aa236f",
@@ -26,8 +26,8 @@
       "bytes": 9854
     },
     "sw.js": {
-      "sha256": "dca86154c2b24fa3e552d10746c1e017ae63fde9080bb5f2bbcf51e619bec51a",
-      "bytes": 2788
+      "sha256": "caa6b6553856133d9b51c4b310d99240b4a068ee8e18818c3e529b0ffcf7e734",
+      "bytes": 2786
     },
     "manifest.webmanifest": {
       "sha256": "6269dda69bfc4607a4be454a5182ec7cd5c28616d660ba397af66ad25e8a2c29",
