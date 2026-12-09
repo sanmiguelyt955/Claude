@@ -122,8 +122,21 @@ const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split
     await ev(async (capas) => {
       const { P } = window.__ev;
       P.texts = capas.map((c, i) => ({ id: 'lf' + i, kind: 'texto', fuente: 'sans' /* Sistema */, usuario: '', x: 50, ancho: 78, alinear: 'center', ...c, start: +c.start.toFixed(2), end: +c.end.toFixed(2) }));
+      // MISMA altura y SIN moverse: un solo tamaño para todos, máximo 2 líneas, y la ORILLA SUPERIOR de cada texto en el mismo punto (zona segura).
+      const { R } = window.__ev, cv = document.querySelector('canvas'), H = cv.height, ARRIBA = 12; // % desde arriba: pasa el 8 % de la zona segura
+      const lineas = async (t) => { await window.__ev.irA((t.start + t.end) / 2); window.__ev.pintarCuadro(); return Math.round((R.caja.h - t.size * 0.24) / (t.size * 1.2)); };
+      for (const t of P.texts) { t.ancho = 86; t.y = ARRIBA; }
+      let elegido = 34;
+      for (let sz = 48; sz >= 34; sz -= 2) {
+        P.texts.forEach((t) => { t.size = sz; });
+        let ok = true; for (const t of P.texts) { if ((await lineas(t)) > 2) { ok = false; break; } }
+        if (ok) { elegido = sz; break; }
+      }
+      P.texts.forEach((t) => { t.size = elegido; });
+      for (const t of P.texts) { const n = await lineas(t); t.lineas = n; t.y = +(ARRIBA + (n * t.size * 1.2 / 2 + t.size * 0.12) / H * 100).toFixed(2); }
       window.__ev.guardarProyecto(); window.__ev.dibujarEditor();
-    }, capas);
+      return { size: elegido, lineas: P.texts.map((t) => t.lineas), y: P.texts.map((t) => t.y) };
+    }, capas).then((r) => console.log('TEXTO', JSON.stringify(r)));
     // captura con la zona segura para revisar que nada quede tapado
     await p.click('#btn-zona'); await ev(async (t) => { await window.__ev.irA(t); window.__ev.pintarCuadro(); }, sc + 0.6); await p.waitForTimeout(300);
     await p.screenshot({ path: path.join(SAL, `firmo${V.n}_editor_zona.png`) }); await p.click('#btn-zona');
