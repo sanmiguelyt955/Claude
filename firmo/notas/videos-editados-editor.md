@@ -132,3 +132,8 @@ Error corregido: un paso de «reparar» alargaba tomas y subía el video 3 a 10,
 - Sanmi aprobó los tiempos de la ronda 5. Se movió solo el texto del beneficio y el cierre a las frases de la canción (diccionario `SYNC` del script).
 - v1: beneficio 8,30–11,40 («Here comes the sun»), cierre 11,60. v2: beneficio 8,00–10,60 («You can count on me»), cierre 10,84 («like one, two, three»). v4 (prueba): beneficio 6,66–10,26 («I won't hesitate»), cierre 10,90. v3 sin cambios.
 - Comprobado a 30 fps: el texto entra de golpe en el cuadro exacto. Duraciones originales: 15,04 / 15,04 / 10,06 / 15,04 s.
+
+## Ronda 7: ritmo (pulso) en vez de letra
+- Sanmi aclaró que la sincronía va con el RITMO de la música y de los clips, no con la letra. Se quitó `SYNC` (letra) y se añadió `BPM`/`pulso()` al script.
+- Rejilla de pulsos anclada al Drop (corte 2). Cortes 1 y 3 y las salidas de texto se ajustan al pulso más cercano respetando el tiempo de lectura (4,2 pal/s).
+- Entradas de texto: v1 0 · 4,57 · 8,54 (Drop) · 10,31; v2 0 · 4,50 · 8,54 (Drop) · 11,23; v3 0 · 3,54 · 5,95 (Drop) · 7,76; v4 0 · 3,91 · 7,07 (Drop) · 11,02. BPM 136 / 89,1 / 99,4 / 152.

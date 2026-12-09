@@ -41,11 +41,10 @@ const VIDEOS = [
 // (VEL_LECTURA palabras por segundo + reacción) y el sobrante lo recibe el cierre (hasta CIERRE_EXTRA s) y, si aún sobra, los demás.
 // Los cortes caen donde cambia el texto; las tomas son continuas (no se salta ni se repite imagen).
 const DUR_CLIP = { 1: 15.031, 2: 15.031, 3: 10.039 };
-// Sincronía con la letra (la música NO se toca): segundo del video donde entra el texto del beneficio (t3), cuánto dura (d3) y dónde entra el cierre (cta).
-// Salen de la transcripción palabra por palabra (Whisper) de los videos ya exportados.
-const SYNC = { 1: { t3: 8.30, d3: 3.1, cta: 11.60 },   // «Here comes the sun» 8.30 · segunda frase 11.60
-               2: { t3: 8.00, d3: 2.6, cta: 10.84 },   // «You can count on me» 8.00 · «like one, two, three» 10.84
-               4: { t3: 6.66, d3: 3.6, cta: 10.90 } }; // «I won't hesitate» 6.66 · «no more» 10.90
+// Ritmo: los textos entran y salen EN EL PULSO de la canción (la música no se toca). La rejilla de pulsos se ancla al Drop (= corte al showcase)
+// y usa el BPM medido en el audio de cada video exportado. Un texto que cae en el pulso se siente "parte de la música".
+const BPM = { 1: 136, 2: 89.1, 3: 99.4, 4: 152 };
+const pulso = (n, ancla) => { const per = 60 / BPM[n]; return { per, cerca: (t) => ancla + Math.round((t - ancla) / per) * per, arriba: (t) => ancla + Math.ceil((t - ancla) / per - 1e-6) * per }; };
 const VEL_VISTA = 4.2; // palabras/s con que se calcula cuánto se QUEDA visible cada texto (el hueco hasta el siguiente queda sin texto)
 const VEL_LECTURA = 3.4, REACCION = 0.3, MIN_TEXTO = 1.8, CIERRE_EXTRA = 1.8;
 const palabras = (t) => t.trim().split(/\s+/).length;
@@ -59,6 +58,10 @@ for (const V of VIDEOS) {
   } else dur = dur.map((d) => d * D / suma); // no cabe: se comprime parejo (se avisa abajo)
   V.dur = dur; V.min = min; V.D = D;
   V.cortes = [0]; for (const d of dur) V.cortes.push(+(V.cortes.at(-1) + d).toFixed(3)); V.cortes[4] = D;
+  { const g = pulso(V.n, V.cortes[2]); // el corte 2 (Drop) NO se mueve: ya cae en un pulso
+    const lee = (i) => REACCION + palabras(ts[i]) / VEL_VISTA;
+    V.cortes[1] = +Math.max(g.cerca(V.cortes[1]), g.arriba(lee(0))).toFixed(3);
+    V.cortes[3] = +Math.max(g.cerca(V.cortes[3]), g.arriba(V.cortes[2] + lee(2))).toFixed(3); }
   V.segs = ['gancho', 'cuerpo', 'showcase', 'showcase'].map((parte, k) => [parte, V.cortes[k], V.cortes[k + 1], 1]);
   V.need = min; // para el aviso de lectura
   V.palabrasPorSeg = ts.map((t, i) => +(palabras(t) / (V.cortes[i + 1] - V.cortes[i])).toFixed(2));
@@ -109,9 +112,9 @@ const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split
     }, V.need);
     // 5) textos: dolor → alivio → beneficio en el Drop → un solo siguiente paso. Cada texto dura exactamente su toma.
     const T = info.total, st = [...info.starts, T];
-    const sy = SYNC[V.n];
-    const ini = (i) => (sy && i === 2 ? sy.t3 : sy && i === 3 ? sy.cta : st[i]);
-    const fin = (i) => (i === 3 ? st[4] : sy && i === 2 ? sy.t3 + sy.d3 : Math.min(st[i + 1], st[i] + Math.max(1.5, REACCION + palabras([...V.textos, V.cta || CTA][i]) / VEL_VISTA)));
+    const gp = pulso(V.n, st[2]);
+    const ini = (i) => st[i];
+    const fin = (i) => (i === 3 ? st[4] : Math.min(st[i + 1], gp.arriba(st[i] + Math.max(1.5, REACCION + palabras([...V.textos, V.cta || CTA][i]) / VEL_VISTA))));
     const estilo = (text, i, size) => ({ text, start: ini(i), end: fin(i), y: 20, size, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' });
     const capas = [estilo(V.textos[0], 0, 50), estilo(V.textos[1], 1, 46), estilo(V.textos[2], 2, 54), estilo(V.cta || CTA, 3, 46)];
     const sc = st[2];
