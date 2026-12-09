@@ -16,14 +16,17 @@ const CANCIONES = {
 const CTA = 'Más info en mi perfil 🔗';
 // Cortes (segundos del clip original) elegidos tras ver los clips cuadro por cuadro. Showcase en dos tomas: lavado y sonrisa.
 const VIDEOS = [
-  // Un video por PÚBLICO (segmentado): el gancho nombra a quién le hablo con la palabra clave que esa persona busca.
-  // Los ejemplos de las lecciones/referencias son ejemplos, no reglas. Mismo CTA en los 3 para que la prueba mida el público.
-  { n: 1, pub: 'etapa', cancion: 'boomclap', segs: [['gancho', 0.0, 4.0], ['cuerpo', 4.4, 9.6], ['showcase', 10.2, 11.6], ['showcase', 11.8, 14.6]],
-    textos: ['Si tu bebé ya se para en la bañera, mira esto 😮‍💨', 'Yo ya lo lavo con las dos manos libres 🙌', 'Firme y feliz en su baño 🥰'] },
-  { n: 2, pub: 'primeriza', cancion: 'fire', segs: [['gancho', 0.0, 4.2], ['cuerpo', 5.0, 10.4], ['showcase', 10.8, 11.9], ['showcase', 12.0, 14.8]],
-    textos: ['Mamá primeriza con miedo a bañar a su bebé, mira esto 😮‍💨', 'Yo temía que se me resbalara… hasta que lo puse aquí', 'Ahora el baño es nuestro momento favorito 🥰'] },
-  { n: 3, pub: 'una-mano', cancion: 'boomclap', segs: [['gancho', 0.0, 4.2], ['cuerpo', 4.4, 7.0], ['showcase', 7.0, 8.0], ['showcase', 8.1, 10.0]],
-    textos: ['Si bañas a tu bebé con una sola mano, mira esto 🙌', 'Yo ya tengo las dos manos libres para lavarlo', 'Hasta el cabello se lava sin lío 🫧'] },
+  // 4 públicos de Sanmi (9-dic-2026), en su orden. Texto en 2.ª persona (tú/tu/te) y en BENEFICIOS para quien ve el video:
+  // gancho directo o indirecto según el caso; el giro siempre habla directo de lo que él va a ganar.
+  // Sin promesas médicas ni «100 % seguro». Todos cierran con CTA al perfil. clip = qué clip de Drive usa (el 1 se usa dos veces).
+  { n: 1, pub: 'espalda', clip: 1, cancion: 'fire', segs: [['gancho', 0.0, 4.0], ['cuerpo', 4.4, 9.6], ['showcase', 10.2, 11.6], ['showcase', 11.8, 14.6]],
+    textos: ['Si te duele la espalda cada vez que bañas a tu bebé, mira esto 😩', 'Deja de cargar todo su peso con un brazo mientras lo lavas', 'Tú solo lo lavas 🫧'], cta: 'Cuida tu espalda: más info en mi perfil 🔗' },
+  { n: 2, pub: 'sola', clip: 2, cancion: 'boomclap', segs: [['gancho', 0.0, 4.2], ['cuerpo', 5.0, 10.4], ['showcase', 10.8, 11.9], ['showcase', 12.0, 14.8]],
+    textos: ['Si bañas a tu bebé tú sola, esto te va a salvar el baño 🙌', 'Ya no lo sostienes con un brazo: tus dos manos quedan libres', 'Tú lo lavas tranquila y él lo disfruta 🥰'], cta: 'Consigue tus dos manos libres: más info en mi perfil 🔗' },
+  { n: 3, pub: 'primerizo', clip: 3, cancion: 'fire', segs: [['gancho', 0.0, 4.2], ['cuerpo', 4.4, 7.0], ['showcase', 7.0, 8.0], ['showcase', 8.1, 10.0]],
+    textos: ['Nadie avisa a las mamás primerizas del miedo de bañar a un bebé 😮‍💨', 'Tú lo pones aquí, él queda firme y tú por fin respiras', 'Disfruta el baño en vez de sufrirlo 🥰'], cta: 'Tu primer baño con menos miedo: más info en mi perfil 🔗' },
+  { n: 4, pub: 'se-para', clip: 1, cancion: 'boomclap', segs: [['gancho', 0.0, 4.0], ['cuerpo', 4.4, 9.6], ['showcase', 10.2, 11.6], ['showcase', 11.8, 14.6]],
+    textos: ['Tu bebé ya se para… y bañarlo ya es una pelea 😅', 'Báñalo de pie, firme, y tú con las manos libres', 'Él disfruta de pie y tú ya no peleas por lavarlo 🥰'], cta: 'Tu bebé ya creció: más info en mi perfil 🔗' },
 ];
 
 const tipos = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webm': 'video/webm', '.wav': 'audio/wav', '.png': 'image/png', '.woff2': 'font/woff2', '.json': 'application/json' };
@@ -40,13 +43,13 @@ const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split
     await p.goto('http://localhost:8831/'); await p.waitForTimeout(500); if (await p.isVisible('#cerrar-aviso')) await p.click('#cerrar-aviso');
     const ev = (f, a) => p.evaluate(f, a);
     // 1) importar el clip y guardar la canción en la biblioteca con su Drop
-    const id = await ev(async ({ n, c }) => {
-      const f = new File([await (await fetch(`/datos/v${n}.webm`)).blob()], `Firmo video ${n}.webm`, { type: 'video/webm' });
+    const id = await ev(async ({ n, c, cl }) => {
+      const f = new File([await (await fetch(`/datos/v${cl}.webm`)).blob()], `Firmo video ${n}.webm`, { type: 'video/webm' });
       const [id] = await window.__ev.importarClips([f], 'Firmo');
       const wav = await (await fetch('/datos/' + c.archivo)).blob();
       await window.__ev.guardarCancionEnLib(wav, c.nombre, c.dur, c.drop);
       return id;
-    }, { n: V.n, c: CANCIONES[V.cancion] });
+    }, { n: V.n, c: CANCIONES[V.cancion], cl: V.clip || V.n });
     // 2) proyecto y estructura Gancho → Cuerpo → Showcase
     await ev(async ({ id, n }) => window.__ev.crearProyecto({ nombre: `Firmo ${n}`, sel: { gancho: [id], cuerpo: [id], showcase: [id] }, k: { gancho: 1, cuerpo: 1, showcase: 1 } }), { id, n: V.n });
     await p.waitForFunction(() => window.__ev.P && window.__ev.R.total > 0, null, { timeout: 20000 });
@@ -73,7 +76,7 @@ const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split
       { text: V.textos[0], start: 0, end: cu, y: 20, size: 50, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' },
       { text: V.textos[1], start: cu, end: sc, y: 20, size: 46, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'fade' },
       { text: V.textos[2], start: sc, end: cta, y: 20, size: 54, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'pop' },
-      { text: CTA, start: cta, end: T, y: 20, size: 46, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'subir' },
+      { text: V.cta || CTA, start: cta, end: T, y: 20, size: 46, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'subir' },
     ];
     await ev(async (capas) => {
       const { P } = window.__ev;
