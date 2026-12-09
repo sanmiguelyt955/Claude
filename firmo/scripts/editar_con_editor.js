@@ -25,29 +25,39 @@ const VIDEOS = [
   // Sin promesas médicas ni «100 % seguro». Todos cierran con CTA al perfil. clip = qué clip de Drive usa (el 1 se usa dos veces).
   // cortes = 5 segundos del clip original (inicio, 3 cortes y final): cada texto dura lo que su toma, y cada toma se ajusta
   // (velocidad 0,55–1×) para que el texto dure SIEMPRE lo que se tarda en leer (0,4 s + palabras/3,2 por segundo, +0,1 s de margen).
-  { n: 1, pub: 'espalda', clip: 1, cancion: 'sunrise', cortes: [0, 5.5, 10.0, 12.2, 15.0],
+  { n: 1, pub: 'espalda', clip: 1, cancion: 'sunrise',
     textos: ['Si te duele la espalda cada vez que bañas a tu bebé, mira esto 😩', 'Deja de cargar todo su peso con un brazo mientras lo lavas', 'Tú solo lo lavas 🫧'], cta: 'Cuida tu espalda: más info en mi perfil 🔗' },
-  { n: 2, pub: 'sola', clip: 2, cancion: 'countonme', cortes: [0, 5.2, 9.6, 12.2, 15.0],
-    textos: ['Si bañas a tu bebé tú sola, esto te va a salvar el baño 🙌', 'Ya no lo sostienes con un brazo: tus dos manos quedan libres', 'Tú lo lavas tranquila y él lo disfruta 🥰'], cta: 'Tus dos manos libres: más info en mi perfil 🔗' },
+  { n: 2, pub: 'sola', clip: 2, cancion: 'countonme',
+    textos: ['Si bañas a tu bebé tú sola, esto te va a salvar el baño 🙌', 'Ya no lo sostienes con un brazo: tus dos manos quedan libres', 'Tú lo lavas tranquila y él lo disfruta 🥰'], cta: 'Consigue tus dos manos libres: más info en mi perfil 🔗' },
   // El clip 3 dura solo 10 s: para que se alcance a leer, el texto de este video es más corto (mismo mensaje).
-  { n: 3, pub: 'primerizo', clip: 3, cancion: 'fire', cortes: [0, 4.0, 6.6, 8.0, 10.0],
+  { n: 3, pub: 'primerizo', clip: 3, cancion: 'fire',
     textos: ['Nadie avisa a las mamás primerizas del miedo al baño 😮‍💨', 'Aquí él queda firme y tú por fin respiras', 'Disfruta el baño 🥰'], cta: 'Menos miedo: más info en mi perfil 🔗' },
   // El 4 repite el clip 1: SOLO PRUEBA, no se sube (el algoritmo detecta videos repetidos).
-  { n: 4, pub: 'se-para_PRUEBA-no-subir', clip: 1, cancion: 'imyours', cortes: [0, 5.0, 9.8, 12.2, 15.0],
+  { n: 4, pub: 'se-para_PRUEBA-no-subir', clip: 1, cancion: 'imyours',
     textos: ['Tu bebé ya se para… y bañarlo ya es una pelea 😅', 'Báñalo de pie, firme, y tú con las manos libres', 'Él disfruta de pie y tú ya no peleas por lavarlo 🥰'], cta: 'Tu bebé ya creció: más info en mi perfil 🔗' },
 ];
-// Tiempo para leer un texto (calibrado con Sanmi, 9-dic): VEL_LECTURA palabras por segundo + 0,4 s de reacción, mínimo 1,8 s y +0,1 s de margen.
-// Ronda 1 (≈4 palabras/s en los cierres) fue muy rápido; ronda 2 (≈2,4 palabras/s) fue demasiado lento → ronda 3: 3,2.
-const VEL_LECTURA = 3.2, MARGEN = 0.1;
-const necesita = (t) => +(Math.max(1.8, 0.4 + t.trim().split(/\s+/).length / VEL_LECTURA, 0.5 + [...t].length / 20) + MARGEN).toFixed(2);
+// REGLA DE SANMI (9-dic): el video SIEMPRE dura lo mismo que el clip original (velocidad 1×, sin recortar ni alargar).
+// Lo que se ajusta es cuánto dura cada texto: se reparte la duración original entre los 4 textos según lo que cuesta leerlos
+// (VEL_LECTURA palabras por segundo + reacción) y el sobrante lo recibe el cierre (hasta CIERRE_EXTRA s) y, si aún sobra, los demás.
+// Los cortes caen donde cambia el texto; las tomas son continuas (no se salta ni se repite imagen).
+const DUR_CLIP = { 1: 15.031, 2: 15.031, 3: 10.039 };
+const VEL_LECTURA = 3.4, REACCION = 0.3, MIN_TEXTO = 1.8, CIERRE_EXTRA = 1.8;
+const palabras = (t) => t.trim().split(/\s+/).length;
+const minimo = (t) => Math.max(MIN_TEXTO, REACCION + palabras(t) / VEL_LECTURA);
 for (const V of VIDEOS) {
-  V.need = [...V.textos, V.cta || CTA].map(necesita);
-  V.segs = ['gancho', 'cuerpo', 'showcase', 'showcase'].map((parte, k) => {
-    const ini = V.cortes[k], fin = V.cortes[k + 1], vel = +Math.min(1, Math.max(0.55, (fin - ini) / V.need[k])).toFixed(3);
-    return [parte, ini, fin, vel];
-  });
+  const D = DUR_CLIP[V.clip], ts = [...V.textos, V.cta || CTA], min = ts.map(minimo), suma = min.reduce((x, y) => x + y, 0);
+  let dur = min.slice(), sobra = D - suma;
+  if (sobra >= 0) {
+    const extra = Math.min(sobra, CIERRE_EXTRA); dur[3] += extra; sobra -= extra;
+    if (sobra > 0) { const t = dur.reduce((x, y) => x + y, 0); dur = dur.map((d) => d + sobra * d / t); }
+  } else dur = dur.map((d) => d * D / suma); // no cabe: se comprime parejo (se avisa abajo)
+  V.dur = dur; V.min = min; V.D = D;
+  V.cortes = [0]; for (const d of dur) V.cortes.push(+(V.cortes.at(-1) + d).toFixed(3)); V.cortes[4] = D;
+  V.segs = ['gancho', 'cuerpo', 'showcase', 'showcase'].map((parte, k) => [parte, V.cortes[k], V.cortes[k + 1], 1]);
+  V.need = min; // para el aviso de lectura
+  V.palabrasPorSeg = ts.map((t, i) => +(palabras(t) / (V.cortes[i + 1] - V.cortes[i])).toFixed(2));
+  if (sobra < 0) console.log(`AVISO: video ${V.n}: no caben los textos a ${VEL_LECTURA} palabras/s (faltan ${(-sobra).toFixed(1)} s)`);
 }
-
 
 const tipos = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webm': 'video/webm', '.wav': 'audio/wav', '.png': 'image/png', '.woff2': 'font/woff2', '.json': 'application/json' };
 const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split('?')[0]); if (u === '/') u = '/index.html';
@@ -82,8 +92,8 @@ const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split
     // 3) canción: el Drop cae solo al empezar el showcase
     await ev(async () => { const c = (await window.__ev.DB.todos('canciones'))[0]; const s = document.querySelector('#sel-cancion'); s.innerHTML = `<option value="${c.id}">x</option>`; s.value = c.id; s.dispatchEvent(new Event('change')); });
     await p.waitForFunction(() => window.__ev.R.musica?.buffer, null, { timeout: 15000 }); await p.waitForTimeout(400);
-    // 4) cortes del showcase al ritmo (golpe más cercano) y Flash blanco en el Drop
-    const ritmo = await ev(() => { const r = window.__ev.V521.ajustarAlRitmo(0); return r; });
+    // 4) sin ajuste al ritmo (rompería la continuidad); sin Flash ni transiciones
+    const ritmo = 'sin ajuste: tomas continuas y duración original';
     // el ajuste al ritmo puede acortar una toma: si un texto quedó sin tiempo de leerse, se alarga la toma (nunca se recorta lectura)
     const info = await ev((need) => {
       const { P, R } = window.__ev; window.__ev.calcular();
