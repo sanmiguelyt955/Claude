@@ -16,12 +16,14 @@ const CANCIONES = {
 const CTA = 'Más info en mi perfil 👆';
 // Cortes (segundos del clip original) elegidos tras ver los clips cuadro por cuadro. Showcase en dos tomas: lavado y sonrisa.
 const VIDEOS = [
-  { n: 1, cancion: 'boomclap', segs: [['gancho', 0.0, 3.2], ['cuerpo', 4.4, 9.6], ['showcase', 10.2, 11.6], ['showcase', 11.8, 14.6]],
-    textos: ['Bañar a un bebé resbaloso era mi mayor miedo 😰', 'Ahora tengo las dos manos libres para lavarlo 🙌', 'Así de fácil ✨'] },
-  { n: 2, cancion: 'fire', segs: [['gancho', 0.0, 3.4], ['cuerpo', 5.0, 10.4], ['showcase', 10.8, 11.9], ['showcase', 12.0, 14.8]],
-    textos: ['Nadie me dijo que bañar a un bebé fuera tan difícil 😩', 'Con esto se queda sentadito y yo lo lavo tranquila', 'Ahora el baño es nuestro momento favorito 🥰'] },
-  { n: 3, cancion: 'boomclap', segs: [['gancho', 0.0, 3.4], ['cuerpo', 4.4, 7.0], ['showcase', 7.0, 8.0], ['showcase', 8.1, 10.0]],
-    textos: ['¿Te da miedo que se te resbale en el baño? 👀', 'Se queda sentadito y tú tienes las manos libres 🙌', 'Así de fácil ✨'] },
+  // Fórmula de la lección «Qué texto poner»: gancho = «Si tienes [público + palabra clave], mira esto» (segmenta y conecta);
+  // cuerpo = testimonio en primera persona; showcase = beneficio; cierre = un solo paso.
+  { n: 1, cancion: 'boomclap', segs: [['gancho', 0.0, 4.0], ['cuerpo', 4.4, 9.6], ['showcase', 10.2, 11.6], ['showcase', 11.8, 14.6]],
+    textos: ['Si tienes un bebé y te da miedo bañarlo, mira esto 👶', 'Yo ya tengo las dos manos libres para lavarlo 🙌', 'Así de fácil ✨'] },
+  { n: 2, cancion: 'fire', segs: [['gancho', 0.0, 4.2], ['cuerpo', 5.0, 10.4], ['showcase', 10.8, 11.9], ['showcase', 12.0, 14.8]],
+    textos: ['Si eres mamá y bañar a tu bebé te estresa, mira esto 😩', 'Yo lo siento aquí y lo lavo tranquila', 'Ahora el baño es nuestro momento favorito 🥰'] },
+  { n: 3, cancion: 'boomclap', segs: [['gancho', 0.0, 4.2], ['cuerpo', 4.4, 7.0], ['showcase', 7.0, 8.0], ['showcase', 8.1, 10.0]],
+    textos: ['Si tienes un bebé resbaloso en la bañera, mira esto 👀', 'Yo ya no lo sostengo con una sola mano 🙌', 'Así de fácil ✨'] },
 ];
 
 const tipos = { '.html': 'text/html', '.js': 'text/javascript', '.css': 'text/css', '.webm': 'video/webm', '.wav': 'audio/wav', '.png': 'image/png', '.woff2': 'font/woff2', '.json': 'application/json' };
@@ -62,20 +64,20 @@ const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split
     const info = await ev(() => {
       const { P, R } = window.__ev; window.__ev.calcular();
       const k0 = P.segs.findIndex((s) => s.parte === 'showcase');
-      P.segs[k0].trans = { tipo: 'flash', dur: 0.3 };
+      for (const g of P.segs) delete g.trans; // sin transiciones ni efectos de luz (pedido de Sanmi)
       return { starts: R.starts.map((x) => +x.toFixed(2)), total: +R.total.toFixed(2), k0 };
     });
     // 5) textos: dolor → alivio → beneficio en el Drop → un solo siguiente paso
     const T = info.total, sc = info.starts[info.k0], cu = info.starts[1], cta = +Math.max(sc + 1.3, T - 2).toFixed(2);
     const capas = [
-      { text: V.textos[0], start: 0, end: cu, y: 30, size: 62, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' },
-      { text: V.textos[1], start: cu, end: sc, y: 30, size: 58, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'fade' },
-      { text: V.textos[2], start: sc, end: cta, y: 30, size: 70, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'pop' },
-      { text: CTA, start: cta, end: T, y: 66, size: 56, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'subir' },
+      { text: V.textos[0], start: 0, end: cu, y: 20, size: 50, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' },
+      { text: V.textos[1], start: cu, end: sc, y: 20, size: 46, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'fade' },
+      { text: V.textos[2], start: sc, end: cta, y: 20, size: 54, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'pop' },
+      { text: CTA, start: cta, end: T, y: 20, size: 46, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'subir' },
     ];
     await ev(async (capas) => {
       const { P } = window.__ev;
-      P.texts = capas.map((c, i) => ({ id: 'lf' + i, kind: 'texto', fuente: 'sans' /* Sistema */, usuario: '', x: 47, ancho: 76, alinear: 'center', ...c, start: +c.start.toFixed(2), end: +c.end.toFixed(2) }));
+      P.texts = capas.map((c, i) => ({ id: 'lf' + i, kind: 'texto', fuente: 'sans' /* Sistema */, usuario: '', x: 50, ancho: 78, alinear: 'center', ...c, start: +c.start.toFixed(2), end: +c.end.toFixed(2) }));
       window.__ev.guardarProyecto(); window.__ev.dibujarEditor();
     }, capas);
     // captura con la zona segura para revisar que nada quede tapado

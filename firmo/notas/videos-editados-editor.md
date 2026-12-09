@@ -1,34 +1,74 @@
 # Firmo · 3 videos editados con el Editor de videos (v5.21.1)
 
-Editados manejando la app (Playwright) con `firmo/scripts/editar_con_editor.js`. Un video por cada clip de la carpeta
-de Drive «Firmo - Plataforma para bañar bebés». Salida: `firmo/videos/editados/Firmo_N_editado.mp4` (1080×1920, 30 fps,
-H.264 + AAC; exportación rápida WebCodecs, cuadro a cuadro).
+Editados manejando la app (Playwright) con `firmo/scripts/editar_con_editor.js`, un video por cada clip de la carpeta de
+Drive «Firmo - Plataforma para bañar bebés». Salida: `firmo/videos/editados/Firmo_N_editado.mp4`
+(1080×1920, 30 fps, H.264 + AAC, exportación rápida WebCodecs cuadro a cuadro).
 
-## Música (buscador de la app: SoundCloud/YouTube primero; famosas primero, pero solo si encajan con la emoción)
-Emoción buscada: miedo → alivio → alegría/ternura → ganas de comprar.
-- Tendencias TikTok (vidIQ, 24-nov → 7-dic-2026):
-  - **Boom Clap – Charli XCX**: n.º 1 en popularidad (4,1 M vistas/h, crece 1,4×). Alegre, de amor y celebración. Drop = estribillo a los 34,6 s.
-  - **Everything On Fire – Maia Toakley**: n.º 1 del nicho bebés/mamás (27 % de sus videos). Letra sobre tener bebés
-    («in my head we could handle everything»): ternura y alivio. Drop a los 61,8 s.
-- Las subidas oficiales de SoundCloud tienen DRM y YouTube bloquea servidores en la nube; se usó la misma canción de
-  otra subida de SoundCloud (como hace la app con `buscarEquivalente`).
-- ⚠️ Son canciones con derechos. En TikTok/Reels lo seguro es subir el video y elegir la MISMA canción desde la biblioteca
-  de sonidos de la app (así cuenta como tendencia y no se silencia). Para anuncios pagados, usar música con licencia.
-- Descartadas: «Cute Kids – Happy Face Music» (encaja, pero no es famosa) y temas libres de Openverse/Audius.
+## Preferencias de Sanmi (obligatorias en cada edición)
+1. **Texto:** letra **Sistema**, **blanca con contorno negro en la letra**. NUNCA cajas o fondos (ni rojos ni blancos).
+2. **Posición y tamaño:** arriba (y = 20 %), **centrado** (x = 50 %), letra pequeña (46–54 en lienzo de 720 px).
+3. **Transiciones:** NINGUNA. Ni destellos de luz ni efectos entre clips; solo cortes limpios (al ritmo).
+4. **Música:** primero canciones famosas y en tendencia, pero SOLO si encajan con la emoción del video; si no encajan, no se ponen.
+   Orden de búsqueda: SoundCloud o YouTube primero; después las demás fuentes (Audius, Openverse/música libre).
+5. **Voz del texto:** hablar directo al espectador (fórmula de la lección) y primera persona para el testimonio.
+6. Cada clip de la carpeta es un video distinto para editar y subir (no mezclarlos).
 
-| Video | Canción | Gancho (dolor) | Cuerpo (alivio) | Showcase en el Drop | CTA |
+## Lo aprendido de las lecciones (aplicado)
+- Fórmula del gancho (lección «Qué texto poner»): **«Si tienes [público concreto + palabra clave], mira esto»**.
+  Segmenta (solo se detiene quien tiene ese problema) y conecta con emoción. «Si eres fan de la Navidad» es demasiado amplio;
+  «Si tienes hijos amantes de la Navidad» es mejor. Palabra clave = lo que la gente busca (bebé, bañar, bañera), no «si eres».
+  Nota: el ejemplo de la lección está en SEGUNDA persona (le habla al espectador), no en primera.
+- Estructura Gancho (dolor) → Cuerpo (alivio, testimonio en 1.ª persona: «Yo ya tengo las dos manos libres») → Showcase
+  (beneficio en el Drop de la canción) → Cierre (un solo paso: «Más info en mi perfil 👆»). Sin prometer seguridad total.
+- El primer cuadro es la portada: el texto del gancho debe verse entero desde el cuadro 0.
+- La canción manda el ritmo: el Drop (entrada del estribillo) cae en el corte al producto; los cortes del showcase van a golpes.
+
+## Los 3 videos
+| Video | Canción | Gancho (a quién le hablo) | Cuerpo (yo) | Showcase | Dur. |
 |---|---|---|---|---|---|
-| 1 (12,3 s) | Boom Clap | Bañar a un bebé resbaloso era mi mayor miedo 😰 | Ahora tengo las dos manos libres para lavarlo 🙌 | Así de fácil ✨ | Más info en mi perfil 👆 |
-| 2 (12,5 s) | Everything On Fire | Nadie me dijo que bañar a un bebé fuera tan difícil 😩 | Con esto se queda sentadito y yo lo lavo tranquila | Ahora el baño es nuestro momento favorito 🥰 | Más info en mi perfil 👆 |
-| 3 (8,6 s) | Boom Clap | ¿Te da miedo que se te resbale en el baño? 👀 | Se queda sentadito y tú tienes las manos libres 🙌 | Así de fácil ✨ | Más info en mi perfil 👆 |
+| 1 | Boom Clap – Charli XCX | Si tienes un bebé y te da miedo bañarlo, mira esto 👶 | Yo ya tengo las dos manos libres para lavarlo 🙌 | Así de fácil ✨ | 13,1 s |
+| 2 | Everything On Fire – Maia Toakley | Si eres mamá y bañar a tu bebé te estresa, mira esto 😩 | Yo lo siento aquí y lo lavo tranquila | Ahora el baño es nuestro momento favorito 🥰 | 13,3 s |
+| 3 | Boom Clap – Charli XCX | Si tienes un bebé resbaloso en la bañera, mira esto 👀 | Yo ya no lo sostengo con una sola mano 🙌 | Así de fácil ✨ | 9,4 s |
+CTA en los 3: «Más info en mi perfil 👆». Audio original del clip en 0; solo suena la canción.
 
-Textos: letra Sistema, blanca con contorno negro, sin cajas de fondo (pedido de Sanmi).
-Edición: Gancho (mamá sentando al bebé) → Cuerpo (lavado, mano libre) → Showcase en 2 tomas (lavado de cabeza y sonrisa)
-con Flash blanco en el Drop y cortes ajustados al ritmo. Audio original en 0 (solo canción). Sin prometer seguridad total.
+## Música: por qué estas canciones
+Emoción: miedo → alivio → alegría/ternura → ganas de comprar.
+- **Boom Clap** (Charli XCX): n.º 1 en popularidad de TikTok (vidIQ, 24-nov→7-dic-2026: 4,1 M vistas/h, crece 1,4×). Alegre, amor. 92 BPM, Drop 34,6 s.
+- **Everything On Fire** (Maia Toakley): n.º 1 del nicho bebés/mamás (27 % de sus videos). Letra: «in my head we could handle everything». 144–148 BPM, Drop 61,8 s (verificado con la letra: «Everything on fire» a 60,8–61,6 s).
+- Descartadas: «Cute Kids» (Happy Face Music, 152 BPM, drop 11,49 s; encaja pero no es famosa), Openverse/Audius (resubidas de licencia dudosa o sin fama).
+- ⚠️ Canciones con derechos: en TikTok/Reels, elegir la MISMA canción desde la biblioteca de sonidos de la app; para anuncios pagados, música con licencia.
 
-## Revisión
-- Golpe de la canción en el corte del showcase: ±0,05 s en los 3 (bajón y entrada a −9/−10 dB).
-- Sin cuadros negros. La portada (cuadro 0) muestra el gancho entero (arreglado en la app v5.21.1).
+## Información técnica
+**Pipeline**
+1. Clips de Drive: `mcp__Google_Drive__download_file_content` guarda el mp4 en disco (no pasa por el contexto).
+2. Chromium de pruebas no decodifica H.264 → clip a VP9 WebM: `ffmpeg -c:v libvpx-vp9 -crf 18 -b:v 0 -g 15 …`.
+   **`-g 15` (fotograma clave cada 0,5 s) es clave**: sin él, la exportación rápida busca cuadros muy lento y la app cae sola al modo
+   tiempo real (límite: previsto > duración×2,5 + 8 s). Con `-g 15` los 3 salieron en modo rápido.
+3. Canción a WAV 44,1 kHz; `guardarCancionEnLib(blob, nombre, dur, drop)`; la app pone el Drop al empezar el showcase.
+4. `crearProyecto` + sustituir `P.segs` con [gancho, cuerpo, showcase×2] (ini/fin en segundos del clip), `V521.ajustarAlRitmo(0)`,
+   quitar `trans`, textos en `P.texts`, `#btn-exportar`.
+5. El navegador exporta H.264 + Opus; se pasa a AAC sin recodificar el video: `ffmpeg -c:v copy -c:a aac -b:a 192k -movflags +faststart`.
+6. Uso: `SOLO=2 node firmo/scripts/editar_con_editor.js <carpeta web> <salida>` repite un solo video.
 
-## Siguiente paso recomendado
-Publicar los 3 (A/B de gancho y canción) y comparar retención a 3 s y clics al perfil a las 48 h.
+**Cortes elegidos (segundos del clip original)**: v1 gancho 0–4,0 · cuerpo 4,4–9,6 · showcase 10,2–11,6 y 11,8–14,6.
+v2 gancho 0–4,2 · cuerpo 5,0–10,4 · showcase 10,8–11,9 y 12,0–14,8. v3 gancho 0–4,2 · cuerpo 4,4–7,0 · showcase 7,0–8,0 y 8,1–10,0.
+Clips: 480×854, 30 fps, h264+aac, sin voz (v1 15,0 s; v2 15,0 s; v3 10,0 s). Misma estructura: plano general sentándolo → primer plano del baño.
+
+**Búsqueda de música (hechos medidos)**
+- vidIQ `tiktok_trending_sound_search` (5 créditos/llamada): ranking por popularidad o por nicho (`query`).
+- SoundCloud con `yt-dlp "scsearch8:consulta"` funciona desde la nube; las subidas oficiales de artistas suelen tener **DRM** («This video is DRM protected»): usar otra subida del mismo tema.
+- YouTube: bloquea servidores en la nube («Sign in to confirm you're not a bot»); no se salta. Para YouTube, el servidor de casa (Tailscale) de la app.
+- Openverse (CC0/CC-BY) y Audius: libres/gratis, pero casi nada famoso.
+- BPM y Drop: librosa (`beat_track`, energía RMS por 0,1 s) + letra con Whisper (Cloudflare `@cf/openai/whisper` primero; faster-whisper local de respaldo,
+  pasando el audio ya cargado con `librosa.load(..., sr=16000)` porque `av.open` falla con `metadata_errors` en este entorno).
+- La biblioteca de canciones del editor vive solo en el iPhone (IndexedDB): la sincronización sube moldes, textos y publicaciones, no el audio.
+  `video-nube` (biblioteca musical) y `musica/` del repo están vacías.
+
+**Revisión (skill `video-claude`)**: `ver_video.py --sin-voz`: 393/398/282 cuadros a 30 fps, sin silencios, sin cuadros negros.
+Golpe de la canción dentro de ±0,05 s del corte al showcase. Hojas de 1 fps con MM:SS para ver texto y cortes.
+
+**App v5.21.1**: `animarCapa`: un texto sin animación que empieza en 0 (o termina con el video) ya no hace fundido, para que la portada lo muestre.
+
+## Siguiente paso
+Subir los 3 (A/B de gancho y canción) y comparar retención a 3 s y clics al perfil a las 48 h.
+Sanmi va a pasar videos de referencia para entrenar el estilo: guardar cada análisis en `firmo/notas/` y en Obsidian.
