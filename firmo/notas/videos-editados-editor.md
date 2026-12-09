@@ -93,3 +93,14 @@ Medidas con librosa + Whisper palabra a palabra (no se usan en ningún video tod
 | Golden Hour – JVKE | ~89 | 230 s | estribillo «She's got glitter for skin» a los ~35,6 s; «golden hour» ~54 s | Cálida y soñadora, famosa; la letra habla de pareja («love of my life»). Encaja mejor con primerizo (ternura) que con los demás. |
 | Can't Help Falling in Love – Elvis | ~103 (balada lenta) | 179 s | «I can't help falling in love with you» a los ~21–31 s | La más tierna de todas, pero sin drop ni subida de energía: arriesgada para retención en 13 s. |
 Pistas guardadas solo en el scratchpad de la sesión (los .wav pesan 30–40 MB); el original está en Drive.
+
+## Tiempos de lectura (9 dic 2026, noche) — pedido de Sanmi: «los textos se quitan muy rápido»
+Regla nueva del script: cada texto dura lo que se tarda en leer = máx(1,8 s; 0,5 s + palabras/3; 0,6 s + caracteres/15) + 0,3 s de margen. Cada texto ocupa exactamente una toma; la toma se ajusta con velocidad 0,55–1× para llegar a ese tiempo; si el ajuste al ritmo acorta una toma, el script la alarga.
+| Video | Duración | Tiempo de cada texto (s) | Velocidad de las tomas |
+|---|---|---|---|
+| 1 espalda | 16,9 s | 5,8 · 4,8 · 2,5 · 3,8 | 0,95 / 0,94 / 0,89 / 0,74 |
+| 2 sola | 18,6 s | 5,8 · 4,9 · 3,8 · 4,1 | 0,90 / 0,90 / 0,68 / 0,68 |
+| 3 primerizo | 14,0 s | 4,6 · 3,8 · 2,1 · 3,5 | 0,86 / 0,68 / 0,66 / 0,58 |
+| 4 prueba | 18,7 s | 5,0 · 4,8 · 4,8 · 4,1 | 1 / 1 / 0,55 / 0,68 |
+Antes los textos duraban 1,1–2,0 s en los cierres (a ~4 palabras/s: ilegible). Ahora ~2,4 palabras/s.
+Copy recortado (mismo mensaje) porque el clip 3 solo dura 10 s: video 3 y CTA del video 2.
