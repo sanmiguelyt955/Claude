@@ -24,7 +24,7 @@ const VIDEOS = [
   // gancho directo o indirecto según el caso; el giro siempre habla directo de lo que él va a ganar.
   // Sin promesas médicas ni «100 % seguro». Todos cierran con CTA al perfil. clip = qué clip de Drive usa (el 1 se usa dos veces).
   // cortes = 5 segundos del clip original (inicio, 3 cortes y final): cada texto dura lo que su toma, y cada toma se ajusta
-  // (velocidad 0,55–1×) para que el texto dure SIEMPRE lo que se tarda en leer (0,5 s + palabras/3 por segundo, +0,3 s de margen).
+  // (velocidad 0,55–1×) para que el texto dure SIEMPRE lo que se tarda en leer (0,4 s + palabras/3,2 por segundo, +0,1 s de margen).
   { n: 1, pub: 'espalda', clip: 1, cancion: 'sunrise', cortes: [0, 5.5, 10.0, 12.2, 15.0],
     textos: ['Si te duele la espalda cada vez que bañas a tu bebé, mira esto 😩', 'Deja de cargar todo su peso con un brazo mientras lo lavas', 'Tú solo lo lavas 🫧'], cta: 'Cuida tu espalda: más info en mi perfil 🔗' },
   { n: 2, pub: 'sola', clip: 2, cancion: 'countonme', cortes: [0, 5.2, 9.6, 12.2, 15.0],
@@ -36,9 +36,10 @@ const VIDEOS = [
   { n: 4, pub: 'se-para_PRUEBA-no-subir', clip: 1, cancion: 'imyours', cortes: [0, 5.0, 9.8, 12.2, 15.0],
     textos: ['Tu bebé ya se para… y bañarlo ya es una pelea 😅', 'Báñalo de pie, firme, y tú con las manos libres', 'Él disfruta de pie y tú ya no peleas por lavarlo 🥰'], cta: 'Tu bebé ya creció: más info en mi perfil 🔗' },
 ];
-// Tiempo mínimo para leer un texto: 0,5 s de reacción + 3 palabras por segundo (y nunca menos de 1,8 s), más 0,3 s de margen.
-const MARGEN = 0.3;
-const necesita = (t) => +(Math.max(1.8, 0.5 + t.trim().split(/\s+/).length / 3, 0.6 + [...t].length / 15) + MARGEN).toFixed(2);
+// Tiempo para leer un texto (calibrado con Sanmi, 9-dic): VEL_LECTURA palabras por segundo + 0,4 s de reacción, mínimo 1,8 s y +0,1 s de margen.
+// Ronda 1 (≈4 palabras/s en los cierres) fue muy rápido; ronda 2 (≈2,4 palabras/s) fue demasiado lento → ronda 3: 3,2.
+const VEL_LECTURA = 3.2, MARGEN = 0.1;
+const necesita = (t) => +(Math.max(1.8, 0.4 + t.trim().split(/\s+/).length / VEL_LECTURA, 0.5 + [...t].length / 20) + MARGEN).toFixed(2);
 for (const V of VIDEOS) {
   V.need = [...V.textos, V.cta || CTA].map(necesita);
   V.segs = ['gancho', 'cuerpo', 'showcase', 'showcase'].map((parte, k) => {
