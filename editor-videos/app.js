@@ -714,8 +714,9 @@ function animarCapa(L, t, texto) {
   const a = L.anim || '', sal = L.animSalida || '', letras = Array.from(texto);
   const dIn = a === 'maquina' ? clamp(letras.length * 0.045, 0.4, 1.6) : a ? 0.4 : 0.15, dOut = sal ? 0.3 : 0.1;
   // sin animación, un texto que empieza en el 0 o termina con el video se ve entero: el primer cuadro es la portada (el gancho debe leerse ya)
-  const pi = !a && L.start <= 0.01 ? 1 : clamp((t - L.start) / dIn, 0, 1);
-  const po = !sal && R.total && L.end >= R.total - 0.01 ? 1 : clamp((L.end - t) / dOut, 0, 1);
+  // «Sin animación» = el texto cambia de golpe (como en los anuncios de referencia): ni fundido de entrada ni de salida
+  const pi = !a ? 1 : clamp((t - L.start) / dIn, 0, 1);
+  const po = !sal ? 1 : clamp((L.end - t) / dOut, 0, 1);
   let alfa = a === 'maquina' ? 1 : a === 'pop' || a === 'rebote' || a === 'zoom' ? Math.min(1, pi * 3) : pi, esc = 1, dy = 0;
   if (a === 'pop') esc = 0.4 + 0.6 * easeOutBack(pi);
   if (a === 'zoom') esc = 1.6 - 0.6 * easeOutCubic(pi);
@@ -2357,7 +2358,7 @@ mostrar('inicio');
 requestAnimationFrame(cuadro);
 sincronizar(true);
 /* ---------- Actualizaciones desde la app (como las de PDFPresenter): versión visible, novedades y botón ---------- */
-const VERSION_APP = '5.21.1';
+const VERSION_APP = '5.21.2';
 const cmpVersion = (a, b) => { const x = String(a).split('.').map(Number), y = String(b).split('.').map(Number); for (let i = 0; i < 3; i++) { const d = (x[i] || 0) - (y[i] || 0); if (d) return d; } return 0; };
 let RELEASE = null;
 async function sha256(buf) { return [...new Uint8Array(await crypto.subtle.digest('SHA-256', buf))].map((b) => b.toString(16).padStart(2, '0')).join(''); }

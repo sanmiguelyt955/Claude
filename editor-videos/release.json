@@ -1,8 +1,8 @@
 {
-  "version": "5.21.1",
+  "version": "5.21.2",
   "fecha": "2026-12-09",
   "novedades": [
-    "El primer cuadro (la portada) ya muestra el texto del gancho entero, y el texto del final no se apaga en el último cuadro"
+    "Texto sin animación cambia de golpe (sin fundidos entre textos)"
   ],
   "archivos": {
     "index.html": {
@@ -14,8 +14,8 @@
       "bytes": 56478
     },
     "app.js": {
-      "sha256": "595aef88e299418637e3e95f0c0bd57ec7a686665ffd82167b0b932103054237",
-      "bytes": 197877
+      "sha256": "5b828fe4bec408d98ba2a0090a4255b61d32f0887ecebee51757f932fb766417",
+      "bytes": 197944
     },
     "extras.js": {
       "sha256": "a853d0e0eddc5d09f2e1916206fd80bd8a6b0edaffa5221add0f8850b0aa236f",
@@ -26,7 +26,7 @@
       "bytes": 9854
     },
     "sw.js": {
-      "sha256": "cae46d276ab2ef7fceb2bad071f866021cd46ea1bc7b715e70d30f9934999e2f",
+      "sha256": "dca86154c2b24fa3e552d10746c1e017ae63fde9080bb5f2bbcf51e619bec51a",
       "bytes": 2788
     },
     "manifest.webmanifest": {

@@ -74,9 +74,9 @@ const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split
     const T = info.total, sc = info.starts[info.k0], cu = info.starts[1], cta = +Math.max(sc + 1.3, T - 2).toFixed(2);
     const capas = [
       { text: V.textos[0], start: 0, end: cu, y: 20, size: 50, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' },
-      { text: V.textos[1], start: cu, end: sc, y: 20, size: 46, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'fade' },
-      { text: V.textos[2], start: sc, end: cta, y: 20, size: 54, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'pop' },
-      { text: V.cta || CTA, start: cta, end: T, y: 20, size: 46, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: 'subir' },
+      { text: V.textos[1], start: cu, end: sc, y: 20, size: 46, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' },
+      { text: V.textos[2], start: sc, end: cta, y: 20, size: 54, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' },
+      { text: V.cta || CTA, start: cta, end: T, y: 20, size: 46, estilo: 'contorno', color: '#ffffff', colorContorno: '#000000', anim: '' },
     ];
     await ev(async (capas) => {
       const { P } = window.__ev;
