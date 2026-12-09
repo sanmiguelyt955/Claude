@@ -72,3 +72,16 @@ Golpe de la canción dentro de ±0,05 s del corte al showcase. Hojas de 1 fps co
 ## Siguiente paso
 Subir los 3 (A/B de gancho y canción) y comparar retención a 3 s y clics al perfil a las 48 h.
 Sanmi va a pasar videos de referencia para entrenar el estilo: guardar cada análisis en `firmo/notas/` y en Obsidian.
+
+
+## Versión 9 dic 2026 (noche): canciones con mood tierno (reparto aprobado por Sanmi)
+| Video | Canción | Drop (estribillo en el producto) | Verificado |
+|---|---|---|---|
+| Firmo_1_espalda | Here Comes the Sun (cover, Monterey Collective) | 14.35 s → «Here comes the sun» a los 8.9–11.0 s del video | Whisper palabra a palabra; pista normalizada a -14 LUFS porque sonaba 10 dB más bajo |
+| Firmo_2_sola | Count On Me – Bruno Mars (pista que Sanmi exportó desde su app v5.22) | 38.06 s → «You can count on me» a los 9.0–11.2 s | Whisper |
+| Firmo_3_primerizo | Everything On Fire – Maia Toakley | 61.8 s | sin cambios |
+| Firmo_4_se-para_PRUEBA-no-subir | I'm Yours – Jason Mraz | 39.36 s → «I won't hesitate» a los 8.8–10.3 s | Whisper |
+
+- El 4 repite el clip del 1: **solo prueba, no se sube** (las redes detectan videos repetidos).
+- Revisión: todos los cuadros a 30 fps (12 cambios de texto, todos instantáneos) y volumen cada 1000 ms.
+- Derechos: al subir, quitar volumen y añadir la misma canción desde la biblioteca de TikTok/Reels.
