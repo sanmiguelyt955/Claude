@@ -104,3 +104,12 @@ Regla nueva del script: cada texto dura lo que se tarda en leer = máx(1,8 s; 0,
 | 4 prueba | 18,7 s | 5,0 · 4,8 · 4,8 · 4,1 | 1 / 1 / 0,55 / 0,68 |
 Antes los textos duraban 1,1–2,0 s en los cierres (a ~4 palabras/s: ilegible). Ahora ~2,4 palabras/s.
 Copy recortado (mismo mensaje) porque el clip 3 solo dura 10 s: video 3 y CTA del video 2.
+
+## Calibración de lectura, ronda 3 (9 dic 2026) — «ahora te pasaste de tiempo»
+Ronda 1: ~4 palabras/s en los cierres → muy rápido. Ronda 2: ~2,4 palabras/s → demasiado lento. Ronda 3 (actual): 3,2 palabras/s + 0,4 s de reacción + 0,1 s de margen (mínimo 1,8 s) → los textos duran ~2,0–2,9 palabras/s de pantalla. Un solo parámetro: `VEL_LECTURA` en `firmo/scripts/editar_con_editor.js`. Si Sanmi la siente lenta/rápida, se mueve ese número (3,6 = más rápido, 2,8 = más lento).
+| Video | Duración | Texto 1 · 2 · 3 · cierre (s) |
+|---|---|---|
+| 1 espalda | 15,4 s | 5,5 · 4,5 · 2,1 · 3,3 |
+| 2 sola | 16,6 s | 5,2 · 4,4 · 3,3 · 3,7 |
+| 3 primerizo | 12,3 s | 4,0 · 3,3 · 2,0 · 3,0 |
+| 4 prueba | 17,8 s | 5,0 · 4,8 · 4,4 · 3,6 |
