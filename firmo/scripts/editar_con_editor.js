@@ -9,8 +9,12 @@ const [DAT, SAL] = process.argv.slice(2);
 // Canciones: primero famosas (tendencia TikTok, vidIQ 24-nov→7-dic) y solo si encajan con la emoción (miedo → alivio → alegría).
 // drop = segundo donde entra el estribillo; la app lo pone al empezar el showcase.
 const CANCIONES = {
-  boomclap: { archivo: 'boomclap.wav', nombre: 'Boom Clap – Charli XCX', dur: 169.3, drop: 34.6 },   // n.º 1 en TikTok: alegre, amor
-  fire: { archivo: 'fire.wav', nombre: 'Everything On Fire – Maia Toakley', dur: 227.8, drop: 61.8 }, // n.º 1 en el nicho bebés: ternura
+  // Regla de Sanmi (9-dic): famosa + la emoción de compra + ambientada al mundo bebé (mood tierno). Drop = golpe del estribillo
+  // medido con Whisper (palabra a palabra) + rejilla de golpes de librosa. Reparto aprobado por Sanmi.
+  fire: { archivo: 'fire.wav', nombre: 'Everything On Fire – Maia Toakley', dur: 227.8, drop: 61.8 },   // tendencia n.º 1 en montajes de bebés (vidIQ)
+  countonme: { archivo: 'countonme.wav', nombre: 'Count On Me – Bruno Mars', dur: 199.69, drop: 38.06 }, // 89 BPM; «count on me» cae en el producto (pista que exportó Sanmi)
+  sunrise: { archivo: 'sunrise.wav', nombre: 'Here Comes the Sun – The Beatles (cover)', dur: 176.43, drop: 14.35 }, // 136 BPM; «Here comes the sun» = dolor → alivio
+  imyours: { archivo: 'imyours.wav', nombre: "I'm Yours – Jason Mraz", dur: 243.02, drop: 39.36 },        // 152 BPM; «I won't hesitate no more» en el producto
 };
 
 const CTA = 'Más info en mi perfil 🔗';
@@ -19,13 +23,14 @@ const VIDEOS = [
   // 4 públicos de Sanmi (9-dic-2026), en su orden. Texto en 2.ª persona (tú/tu/te) y en BENEFICIOS para quien ve el video:
   // gancho directo o indirecto según el caso; el giro siempre habla directo de lo que él va a ganar.
   // Sin promesas médicas ni «100 % seguro». Todos cierran con CTA al perfil. clip = qué clip de Drive usa (el 1 se usa dos veces).
-  { n: 1, pub: 'espalda', clip: 1, cancion: 'fire', segs: [['gancho', 0.0, 4.0], ['cuerpo', 4.4, 9.6], ['showcase', 10.2, 11.6], ['showcase', 11.8, 14.6]],
+  { n: 1, pub: 'espalda', clip: 1, cancion: 'sunrise', segs: [['gancho', 0.0, 4.0], ['cuerpo', 4.4, 9.6], ['showcase', 10.2, 11.6], ['showcase', 11.8, 14.6]],
     textos: ['Si te duele la espalda cada vez que bañas a tu bebé, mira esto 😩', 'Deja de cargar todo su peso con un brazo mientras lo lavas', 'Tú solo lo lavas 🫧'], cta: 'Cuida tu espalda: más info en mi perfil 🔗' },
-  { n: 2, pub: 'sola', clip: 2, cancion: 'boomclap', segs: [['gancho', 0.0, 4.2], ['cuerpo', 5.0, 10.4], ['showcase', 10.8, 11.9], ['showcase', 12.0, 14.8]],
+  { n: 2, pub: 'sola', clip: 2, cancion: 'countonme', segs: [['gancho', 0.0, 4.2], ['cuerpo', 5.0, 10.4], ['showcase', 10.8, 11.9], ['showcase', 12.0, 14.8]],
     textos: ['Si bañas a tu bebé tú sola, esto te va a salvar el baño 🙌', 'Ya no lo sostienes con un brazo: tus dos manos quedan libres', 'Tú lo lavas tranquila y él lo disfruta 🥰'], cta: 'Consigue tus dos manos libres: más info en mi perfil 🔗' },
   { n: 3, pub: 'primerizo', clip: 3, cancion: 'fire', segs: [['gancho', 0.0, 4.2], ['cuerpo', 4.4, 7.0], ['showcase', 7.0, 8.0], ['showcase', 8.1, 10.0]],
     textos: ['Nadie avisa a las mamás primerizas del miedo de bañar a un bebé 😮‍💨', 'Tú lo pones aquí, él queda firme y tú por fin respiras', 'Disfruta el baño en vez de sufrirlo 🥰'], cta: 'Tu primer baño con menos miedo: más info en mi perfil 🔗' },
-  { n: 4, pub: 'se-para', clip: 1, cancion: 'boomclap', segs: [['gancho', 0.0, 4.0], ['cuerpo', 4.4, 9.6], ['showcase', 10.2, 11.6], ['showcase', 11.8, 14.6]],
+  // El 4 repite el clip 1: SOLO PRUEBA, no se sube (el algoritmo detecta videos repetidos).
+  { n: 4, pub: 'se-para_PRUEBA-no-subir', clip: 1, cancion: 'imyours', segs: [['gancho', 0.0, 4.0], ['cuerpo', 4.4, 9.6], ['showcase', 10.2, 11.6], ['showcase', 11.8, 14.6]],
     textos: ['Tu bebé ya se para… y bañarlo ya es una pelea 😅', 'Báñalo de pie, firme, y tú con las manos libres', 'Él disfruta de pie y tú ya no peleas por lavarlo 🥰'], cta: 'Tu bebé ya creció: más info en mi perfil 🔗' },
 ];
 
