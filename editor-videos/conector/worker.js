@@ -165,7 +165,82 @@ const TOOLS = [
   { name: 'guardar_texto', description: 'Guarda un texto en la biblioteca de textos (para reutilizarlo en la app).', inputSchema: { type: 'object', required: ['texto'], properties: { texto: { type: 'string' } } } },
   { name: 'borrar_texto', description: 'Quita un texto de la biblioteca.', inputSchema: { type: 'object', required: ['texto'], properties: { texto: { type: 'string' } } } },
 ];
+const TOOLS_VIDEO = [
+  { name: 'apimart_editar_video', description: 'Edita un video YA HECHO con Wan 2.7 en APIMART (lo que Sanmi hacía a mano en el Playground): cambia el producto, el fondo, la ropa o el estilo dejando igual el resto. El video de referencia debe ser un enlace https público de 2 a 10 s (mp4 o mov, hasta 100 MB); acepta hasta 4 fotos del producto. CUESTA DINERO (≈ 0,07 USD por segundo en 720P, ≈ 0,11 en 1080P): sin «confirmo_gasto: true» solo devuelve el precio y NO genera nada. Pide siempre el visto bueno de Sanmi antes de confirmar. Devuelve un task_id: consulta el resultado con apimart_ver_tarea.', inputSchema: { type: 'object', required: ['video_url', 'prompt'], properties: {
+    video_url: { type: 'string', description: 'Enlace https público al video de referencia (2–10 s).' },
+    prompt: { type: 'string', description: 'Qué cambiar, en una instrucción. Ej.: «Cambia el asiento de baño gris de todo el video por el producto de la imagen uno. Mantén el resto igual.»' },
+    imagenes: { type: 'array', items: { type: 'string' }, description: 'Hasta 4 fotos https del producto (limpias, sin letras). La primera es «la imagen uno».' },
+    resolucion: { type: 'string', enum: ['720P', '1080P'], description: 'Por defecto 720P (más barato).' },
+    duracion: { type: 'number', description: '0 = todo el video (por defecto) o de 2 a 10 s tomados desde el inicio.' },
+    formato: { type: 'string', enum: ['16:9', '9:16', '1:1', '4:3', '3:4'], description: 'Si se omite, igual que el video de entrada.' },
+    audio: { type: 'string', enum: ['original', 'regenerar'], description: 'original = conserva el sonido del video; regenerar (por defecto) = APIMART crea sonido nuevo.' },
+    negativo: { type: 'string', description: 'Lo que NO debe aparecer (hasta 500 letras).' },
+    semilla: { type: 'number', description: 'Mismo número = resultado parecido (útil para repetir).' },
+    confirmo_gasto: { type: 'boolean', description: 'true SOLO después de que Sanmi aprobó el precio.' },
+  } } },
+  { name: 'apimart_ver_tarea', description: 'Consulta una edición de APIMART por su task_id. Devuelve en_proceso, listo (con el enlace del video, válido 72 horas) o fallo. Suele tardar 4–5 minutos; no consultes más de una vez cada 30 s.', inputSchema: { type: 'object', required: ['task_id'], properties: { task_id: { type: 'string' } } } },
+];
 const INSTRUCCIONES = 'Conector del «Editor de videos» de Sanmi (app web en su iPhone). Aquí se guardan los MOLDES: plantillas de video vertical 720×1280. Un molde tiene una «estructura» (partes gancho → cuerpo → showcase con su duración, velocidad y zoom), textos y comentarios que aparecen en segundos concretos, zonas tapadas, el volumen del audio original y el de la canción. En la app se usa con «Usar molde»: se eligen clips para cada parte y luego «Multiplicar» crea muchos videos sin repetir combinación. El drop de la canción cae al empezar el primer showcase. Usa «||» dentro de un texto para variantes (video 1 usa la primera, video 2 la segunda…). Después de crear o cambiar algo, dile a Sanmi que toque «Sincronizar ahora» en la app (Ajustes → Conexiones).';
+
+/* ---------- APIMART: editar video con Wan 2.7 (video de referencia + fotos del producto) ----------
+ * Es lo que Sanmi hacía a mano en el Playground: cambiar el producto, el fondo, la ropa… de un video ya hecho.
+ * Documentación: https://docs.apimart.ai/en/api-reference/videos/wan2.7-videoedit/generation
+ * La llave es el secreto APIMART_API_KEY del Worker (wrangler secret put APIMART_API_KEY). Nunca va en este archivo.
+ * Límites de APIMART: el video de entrada dura de 2 a 10 s (mp4 o mov, hasta 100 MB) y hasta 4 fotos de referencia.
+ * El enlace del resultado dura 72 horas: hay que bajarlo o copiarlo a Drive/R2 antes. */
+const APIMART = 'https://api.apimart.ai';
+const PRECIO_SEG = { '720P': 0.0664, '1080P': 0.1096 }; // dólares por segundo (nivel Gold, lista de APIMART)
+const esHttps = (u) => { try { return new URL(String(u)).protocol === 'https:'; } catch { return false; } };
+
+/** Valida lo que pidió Claude y arma el cuerpo exacto que APIMART espera. Lanza Error con un mensaje claro si algo no cuadra. */
+function armarPedidoEdicion(a) {
+  if (!esHttps(a.video_url)) throw new Error('«video_url» debe ser un enlace https público al video de referencia (mp4 o mov, de 2 a 10 s, hasta 100 MB).');
+  const fotos = (Array.isArray(a.imagenes) ? a.imagenes : []).map(String);
+  if (fotos.length > 4) throw new Error('APIMART acepta hasta 4 fotos de referencia.');
+  if (fotos.some((u) => !esHttps(u))) throw new Error('Cada foto de «imagenes» debe ser un enlace https público.');
+  const prompt = String(a.prompt || '').trim();
+  if (prompt.length > 5000) throw new Error('El prompt pasa de 5000 letras.');
+  const resolucion = String(a.resolucion || '720P').toUpperCase();
+  if (!PRECIO_SEG[resolucion]) throw new Error('«resolucion» es 720P o 1080P.');
+  const duracion = a.duracion == null ? 0 : Math.round(Number(a.duracion));
+  if (!(duracion === 0 || (duracion >= 2 && duracion <= 10))) throw new Error('«duracion» es 0 (todo el video) o un número de 2 a 10 segundos.');
+  const cuerpo = { model: 'wan2.7-videoedit', video_urls: [String(a.video_url)], resolution: resolucion, duration: duracion, watermark: false };
+  if (prompt) cuerpo.prompt = prompt;
+  if (fotos.length) cuerpo.image_urls = fotos;
+  if (a.negativo) cuerpo.negative_prompt = String(a.negativo).slice(0, 500);
+  if (['16:9', '9:16', '1:1', '4:3', '3:4'].includes(a.formato)) cuerpo.size = a.formato;
+  if (a.semilla != null && Number.isInteger(Number(a.semilla)) && Number(a.semilla) >= 0) cuerpo.seed = Number(a.semilla);
+  cuerpo.metadata = { audio_setting: a.audio === 'original' ? 'origin' : 'auto' };
+  return cuerpo;
+}
+/** Precio estimado: se cobra por segundo del resultado. Si la duración es 0 (todo el video) se calcula con el máximo, 10 s. */
+const precioEdicion = (cuerpo) => +(((cuerpo.duration || 10)) * PRECIO_SEG[cuerpo.resolution]).toFixed(2);
+
+async function apimart(env, metodo, ruta, cuerpo) {
+  if (!env.APIMART_API_KEY) throw new Error('Falta el secreto APIMART_API_KEY en el Worker. Se agrega con: wrangler secret put APIMART_API_KEY');
+  const r = await fetch(APIMART + ruta, { method: metodo, headers: { authorization: 'Bearer ' + env.APIMART_API_KEY, 'content-type': 'application/json' }, body: cuerpo ? JSON.stringify(cuerpo) : undefined });
+  const t = await r.text(); let j = null; try { j = JSON.parse(t); } catch { /* texto plano */ }
+  if (!r.ok) throw new Error(`APIMART respondió ${r.status}: ${(j?.error?.message || j?.message || t).toString().slice(0, 300)}`);
+  return j;
+}
+/** Manda la edición. Devuelve el task_id con el que se consulta el resultado. */
+async function enviarEdicion(env, cuerpo) {
+  const j = await apimart(env, 'POST', '/v1/videos/generations', cuerpo);
+  const tarea = j?.data?.[0]?.task_id;
+  if (!tarea) throw new Error('APIMART no devolvió task_id: ' + JSON.stringify(j).slice(0, 200));
+  return tarea;
+}
+/** Estado normalizado de una tarea: {estado: 'en_proceso'|'listo'|'fallo', url?, error?} */
+async function consultarTarea(env, tarea) {
+  if (!/^[A-Za-z0-9_-]{4,120}$/.test(String(tarea))) throw new Error('«task_id» no válido.');
+  const t = (await apimart(env, 'GET', '/v1/tasks/' + tarea))?.data || {};
+  if (t.status === 'completed') {
+    const u = t.result?.videos?.[0]?.url; const url = Array.isArray(u) ? u[0] : u;
+    return url ? { estado: 'listo', url, nota: 'El enlace dura 72 horas: bájalo o cópialo antes.' } : { estado: 'fallo', error: 'Terminó pero no trae enlace de video.' };
+  }
+  if (t.status === 'failed') return { estado: 'fallo', error: t.error?.message || 'APIMART marcó la tarea como fallida.' };
+  return { estado: 'en_proceso', estado_apimart: t.status || 'desconocido', progreso: t.progress ?? null };
+}
 
 /* ---------- IA (Workers AI) ---------- */
 const MODELO_VISION = '@cf/mistralai/mistral-small-3.1-24b-instruct';
@@ -379,6 +454,13 @@ async function llamar(env, id, nombre, a) {
       delete d.borrados[tid]; await guardarDatos(env, d);
       return ok(id, 'Texto guardado en la biblioteca.');
     }
+    case 'apimart_editar_video': {
+      const cuerpo = armarPedidoEdicion(a), precio = precioEdicion(cuerpo);
+      if (a.confirmo_gasto !== true) return ok(id, { generado: false, precio_estimado_usd: precio, resolucion: cuerpo.resolution, segundos: cuerpo.duration || 'todo el video (se estima con 10 s)', aviso: 'No se generó nada. Pide el «sí» de Sanmi y vuelve a llamar con confirmo_gasto: true.', pedido: cuerpo });
+      const tarea = await enviarEdicion(env, cuerpo);
+      return ok(id, { generado: true, task_id: tarea, precio_estimado_usd: precio, siguiente: 'Espera unos 4–5 minutos y consulta con apimart_ver_tarea.' });
+    }
+    case 'apimart_ver_tarea': return ok(id, await consultarTarea(env, a.task_id));
     case 'borrar_texto': {
       const tid = 't:' + String(a.texto || '').trim(); d.textos = d.textos.filter((t) => t.id !== tid); d.borrados[tid] = ahora(); await guardarDatos(env, d);
       return ok(id, 'Texto quitado.');
@@ -441,7 +523,7 @@ export default {
     if (method === 'initialize') return json({ jsonrpc: '2.0', id, result: { protocolVersion: '2025-03-26', capabilities: { tools: {} }, serverInfo: { name: 'editor-videos', version: '1.0.0' }, instructions: INSTRUCCIONES } });
     if (method?.startsWith('notifications/')) return new Response(null, { status: 202 });
     if (method === 'ping') return json({ jsonrpc: '2.0', id, result: {} });
-    if (method === 'tools/list') return json({ jsonrpc: '2.0', id, result: { tools: [...TOOLS, ...TOOLS_PUB] } });
+    if (method === 'tools/list') return json({ jsonrpc: '2.0', id, result: { tools: [...TOOLS, ...TOOLS_PUB, ...TOOLS_VIDEO] } });
     if (method === 'tools/call') {
       try { return await llamar(env, id, params?.name || '', params?.arguments || {}); }
       catch (e) { return json({ jsonrpc: '2.0', id, result: { content: [{ type: 'text', text: 'Error: ' + e.message }], isError: true } }); }
@@ -450,4 +532,4 @@ export default {
   },
 };
 
-export { fusionar, limpiarMolde, coincidencia, sacarJSON, buscarAudio, isoASegundos, deHtml };
+export { armarPedidoEdicion, precioEdicion, enviarEdicion, consultarTarea, fusionar, limpiarMolde, coincidencia, sacarJSON, buscarAudio, isoASegundos, deHtml };

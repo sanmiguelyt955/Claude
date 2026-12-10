@@ -1,0 +1,61 @@
+// Prueba del conector: herramientas de APIMART (editar video con Wan 2.7). Sin red ni gasto: fetch simulado.
+import assert from 'node:assert/strict';
+import worker, { armarPedidoEdicion, precioEdicion } from '../conector/worker.js';
+
+const llamadas = [];
+globalThis.fetch = async (url, init = {}) => {
+  llamadas.push({ url: String(url), metodo: init.method, auth: init.headers?.authorization, cuerpo: init.body ? JSON.parse(init.body) : null });
+  if (String(url).endsWith('/v1/videos/generations')) return new Response(JSON.stringify({ code: 200, data: [{ status: 'submitted', task_id: 'task_abc123' }] }), { status: 200 });
+  if (String(url).endsWith('/v1/tasks/task_listo')) return new Response(JSON.stringify({ data: { status: 'completed', result: { videos: [{ url: ['https://cdn.apimart.ai/v.mp4'] }] } } }));
+  if (String(url).endsWith('/v1/tasks/task_corre')) return new Response(JSON.stringify({ data: { status: 'processing', progress: 40 } }));
+  if (String(url).endsWith('/v1/tasks/task_mal')) return new Response(JSON.stringify({ data: { status: 'failed', error: { message: 'contenido rechazado' } } }));
+  return new Response('{"error":{"message":"clave inválida"}}', { status: 401 });
+};
+const KV = { store: {}, async get(k) { return this.store[k] ?? null; }, async put(k, v) { this.store[k] = v; } };
+const env = { CLAVE: 'k', DATOS: KV, APIMART_API_KEY: 'sk-prueba' };
+const mcp = async (name, args, e = env) => {
+  const r = await worker.fetch(new Request('https://x/k/mcp', { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/call', params: { name, arguments: args } }) }), e, { waitUntil() {} });
+  const j = await r.json(); const t = j.result?.content?.[0]?.text ?? '';
+  return { j, texto: t, dato: (() => { try { return JSON.parse(t); } catch { return null; } })(), error: j.result?.isError };
+};
+const base = { video_url: 'https://pub.r2.dev/ref.mp4', prompt: 'Cambia el asiento gris por el producto de la imagen uno', imagenes: ['https://pub.r2.dev/asiento.png'] };
+
+// 1) las herramientas aparecen
+const lista = await (await worker.fetch(new Request('https://x/k/mcp', { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/list' }) }), env, { waitUntil() {} })).json();
+const nombres = lista.result.tools.map((t) => t.name);
+assert(nombres.includes('apimart_editar_video') && nombres.includes('apimart_ver_tarea'));
+
+// 2) el cuerpo cumple lo que pide APIMART
+const c = armarPedidoEdicion({ ...base, audio: 'original', formato: '9:16' });
+assert.equal(c.model, 'wan2.7-videoedit'); assert.deepEqual(c.video_urls, [base.video_url]); assert.deepEqual(c.image_urls, base.imagenes);
+assert.equal(c.resolution, '720P'); assert.equal(c.duration, 0); assert.equal(c.watermark, false); assert.equal(c.size, '9:16'); assert.equal(c.metadata.audio_setting, 'origin');
+assert.equal(precioEdicion(c), 0.66); assert.equal(precioEdicion({ ...c, resolution: '1080P', duration: 5 }), 0.55);
+
+// 3) validaciones
+for (const mal of [{ ...base, video_url: 'http://x/a.mp4' }, { ...base, imagenes: ['a', 'b', 'c', 'd', 'e'].map((x) => 'https://x/' + x) }, { ...base, imagenes: ['ftp://x/a.png'] }, { ...base, resolucion: '4K' }, { ...base, duracion: 15 }])
+  assert.throws(() => armarPedidoEdicion(mal));
+
+// 4) SIN confirmar el gasto no se llama a APIMART
+let r = await mcp('apimart_editar_video', base);
+assert.equal(r.dato.generado, false); assert.equal(r.dato.precio_estimado_usd, 0.66); assert.equal(llamadas.length, 0);
+
+// 5) con confirmación sí: POST con la llave del Worker y el cuerpo correcto
+r = await mcp('apimart_editar_video', { ...base, confirmo_gasto: true });
+assert.equal(r.dato.generado, true); assert.equal(r.dato.task_id, 'task_abc123');
+assert.equal(llamadas.length, 1); assert.equal(llamadas[0].metodo, 'POST'); assert.equal(llamadas[0].auth, 'Bearer sk-prueba'); assert.equal(llamadas[0].cuerpo.model, 'wan2.7-videoedit');
+assert(!r.texto.includes('sk-prueba'), 'la llave no debe salir en la respuesta');
+
+// 6) consultar: listo, en proceso, fallo
+assert.deepEqual((await mcp('apimart_ver_tarea', { task_id: 'task_listo' })).dato.url, 'https://cdn.apimart.ai/v.mp4');
+assert.equal((await mcp('apimart_ver_tarea', { task_id: 'task_corre' })).dato.estado, 'en_proceso');
+const mal = (await mcp('apimart_ver_tarea', { task_id: 'task_mal' })).dato; assert.equal(mal.estado, 'fallo'); assert.match(mal.error, /rechazado/);
+assert((await mcp('apimart_ver_tarea', { task_id: '../etc' })).error);
+
+// 7) sin la llave, avisa claro y no llama
+llamadas.length = 0;
+r = await mcp('apimart_editar_video', { ...base, confirmo_gasto: true }, { CLAVE: 'k', DATOS: KV });
+assert(r.error && /APIMART_API_KEY/.test(r.texto)); assert.equal(llamadas.length, 0);
+
+// 8) error de APIMART con mensaje
+r = await mcp('apimart_ver_tarea', { task_id: 'task_otra' }); assert(r.error && /401/.test(r.texto));
+console.log('TODO BIEN: test_apimart');
