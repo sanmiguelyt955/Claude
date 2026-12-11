@@ -30,3 +30,8 @@
 - Los ejemplos de las lecciones son ejemplos, no reglas. Aplica psicología, marketing y neuromarketing
   (identificación, curiosidad, dolor → alivio, prueba social, novedad, lo concreto, emoción y cierre claro), sin
   promesas falsas ni presión engañosa.
+
+## Regla de Sanmi (11 dic 2026): ver videos SIEMPRE a 30 fps y 1000 ms
+
+- Siempre que Sanmi mande un video o pida verlo, usa la herramienta de video-claude (todos los cuadros a 30 fps, audio cada 1000 ms). Mira las hojas (cuadros con MM:SS), no solo la transcripción.
+- Si no alcanzas a mirar todas las hojas, di cuántas viste de cuántas y ofrece seguir.
