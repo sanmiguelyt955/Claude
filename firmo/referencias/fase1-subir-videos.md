@@ -28,3 +28,19 @@ Son ejemplos y método de un instructor, no reglas fijas.
 
 ## Cobertura honesta de esta revisión
 La herramienta analizó todos los cuadros (30 fps) y el volumen de cada segundo. Yo miré con mis ojos unas 14 hojas de contacto de las 123 (las de pantalla de celular y pizarra) y leí las 6 transcripciones completas. Volumen: sin cortes raros; los silencios <-45 dB son de 2 a 8 s en total por video.
+
+## Lo que se ve en las pantallas del celular (hojas de contacto, 30 fps)
+- **TikTok, pantalla de publicar:** «Añade una descripción», botones Hashtags/Mencionar, Ubicación, Aviso sobre el contenido y anuncios, Añadir enlace, quién puede verlo, **Más opciones**, Compartir en.
+- **TikTok, Más opciones (01:07–01:28 del video «Cómo subir»):** Permitir comentarios ON · Permitir reutilización ON · Contenido generado por IA OFF · Revisión automática de derechos de autor OFF · Búsqueda visual ON · Cargas en alta calidad ON · Guardar en el dispositivo ON · Guardar con marca de agua OFF · Limitar espectadores OFF.
+- **Instagram, Nuevo reel:** «Subir con la mayor calidad» ON (02:03–02:06), «Añadir etiqueta de IA» (toggle), «Traducir reel».
+- **Descripción de ejemplo tecleada (03:37–04:21):** «¿Qué opinas? 🎄🎅» + #navidad #regalosnavideño #navidadenfamilia; en TikTok y Instagram muestra cuántas publicaciones tiene cada hashtag al escribirlo.
+
+## Descripciones propuestas para Firmo (método: pregunta + emoji + palabra clave + 3–4 hashtags; sin link ni «cómpralo»)
+Los hashtags hay que comprobarlos en la app (que tengan publicaciones) antes de subir; yo no verifiqué sus cifras.
+
+| Video | Descripción |
+|---|---|
+| 1 · Espalda | ¿Tú también acabas con la espalda cargada al bañar a tu bebé? 😩🛁 #bañodebebe #mamaprimeriza #bebe |
+| 2 · Sola | ¿Bañas sola a tu bebé? ¿Cómo le haces con las dos manos libres? 🙌🛁 #bañodebebe #mamasolas #bebe |
+| 3 · Primerizo | Mamá primeriza, ¿a ti también te daba miedo bañarlo? 😮‍💨 #mamaprimeriza #bañodebebe #bebe |
+| 4 · Se para (solo prueba) | ¿Tu bebé ya se para en la bañera? 😅 #bañodebebe #bebe #mamaprimeriza |
