@@ -206,7 +206,7 @@ def oido(f, out, largo=False):
             if x['emocion']:
                 cuenta[x['emocion'][0][0]] = cuenta.get(x['emocion'][0][0], 0) + 1
         if pro:
-            lineas.append(f"EMOCIÓN por frase (la más probable): {cuenta}  [wav2vec2: solo neutral/alegre/enfadado/triste; es una estimación]")
+            lineas.append(f"EMOCIÓN por frase (wav2vec2, POCO FIABLE: solo 4 clases y tiende a «enfadado» con voz enérgica; en la prueba marcó enfadado una voz que oir describió como entusiasta): {cuenta}. Para emoción/tono usa oir por tramos de ≤30 s.")
             vel = sorted(pro, key=lambda x: -x['palabras_por_segundo'])[:3]
             fuer = sorted(pro, key=lambda x: -x['volumen_db'])[:3]
             lineas.append('  habla más rápida: ' + ', '.join(f"[{mmss(x['inicio'])}] {x['palabras_por_segundo']} p/s" for x in vel))
