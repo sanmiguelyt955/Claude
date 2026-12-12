@@ -23,3 +23,8 @@ Soltar el sistema y subir volumen: 3 videos distintos al día sin corregir; cuan
 
 ## Aviso sobre «250.000 visitas»
 En «250 a 4000 Visitas» la transcripción dice «250.000 visitas» (00:11 y 03:15). Sanmi lo escuchó: Marc dijo «250 a 1.000 visitas» tan rápido que se comió la «a» y suena a «250 mil». O sea, Whisper transcribió lo que sonó, y el sentido real es 250–1.000 (también lo confirman el título y la pizarra). Tras leer una cifra rara en una transcripción, comprobar con el contexto o con Sanmi antes de decidir quién se equivocó.
+
+## Aclaración: dos reglas de «2–3 días» y pilares solo desde 5.000
+- Regla de la cuenta (Introducción, 03:14): en los primeros 2–3 días, si TODOS los videos de una red tienen ≤300–400 vistas, crear otra cuenta de esa red. Si alguno despega, son los videos.
+- Regla del producto (Cuándo dejar un producto): viral (300–500 mil o más) pero sin ventas → 2–3 días más (6–9 videos) tras la semana (21 videos), y luego dejar el producto.
+- Pilares: solo con videos de 5.000+ vistas en esa red; se suben 3 hoy y 3 mañana y se compara. En el tramo 80–250 se segmenta mejor el texto (avatar y fondo solo como pista de contexto).
