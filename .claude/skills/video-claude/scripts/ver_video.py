@@ -12,12 +12,17 @@ Un solo comando hace todo en paralelo:
      y guarda cada estado de pantalla distinto en hojas 3x2 con su MM:SS.cc (para que Claude las lea con Read).
   2. Audio: volumen en dB y proporción de graves por segundo (1000 ms), para ver silencios, música y cortes.
   3. Voz: transcripción con tiempos por frase (nube primero; local de respaldo).
+  4. Oído (siempre, salvo --sin-oido): qué suena cada segundo (AST/AudioSet: música, voz, risa, aplausos…) y, por frase,
+     emoción, tono, variación de tono, volumen y velocidad del habla (wav2vec2). Modelos ABIERTOS en local
+     (escucha_local.py del repo): NUNCA la API de Gemini (a Sanmi le da siempre error de cuota).
 
 Uso:
   python3 -I ver_video.py VIDEO [VIDEO ...] [--salida CARPETA] [--umbral 0.05] [--modelo small] [--idioma es]
   python3 -I ver_video.py "https://drive.google.com/file/d/ID/view"     # Drive público: lo baja primero
 
-Salida por video (en CARPETA/<nombre>/): transcripcion.json y .txt, volumen.json, cambios.json, hojas/*.jpg, resumen.txt
+Salida por video (en CARPETA/<nombre>/): transcripcion.json y .txt, volumen.json, cambios.json, hojas/*.jpg,
+sonidos.json (qué suena cada segundo), prosodia.json (emoción/tono por frase), oido.txt, resumen.txt
+Solo el oído sobre videos ya procesados (no repite imagen ni Whisper):  --solo-oido
 """
 import argparse, json, os, re, subprocess, sys, urllib.request
 from concurrent.futures import ProcessPoolExecutor
@@ -171,15 +176,66 @@ def voz_local(f, modelo, idioma):
     return [{'i': round(s.start, 1), 'f': round(s.end, 1), 't': s.text.strip()} for s in segs]
 
 
+LIMITE_OIDO_S = 1500   # por encima, el oído local tarda mucho: se omite salvo --oido-largo
+
+
+def oido(f, out, largo=False):
+    """Oído local con modelos abiertos (sin Gemini): sonidos por segundo + emoción/tono por frase. Nunca rompe el flujo."""
+    try:
+        raiz = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), *(['..'] * 4)))
+        sys.path.insert(0, raiz)
+        import escucha_local as E
+        dur = float(subprocess.run(['ffprobe', '-v', 'error', '-show_entries', 'format=duration', '-of', 'csv=p=0', f],
+                                   capture_output=True, text=True).stdout.strip() or 0)
+        if dur > LIMITE_OIDO_S and not largo:
+            return f'oído: omitido (dura {dur:.0f} s > {LIMITE_OIDO_S} s; usa --oido-largo o preguntar_audio/oir por tramos)'
+        ev = E.eventos(f, dur)
+        json.dump(ev, open(os.path.join(out, 'sonidos.json'), 'w'), ensure_ascii=False)
+        tramos = E.resumen_eventos(ev)
+        segs = []
+        ruta = os.path.join(out, 'transcripcion.json')
+        if os.path.exists(ruta):
+            segs = [{'id': i, 'inicio': x['i'], 'fin': x['f'], 'texto': x['t']} for i, x in enumerate(json.load(open(ruta)))]
+        pro = E.prosodia(f, segs) if segs else []
+        json.dump(pro, open(os.path.join(out, 'prosodia.json'), 'w'), ensure_ascii=False)
+        lineas = ['SONIDOS (dominante por tramo, MM:SS):']
+        for t in tramos:
+            lineas.append(f"  [{mmss(t['inicio'])}–{mmss(t['fin'])}] {t['sonido']}")
+        cuenta = {}
+        for x in pro:
+            if x['emocion']:
+                cuenta[x['emocion'][0][0]] = cuenta.get(x['emocion'][0][0], 0) + 1
+        if pro:
+            lineas.append(f"EMOCIÓN por frase (la más probable): {cuenta}  [wav2vec2: solo neutral/alegre/enfadado/triste; es una estimación]")
+            vel = sorted(pro, key=lambda x: -x['palabras_por_segundo'])[:3]
+            fuer = sorted(pro, key=lambda x: -x['volumen_db'])[:3]
+            lineas.append('  habla más rápida: ' + ', '.join(f"[{mmss(x['inicio'])}] {x['palabras_por_segundo']} p/s" for x in vel))
+            lineas.append('  más fuerte: ' + ', '.join(f"[{mmss(x['inicio'])}] {x['volumen_db']} dB" for x in fuer))
+        open(os.path.join(out, 'oido.txt'), 'w').write('\n'.join(lineas) + '\n')
+        return f"oído: sonidos.json ({len(ev)} s), prosodia.json ({len(pro)} frases), oido.txt"
+    except Exception as e:  # noqa: BLE001  el oído es un extra: si falla, lo decimos y seguimos
+        return f'oído: no disponible ({type(e).__name__}: {str(e)[:120]})'
+
+
 def main():
     ap = argparse.ArgumentParser(description=__doc__, formatter_class=argparse.RawDescriptionHelpFormatter)
     ap.add_argument('videos', nargs='+'); ap.add_argument('--salida', default='vistos')
     ap.add_argument('--umbral', type=float, default=0.05, help='cuánto debe cambiar la pantalla para una imagen nueva en la hoja')
     ap.add_argument('--modelo', default='small'); ap.add_argument('--idioma', default='es')
     ap.add_argument('--sin-voz', action='store_true'); ap.add_argument('--local', action='store_true', help='no usar la nube')
+    ap.add_argument('--sin-oido', action='store_true', help='no correr el oído local (sonidos y emoción)')
+    ap.add_argument('--solo-oido', action='store_true', help='solo el oído, sobre videos ya procesados en --salida (no repite imagen ni Whisper)')
+    ap.add_argument('--oido-largo', action='store_true', help='forzar el oído en videos de más de 25 min')
     a = ap.parse_args()
     os.makedirs(a.salida, exist_ok=True)
     videos = [bajar(v, a.salida) if v.startswith('http') else v for v in a.videos]
+    if a.solo_oido:
+        for v in videos:
+            out = os.path.join(a.salida, os.path.splitext(os.path.basename(v))[0]); os.makedirs(out, exist_ok=True)
+            r = oido(v, out, a.oido_largo)
+            open(os.path.join(out, 'resumen.txt'), 'a').write(r + '\n')
+            print(f'== {v} → {out}\n  {r}', flush=True)
+        return
     with ProcessPoolExecutor(max_workers=3) as ex:
         tareas = []
         for v in videos:
@@ -188,6 +244,8 @@ def main():
                            + ([] if a.sin_voz else [ex.submit(voz, v, out, a.modelo, a.idioma, a.local)])))
         for v, out, fs in tareas:
             lineas = [x.result() for x in fs]
+            if not a.sin_oido:
+                lineas.append(oido(v, out, a.oido_largo))   # después de la voz: necesita la transcripción
             open(os.path.join(out, 'resumen.txt'), 'w').write('\n'.join(lineas) + '\n')
             print(f'== {v} → {out}\n  ' + '\n  '.join(lineas), flush=True)
 
