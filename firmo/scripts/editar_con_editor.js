@@ -38,12 +38,14 @@ const VIDEOS = [
   // TANDA 2 (12-dic-2026, Fase 1 de Marc: 3 videos distintos al día). Ningún archivo repetido: cada uno cambia clip + texto.
   // 5 = el público que faltaba (bebé que ya se para), ahora con su propio clip. 6 y 7 = versión 2 de los ganadores (Primerizo, Sola)
   // con la palabra clave al inicio del gancho («Mamá primeriza», «¿bañas sola?»), que es la corrección de Marc para 80–250 vistas.
+  // REGLA DE SANMI (12-dic): cada video nuevo lleva TEXTO NUEVO (gancho, giro, beneficio y CTA), distinto de todos los ya subidos
+  // y de los demás de la tanda, aunque sea el mismo público: son videos diferentes.
   { n: 5, pub: 'se-para', clip: 2, cancion: 'imyours',
-    textos: ['Tu bebé ya se para… y bañarlo ya es una pelea 😅', 'Báñalo de pie, firme, y tú con las manos libres', 'Él disfruta de pie y tú ya no peleas 🥰'], cta: 'Tu bebé ya creció: más info en mi perfil 🔗' },
+    textos: ['Si tu bebé ya no se queda quieto en la bañera, mira esto 😅', 'Se baña de pie, agarrado, y tú lo lavas sin perseguirlo', 'Se acabó la lucha del baño 🛁'], cta: 'Bañarlo vuelve a ser fácil: info en mi perfil 🔗' },
   { n: 6, pub: 'primerizo-v2', clip: 1, cancion: 'fire',
-    textos: ['Mamá primeriza: si te da miedo bañar a tu bebé, mira esto 😮‍💨', 'Aquí él queda firme y tú por fin respiras', 'Disfruta su baño en vez de sufrirlo 🥰'], cta: 'Tu primer baño sin miedo: más info en mi perfil 🔗' },
+    textos: ['Mamá primeriza, ¿te tiembla el pulso al bañar a tu bebé? 🥺', 'Lo sientas aquí, se sostiene solo y tú lo lavas con calma', 'Tu primer baño tranquilo 💗'], cta: 'Pierde el miedo al baño: info en mi perfil 🔗' },
   { n: 7, pub: 'sola-v2', clip: 3, cancion: 'countonme',
-    textos: ['Mamá, ¿bañas sola a tu bebé? Mira esto 🙌', 'Él queda firme y tus manos, libres', 'Lávalo tranquila 🥰'], cta: 'Manos libres: más info en mi perfil 🔗' },
+    textos: ['¿Te toca bañar sola a tu bebé cada noche? 🌙', 'Él en su asiento, tú con las dos manos', 'Bañarlo deja de ser una odisea ✨'], cta: 'Hazlo fácil tú sola: info en mi perfil 🔗' },
 ];
 // REGLA DE SANMI (9-dic): el video SIEMPRE dura lo mismo que el clip original (velocidad 1×, sin recortar ni alargar).
 // Lo que se ajusta es cuánto dura cada texto: se reparte la duración original entre los 4 textos según lo que cuesta leerlos
