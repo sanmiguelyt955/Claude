@@ -35,6 +35,15 @@ const VIDEOS = [
   // El 4 repite el clip 1: SOLO PRUEBA, no se sube (el algoritmo detecta videos repetidos).
   { n: 4, pub: 'se-para_PRUEBA-no-subir', clip: 1, cancion: 'imyours',
     textos: ['Tu bebé ya se para… y bañarlo ya es una pelea 😅', 'Báñalo de pie, firme, y tú con las manos libres', 'Él disfruta de pie y tú ya no peleas por lavarlo 🥰'], cta: 'Tu bebé ya creció: más info en mi perfil 🔗' },
+  // TANDA 2 (12-dic-2026, Fase 1 de Marc: 3 videos distintos al día). Ningún archivo repetido: cada uno cambia clip + texto.
+  // 5 = el público que faltaba (bebé que ya se para), ahora con su propio clip. 6 y 7 = versión 2 de los ganadores (Primerizo, Sola)
+  // con la palabra clave al inicio del gancho («Mamá primeriza», «¿bañas sola?»), que es la corrección de Marc para 80–250 vistas.
+  { n: 5, pub: 'se-para', clip: 2, cancion: 'imyours',
+    textos: ['Tu bebé ya se para… y bañarlo ya es una pelea 😅', 'Báñalo de pie, firme, y tú con las manos libres', 'Él disfruta de pie y tú ya no peleas 🥰'], cta: 'Tu bebé ya creció: más info en mi perfil 🔗' },
+  { n: 6, pub: 'primerizo-v2', clip: 1, cancion: 'fire',
+    textos: ['Mamá primeriza: si te da miedo bañar a tu bebé, mira esto 😮‍💨', 'Aquí él queda firme y tú por fin respiras', 'Disfruta su baño en vez de sufrirlo 🥰'], cta: 'Tu primer baño sin miedo: más info en mi perfil 🔗' },
+  { n: 7, pub: 'sola-v2', clip: 3, cancion: 'countonme',
+    textos: ['Mamá, ¿bañas sola a tu bebé? Mira esto 🙌', 'Él queda firme y tus manos, libres', 'Lávalo tranquila 🥰'], cta: 'Manos libres: más info en mi perfil 🔗' },
 ];
 // REGLA DE SANMI (9-dic): el video SIEMPRE dura lo mismo que el clip original (velocidad 1×, sin recortar ni alargar).
 // Lo que se ajusta es cuánto dura cada texto: se reparte la duración original entre los 4 textos según lo que cuesta leerlos
@@ -43,7 +52,7 @@ const VIDEOS = [
 const DUR_CLIP = { 1: 15.031, 2: 15.031, 3: 10.039 };
 // Ritmo: los textos entran y salen EN EL PULSO de la canción (la música no se toca). La rejilla de pulsos se ancla al Drop (= corte al showcase)
 // y usa el BPM medido en el audio de cada video exportado. Un texto que cae en el pulso se siente "parte de la música".
-const BPM = { 1: 136, 2: 89.1, 3: 99.4, 4: 152 };
+const BPM = { 1: 136, 2: 89.1, 3: 99.4, 4: 152, 5: 152, 6: 99.4, 7: 89.1 }; // BPM de la canción de cada video
 const pulso = (n, ancla) => { const per = 60 / BPM[n]; return { per, cerca: (t) => ancla + Math.round((t - ancla) / per) * per, arriba: (t) => ancla + Math.ceil((t - ancla) / per - 1e-6) * per }; };
 const VEL_VISTA = 4.2; // palabras/s con que se calcula cuánto se QUEDA visible cada texto (el hueco hasta el siguiente queda sin texto)
 const VEL_LECTURA = 3.4, REACCION = 0.3, MIN_TEXTO = 1.8, CIERRE_EXTRA = 1.8;
