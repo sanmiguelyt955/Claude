@@ -22,4 +22,4 @@ Soltar el sistema y subir volumen: 3 videos distintos al día sin corregir; cuan
 1 producto × 3 videos/día. Sin >5.000 vistas, o ~20.000 sin ventas, es «no funciona». Viral = más de 500.000. Ni viral ni vende: máximo 1 semana (21 videos). Viral sin ventas: pedir ideas y 2–3 días más (6–9 videos). Viral con 1–2 ventas o no viral pero vende: preguntar al mentor.
 
 ## Aviso sobre «250.000 visitas»
-En «250 a 4000 Visitas», Marc dice de verdad «250.000 visitas» (00:11 y 03:15): es un lapsus suyo, no un error de la transcripción. Por el título y la pizarra (250 A 1000 VISITAS) se refiere a 250–1.000.
+En «250 a 4000 Visitas» la transcripción dice «250.000 visitas» (00:11 y 03:15). Sanmi lo escuchó: Marc dijo «250 a 1.000 visitas» tan rápido que se comió la «a» y suena a «250 mil». O sea, Whisper transcribió lo que sonó, y el sentido real es 250–1.000 (también lo confirman el título y la pizarra). Tras leer una cifra rara en una transcripción, comprobar con el contexto o con Sanmi antes de decidir quién se equivocó.

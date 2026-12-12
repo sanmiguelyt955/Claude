@@ -179,7 +179,7 @@ def voz_local(f, modelo, idioma):
 LIMITE_OIDO_S = 1500   # por encima, el oído local tarda mucho: se omite salvo --oido-largo
 
 
-def oido(f, out, largo=False):
+def oido(f, out, largo=False, completo=False):
     """Oído local con modelos abiertos (sin Gemini): sonidos por segundo + emoción/tono por frase. Nunca rompe el flujo."""
     try:
         raiz = os.path.abspath(os.path.join(os.path.dirname(os.path.abspath(__file__)), *(['..'] * 4)))
@@ -189,16 +189,24 @@ def oido(f, out, largo=False):
                                    capture_output=True, text=True).stdout.strip() or 0)
         if dur > LIMITE_OIDO_S and not largo:
             return f'oído: omitido (dura {dur:.0f} s > {LIMITE_OIDO_S} s; usa --oido-largo o preguntar_audio/oir por tramos)'
-        ev = E.eventos(f, dur)
-        json.dump(ev, open(os.path.join(out, 'sonidos.json'), 'w'), ensure_ascii=False)
-        tramos = E.resumen_eventos(ev)
         segs = []
         ruta = os.path.join(out, 'transcripcion.json')
         if os.path.exists(ruta):
             segs = [{'id': i, 'inicio': x['i'], 'fin': x['f'], 'texto': x['t']} for i, x in enumerate(json.load(open(ruta)))]
+        habla = sum(x['fin'] - x['inicio'] for x in segs) / dur if dur else 0
+        if habla >= 0.90 and not completo:
+            # EXCEPCIÓN medida: en un video de voz sola el detector de sonidos (AST) cuesta ~1x la duración del video
+            # y solo responde «Speech». Se omite; el tono/velocidad por frase (rápido) sí se calcula.
+            ev, tramos = [], []
+            nota_ast = f'SONIDOS: omitidos (voz sola: hablan {habla:.0%} del tiempo; AST solo diría «Speech» y tarda ~1x la duración). Fuérzalo con --oido-completo.'
+        else:
+            ev = E.eventos(f, dur)
+            json.dump(ev, open(os.path.join(out, 'sonidos.json'), 'w'), ensure_ascii=False)
+            tramos = E.resumen_eventos(ev)
+            nota_ast = None
         pro = E.prosodia(f, segs) if segs else []
         json.dump(pro, open(os.path.join(out, 'prosodia.json'), 'w'), ensure_ascii=False)
-        lineas = ['SONIDOS (dominante por tramo, MM:SS):']
+        lineas = [nota_ast] if nota_ast else ['SONIDOS (dominante por tramo, MM:SS):']
         for t in tramos:
             lineas.append(f"  [{mmss(t['inicio'])}–{mmss(t['fin'])}] {t['sonido']}")
         cuenta = {}
@@ -212,7 +220,7 @@ def oido(f, out, largo=False):
             lineas.append('  habla más rápida: ' + ', '.join(f"[{mmss(x['inicio'])}] {x['palabras_por_segundo']} p/s" for x in vel))
             lineas.append('  más fuerte: ' + ', '.join(f"[{mmss(x['inicio'])}] {x['volumen_db']} dB" for x in fuer))
         open(os.path.join(out, 'oido.txt'), 'w').write('\n'.join(lineas) + '\n')
-        return f"oído: sonidos.json ({len(ev)} s), prosodia.json ({len(pro)} frases), oido.txt"
+        return f"oído: sonidos.json ({len(ev)} s{', omitido: voz sola' if nota_ast else ''}), prosodia.json ({len(pro)} frases), oido.txt"
     except Exception as e:  # noqa: BLE001  el oído es un extra: si falla, lo decimos y seguimos
         return f'oído: no disponible ({type(e).__name__}: {str(e)[:120]})'
 
@@ -226,13 +234,14 @@ def main():
     ap.add_argument('--sin-oido', action='store_true', help='no correr el oído local (sonidos y emoción)')
     ap.add_argument('--solo-oido', action='store_true', help='solo el oído, sobre videos ya procesados en --salida (no repite imagen ni Whisper)')
     ap.add_argument('--oido-largo', action='store_true', help='forzar el oído en videos de más de 25 min')
+    ap.add_argument('--oido-completo', action='store_true', help='correr también el detector de sonidos (AST) en videos de voz sola')
     a = ap.parse_args()
     os.makedirs(a.salida, exist_ok=True)
     videos = [bajar(v, a.salida) if v.startswith('http') else v for v in a.videos]
     if a.solo_oido:
         for v in videos:
             out = os.path.join(a.salida, os.path.splitext(os.path.basename(v))[0]); os.makedirs(out, exist_ok=True)
-            r = oido(v, out, a.oido_largo)
+            r = oido(v, out, a.oido_largo, a.oido_completo)
             open(os.path.join(out, 'resumen.txt'), 'a').write(r + '\n')
             print(f'== {v} → {out}\n  {r}', flush=True)
         return
@@ -245,7 +254,7 @@ def main():
         for v, out, fs in tareas:
             lineas = [x.result() for x in fs]
             if not a.sin_oido:
-                lineas.append(oido(v, out, a.oido_largo))   # después de la voz: necesita la transcripción
+                lineas.append(oido(v, out, a.oido_largo, a.oido_completo))   # después de la voz: necesita la transcripción
             open(os.path.join(out, 'resumen.txt'), 'w').write('\n'.join(lineas) + '\n')
             print(f'== {v} → {out}\n  ' + '\n  '.join(lineas), flush=True)
 

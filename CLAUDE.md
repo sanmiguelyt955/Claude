@@ -41,3 +41,9 @@
 - `ver_video.py` ya corre un paso de oído local (sonidos por segundo + tono/velocidad por frase). Para emoción, tono o énfasis usa `oir` (Gemma 4 E2B local) por tramos de ≤30 s; para sonidos concretos, `preguntar_audio`/`escuchar_audio`. Siempre que Sanmi lo pida, úsalas.
 - NO uses herramientas que dependan de la API de Gemini (conector `Gemini_Video`, carpeta `gemini-vision/`): a Sanmi siempre le da error de cuota.
 - La emoción de wav2vec2 (en `oido.txt`) es poco fiable (tiende a «enfadado»); contrástala con `oir`.
+
+## Herramientas: usar todas las que mejoren el trabajo, salvo Gemini (pedido de Sanmi, 12 dic 2026)
+
+- Implementa y usa toda herramienta que, estando segura de que mejora o completa el trabajo, no dependa de Gemini.
+- Si una tarda mucho para lo que aporta, haz excepciones y documenta en qué casos se usa (tabla en `.claude/skills/video-claude/references/ver-y-oir.md` §0c).
+- Una transcripción con una cifra rara puede ser Whisper oyendo mal una frase rápida (caso «250 a 1.000» → «250.000»): contrasta con el contexto antes de decir quién se equivocó.
