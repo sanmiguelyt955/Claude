@@ -318,6 +318,7 @@ def _eventos(p, meta):
         import escucha_local as E
         d = meta["duracion_segundos"]
         ev = E.eventos(p, d, paso=1.0 if d <= 600 else 2.0 if d <= 1800 else 5.0)
+    f.parent.mkdir(parents=True, exist_ok=True)   # oir/escuchar_audio pueden ser lo primero que se llama sobre un video
     f.write_text(json.dumps(ev, ensure_ascii=False), encoding="utf-8")
     return ev
 
@@ -603,6 +604,7 @@ def cargar_segmento(video_path, id=None, inicio=None, fin=None, fps=1.0, media_r
 
 def _guardar(p, nombre, datos):
     f = SALIDA / _id(p) / nombre
+    f.parent.mkdir(parents=True, exist_ok=True)
     f.write_text(json.dumps(datos, ensure_ascii=False, indent=1), encoding="utf-8")
 
 
