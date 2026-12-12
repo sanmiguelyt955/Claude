@@ -9,3 +9,9 @@ Versión completa y mantenida en Obsidian: `Proyectos/Editor de videos/Firmo - r
 | Espalda | 181 | 129 | 15 | 5,7 k | ~6,0 k |
 
 YouTube: 105,7 k vistas, 115 suscriptores, 998 me gusta, 123 compartidos. Instagram: 451 vistas, 0 seguidores, 0 toques en el enlace. TikTok: 0 seguidores, 11 me gusta. No hay tienda ni enlace todavía.
+
+## Lectura por prioridad (Instagram → Facebook → TikTok → YouTube)
+1. Instagram 194/137/129: tramo 80–250 → segmentar más el texto. Lo más urgente.
+2. Facebook: Primerizo 6.930 (pasa de 5.000: candidato a pilares); Sola 18 y Espalda 15 en 0–80.
+3. TikTok 141–181: tramo 80–250.
+4. YouTube 47,4 k / 50 k / 5,7 k: pilares, última prioridad.

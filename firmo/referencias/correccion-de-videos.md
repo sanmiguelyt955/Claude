@@ -28,3 +28,6 @@ En «250 a 4000 Visitas» la transcripción dice «250.000 visitas» (00:11 y 03
 - Regla de la cuenta (Introducción, 03:14): en los primeros 2–3 días, si TODOS los videos de una red tienen ≤300–400 vistas, crear otra cuenta de esa red. Si alguno despega, son los videos.
 - Regla del producto (Cuándo dejar un producto): viral (300–500 mil o más) pero sin ventas → 2–3 días más (6–9 videos) tras la semana (21 videos), y luego dejar el producto.
 - Pilares: solo con videos de 5.000+ vistas en esa red; se suben 3 hoy y 3 mañana y se compara. En el tramo 80–250 se segmenta mejor el texto (avatar y fondo solo como pista de contexto).
+
+## Prioridad de redes (Sanmi citando a Marc, 12 dic 2026)
+1. Instagram → 2. Facebook → 3. TikTok → 4. YouTube. YouTube puede vender más que TikTok según el producto. En los videos procesados solo aparece la parte de «250 a 4000» 02:37: Instagram y Facebook no capan el video reutilizado, TikTok sí y «últimamente no vende», YouTube tampoco capa.
