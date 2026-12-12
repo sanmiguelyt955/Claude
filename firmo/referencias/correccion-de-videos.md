@@ -1,0 +1,25 @@
+# Fase 1 · Corrección de videos según las vistas (curso de Marc)
+
+Resumen de los 7 videos de la carpeta de Drive «Fase 1 - Corrección de Videos» (vistos con video-claude: todos los cuadros a 30 fps, audio cada 1000 ms; 27 de 114 hojas miradas a ojo, el resto por la herramienta y un detector automático). Todo son **ejemplos del instructor, no reglas fijas**. La versión completa y mantenida está en Obsidian: `Proyectos/Editor de videos/Fase 1 - Corrección de videos según las vistas (curso de Marc).md`.
+
+## Flujo
+Generar → esperar 24 h → revisar lo de ayer → corregir → generar. Medir por plataforma.
+
+## Cuenta o videos
+Todos los videos de una cuenta en ~300–400 vistas durante 2–3 días → cuenta posiblemente limitada: crear cuenta nueva solo en esa red. Si algún video destaca, el problema son los videos.
+
+## Por tramo de vistas
+- 0–80: contenido reutilizado (TikTok más estricto), elementos prohibidos (fuego, sangre, armas, TV, doble sentido) o video de ≤5 s.
+- 80–250: público equivocado o calidad; segmentar con palabras clave en el texto y pistas en la imagen.
+- 250–1.000: se pierden en el segundo 0→1; cambiar solo el primer segundo (gancho, fondo, música, primera acción, avatar).
+- 1.000–5.000: ver en qué segundo cae la gente (1→2, 2→3, 3→4, 4→5) y cambiar solo ese tramo.
+- 5.000+: 6 pilares (texto, música, información, emoción/velocidad, avatar, fondo): 6 videos, un pilar distinto cada uno. El que sube vistas importa; si cambiar un pilar nunca mueve las vistas, dejar de cambiarlo. Si los 6 quedan ≤5.000, contenido nuevo. El ejemplo de la pizarra (música y avatar ganan) es hipotético.
+
+## Si te bloqueas
+Soltar el sistema y subir volumen: 3 videos distintos al día sin corregir; cuando uno funciona, empezar a cambiar cosas.
+
+## Cuándo dejar un producto
+1 producto × 3 videos/día. Sin >5.000 vistas, o ~20.000 sin ventas, es «no funciona». Viral = más de 500.000. Ni viral ni vende: máximo 1 semana (21 videos). Viral sin ventas: pedir ideas y 2–3 días más (6–9 videos). Viral con 1–2 ventas o no viral pero vende: preguntar al mentor.
+
+## Aviso de transcripción
+El video «250 a 4000 Visitas» sale transcrito como «250.000 visitas» (00:11 y 03:15); por el título y la pizarra es «250 a 1.000».
