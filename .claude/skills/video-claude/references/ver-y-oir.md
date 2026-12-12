@@ -120,3 +120,9 @@ Regla de Sanmi: usar TODAS las herramientas que mejoren el trabajo y no sean de 
 | Emoción de wav2vec2 | 4 clases, se sesga a «enfadado» | Incluida en la prosodia | NO fiarse; contrastar con `oir` |
 | Conector `Gemini_Video` y `gemini-vision/` | — | Error de cuota | NUNCA |
 Nota: la transcripción del conector (faster-whisper small) es peor que la de la nube; para texto usa siempre `ver_video.py`.
+
+### Cómo usar `oir` bien (lección del 12 dic 2026)
+- En videos largos NO le pases el video entero: calcula sonidos y transcripción local de todo y se acerca al corte de 900 s. Recorta el tramo a un wav corto (`ffmpeg -ss <inicio> -t 30 -i video -vn -ac 1 -ar 16000 tramo.wav`) y pásalo: ~10 s por consulta.
+- Haz preguntas abiertas («¿cómo suena su voz? ¿dónde enfatiza?»), sin dictarle las palabras: si las nombras, las repite como si las hubiera oído; con preguntas muy descriptivas a veces solo devuelve tu pregunta. Contrasta siempre con volumen por segundo, pausas y velocidad (palabras/s) medidos.
+- El detector de sonidos puede dar falsos positivos con la voz (ej. «oveja/balido» en una imitación).
+- Mientras el conector corra con el código viejo, crea antes `datos/vision/<id>/` (el id aparece en el error); el arreglo en `vision_local.py` aplica al reiniciarlo.
