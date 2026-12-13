@@ -28,6 +28,8 @@ El cierre de los videos dice «más info en mi perfil»: la tienda aún no exist
 ## Tanda 2 (13 dic 2026): videos 5, 6 y 7 (clips de Wan hechos por Sanmi)
 | Video | Canción (añádela desde la app con el original en 0) | Descripción |
 |---|---|---|
-| `Firmo_6_sola.mp4` | Count On Me | ¿Bañas sola a tu bebé todas las noches? Así cambió el baño 🙌🛁 #bañodebebe #mamasolas #bebe |
-| `Firmo_7_espalda.mp4` | Here Comes the Sun | ¿Te duele la espalda cada vez que bañas a tu bebé? 😣🛁 #bañodebebe #mamaprimeriza #bebe |
+| `Firmo_6_sola.mp4` | Golden Hour (JVKE) | ¿Bañas sola a tu bebé todas las noches? Así cambió el baño 🙌🛁 #bañodebebe #mamasolas #bebe |
+| `Firmo_7_espalda.mp4` | Can't Help Falling in Love (Elvis) | ¿Te duele la espalda cada vez que bañas a tu bebé? 😣🛁 #bañodebebe #mamaprimeriza #bebe |
 | `Firmo_5_se-para.mp4` | I'm Yours | ¿Tu bebé ya se para y no se queda quieto en el baño? 😅🛁 #bañodebebe #bebe #mamaprimeriza |
+
+Regla: cada video subido lleva una canción distinta de todos los ya subidos (tanda 1: Here Comes the Sun, Count On Me, Everything On Fire).

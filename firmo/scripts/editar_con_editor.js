@@ -14,6 +14,8 @@ const CANCIONES = {
   fire: { archivo: 'fire.wav', nombre: 'Everything On Fire – Maia Toakley', dur: 227.8, drop: 61.8 },   // tendencia n.º 1 en montajes de bebés (vidIQ)
   countonme: { archivo: 'countonme.wav', nombre: 'Count On Me – Bruno Mars', dur: 199.69, drop: 38.06 }, // 89 BPM; «count on me» cae en el producto (pista que exportó Sanmi)
   sunrise: { archivo: 'sunrise.wav', nombre: 'Here Comes the Sun – The Beatles (cover)', dur: 176.43, drop: 14.35 }, // 136 BPM; «Here comes the sun» = dolor → alivio
+  goldenhour: { archivo: 'goldenhour.wav', nombre: 'Golden Hour – JVKE', dur: 230.23, drop: 35.6 },   // ~89 BPM; estribillo «She's got glitter for skin» (pista que subió Sanmi)
+  cantfall: { archivo: 'cantfall.wav', nombre: "Can't Help Falling in Love – Elvis", dur: 179.19, drop: 21.0 }, // ~103 BPM; «I can't help falling in love with you» (pista que subió Sanmi)
   imyours: { archivo: 'imyours.wav', nombre: "I'm Yours – Jason Mraz", dur: 243.02, drop: 39.36 },        // 152 BPM; «I won't hesitate no more» en el producto
 };
 
@@ -38,14 +40,15 @@ const VIDEOS = [
   // TANDA 2 (12-dic-2026, Fase 1 de Marc: 3 videos distintos al día). Ningún archivo repetido: cada uno cambia clip + texto.
   // 5 = el público que faltaba (bebé que ya se para), ahora con su propio clip. 6 y 7 = versión 2 de los ganadores (Primerizo, Sola)
   // con la palabra clave al inicio del gancho («Mamá primeriza», «¿bañas sola?»), que es la corrección de Marc para 80–250 vistas.
+  // REGLA DE SANMI (13-dic): cada video subido lleva una CANCIÓN distinta de todos los ya subidos.
   // REGLA DE SANMI (12-dic): cada video nuevo lleva TEXTO NUEVO (gancho, giro, beneficio y CTA), distinto de todos los ya subidos.
   // TANDA 2 (13-dic): clips hechos por Sanmi en Wan (asiento rosa, sin textos). clip 4 = sola, 5 = espalda, 6 = se para.
   // c1 = segundo fijo del primer cambio de texto, donde el propio clip cambia de escena (antes → ahora, mamá se sienta).
   { n: 5, pub: 'se-para', clip: 6, cancion: 'imyours',
     textos: ['¿Terminas más mojada que tu bebé en cada baño? 😩', 'Él firme en su asiento, tú lo lavas sin empaparte 🙌', 'Puro baño feliz 😍'], cta: 'Bañarlo vuelve a ser fácil: info en mi perfil 🔗' },
-  { n: 6, pub: 'sola', clip: 4, cancion: 'countonme', c1: 2.93,
+  { n: 6, pub: 'sola', clip: 4, cancion: 'goldenhour', c1: 2.93,
     textos: ['Así bañabas a tu bebé tú sola… 😮‍💨', 'Y así lo bañas ahora 😍', 'Él parado y feliz, tú con las manos libres 🙌'], cta: 'Bañarlo sola ya es fácil: info en mi perfil 🔗' },
-  { n: 7, pub: 'espalda', clip: 5, cancion: 'sunrise', c1: 4.63,
+  { n: 7, pub: 'espalda', clip: 5, cancion: 'cantfall', c1: 4.63,
     textos: ['¿Te truena la espalda después de bañar a tu bebé? 😣', 'Él de pie y tú, sentada y tranquila 😌', 'Tu espalda descansa y él se ríe 😍'], cta: 'Tu espalda lo agradece: info en mi perfil 🔗' },
 ];
 // REGLA DE SANMI (9-dic): el video SIEMPRE dura lo mismo que el clip original (velocidad 1×, sin recortar ni alargar).
@@ -55,7 +58,7 @@ const VIDEOS = [
 const DUR_CLIP = { 1: 15.031, 2: 15.031, 3: 10.039, 4: 15.0, 5: 13.0, 6: 11.0 };
 // Ritmo: los textos entran y salen EN EL PULSO de la canción (la música no se toca). La rejilla de pulsos se ancla al Drop (= corte al showcase)
 // y usa el BPM medido en el audio de cada video exportado. Un texto que cae en el pulso se siente "parte de la música".
-const BPM = { 1: 136, 2: 89.1, 3: 99.4, 4: 152, 5: 152, 6: 89.1, 7: 136 }; // BPM de la canción de cada video
+const BPM = { 1: 136, 2: 89.1, 3: 99.4, 4: 152, 5: 152, 6: 89, 7: 103 }; // BPM de la canción de cada video
 const pulso = (n, ancla) => { const per = 60 / BPM[n]; return { per, cerca: (t) => ancla + Math.round((t - ancla) / per) * per, arriba: (t) => ancla + Math.ceil((t - ancla) / per - 1e-6) * per }; };
 const VEL_VISTA = 4.2; // palabras/s con que se calcula cuánto se QUEDA visible cada texto (el hueco hasta el siguiente queda sin texto)
 const VEL_LECTURA = 3.4, REACCION = 0.3, MIN_TEXTO = 1.8, CIERRE_EXTRA = 1.8;
