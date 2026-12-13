@@ -40,15 +40,17 @@ const VIDEOS = [
   // TANDA 2 (12-dic-2026, Fase 1 de Marc: 3 videos distintos al día). Ningún archivo repetido: cada uno cambia clip + texto.
   // 5 = el público que faltaba (bebé que ya se para), ahora con su propio clip. 6 y 7 = versión 2 de los ganadores (Primerizo, Sola)
   // con la palabra clave al inicio del gancho («Mamá primeriza», «¿bañas sola?»), que es la corrección de Marc para 80–250 vistas.
+  // subida = [segundo de la canción donde más sube la energía (medido), segundo del video donde cambia la emoción]:
+  // el gancho (dolor) va sobre la parte suave y la subida cae en el alivio (regla de Sanmi 13-dic: música = emoción de cada momento).
   // REGLA DE SANMI (13-dic): cada video subido lleva una CANCIÓN distinta de todos los ya subidos.
   // REGLA DE SANMI (12-dic): cada video nuevo lleva TEXTO NUEVO (gancho, giro, beneficio y CTA), distinto de todos los ya subidos.
   // TANDA 2 (13-dic): clips hechos por Sanmi en Wan (asiento rosa, sin textos). clip 4 = sola, 5 = espalda, 6 = se para.
   // c1 = segundo fijo del primer cambio de texto, donde el propio clip cambia de escena (antes → ahora, mamá se sienta).
-  { n: 5, pub: 'se-para', clip: 6, cancion: 'imyours',
+  { n: 5, pub: 'se-para', clip: 6, cancion: 'imyours', subida: [13.10, 3.15],
     textos: ['¿Terminas más mojada que tu bebé en cada baño? 😩', 'Él firme en su asiento, tú lo lavas sin empaparte 🙌', 'Puro baño feliz 😍'], cta: 'Bañarlo vuelve a ser fácil: info en mi perfil 🔗' },
-  { n: 6, pub: 'sola', clip: 4, cancion: 'goldenhour', c1: 2.93,
+  { n: 6, pub: 'sola', clip: 4, cancion: 'goldenhour', c1: 2.93, subida: [29.77, 2.93],
     textos: ['Así bañabas a tu bebé tú sola… 😮‍💨', 'Y así lo bañas ahora 😍', 'Él parado y feliz, tú con las manos libres 🙌'], cta: 'Bañarlo sola ya es fácil: info en mi perfil 🔗' },
-  { n: 7, pub: 'espalda', clip: 5, cancion: 'cantfall', c1: 4.63,
+  { n: 7, pub: 'espalda', clip: 5, cancion: 'cantfall', c1: 4.63, subida: [4.13, 4.13],
     textos: ['¿Te truena la espalda después de bañar a tu bebé? 😣', 'Él de pie y tú, sentada y tranquila 😌', 'Tu espalda descansa y él se ríe 😍'], cta: 'Tu espalda lo agradece: info en mi perfil 🔗' },
 ];
 // REGLA DE SANMI (9-dic): el video SIEMPRE dura lo mismo que el clip original (velocidad 1×, sin recortar ni alargar).
@@ -105,7 +107,7 @@ const srv = http.createServer((q, r) => { let u = decodeURIComponent(q.url.split
       const wav = await (await fetch('/datos/' + c.archivo)).blob();
       await window.__ev.guardarCancionEnLib(wav, c.nombre, c.dur, c.drop);
       return id;
-    }, { n: V.n, c: CANCIONES[V.cancion], cl: V.clip || V.n });
+    }, { n: V.n, c: V.subida ? { ...CANCIONES[V.cancion], drop: +(V.subida[0] + V.cortes[2] - V.subida[1]).toFixed(3) } : CANCIONES[V.cancion], cl: V.clip || V.n });
     // 2) proyecto y estructura Gancho → Cuerpo → Showcase
     await ev(async ({ id, n }) => window.__ev.crearProyecto({ nombre: `Firmo ${n}`, sel: { gancho: [id], cuerpo: [id], showcase: [id] }, k: { gancho: 1, cuerpo: 1, showcase: 1 } }), { id, n: V.n });
     await p.waitForFunction(() => window.__ev.P && window.__ev.R.total > 0, null, { timeout: 20000 });
