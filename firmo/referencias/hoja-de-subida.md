@@ -24,3 +24,10 @@ Etiqueta de IA: el instructor dice no tocarla salvo que no te muestren; las regl
 
 ## Nota
 El cierre de los videos dice «más info en mi perfil»: la tienda aún no existe (Fase 1 = publicar primero), así que el perfil todavía no tiene a dónde llevar.
+
+## Tanda 2 (13 dic 2026): videos 5, 6 y 7 (clips de Wan hechos por Sanmi)
+| Video | Canción (añádela desde la app con el original en 0) | Descripción |
+|---|---|---|
+| `Firmo_6_sola.mp4` | Count On Me | ¿Bañas sola a tu bebé todas las noches? Así cambió el baño 🙌🛁 #bañodebebe #mamasolas #bebe |
+| `Firmo_7_espalda.mp4` | Here Comes the Sun | ¿Te duele la espalda cada vez que bañas a tu bebé? 😣🛁 #bañodebebe #mamaprimeriza #bebe |
+| `Firmo_5_se-para.mp4` | I'm Yours | ¿Tu bebé ya se para y no se queda quieto en el baño? 😅🛁 #bañodebebe #bebe #mamaprimeriza |
