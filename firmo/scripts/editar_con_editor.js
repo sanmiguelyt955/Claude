@@ -38,23 +38,24 @@ const VIDEOS = [
   // TANDA 2 (12-dic-2026, Fase 1 de Marc: 3 videos distintos al día). Ningún archivo repetido: cada uno cambia clip + texto.
   // 5 = el público que faltaba (bebé que ya se para), ahora con su propio clip. 6 y 7 = versión 2 de los ganadores (Primerizo, Sola)
   // con la palabra clave al inicio del gancho («Mamá primeriza», «¿bañas sola?»), que es la corrección de Marc para 80–250 vistas.
-  // REGLA DE SANMI (12-dic): cada video nuevo lleva TEXTO NUEVO (gancho, giro, beneficio y CTA), distinto de todos los ya subidos
-  // y de los demás de la tanda, aunque sea el mismo público: son videos diferentes.
-  { n: 5, pub: 'se-para', clip: 2, cancion: 'imyours',
-    textos: ['Si tu bebé ya no se queda quieto en la bañera, mira esto 😅', 'Se baña de pie, agarrado, y tú lo lavas sin perseguirlo', 'Se acabó la lucha del baño 🛁'], cta: 'Bañarlo vuelve a ser fácil: info en mi perfil 🔗' },
-  { n: 6, pub: 'primerizo-v2', clip: 1, cancion: 'fire',
-    textos: ['Mamá primeriza, ¿te tiembla el pulso al bañar a tu bebé? 🥺', 'Lo sientas aquí, se sostiene solo y tú lo lavas con calma', 'Tu primer baño tranquilo 💗'], cta: 'Pierde el miedo al baño: info en mi perfil 🔗' },
-  { n: 7, pub: 'sola-v2', clip: 3, cancion: 'countonme',
-    textos: ['¿Te toca bañar sola a tu bebé cada noche? 🌙', 'Él en su asiento, tú con las dos manos', 'Bañarlo deja de ser una odisea ✨'], cta: 'Hazlo fácil tú sola: info en mi perfil 🔗' },
+  // REGLA DE SANMI (12-dic): cada video nuevo lleva TEXTO NUEVO (gancho, giro, beneficio y CTA), distinto de todos los ya subidos.
+  // TANDA 2 (13-dic): clips hechos por Sanmi en Wan (asiento rosa, sin textos). clip 4 = sola, 5 = espalda, 6 = se para.
+  // c1 = segundo fijo del primer cambio de texto, donde el propio clip cambia de escena (antes → ahora, mamá se sienta).
+  { n: 5, pub: 'se-para', clip: 6, cancion: 'imyours',
+    textos: ['¿Terminas más mojada que tu bebé en cada baño? 😩', 'Él firme en su asiento, tú lo lavas sin empaparte 🙌', 'Puro baño feliz 😍'], cta: 'Bañarlo vuelve a ser fácil: info en mi perfil 🔗' },
+  { n: 6, pub: 'sola', clip: 4, cancion: 'countonme', c1: 2.93,
+    textos: ['Así bañabas a tu bebé tú sola… 😮‍💨', 'Y así lo bañas ahora 😍', 'Él parado y feliz, tú con las manos libres 🙌'], cta: 'Bañarlo sola ya es fácil: info en mi perfil 🔗' },
+  { n: 7, pub: 'espalda', clip: 5, cancion: 'sunrise', c1: 4.63,
+    textos: ['¿Te truena la espalda después de bañar a tu bebé? 😣', 'Él de pie y tú, sentada y tranquila 😌', 'Tu espalda descansa y él se ríe 😍'], cta: 'Tu espalda lo agradece: info en mi perfil 🔗' },
 ];
 // REGLA DE SANMI (9-dic): el video SIEMPRE dura lo mismo que el clip original (velocidad 1×, sin recortar ni alargar).
 // Lo que se ajusta es cuánto dura cada texto: se reparte la duración original entre los 4 textos según lo que cuesta leerlos
 // (VEL_LECTURA palabras por segundo + reacción) y el sobrante lo recibe el cierre (hasta CIERRE_EXTRA s) y, si aún sobra, los demás.
 // Los cortes caen donde cambia el texto; las tomas son continuas (no se salta ni se repite imagen).
-const DUR_CLIP = { 1: 15.031, 2: 15.031, 3: 10.039 };
+const DUR_CLIP = { 1: 15.031, 2: 15.031, 3: 10.039, 4: 15.0, 5: 13.0, 6: 11.0 };
 // Ritmo: los textos entran y salen EN EL PULSO de la canción (la música no se toca). La rejilla de pulsos se ancla al Drop (= corte al showcase)
 // y usa el BPM medido en el audio de cada video exportado. Un texto que cae en el pulso se siente "parte de la música".
-const BPM = { 1: 136, 2: 89.1, 3: 99.4, 4: 152, 5: 152, 6: 99.4, 7: 89.1 }; // BPM de la canción de cada video
+const BPM = { 1: 136, 2: 89.1, 3: 99.4, 4: 152, 5: 152, 6: 89.1, 7: 136 }; // BPM de la canción de cada video
 const pulso = (n, ancla) => { const per = 60 / BPM[n]; return { per, cerca: (t) => ancla + Math.round((t - ancla) / per) * per, arriba: (t) => ancla + Math.ceil((t - ancla) / per - 1e-6) * per }; };
 const VEL_VISTA = 4.2; // palabras/s con que se calcula cuánto se QUEDA visible cada texto (el hueco hasta el siguiente queda sin texto)
 const VEL_LECTURA = 3.4, REACCION = 0.3, MIN_TEXTO = 1.8, CIERRE_EXTRA = 1.8;
@@ -72,6 +73,8 @@ for (const V of VIDEOS) {
   { const g = pulso(V.n, V.cortes[2]); // el corte 2 (Drop) NO se mueve: ya cae en un pulso
     const lee = (i) => REACCION + palabras(ts[i]) / VEL_VISTA;
     V.cortes[1] = +Math.max(g.cerca(V.cortes[1]), g.arriba(lee(0))).toFixed(3);
+    if (V.c1) V.cortes[1] = V.c1; // el clip cambia de escena aquí: el texto cambia con la imagen
+    if (V.c1 && V.cortes[2] < V.c1 + lee(1)) V.cortes[2] = +g.arriba(V.c1 + lee(1)).toFixed(3); // que el 2.º texto alcance a leerse
     V.cortes[3] = +Math.max(g.cerca(V.cortes[3]), g.arriba(V.cortes[2] + lee(2))).toFixed(3); }
   V.segs = ['gancho', 'cuerpo', 'showcase', 'showcase'].map((parte, k) => [parte, V.cortes[k], V.cortes[k + 1], 1]);
   V.need = min; // para el aviso de lectura
