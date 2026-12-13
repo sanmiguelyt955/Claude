@@ -126,3 +126,17 @@ Nota: la transcripción del conector (faster-whisper small) es peor que la de la
 - Haz preguntas abiertas («¿cómo suena su voz? ¿dónde enfatiza?»), sin dictarle las palabras: si las nombras, las repite como si las hubiera oído; con preguntas muy descriptivas a veces solo devuelve tu pregunta. Contrasta siempre con volumen por segundo, pausas y velocidad (palabras/s) medidos.
 - El detector de sonidos puede dar falsos positivos con la voz (ej. «oveja/balido» en una imitación).
 - Mientras el conector corra con el código viejo, crea antes `datos/vision/<id>/` (el id aparece en el error); el arreglo en `vision_local.py` aplica al reiniciarlo.
+
+### Emoción de la MÚSICA (aprendido el 13 dic 2026)
+- **`oir` (Gemma 4 E2B) no sirve para música.** Responde «no puedo escuchar música». Úsalo solo para la voz.
+- **Para la emoción de una canción** por tramo (gancho, giro, showcase, cierre), usa `preguntar_audio` (CLAP) con descripciones en inglés:
+  - `sad melancholic music`
+  - `calm tender lullaby music`
+  - `happy joyful upbeat music`
+  - `romantic love song`
+  - `playful cheerful children's music`
+  - `tense dramatic music`
+- **Qué contrastar con CLAP:**
+  - **Letra:** la frase que suena en cada texto. Sale de la evidencia de hablantes de `oir` o de Whisper.
+  - **Energía:** dB cada 0,5 s y los golpes (onsets). Busca dónde está el golpe.
+- **Regla de Sanmi:** la música tiene que transmitir la emoción de cada momento. La frase clave o la subida de la canción cae en el showcase (el producto); el gancho lleva la parte más contenida.
