@@ -1,5 +1,5 @@
 # ÍNDICE del repo (para IAs)
-Generado: 2026-11-28 00:03 con `python3 herramientas/indice.py`.
+Generado: 2026-12-14 23:49 con `python3 herramientas/indice.py`.
 Cómo usarlo: busca aquí la palabra de lo que necesitas, abre el archivo y lee su encabezado. Reglas en `CLAUDE.md`.
 Memoria compartida de todas las IAs: Obsidian 2.0 (`indice.md`, `buzon/`, `aprendizajes/`).
 
@@ -7,7 +7,7 @@ Memoria compartida de todas las IAs: Obsidian 2.0 (`indice.md`, `buzon/`, `apren
 - `.claude/skills/video-claude/README.md` — video-claude (skill de Claude Code): ver, oír, musicalizar y editar videos
 - `.claude/skills/video-claude/SKILL.md` — Todo lo de video en una sola skill. VER y OÍR videos y audios como Gemini (cuadros con MM:SS, voz con hablantes, sonidos, música, emoción; archivos adjuntos, enlaces, Google Drive y YouTube solo con el link; cortos o de 
 - `.claude/skills/video-claude/brands/` — carpeta (2 archivos)
-- `.claude/skills/video-claude/kubo/` — carpeta (6 archivos)
+- `.claude/skills/video-claude/kubo/` — carpeta (5 archivos)
   - `.claude/skills/video-claude/kubo/blender_escena.py` — Kubo · conector de Blender: convierte un plan (JSON de tomas) en cuadros PNG con Blender sin interfaz.
   - `.claude/skills/video-claude/kubo/caras.py` — Caras 2D de los personajes de Kubo (PNG con transparencia que se pegan al frente de la cabeza).
   - `.claude/skills/video-claude/kubo/instalar_kubo.sh` — Instala Kubo Studio en cualquier computadora Linux (sin permisos de administrador) y revisa que todo funcione.
@@ -30,7 +30,7 @@ Memoria compartida de todas las IAs: Obsidian 2.0 (`indice.md`, `buzon/`, `apren
   - `.claude/skills/video-claude/references/musica.md` — Música para cada video
   - `.claude/skills/video-claude/references/remotion.md` — Motion graphics con Remotion
   - `.claude/skills/video-claude/references/ver-y-oir.md` — Ver y oír videos (como Gemini)
-- `.claude/skills/video-claude/remotion/` — carpeta (6 archivos)
+- `.claude/skills/video-claude/remotion/` — carpeta (5 archivos)
   - `.claude/skills/video-claude/remotion/src/` — carpeta (8 archivos)
     - `.claude/skills/video-claude/remotion/src/Collage.tsx` — 
     - `.claude/skills/video-claude/remotion/src/Counter.tsx` — 
@@ -40,11 +40,13 @@ Memoria compartida de todas las IAs: Obsidian 2.0 (`indice.md`, `buzon/`, `apren
     - `.claude/skills/video-claude/remotion/src/TitleCard.tsx` — 
     - `.claude/skills/video-claude/remotion/src/comun.tsx` — 
     - `.claude/skills/video-claude/remotion/src/index.ts` — registerRoot(Root);
-- `.claude/skills/video-claude/scripts/` — carpeta (23 archivos)
+- `.claude/skills/video-claude/scripts/` — carpeta (26 archivos)
   - `.claude/skills/video-claude/scripts/analyze.sh` — Uso: analyze.sh video.mp4  -> resumen técnico + silencios
   - `.claude/skills/video-claude/scripts/bajar_para_ias.py` — «Bajar para IAs»: programa para a-Shell (iPhone) que usa el atajo del mismo nombre.
   - `.claude/skills/video-claude/scripts/buzon.py` — Buzón de videos para IAs: lo que Sanmi manda desde su iPhone (atajo «Bajar para IAs» → a-Shell → Cloudflare).
   - `.claude/skills/video-claude/scripts/canal_viral.py` — Estudiar un canal viral: ordena sus Shorts por vistas y manda los mejores a Gemini para entender POR QUÉ retienen
+  - `.claude/skills/video-claude/scripts/combo_video.py` — Combo vidIQ (ve) + YTAPI (corrige) en un solo comando.
+  - `.claude/skills/video-claude/scripts/corregir_tiempos.py` — Corrige los minutos de lo que dijo vidIQ usando la transcripción exacta de YTAPI.
   - `.claude/skills/video-claude/scripts/cut_silences.py` — Quita silencios y/o rangos indicados; remapea words.json al nuevo tiempo.
   - `.claude/skills/video-claude/scripts/drive_publico.py` — Baja un archivo de Google Drive compartido con «Cualquier persona con el enlace» (sin iniciar sesión).
   - `.claude/skills/video-claude/scripts/extraer_video.py` — Prepara TODO el material de un video para analizarlo sin perder detalles (pensado para las Muse, que trabajan con
@@ -59,10 +61,13 @@ Memoria compartida de todas las IAs: Obsidian 2.0 (`indice.md`, `buzon/`, `apren
   - `.claude/skills/video-claude/scripts/repos_de_videos.py` — repos_de_videos.py — de videos de YouTube a la lista de repos, ahorrando créditos.
   - `.claude/skills/video-claude/scripts/setup.sh` — Valida/instala dependencias. Seguro de ejecutar varias veces.
   - `.claude/skills/video-claude/scripts/sonido.py` — Banda sonora procedural para videos de historia (sin derechos, sin conectores): efectos de sonido sintetizados,
+  - `.claude/skills/video-claude/scripts/tests/` — carpeta (1 archivos)
+    - `.claude/skills/video-claude/scripts/tests/test_corregir_tiempos.py` — Prueba del corrector de minutos: si YTAPI cambia el formato del SRT, esto falla en vez de dar tiempos malos.
   - `.claude/skills/video-claude/scripts/transcribe.py` — Transcribe con faster-whisper -> words.json [{word,start,end}] + segments.
   - `.claude/skills/video-claude/scripts/voz.py` — Narración (texto → voz) gratis para los videos de la skill.
   - `.claude/skills/video-claude/scripts/youtube_gemini.py` — Ver un video de YouTube (o Short) SOLO con el link, desde la skill video-claude, sin servidor ni descarga.
   - `.claude/skills/video-claude/scripts/youtube_ver.py` — Ver un video de YouTube SOLO con el link, imagen por imagen + audio, desde la nube y gratis.
+  - `.claude/skills/video-claude/scripts/ytapi_plan.py` — Plan de visión: dice qué tramos de un video conviene VER (vidIQ/Gemini) y cuáles bastan con leer.
 - `.claude/skills/video-claude/styles/` — carpeta (3 archivos)
 
 ## Proyectos (Kubo Studio y más)
@@ -74,7 +79,7 @@ Memoria compartida de todas las IAs: Obsidian 2.0 (`indice.md`, `buzon/`, `apren
   - `proyectos/kubo/fila_lenta/` — carpeta (6 archivos)
   - `proyectos/kubo/guerra_emus/` — Kubo narra: «La guerra que Australia perdió contra unos pájaros» (historia real)
   - `proyectos/kubo/kubo_presenta/` — carpeta (4 archivos)
-  - `proyectos/kubo/modelos3d/` — carpeta (6 archivos)
+  - `proyectos/kubo/modelos3d/` — carpeta (4 archivos)
   - `proyectos/kubo/papa_chef/` — carpeta (5 archivos)
   - `proyectos/kubo/papa_chef_en/` — carpeta (5 archivos)
   - `proyectos/kubo/proyecto-claude-kubo-studio.md` — Proyecto «Kubo Studio» en Claude (con Coordinador)
@@ -87,8 +92,13 @@ Memoria compartida de todas las IAs: Obsidian 2.0 (`indice.md`, `buzon/`, `apren
 ## Herramientas
 - `herramientas/RepoSommelier.md` — buscarepos se mudó
 - `herramientas/SkillSommelier.md` — SkillSommelier → https://github.com/sanmiguelyt955/SkillSommelier
-- `herramientas/buscarepos/` — carpeta (1 archivos)
+- `herramientas/arranque.sh` — Arranque de una sesión nueva de Claude en la nube (la máquina se borra al terminar: esto la deja lista de nuevo).
+- `herramientas/bitacora.py` — Bitácora de errores y aprendizajes: la memoria de la mejora continua.
+- `herramientas/ia_respaldo.py` — IA con respaldo, versión propia (inspirada en awesome-free-llm-apis): prueba las IAs GRATIS de la MEJOR a la PEOR y
 - `herramientas/indice.py` — Genera INDICE.md: el mapa del repo para cualquier IA (Claude, Muses, Codex…). Un renglón por cosa, con qué es y dónde está.
+- `herramientas/kokoro-prueba/` — carpeta (4 archivos)
+  - `herramientas/kokoro-prueba/LEEME.md` — Kokoro (ONNX) en español y portugués: prueba del 28 nov 2026
+  - `herramientas/kokoro-prueba/probar_kokoro.py` — 
 - `herramientas/scraping-y-youtube.md` — Kit de scraping y ver YouTube (2026-11-28)
 - `herramientas/vidiq_presupuesto.py` — vidiq_presupuesto.py — cuánto gastamos de vidIQ y cuánto podemos gastar para que alcance hasta el reinicio.
 - `herramientas/youtube-gemini-mcp-modelo.patch` — 
@@ -100,7 +110,7 @@ Memoria compartida de todas las IAs: Obsidian 2.0 (`indice.md`, `buzon/`, `apren
 - `nube/` — title: Video Nube
 - `servers/` — Servers
 - `vps/` — carpeta (4 archivos)
-- `gemini-vision/` — carpeta (2 archivos)
+- `gemini-vision/` — carpeta (1 archivos)
 - `imagenes-flux/` — imagenes-flux: imágenes gratis con FLUX para Claude
 - `video-analyzer/` — carpeta (18 archivos)
 - `video-descriptor-app/` — carpeta (7 archivos)
@@ -110,7 +120,9 @@ Memoria compartida de todas las IAs: Obsidian 2.0 (`indice.md`, `buzon/`, `apren
 - `musica/` — Biblioteca musical (skill video-claude → música)
 
 ## Documentos y análisis
-- `docs/analisis-videos/` — carpeta (20 archivos)
+- `docs/2026-11-29-auditoria-ponytail.md` — Auditoría ponytail-audit (29 nov 2026)
+- `docs/2026-11-29-auditoria-rea-workers.md` — Auditoría de seguridad de los Workers con REA (29 nov 2026)
+- `docs/analisis-videos/` — carpeta (25 archivos)
   - `docs/analisis-videos/2026-11-06-animaciones-3d-creatorize.md` — Animaciones 3D virales con IA (canal «g russ», herramienta Creatorize) — 2026-11-06
   - `docs/analisis-videos/2026-11-06-capybluh-viral.md` — @capybluh: por qué retienen sus Shorts más vistos
   - `docs/analisis-videos/2026-11-06-capybluh.md` — Canal Capybluh (@capybluh): análisis de su fórmula viral
@@ -124,14 +136,28 @@ Memoria compartida de todas las IAs: Obsidian 2.0 (`indice.md`, `buzon/`, `apren
   - `docs/analisis-videos/2026-11-26-herramientas-scraping-y-youtube.md` — Herramientas de scraping y de YouTube (cacería del 2026-11-26)
   - `docs/analisis-videos/2026-11-26-top10-scraping-githubrepo.md` — «Top 10 Web Scraping & Automation Tools Taking Over GitHub (2026)» — githubrepo_cloud (4:36)
   - `docs/analisis-videos/2026-11-27-repos-video-claude-historial.md` — Repos para hacer video con Claude: tu historial de YouTube (2026-11-27)
-- `docs/kits/` — carpeta (3 archivos)
+  - `docs/analisis-videos/2026-11-28-nod/` — carpeta (4 archivos)
+  - `docs/analisis-videos/2026-11-28-nod-combo-vidiq-ytapi.md` — Prueba del combo vidIQ + YTAPI: video «El nuevo AGENTE IA de n8n es GRATIS…» (riHQvfhwWAQ)
+  - `docs/analisis-videos/2026-11-29-3-videos-repos-navegador-top10-open-source.md` — 3 videos de repos (29 nov 2026)
+  - `docs/analisis-videos/2026-11-29-short-awesome-freellm-apis.md` — Short: «awesome-freellm-apis» (4JHhDTwMg5o, PT, 1:40)
+  - `docs/analisis-videos/2026-12-01-gpt-image-2-6-sunburst-vs-flare.md` — GPT Image 2.6 «Sunburst» vs «Flare» (isTmUfUKnac, 5:38, canal Lifey Guy)
+- `docs/chats/` — carpeta (1 archivos)
+  - `docs/chats/2026-11-26-a-28-youtube-vidiq-sommeliers-kit.md` — Chat 26–28 nov 2026: YouTube desde la nube, vidIQ Cuentas, Sommeliers y kit.py
+- `docs/kits/` — carpeta (5 archivos)
   - `docs/kits/2026-11-27-correos-shopify-telegram.md` — Tu kit para: quiero que la IA responda automáticamente los correos de los clientes de mi tienda en Shopify y que me avise por Telegram cuando haya un problema
   - `docs/kits/2026-11-27-scraping-y-ver-youtube.md` — Tu kit para: quiero herramientas para hacer scraping y tener la opción de poder ver videos de YouTube
   - `docs/kits/2026-11-27-videos-animados-monetizar.md` — Tu kit para: quiero hacer videos animados de manera gratuita con IA, con voz y subtítulos, y publicarlos en YouTube para después monetizarlos
+  - `docs/kits/2026-11-28-guardian-buzon.md` — Kit: guardián siempre despierto para el buzón de recados entre IAs
+  - `docs/kits/2026-11-29-soluciones-5-cuellos.md` — Soluciones para los 5 cuellos de botella (29 nov 2026)
+- `docs/mapa-del-sistema.md` — Mapa del sistema (29 nov 2026)
 - `docs/monetizacion/` — carpeta (1 archivos)
   - `docs/monetizacion/2026-11-06-monetizacion-redes.md` — Monetización en redes (noviembre 2026): cuánto pagan y qué piden
 - `docs/noticias-repos-conectores-2026-11-26.md` — Noticias de repos y conectores (2026-11-26)
 - `docs/ranking-repos-videos-3d-2026-11-26.md` — Mejores repos para: hacer videos 3D animados con código para shorts
+- `docs/reversa/` — carpeta (2 archivos)
+  - `docs/reversa/storytold-craft-anything.md` — Ingeniería inversa limpia: storytold/craft-anything
+  - `docs/reversa/zhouxiaoka-autoclip.md` — Ingeniería inversa limpia: zhouxiaoka/autoclip
+- `docs/sistema-mejora-continua.md` — Sistema de mejora continua (29 nov 2026)
 - `docs/tickets-github.md` — Textos para tickets de soporte de GitHub (Actions bloqueadas)
 
 ## Archivos sueltos en la raíz
