@@ -26,6 +26,16 @@ def test_prompt_de_anuncio_no_pasa():
     assert not r["pasa"] and len(r["prohibidas"]) >= 4 and r["cubiertas"] < 6
 
 
+def test_skill_md_trae_copia_exacta_del_revisor():
+    """El SKILL.md lleva el revisor dentro (para Cowork). Si cambias revisar_prompt.py, corre empaquetar_cowork.py."""
+    import pathlib, re
+    base = pathlib.Path(__file__).resolve().parents[1]
+    md = (base / "SKILL.md").read_text(encoding="utf-8")
+    m = re.search(r"revisor-incluido:inicio.*?```python\n(.*?)\n```", md, re.S)
+    assert m, "falta la sección «Revisor incluido»: corre scripts/empaquetar_cowork.py"
+    assert m.group(1) == (base / "scripts" / "revisar_prompt.py").read_text(encoding="utf-8").rstrip()
+
+
 if __name__ == "__main__":
     for nombre, f in list(globals().items()):
         if nombre.startswith("test_"):

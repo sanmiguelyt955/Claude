@@ -1,5 +1,5 @@
 # ÍNDICE del repo (para IAs)
-Generado: 2026-12-14 23:49 con `python3 herramientas/indice.py`.
+Generado: 2026-12-15 07:24 con `python3 herramientas/indice.py`.
 Cómo usarlo: busca aquí la palabra de lo que necesitas, abre el archivo y lee su encabezado. Reglas en `CLAUDE.md`.
 Memoria compartida de todas las IAs: Obsidian 2.0 (`indice.md`, `buzon/`, `aprendizajes/`).
 
@@ -94,6 +94,7 @@ Memoria compartida de todas las IAs: Obsidian 2.0 (`indice.md`, `buzon/`, `apren
 - `herramientas/SkillSommelier.md` — SkillSommelier → https://github.com/sanmiguelyt955/SkillSommelier
 - `herramientas/arranque.sh` — Arranque de una sesión nueva de Claude en la nube (la máquina se borra al terminar: esto la deja lista de nuevo).
 - `herramientas/bitacora.py` — Bitácora de errores y aprendizajes: la memoria de la mejora continua.
+- `herramientas/blender_mcp.sh` — MCP OFICIAL de Blender (blender.org/lab/mcp-server, código: projects.blender.org/lab/blender_mcp, GPL-3.0)
 - `herramientas/ia_respaldo.py` — IA con respaldo, versión propia (inspirada en awesome-free-llm-apis): prueba las IAs GRATIS de la MEJOR a la PEOR y
 - `herramientas/indice.py` — Genera INDICE.md: el mapa del repo para cualquier IA (Claude, Muses, Codex…). Un renglón por cosa, con qué es y dónde está.
 - `herramientas/kokoro-prueba/` — carpeta (4 archivos)
