@@ -2,7 +2,16 @@
   "mcpServers": {
     "video-nube": {
       "command": "python",
-      "args": ["servidor_nube.py"]
+      "args": [
+        "servidor_nube.py"
+      ]
+    },
+    "blender": {
+      "command": "bash",
+      "args": [
+        "herramientas/blender_mcp.sh",
+        "servidor"
+      ]
     }
   }
 }
