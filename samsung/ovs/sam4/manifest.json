@@ -1,0 +1,12 @@
+{
+  "schema_version": 3,
+  "id": "main",
+  "label": "Samsung clip sam4",
+  "canvas": { "platform": "tiktok", "width": 1080, "height": 1920, "fps": 24, "language": "en" },
+  "scenes": [
+    { "id": "hook",
+      "clips": [{ "id": "src", "asset": "b4_lightness-4a90d9e1", "in": 0, "dur": 22.313958, "audio": "keep" }],
+      "text": { "headline": { "value": "Ever seen a foldable from the inside?" } } }
+  ],
+  "captions": { "enabled": false }
+}

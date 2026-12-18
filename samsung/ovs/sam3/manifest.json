@@ -1,0 +1,12 @@
+{
+  "schema_version": 3,
+  "id": "main",
+  "label": "Samsung clip sam3",
+  "canvas": { "platform": "tiktok", "width": 1080, "height": 1920, "fps": 24, "language": "en" },
+  "scenes": [
+    { "id": "hook",
+      "clips": [{ "id": "src", "asset": "b3_thinness-cd40431f", "in": 0, "dur": 23.189833, "audio": "keep" }],
+      "text": { "headline": { "value": "What's inside a foldable hinge?" } } }
+  ],
+  "captions": { "enabled": false }
+}

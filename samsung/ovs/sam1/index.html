@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="en"><head><style data-orkas-host>
+[data-orkas-hidden] { display: none !important; }
+[data-orkas-has-fill] { isolation: isolate; }
+.orkas-fill { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; z-index: -1; }
+.orkas-caption { position: absolute; left: 8%; right: 8%; bottom: 12%; z-index: 10; text-align: center; color: #fff; font: 600 54px/1.3 -apple-system, "PingFang SC", "Microsoft YaHei", "Noto Sans CJK SC", sans-serif; text-shadow: 0 2px 8px rgba(0, 0, 0, 0.85); }
+.orkas-caption:empty { display: none; }
+</style><meta charset="UTF-8">
+<script src="./assets/vendor/gsap.min.js"></script>
+<style>
+@font-face{font-family:Outfit;font-weight:500;src:url(./fonts/outfit-latin-500-normal.woff2) format("woff2")}
+@font-face{font-family:Outfit;font-weight:600;src:url(./fonts/outfit-latin-600-normal.woff2) format("woff2")}
+html,body{width:1080px;height:1920px;margin:0;overflow:hidden;background:transparent;font-family:Outfit,sans-serif}
+main{position:relative;width:100%;height:100%;overflow:hidden}
+section{position:absolute;inset:0}
+.bubble{position:absolute;left:0;right:0;margin:0 auto;width:fit-content;top:150px;display:flex;align-items:center;gap:26px;background:#fff;border-radius:70px;padding:30px 54px 30px 30px;box-shadow:0 14px 50px rgba(60,30,60,.22);max-width:900px}.av{width:104px;height:104px;flex:none}.bubble span{white-space:nowrap;font-weight:500;font-size:58px;line-height:1.12;color:#111;letter-spacing:-.5px;text-align:center}
+</style></head>
+<body><main data-composition-id="main" data-start="0" data-duration="15" data-width="1080" data-height="1920" data-fps="24">
+<section data-scene-id="hook" data-orkas-has-fill="" class="clip" data-start="0" data-duration="15" data-track-index="1" data-composition-id="ovs-scene-main-hook" data-width="1080" data-height="1920" data-fps="24"><video data-clip="src" alt="" id="ovs-media-hook-src" class="orkas-fill clip" src="./assets/media/b1_thin_pocket-cebcf663-2a58444cc205b1bbf55e118d0862d6daf708ab0a8b2831ef050618152adb7a88.mp4" data-start="0" data-duration="15" data-media-start="0" data-volume="0" data-track-index="2" muted></video>
+<div class="bubble"><svg class="av" viewBox="0 0 64 64"><circle cx="32" cy="32" r="32" fill="#cfc9c2"/><circle cx="32" cy="25" r="11" fill="#2c3036"/><path d="M10 56c3-13 14-19 22-19s19 6 22 19c-6 6-14 8-22 8s-16-2-22-8z" fill="#2c3036"/></svg><span data-slot="headline">Wait… that's a foldable?</span></div>
+</section>
+  
+    <audio id="audio-timeline-mix" src="./assets/media/mix-f8dd8385fada683e286eef48488fe4fe5eb65058f126a6b414da05767c83230f.wav" data-start="0" data-duration="15" data-track-index="10" data-volume="1"></audio>
+  <!-- OVS-TIMELINE-BEGIN --><!-- OVS-TIMELINE-END --></main>
+<script>
+window.__timelines = {};
+// ORKAS-SCENE-MOTION-BEGIN:hook
+window.__ovsSceneTimelines=window.__ovsSceneTimelines||{};
+window.__ovsSceneTimelines.hook = gsap.timeline({ paused: true })
+  .from('[data-scene-id="hook"] .bubble, [data-scene-id="hook"] .plain', { y: 26, scale: 0.97, duration: 0.5, ease: 'power2.out' }, 0)
+  .to('[data-scene-id="hook"] .bubble, [data-scene-id="hook"] .plain', { opacity: 0, duration: 0.45, ease: 'power1.in' }, 3.2);
+/* OVS-SCENE-REGISTER-BEGIN */window.__timelines=window.__timelines||{};if(window.__ovsSceneTimelines["hook"])window.__timelines["ovs-scene-main-hook"]=window.__ovsSceneTimelines["hook"];/* OVS-SCENE-REGISTER-END */
+// ORKAS-SCENE-MOTION-END:hook
+</script><!-- OVS-TIMELINE-BEGIN --><script>(()=>{window.__timelines=window.__timelines||{};const master=window.__timelines["main"]||gsap.timeline({paused:true});{const child=window.__ovsSceneTimelines&&window.__ovsSceneTimelines["hook"];if(child){window.__timelines["ovs-scene-main-hook"]=child;master.add(child.paused(false),0);}}master.to({}, {duration:15},0);window.__timelines["main"]=master;})();</script><!-- OVS-TIMELINE-END --></body></html>

@@ -1,0 +1,12 @@
+{
+  "schema_version": 3,
+  "id": "main",
+  "label": "Samsung clip sam1",
+  "canvas": { "platform": "tiktok", "width": 1080, "height": 1920, "fps": 24, "language": "en" },
+  "scenes": [
+    { "id": "hook",
+      "clips": [{ "id": "src", "asset": "b1_thin_pocket-cebcf663", "in": 0, "dur": 15, "audio": "keep" }],
+      "text": { "headline": { "value": "Wait… that's a foldable?" } } }
+  ],
+  "captions": { "enabled": false }
+}
