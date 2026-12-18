@@ -19,3 +19,8 @@ Cambio 18 dic 2026: el conector que iba a ser «WayinVideo-Dolaai2608» se llama
 ## Estado 18 dic 2026 (verificado con get_account_status)
 Conectados en la cuenta correcta: Sanmiguelyt955 (directo), Automatizaciones777, Burneracsanmillonario, Aprendertrading777. Método del Worker probado con inicio de sesión completo.
 Faltan: Firmo, Luffybloom777, Mejoresreposdegithub777, Noticiasia777, Sanmiguelyt3, Viewshortsfactory777, Walllife7. Pendiente revisar créditos y plan de cada cuenta antes de gastar.
+
+## Actualización 18 dic 2026: los 11 conectores conectados
+Verificados con get_account_status, todos con sesión válida: Sanmiguelyt955 (directo), Automatizaciones777, Burneracsanmillonario, Aprendertrading777, Firmo, LuffyBloom777, MejoresreposdeGithub777, NoticiasIA777, Sanmiguelyt3, ViewShortsFactory777, Walllife7.
+Nota: la cuenta de WayinVideo «Firmo» es una cuenta propia de Firmo, no la de vidIQ Dolaai2608. Los correos de cada cuenta están solo en Obsidian.
+Pendiente: créditos/plan de cada cuenta y qué cuenta se usa para qué.
