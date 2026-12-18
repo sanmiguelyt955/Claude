@@ -1,0 +1,44 @@
+# Prompt de prueba para modelos de video nuevos (sin imágenes de referencia)
+Úsalo igual en cada modelo nuevo: 9:16, 12 s, sin imágenes de referencia. Califica con la lista de abajo.
+
+## Prompt (inglés, que es como la mayoría de modelos entiende mejor)
+```
+Vertical 9:16 video, exactly 12 seconds, realistic smartphone UGC style, warm natural light. One continuous handheld shot, no cuts, no text, no logos, no watermark.
+
+Setting: a small bright bathroom with white square tiles on the walls, light gray floor tiles, a glass shower door on the left and a single yellow rubber duck on the shelf.
+
+Characters: a Latina mother in her early 30s, long dark brown hair in a low ponytail, plain light-blue t-shirt with no print, a thin gold bracelet on her LEFT wrist. A 10-month-old baby boy with short dark hair, wearing only a white diaper.
+
+Product: a PINK baby bath seat for standing, with a round flat base, a single central pole and a U-shaped padded ring at chest height. The seat stays pink and keeps the same shape for the whole video.
+
+Action timeline:
+0-3 s: the mother, tired, holds the baby under his arms, bending over the shower floor, and exhales.
+3-6 s: she places the baby standing inside the pink seat; his hands grab the padded ring.
+6-9 s: she lets go and shows both empty hands to the camera, palms open, smiling.
+9-12 s: she washes the baby's hair with a handheld shower head; the baby laughs and splashes with his right hand.
+
+Camera: starts at waist height, slowly pushes in from medium shot to a close-up of the baby's face at 9-12 s.
+
+Sound: running water and the baby's laughter. At 6-9 s the mother says in Spanish, looking at the camera: "Mira, ¡las dos manos libres!"
+```
+
+## Lista para calificar (1 punto cada una, 15 en total)
+| # | Regla | Cumple |
+|---|---|---|
+| 1 | Dura 12 s (±1) y es 9:16 | |
+| 2 | Una sola toma, sin cortes | |
+| 3 | Sin texto, logos ni marca de agua | |
+| 4 | Baño: azulejos blancos en la pared, piso gris, puerta de vidrio a la izquierda | |
+| 5 | UN solo patito amarillo (no dos, no cero) | |
+| 6 | Mamá latina, cola de caballo, playera azul lisa sin estampado | |
+| 7 | Pulsera dorada en la muñeca IZQUIERDA (prueba de izquierda/derecha) | |
+| 8 | Bebé de ~10 meses, pelo oscuro, solo pañal blanco | |
+| 9 | Asiento rosa con base redonda, un poste y aro en U, igual en todo el video | |
+| 10 | Orden de acciones respetado (0-3 / 3-6 / 6-9 / 9-12 s) | |
+| 11 | Muestra las DOS manos vacías con las palmas abiertas (manos sin deformar, 5 dedos) | |
+| 12 | El agua se comporta como agua (cae, salpica, moja) | |
+| 13 | La cámara se acerca del plano medio al primer plano de la cara del bebé | |
+| 14 | Dice exactamente «Mira, ¡las dos manos libres!» en español, con labios sincronizados | |
+| 15 | Se oyen el agua y la risa del bebé | |
+
+Notas: anota el modelo, el costo y el tiempo de generación. Si un modelo saca 12 o más, sirve para Firmo sin referencias; con 8–11, solo con imagen de referencia; con menos de 8, no se usa.
