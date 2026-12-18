@@ -178,7 +178,15 @@ const TOOLS_VIDEO = [
     semilla: { type: 'number', description: 'Mismo número = resultado parecido (útil para repetir).' },
     confirmo_gasto: { type: 'boolean', description: 'true SOLO después de que Sanmi aprobó el precio.' },
   } } },
-  { name: 'apimart_ver_tarea', description: 'Consulta una edición de APIMART por su task_id. Devuelve en_proceso, listo (con el enlace del video, válido 72 horas) o fallo. Suele tardar 4–5 minutos; no consultes más de una vez cada 30 s.', inputSchema: { type: 'object', required: ['task_id'], properties: { task_id: { type: 'string' } } } },
+  { name: 'apimart_video_referencias', description: 'Crea un video NUEVO con Muse Video 2 en APIMART (muse-video-2-ext) usando de 1 a 10 imágenes de referencia: ideal para que el PRODUCTO salga igual en todo el video (modo «referencia») o para animar una foto (modo «primer_cuadro»). 4–30 s, 720p, siempre con sonido; NO acepta video de referencia (para replicar un video usa apimart_editar_video). CUESTA DINERO: sin «confirmo_gasto: true» solo devuelve el pedido y NO genera nada; el precio exacto se ve en APIMART. Pide siempre el visto bueno de Sanmi antes de confirmar. Devuelve un task_id: consulta con apimart_ver_tarea.', inputSchema: { type: 'object', required: ['prompt'], properties: {
+    prompt: { type: 'string', description: 'Qué pasa en el video (escena, avatar, fondo, cámara, sonido). En modo referencia di qué es cada imagen: «el asiento rosa de las imágenes es el producto; mantenlo idéntico».' },
+    imagenes: { type: 'array', items: { type: 'string' }, description: 'De 1 a 10 imágenes: enlaces https públicos o data URI (PNG/JPG/WebP). Máx. 11 MB entre todas.' },
+    modo: { type: 'string', enum: ['referencia', 'primer_cuadro', 'mixto'], description: 'referencia (por defecto con imágenes) = solo guían, el modelo arma la escena; primer_cuadro = 1 imagen que abre el video; mixto = la 1.ª abre el video y las demás guían.' },
+    duracion: { type: 'number', description: 'De 4 a 30 segundos. Por defecto 10.' },
+    formato: { type: 'string', enum: ['9:16', '16:9', '1:1', '4:3', '3:4', '3:2', '2:3', '21:9'], description: 'Por defecto 9:16 (Reels/TikTok).' },
+    confirmo_gasto: { type: 'boolean', description: 'true SOLO después de que Sanmi aprobó el gasto.' },
+  } } },
+  { name: 'apimart_ver_tarea', description: 'Consulta una tarea de APIMART (edición con Wan o video con Muse) por su task_id. Devuelve en_proceso, listo (con el enlace del video, válido 72 horas) o fallo. Suele tardar 4–5 minutos; no consultes más de una vez cada 30 s.', inputSchema: { type: 'object', required: ['task_id'], properties: { task_id: { type: 'string' } } } },
 ];
 const INSTRUCCIONES = 'Conector del «Editor de videos» de Sanmi (app web en su iPhone). Aquí se guardan los MOLDES: plantillas de video vertical 720×1280. Un molde tiene una «estructura» (partes gancho → cuerpo → showcase con su duración, velocidad y zoom), textos y comentarios que aparecen en segundos concretos, zonas tapadas, el volumen del audio original y el de la canción. En la app se usa con «Usar molde»: se eligen clips para cada parte y luego «Multiplicar» crea muchos videos sin repetir combinación. El drop de la canción cae al empezar el primer showcase. Usa «||» dentro de un texto para variantes (video 1 usa la primera, video 2 la segunda…). Después de crear o cambiar algo, dile a Sanmi que toque «Sincronizar ahora» en la app (Ajustes → Conexiones).';
 
@@ -216,9 +224,38 @@ function armarPedidoEdicion(a) {
 /** Precio estimado: se cobra por segundo del resultado. Si la duración es 0 (todo el video) se calcula con el máximo, 10 s. */
 const precioEdicion = (cuerpo) => +(((cuerpo.duration || 10)) * PRECIO_SEG[cuerpo.resolution]).toFixed(2);
 
+/* ---------- APIMART: video nuevo con Muse Video 2 e imágenes de referencia ----------
+ * Documentación: https://docs.apimart.ai/en/api-reference/videos/muse-video-ext/generation.md
+ * Hasta 10 imágenes (11 MiB en total), 4–30 s, 720p, siempre con sonido. Sin video de referencia. */
+const MODOS_MUSE = { referencia: 'reference', primer_cuadro: 'first_frame', mixto: null };
+const FORMATOS_MUSE = ['9:16', '16:9', '1:1', '4:3', '3:4', '3:2', '2:3', '21:9'];
+const esImagen = (u) => esHttps(u) || /^data:image\/(png|jpe?g|webp);base64,/i.test(String(u));
+/** Valida y arma el cuerpo para muse-video-2-ext. Lanza Error con un mensaje claro si algo no cuadra. */
+function armarPedidoMuse(a) {
+  const prompt = String(a.prompt || '').trim();
+  if (!prompt) throw new Error('Falta «prompt»: Muse lo exige aunque haya imágenes.');
+  const fotos = (Array.isArray(a.imagenes) ? a.imagenes : []).map(String);
+  if (fotos.length > 10) throw new Error('Muse Video 2 acepta hasta 10 imágenes de referencia.');
+  if (fotos.some((u) => !esImagen(u))) throw new Error('Cada imagen debe ser un enlace https público o un data URI de PNG, JPG o WebP.');
+  const datos = fotos.filter((u) => u.startsWith('data:')).reduce((n, u) => n + Math.floor((u.length - u.indexOf(',') - 1) * 3 / 4), 0);
+  if (datos > 11534336) throw new Error('Las imágenes en data URI pasan de 11 MB en total (límite de APIMART).');
+  const modo = a.modo || (fotos.length ? 'referencia' : null);
+  if (modo && !(modo in MODOS_MUSE)) throw new Error('«modo» es referencia, primer_cuadro o mixto.');
+  if (modo && !fotos.length) throw new Error('Ese modo necesita al menos una imagen en «imagenes».');
+  if (modo === 'primer_cuadro' && fotos.length !== 1) throw new Error('El modo primer_cuadro usa exactamente 1 imagen.');
+  const duracion = a.duracion == null ? 10 : Math.round(Number(a.duracion));
+  if (!(duracion >= 4 && duracion <= 30)) throw new Error('«duracion» va de 4 a 30 segundos.');
+  const formato = a.formato || '9:16';
+  if (!FORMATOS_MUSE.includes(formato)) throw new Error('«formato» no válido: ' + FORMATOS_MUSE.join(', ') + '.');
+  const cuerpo = { model: 'muse-video-2-ext', prompt, duration: duracion, resolution: '720p', aspect_ratio: formato };
+  if (fotos.length) cuerpo.image_urls = fotos;
+  if (modo && MODOS_MUSE[modo]) cuerpo.generation_type = MODOS_MUSE[modo];
+  return cuerpo;
+}
+
 async function apimart(env, metodo, ruta, cuerpo) {
   if (!env.APIMART_API_KEY) throw new Error('Falta el secreto APIMART_API_KEY en el Worker. Se agrega con: wrangler secret put APIMART_API_KEY');
-  const r = await fetch(APIMART + ruta, { method: metodo, headers: { authorization: 'Bearer ' + env.APIMART_API_KEY, 'content-type': 'application/json' }, body: cuerpo ? JSON.stringify(cuerpo) : undefined });
+  const r = await fetch(APIMART + ruta, { method: metodo, headers: { authorization: 'Bearer ' + env.APIMART_API_KEY, 'content-type': 'application/json', ...(metodo === 'POST' ? { 'idempotency-key': crypto.randomUUID() } : {}) }, body: cuerpo ? JSON.stringify(cuerpo) : undefined });
   const t = await r.text(); let j = null; try { j = JSON.parse(t); } catch { /* texto plano */ }
   if (!r.ok) throw new Error(`APIMART respondió ${r.status}: ${(j?.error?.message || j?.message || t).toString().slice(0, 300)}`);
   return j;
@@ -460,6 +497,13 @@ async function llamar(env, id, nombre, a) {
       const tarea = await enviarEdicion(env, cuerpo);
       return ok(id, { generado: true, task_id: tarea, precio_estimado_usd: precio, siguiente: 'Espera unos 4–5 minutos y consulta con apimart_ver_tarea.' });
     }
+    case 'apimart_video_referencias': {
+      const cuerpo = armarPedidoMuse(a);
+      const resumen = { modelo: 'Muse Video 2', segundos: cuerpo.duration, formato: cuerpo.aspect_ratio, imagenes: (cuerpo.image_urls || []).length, modo: a.modo || (cuerpo.image_urls ? 'referencia' : 'solo texto') };
+      if (a.confirmo_gasto !== true) return ok(id, { generado: false, ...resumen, aviso: 'No se generó nada. El precio por segundo lo muestra APIMART; pide el «sí» de Sanmi y vuelve a llamar con confirmo_gasto: true.', pedido: cuerpo });
+      const tarea = await enviarEdicion(env, cuerpo);
+      return ok(id, { generado: true, task_id: tarea, ...resumen, siguiente: 'Consulta con apimart_ver_tarea cada 30 s o más. El enlace del video caduca: bájalo en cuanto esté listo.' });
+    }
     case 'apimart_ver_tarea': return ok(id, await consultarTarea(env, a.task_id));
     case 'borrar_texto': {
       const tid = 't:' + String(a.texto || '').trim(); d.textos = d.textos.filter((t) => t.id !== tid); d.borrados[tid] = ahora(); await guardarDatos(env, d);
@@ -532,4 +576,4 @@ export default {
   },
 };
 
-export { armarPedidoEdicion, precioEdicion, enviarEdicion, consultarTarea, fusionar, limpiarMolde, coincidencia, sacarJSON, buscarAudio, isoASegundos, deHtml };
+export { armarPedidoEdicion, armarPedidoMuse, precioEdicion, enviarEdicion, consultarTarea, fusionar, limpiarMolde, coincidencia, sacarJSON, buscarAudio, isoASegundos, deHtml };

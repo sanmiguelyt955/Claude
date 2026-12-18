@@ -59,3 +59,36 @@ assert(r.error && /APIMART_API_KEY/.test(r.texto)); assert.equal(llamadas.length
 // 8) error de APIMART con mensaje
 r = await mcp('apimart_ver_tarea', { task_id: 'task_otra' }); assert(r.error && /401/.test(r.texto));
 console.log('TODO BIEN: test_apimart');
+
+// ---------- Muse Video 2 con imágenes de referencia ----------
+const { armarPedidoMuse } = await import('../conector/worker.js');
+const fotosM = ['https://pub.r2.dev/asiento-frente.png', 'https://pub.r2.dev/asiento-lado.png'];
+// 9) aparece la herramienta
+const lista2 = await (await worker.fetch(new Request('https://x/k/mcp', { method: 'POST', body: JSON.stringify({ jsonrpc: '2.0', id: 1, method: 'tools/list' }) }), env, { waitUntil() {} })).json();
+assert(lista2.result.tools.some((t) => t.name === 'apimart_video_referencias'));
+// 10) cuerpo: con imágenes va en modo reference y 9:16 por defecto
+let m = armarPedidoMuse({ prompt: 'Mamá baña a su bebé', imagenes: fotosM });
+assert.equal(m.model, 'muse-video-2-ext'); assert.equal(m.generation_type, 'reference'); assert.equal(m.aspect_ratio, '9:16');
+assert.equal(m.duration, 10); assert.equal(m.resolution, '720p'); assert.deepEqual(m.image_urls, fotosM);
+assert.equal(armarPedidoMuse({ prompt: 'x', imagenes: [fotosM[0]], modo: 'primer_cuadro' }).generation_type, 'first_frame');
+assert.equal(armarPedidoMuse({ prompt: 'x', imagenes: fotosM, modo: 'mixto' }).generation_type, undefined);
+m = armarPedidoMuse({ prompt: 'solo texto', duracion: 12 }); assert.equal(m.image_urls, undefined); assert.equal(m.generation_type, undefined);
+assert.equal(armarPedidoMuse({ prompt: 'x', imagenes: ['data:image/png;base64,AAAA'] }).image_urls.length, 1);
+// 11) validaciones
+for (const mal of [{ imagenes: fotosM }, { prompt: 'x', imagenes: Array(11).fill(fotosM[0]) }, { prompt: 'x', imagenes: ['http://x/a.png'] },
+  { prompt: 'x', imagenes: fotosM, modo: 'primer_cuadro' }, { prompt: 'x', modo: 'referencia' }, { prompt: 'x', duracion: 3 }, { prompt: 'x', duracion: 31 },
+  { prompt: 'x', formato: '5:4' }, { prompt: 'x', imagenes: ['data:image/png;base64,' + 'A'.repeat(16000000)] }])
+  assert.throws(() => armarPedidoMuse(mal));
+// 12) sin confirmar no llama; confirmando manda POST con llave e idempotency-key
+llamadas.length = 0;
+r = await mcp('apimart_video_referencias', { prompt: 'Mamá baña a su bebé', imagenes: fotosM });
+assert.equal(r.dato.generado, false); assert.equal(r.dato.imagenes, 2); assert.equal(llamadas.length, 0);
+const llam0 = [];
+const fetchViejo = globalThis.fetch;
+globalThis.fetch = async (url, init = {}) => { llam0.push(init.headers || {}); return fetchViejo(url, init); };
+r = await mcp('apimart_video_referencias', { prompt: 'Mamá baña a su bebé', imagenes: fotosM, confirmo_gasto: true });
+assert.equal(r.dato.generado, true); assert.equal(r.dato.task_id, 'task_abc123');
+assert.equal(llamadas.at(-1).cuerpo.model, 'muse-video-2-ext'); assert.equal(llamadas.at(-1).cuerpo.generation_type, 'reference');
+assert.match(llam0[0]['idempotency-key'], /^[0-9a-f-]{36}$/); assert(!r.texto.includes('sk-prueba'));
+globalThis.fetch = fetchViejo;
+console.log('TODO BIEN: Muse Video 2 con referencias');
