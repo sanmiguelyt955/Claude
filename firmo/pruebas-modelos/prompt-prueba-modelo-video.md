@@ -42,3 +42,24 @@ Sound: running water and the baby's laughter. At 6-9 s the mother says in Spanis
 | 15 | Se oyen el agua y la risa del bebé | |
 
 Notas: anota el modelo, el costo y el tiempo de generación. Si un modelo saca 12 o más, sirve para Firmo sin referencias; con 8–11, solo con imagen de referencia; con menos de 8, no se usa.
+
+## Resultados
+### Prueba 1 (18 dic 2026), modelo sin nombre (archivo `muimg_1548be…`): **13,5 / 15 → sirve sin referencias**
+Revisado con ver_video.py: 288 cuadros a 24 fps (4/4 hojas), audio cada segundo, 720×1280, 12,0 s.
+| # | Cumple | Nota |
+|---|---|---|
+| 1 | ✅ | 12,0 s, 9:16 (720p, 24 fps) |
+| 2 | ✅ | una sola toma; en 00:01 la cámara pasa por la espalda de la mamá, sin corte |
+| 3 | ✅ | sin texto ni marca de agua |
+| 4 | ✅ | azulejos blancos, piso gris, vidrio a la izquierda |
+| 5 | ✅ | un solo patito |
+| 6 | ✅ | latina, cola baja, playera azul lisa |
+| 7 | ✅ | pulsera en la muñeca IZQUIERDA (00:06.4) |
+| 8 | ✅ | bebé ~10 meses, pañal blanco |
+| 9 | ½ | rosa, base redonda y un poste, pero el aro cambia: en 00:00 es una U abierta y desde 00:03 tiene barra al frente |
+| 10 | ½ | orden correcto pero ~1 s adelantado; al inicio no se ve cansada inclinada al piso |
+| 11 | ✅ | dos manos abiertas, 5 dedos cada una (00:06.4) |
+| 12 | ✅ | agua muy realista 00:09.4–00:12 |
+| 13 | ✅ | termina en primer plano de la cara del bebé |
+| 14 | ✅ | dice «Mira, las dos manos libres» en 00:05.9, labios en movimiento |
+| 15 | ½ | se oye la risa (00:09–00:12) pero el agua casi no; volumen bajo (media −30,7 dB) |
