@@ -15,3 +15,7 @@ WayinVideo-Firmo, WayinVideo-Aprendertrading777, -Automatizaciones777, -Burnerac
 Ruta de cada uno: `/<nombre en minúsculas>/mcp/<LLAVE>` (la LLAVE no está en el repo). La cuenta real depende del inicio de sesión (usar incógnito). Estado 18 dic: ninguno de los 10 conectado todavía; solo el directo «WayinVideo - Sanmiguelyt955».
 
 Cambio 18 dic 2026: el conector que iba a ser «WayinVideo-Dolaai2608» se llama **«WayinVideo-Firmo»** (ruta `/firmo/mcp/<LLAVE>`). El de vidIQ sigue siendo VidIQ-Dolaai2608.
+
+## Estado 18 dic 2026 (verificado con get_account_status)
+Conectados en la cuenta correcta: Sanmiguelyt955 (directo), Automatizaciones777, Burneracsanmillonario, Aprendertrading777. Método del Worker probado con inicio de sesión completo.
+Faltan: Firmo, Luffybloom777, Mejoresreposdegithub777, Noticiasia777, Sanmiguelyt3, Viewshortsfactory777, Walllife7. Pendiente revisar créditos y plan de cada cuenta antes de gastar.
