@@ -63,3 +63,16 @@ Revisado con ver_video.py: 288 cuadros a 24 fps (4/4 hojas), audio cada segundo,
 | 13 | ✅ | termina en primer plano de la cara del bebé |
 | 14 | ✅ | dice «Mira, las dos manos libres» en 00:05.9, labios en movimiento |
 | 15 | ½ | se oye la risa (00:09–00:12) pero el agua casi no; volumen bajo (media −30,7 dB) |
+
+**Modelo de la prueba 1: Muse Video 2** (en APIMART: `muse-video-2-ext`).
+
+## Imágenes de referencia en Muse Video 2 (APIMART, revisado 18 dic 2026)
+Fuente: docs.apimart.ai/en/api-reference/videos/muse-video-ext/generation.md
+- Campo `image_urls`: hasta **10 imágenes** (URL pública, data URI o base64; PNG/JPG/WebP). **11 MiB en total** entre todas.
+- `generation_type` decide qué hace con ellas:
+  - sin poner nada: la **1.ª imagen es el primer cuadro** y las demás son referencia.
+  - `first_frame`: exactamente 1 imagen, que es el primer cuadro.
+  - `reference` (o `r2v`): de 1 a 10 imágenes **solo como referencia** (el modelo arma la escena libre). ← la que conviene para fijar el asiento rosa.
+- `aspect_ratio`: con referencias, si no lo pones copia la proporción de la imagen. **Poner siempre `9:16`.**
+- 4–30 s, solo 720p, siempre con sonido. No acepta video de referencia, audio, último cuadro, extender ni remix (no sirve para «replicar un video» como Wan).
+- El conector MCP de APIMART que tenemos (`crear_video`) solo manda **una** imagen (`image_url`) y no manda `generation_type`: hoy solo hace «primer cuadro». Para usar varias referencias hay que usar la web de APIMART o ampliar el conector.
