@@ -9,3 +9,7 @@ Mismo método que `vidiq-cuentas`: un Worker de Cloudflare con una ruta distinta
 - Al conectar cada cuenta: usar ventana de incógnito o cerrar sesión de WayinVideo antes, para que no reutilice la cuenta anterior.
 - Conector ya existente (OAuth directo, sin Worker): «WayinVideo - Sanmiguelyt955» = cuenta sanmiguelyt955@gmail.com.
 - Verificado 18 dic: el Worker responde, rechaza llaves malas (404), pide sesión (401 con metadatos) y el registro OAuth pasa a WayinVideo. Falta probar el inicio de sesión completo con una segunda cuenta.
+
+## Nombres de los conectores (mismos que vidIQ)
+WayinVideo-Aprendertrading777, -Automatizaciones777, -Burneracsanmillonario, -Dolaai2608, -Luffybloom777, -Mejoresreposdegithub777, -Noticiasia777, -Sanmiguelyt3, -Viewshortsfactory777, -Walllife7.
+Ruta de cada uno: `/<nombre en minúsculas>/mcp/<LLAVE>` (la LLAVE no está en el repo). La cuenta real depende del inicio de sesión (usar incógnito). Estado 18 dic: ninguno de los 10 conectado todavía; solo el directo «WayinVideo - Sanmiguelyt955».
