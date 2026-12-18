@@ -11,5 +11,7 @@ Mismo método que `vidiq-cuentas`: un Worker de Cloudflare con una ruta distinta
 - Verificado 18 dic: el Worker responde, rechaza llaves malas (404), pide sesión (401 con metadatos) y el registro OAuth pasa a WayinVideo. Falta probar el inicio de sesión completo con una segunda cuenta.
 
 ## Nombres de los conectores (mismos que vidIQ)
-WayinVideo-Aprendertrading777, -Automatizaciones777, -Burneracsanmillonario, -Dolaai2608, -Luffybloom777, -Mejoresreposdegithub777, -Noticiasia777, -Sanmiguelyt3, -Viewshortsfactory777, -Walllife7.
+WayinVideo-Firmo, WayinVideo-Aprendertrading777, -Automatizaciones777, -Burneracsanmillonario, -Luffybloom777, -Mejoresreposdegithub777, -Noticiasia777, -Sanmiguelyt3, -Viewshortsfactory777, -Walllife7.
 Ruta de cada uno: `/<nombre en minúsculas>/mcp/<LLAVE>` (la LLAVE no está en el repo). La cuenta real depende del inicio de sesión (usar incógnito). Estado 18 dic: ninguno de los 10 conectado todavía; solo el directo «WayinVideo - Sanmiguelyt955».
+
+Cambio 18 dic 2026: el conector que iba a ser «WayinVideo-Dolaai2608» se llama **«WayinVideo-Firmo»** (ruta `/firmo/mcp/<LLAVE>`). El de vidIQ sigue siendo VidIQ-Dolaai2608.
