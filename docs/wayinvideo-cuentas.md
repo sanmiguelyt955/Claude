@@ -24,3 +24,6 @@ Faltan: Firmo, Luffybloom777, Mejoresreposdegithub777, Noticiasia777, Sanmiguely
 Verificados con get_account_status, todos con sesión válida: Sanmiguelyt955 (directo), Automatizaciones777, Burneracsanmillonario, Aprendertrading777, Firmo, LuffyBloom777, MejoresreposdeGithub777, NoticiasIA777, Sanmiguelyt3, ViewShortsFactory777, Walllife7.
 Nota: la cuenta de WayinVideo «Firmo» es una cuenta propia de Firmo, no la de vidIQ Dolaai2608. Los correos de cada cuenta están solo en Obsidian.
 Pendiente: créditos/plan de cada cuenta y qué cuenta se usa para qué.
+
+## Plan de cada cuenta (18 dic 2026)
+Las 11 cuentas: un solo espacio propio (OWNER, 1 asiento), plan **free**. Sin plan de pago no se puede publicar en redes ni usar música en montajes. Créditos restantes: el conector no tiene función de saldo, hay que verlos en la web de cada cuenta. No se gastó ningún crédito.
