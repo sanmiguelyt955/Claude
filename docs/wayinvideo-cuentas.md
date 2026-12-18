@@ -27,3 +27,5 @@ Pendiente: créditos/plan de cada cuenta y qué cuenta se usa para qué.
 
 ## Plan de cada cuenta (18 dic 2026)
 Las 11 cuentas: un solo espacio propio (OWNER, 1 asiento), plan **free**. Sin plan de pago no se puede publicar en redes ni usar música en montajes. Créditos restantes: el conector no tiene función de saldo, hay que verlos en la web de cada cuenta. No se gastó ningún crédito.
+
+Créditos (dato de Sanmi, 18 dic 2026, no verificado con el conector): 100 créditos en cada una de las 11 cuentas (≈1,100 en total), todas en plan free. Ninguno gastado todavía.
