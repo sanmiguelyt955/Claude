@@ -32,3 +32,7 @@ Dos herramientas nuevas en el conector «editor-videos» (`conector/worker.js`):
 - 4–30 s, solo 720p, siempre con sonido. **No** acepta video de referencia (para eso, `apimart_editar_video`).
 - Cada envío lleva `Idempotency-Key` nueva para que un reintento no cobre dos veces.
 - El precio por segundo no está en la documentación pública: se ve en la cuenta de APIMART.
+
+## Estado (19 dic 2026)
+- Worker `editor-videos` **publicado** con las herramientas de APIMART (Wan y Muse). Se subió solo el código (endpoint `/content`), sin tocar los enlaces CLAVE, DATOS e IA.
+- **Falta el secreto `APIMART_API_KEY`**: hasta que Sanmi lo agregue en Cloudflare, las herramientas responden con un aviso claro y no gastan nada.
