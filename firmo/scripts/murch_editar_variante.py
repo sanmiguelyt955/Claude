@@ -32,7 +32,7 @@ P=[bounds[0],bounds[1],bounds[3],bounds[6],bounds[7],T]
 v='[vc]'
 for j,tx in enumerate(V['textos']):
     tf=f"{V['tmp']}_txt{j}.txt"; open(tf,'w').write(tx)
-    f.append(f"{v}drawtext=fontfile=/home/user/Claude/firmo/fuentes/DropCutTexto.ttf:textfile={tf}:text_align=C:fontsize=29:fontcolor=white:borderw=2:bordercolor=black:line_spacing={LS}:x=(w-text_w)/2:y=h*0.12:enable='between(t,{P[j]:.3f},{P[j+1]-0.001:.3f})'[t{j}]")
+    f.append(f"{v}drawtext=fontfile=/home/user/Claude/firmo/fuentes/DropCutTexto.ttf:textfile={tf}:text_align=C:fontsize=29:fontcolor=white:borderw=3:bordercolor=black:line_spacing={LS}:x=(w-text_w)/2:y=h*0.12:enable='between(t,{P[j]:.3f},{P[j+1]-0.001:.3f})'[t{j}]")
     v=f'[t{j}]'
 off=V['drop']-P[2]
 f.append(f"[1:a]atrim={off:.3f}:{off+T:.3f},asetpts=PTS-STARTPTS,volume='if(lt(t,{P[1]:.3f}),0.45,1)':eval=frame,afade=t=out:st={T-0.9:.3f}:d=0.9,loudnorm=I=-14:TP=-1.5:LRA=11[a]")
