@@ -62,3 +62,12 @@ Generadas en paralelo con DropCut (`apimart_video_referencias`, modo referencia,
 Carpeta «Dropshipping → Firmo - videos Muse 2 (20 dic 2026)»: https://drive.google.com/drive/folders/1tPWxgo84_zwDspWi6uPKQ_OLo7hznxmd
 - Contiene los 3 videos para subir (var1b, var2, var3), la prueba de Golden Hour y los 4 crudos recomprimidos (CRF 21, unos 4 MB, por el límite de unos 7 MB del conector de Drive).
 - Nota completa en Obsidian: `Proyectos/Editor de videos/Muse 2 + DropCut + método Murch (20 dic 2026).md`.
+
+## Letra de TikTok (20 dic 2026)
+- Sanmi pidió la letra **exacta** de los textos de TikTok, recreada al 100 % porque las capturas pierden calidad.
+- La letra de TikTok es **TikTok Sans** (licencia OFL, Google Fonts; es variable). La calibré contra la captura «Si tienes novio corre al / Lidl a comprarle esto».
+- Valores que mejor coinciden: opsz 36, ancho 110, peso 650, inclinación 0 y espaciado −16/1000 em. El contorno negro mide el 6,25 % del tamaño y la distancia entre líneas es 1,31 × el tamaño.
+- Archivo listo para usar: `firmo/fuentes/DropCutTexto.ttf` (instancia fija, renombrada «DropCut Texto»). Más detalles en `firmo/fuentes/LEEME.md`.
+- El editor `firmo/scripts/murch_editar_variante.py` ya la usa con tamaño 29 en 720 de ancho, borderw 2 y line_spacing 0.
+- El tamaño por defecto de TikTok es mayor: cerca del 6,8 % del ancho, unos 49 px en 720. Se mantiene el 29 que eligió Sanmi hasta que diga otra cosa.
+- En Drive, los 3 videos nuevos se llaman «(PARA SUBIR, letra TikTok)» y los anteriores se renombraron a «VIEJO letra anterior … (no subir)».
