@@ -55,3 +55,5 @@ Generadas en paralelo con DropCut (`apimart_video_referencias`, modo referencia,
 - La pista local «sunrise» resultó ser *Here Comes the Sun* (identificada con `/api/detectar` del conector), y no se usó porque ya está en otro video.
 - **Regla de duración nueva** (script `firmo/scripts/murch_editar_variante.py`): si un plano está cerca de completar un beat más, se alarga a 0,85–1× en vez de recortarlo. Así el primer texto dura ≥2,9 s y se alcanza a leer.
 - Configuración de cada variante: `firmo/scripts/variantes/v1-3.json`. Archivos: `firmo/videos/muse/var{1,2,3}_{crudo,editado}.mp4` (no se suben al repo).
+- **Variante 1, rehecha (var1b):** se describió a la mamá como mexicana: piel morena, ojos y pelo oscuros, arracadas doradas y «clearly Hispanic / Latin American features». Ahora sí salió latina. Misma edición (I'm Yours, público «quien baña sola»), 15,0 s. **Usar `var1b_editado.mp4`, no `var1_editado.mp4`.**
+  **Regla:** decir solo «Latina» no basta; hay que describir el tono de piel y los rasgos.
