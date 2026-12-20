@@ -1,0 +1,30 @@
+# Edición con el método de Walter Murch · video de Muse Video 2 (20 dic 2026)
+
+Etiquetas: #murch #edicion #muse #firmo #entrenamiento
+Alias: regla de seis aplicada, edición Murch, video Muse 2 editado
+
+- **Crudo:** Muse Video 2 (`muse-video-2-ext`) desde el conector APIMART de Sanmi (`crear_video`). 15 s, **1280×720 horizontal** (ese conector no deja pedir 9:16; nuestro Worker `apimart_video_referencias` sí), 24 fps, casi sin sonido (−44 dB). Costó **1,8 créditos (0,18 USD)** y tardó 151 s.
+- 5 planos, como pedía el prompt; cortes duros en 2,96 / 6,29 / 9,04 / 11,88 s: dolor de espalda → ventosas → bebé feliz → mamá sentada y con las manos libres → sonrisa y beso.
+- Archivos (no se suben al repo por el `.gitignore`): `firmo/videos/muse/muse2_murch_crudo.mp4` y `muse2_murch_editado.mp4`. Script: `firmo/scripts/murch_muse2.py`.
+
+## Cómo se aplicó cada criterio de Murch
+1. **Emoción (51 %):**
+   - La canción va bajita (45 %) en el plano del dolor.
+   - La pausa natural de *Golden Hour* (JVKE) cae mientras ella aprieta las ventosas (salida de 4,9 a 5,3 s), un «respiro» antes del alivio.
+   - El golpe musical entra exactamente cuando aparece el bebé feliz (5,40 s).
+   - Cámara lenta (0,6×) en la risa.
+   - Final sostenido 1 s en el beso, con desvanecimiento.
+2. **Historia (23 %):** problema → solución → beneficio para el bebé → beneficio para ella (lo que compra) → amor. Ningún plano sobra.
+3. **Ritmo (10 %):**
+   - Cada plano dura múltiplos del beat (88,9 BPM, 0,675 s): 4, 2, 2, 5 y 4 beats; cortes en 2,70 / 4,05 / 5,40 / 8,78 / 11,47.
+   - Se quitó el cuadro borroso del inicio del plano 2 (3,0–3,59 s).
+4. **Trayectoria del ojo (7 %):** recorte 9:16 por plano, centrado en la cara o en las manos para que el ojo no tenga que buscar. Punch-in de 1,15× sobre la mano que aprieta la ventosa.
+5. **Plano 2D / 6. espacio 3D:** se respetan; ningún corte invierte la dirección (la mamá siempre a la derecha del bebé).
+
+- Duración final 14,6 s (máximo pedido: 15).
+- Textos con el estilo de Sanmi, en 2.ª persona (audiencia: espalda), que cambian de golpe en cada corte.
+
+## Lo aprendido
+- La hoja de contactos de `ver_video.py` muestra estirados los videos 9:16; para revisar encuadres hay que sacar cuadros reales con ffmpeg.
+- En ffmpeg, `drawtext` con `\n` dentro de `text=` dibuja una «n». Hay que usar `textfile=` con saltos de línea reales y `text_align=C`.
+- El bebé que generó Muse es niña (rosa y volantes): el texto «Él» no encajaba y se cambió a «Tu bebé». **Hay que mirar el video antes de escribir los textos.**
