@@ -57,3 +57,8 @@ Generadas en paralelo con DropCut (`apimart_video_referencias`, modo referencia,
 - Configuración de cada variante: `firmo/scripts/variantes/v1-3.json`. Archivos: `firmo/videos/muse/var{1,2,3}_{crudo,editado}.mp4` (no se suben al repo).
 - **Variante 1, rehecha (var1b):** se describió a la mamá como mexicana: piel morena, ojos y pelo oscuros, arracadas doradas y «clearly Hispanic / Latin American features». Ahora sí salió latina. Misma edición (I'm Yours, público «quien baña sola»), 15,0 s. **Usar `var1b_editado.mp4`, no `var1_editado.mp4`.**
   **Regla:** decir solo «Latina» no basta; hay que describir el tono de piel y los rasgos.
+
+## Videos en Google Drive (20 dic 2026)
+Carpeta «Dropshipping → Firmo - videos Muse 2 (20 dic 2026)»: https://drive.google.com/drive/folders/1tPWxgo84_zwDspWi6uPKQ_OLo7hznxmd
+- Contiene los 3 videos para subir (var1b, var2, var3), la prueba de Golden Hour y los 4 crudos recomprimidos (CRF 21, unos 4 MB, por el límite de unos 7 MB del conector de Drive).
+- Nota completa en Obsidian: `Proyectos/Editor de videos/Muse 2 + DropCut + método Murch (20 dic 2026).md`.
