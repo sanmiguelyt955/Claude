@@ -71,3 +71,10 @@ Carpeta «Dropshipping → Firmo - videos Muse 2 (20 dic 2026)»: https://drive.
 - El editor `firmo/scripts/murch_editar_variante.py` ya la usa con tamaño 29 en 720 de ancho, borderw 3 y line_spacing 0.
 - El tamaño por defecto de TikTok es mayor: cerca del 6,8 % del ancho, unos 49 px en 720. Se mantiene el 29 que eligió Sanmi hasta que diga otra cosa.
 - En Drive, los 3 videos nuevos se llaman «(PARA SUBIR, letra TikTok)» y los anteriores se renombraron a «VIEJO letra anterior … (no subir)».
+
+## Corrección: la letra es «Sistema», no TikTok Sans (20 dic 2026)
+- La regla de Sanmi es usar la letra **«system»**, que en la app es la opción «Sistema (moderna)»: -apple-system, peso 800. En el iPhone esa letra es **SF Pro**.
+- SF Pro no se puede usar fuera de los equipos Apple por su licencia, así que en el contenedor uso su gemela abierta, **Inter Display ExtraBold** (`firmo/fuentes/SistemaInterDisplay-ExtraBold.otf`, licencia OFL).
+- El contorno negro va aparte, alrededor de la letra, y mide 3 px con letra de 29 px en 720.
+- TikTok Sans (`DropCutTexto.ttf`) se queda guardada solo como alternativa; ya no es la letra por defecto.
+- Los videos para subir son los que en Drive se llaman «(PARA SUBIR, letra Sistema)».
