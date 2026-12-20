@@ -41,3 +41,17 @@ Alias: regla de seis aplicada, edición Murch, video Muse 2 editado
   - Punch-in de 1,15× sobre la base en el agua; cámara lenta en la risa; el plano de la mamá va al 97 % de velocidad para durar 4 beats.
 - Archivos: `firmo/videos/muse/muse2_worker_crudo.mp4` y `muse2_worker_editado.mp4` (no se suben al repo). Script: `firmo/scripts/murch_muse2_worker.py`.
 - **Clave del conector:** rotada el 20 dic 2026. No está en el repo; Sanmi la tiene en su app (Ajustes → «Conexión con Claude»).
+
+## 3 variantes con otra mamá y otro baño (20 dic 2026)
+Generadas en paralelo con DropCut (`apimart_video_referencias`, modo referencia, 9:16, 15 s), con las mismas 2 fotos y la misma descripción del producto. **En las 3 el producto salió idéntico y el bebé de pie.**
+
+| Var | Mamá y baño | Público (texto) | Canción (dónde entra) | Duración |
+|---|---|---|---|---|
+| 1 | Pelo corto y lentes, baño moderno gris; descansa con un té | Quien baña sola y acaba agotada | I'm Yours – Jason Mraz: subida a los 12,9 s, en el corte del bebé | 15,0 s |
+| 2 | Trenza, baño mexicano de talavera; bebé que se resbala | Miedo a que se resbale (primeriza) | Can't Help Falling in Love – Elvis: «I can't help…» (21,4 s) en el bebé y «…with you» en el beso | 15,0 s |
+| 3 | Chongo rizado, baño blanco con plantas; patito | Bebé que ya se para | You Are My Sunshine (cover acústico de SoundCloud): el estribillo (37,75 s) entra en el bebé | 14,8 s |
+
+- La variante 1 pidió una mamá latina, pero salió con rasgos asiáticos: se le avisó a Sanmi.
+- La pista local «sunrise» resultó ser *Here Comes the Sun* (identificada con `/api/detectar` del conector), y no se usó porque ya está en otro video.
+- **Regla de duración nueva** (script `firmo/scripts/murch_editar_variante.py`): si un plano está cerca de completar un beat más, se alarga a 0,85–1× en vez de recortarlo. Así el primer texto dura ≥2,9 s y se alcanza a leer.
+- Configuración de cada variante: `firmo/scripts/variantes/v1-3.json`. Archivos: `firmo/videos/muse/var{1,2,3}_{crudo,editado}.mp4` (no se suben al repo).
