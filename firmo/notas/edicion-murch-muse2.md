@@ -28,3 +28,16 @@ Alias: regla de seis aplicada, edición Murch, video Muse 2 editado
 - La hoja de contactos de `ver_video.py` muestra estirados los videos 9:16; para revisar encuadres hay que sacar cuadros reales con ffmpeg.
 - En ffmpeg, `drawtext` con `\n` dentro de `text=` dibuja una «n». Hay que usar `textfile=` con saltos de línea reales y `text_align=C`.
 - El bebé que generó Muse es niña (rosa y volantes): el texto «Él» no encajaba y se cambió a «Tu bebé». **Hay que mirar el video antes de escribir los textos.**
+
+## Versión 2: con el Worker DropCut (9:16 + fotos reales del asiento) · 20 dic 2026
+- **Generado con** `apimart_video_referencias` del conector **DropCut** (así se llama el Worker `editor-videos` en Claude): modo `referencia`, 9:16, 15 s.
+  Fotos de referencia: `firmo/imagenes/asiento-rosa-limpio.png` y `asiento-rosa-recorte.png`, servidas desde el repo público (raw.githubusercontent).
+- **Resultado:** 720×1280 nativo y **producto idéntico**: base ovalada con ojitos de ballena, pilar con clip crema y brazo en «C». El bebé sale de pie.
+- **Error que se corrigió:** en la versión 1 describí el producto como «asiento con aro» y Muse dibujó un taburete con aro y patas, que **no es Firmo**.
+  **Regla:** antes de pedir un video, mira la foto del producto y describe su forma exacta, diciendo también lo que NO es.
+- Cortes del crudo: 2,96 / 5,96 / 9,00 / 11,63 s. El salto de 3,3 s es un movimiento de cámara y sirve como corte en la acción.
+- **Edición (Murch):** misma estructura y canción que la versión 1 (Golden Hour, desplazamiento 43,76 s).
+  - Cortes en 2,70 / 4,05 / 5,40 (golpe musical) / 8,77 / 11,47; duración final 14,85 s.
+  - Punch-in de 1,15× sobre la base en el agua; cámara lenta en la risa; el plano de la mamá va al 97 % de velocidad para durar 4 beats.
+- Archivos: `firmo/videos/muse/muse2_worker_crudo.mp4` y `muse2_worker_editado.mp4` (no se suben al repo). Script: `firmo/scripts/murch_muse2_worker.py`.
+- **Clave del conector:** rotada el 20 dic 2026. No está en el repo; Sanmi la tiene en su app (Ajustes → «Conexión con Claude»).
