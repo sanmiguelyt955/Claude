@@ -78,3 +78,9 @@ Carpeta «Dropshipping → Firmo - videos Muse 2 (20 dic 2026)»: https://drive.
 - El contorno negro va aparte, alrededor de la letra, y mide 3 px con letra de 29 px en 720.
 - TikTok Sans (`DropCutTexto.ttf`) se queda guardada solo como alternativa; ya no es la letra por defecto.
 - Los videos para subir son los que en Drive se llaman «(PARA SUBIR, letra Sistema)».
+
+## Letra más grande (21 dic 2026)
+- Sanmi pidió la letra más grande. Pasó de 29 px a **44 px en 720 de ancho** (≈ 66 px en 1080, un 50 % más), con contorno negro de 5 px (≈ 11 % del tamaño).
+- Se midió la línea más ancha de cada video: a 44 px ocupa 612 de 720 px (margen de ~55 px por lado). A 49 px llegaba a 682 y quedaba pegada al borde, por eso no se usó.
+- Regla práctica: antes de subir el tamaño, medir la línea más ancha; si pasa de ~620 px en 720, partir el texto en 3 líneas.
+- Videos para subir en Drive: «(PARA SUBIR, letra Sistema grande)».
