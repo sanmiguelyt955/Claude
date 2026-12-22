@@ -30,3 +30,6 @@ Consíguelo aquí 👇
 - En el logo va en minúsculas: con "I" mayúscula se leía "ldilo". El nombre del perfil se escribe Idilo.
 - Símbolo de Flux; el texto se puso por código porque Flux bloqueó el prompt con "Idilo".
 - descartados/: logos de DonPausa y primera versión geométrica.
+
+### Opción 2, en opcion-gpt26/ (pendiente de que Sanmi elija; recomendada)
+Letras de gpt-image-2.6-ext (sunburst, 1K) en APIMART con el prompt LOGO de workflowoe; símbolo calcado en vector. Incluye logo, transparente, perfil y simbolo.svg.
