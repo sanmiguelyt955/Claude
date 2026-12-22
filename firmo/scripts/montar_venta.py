@@ -23,7 +23,8 @@ def idx(x):
 for i, (src, a, b, n, z, cx, cy, vol) in enumerate(C['planos']):
     d = n * B; cw, ch = W / z, H / z
     x = min(max(cx * W - cw / 2, 0), W - cw); y = min(max(cy * H - ch / 2, 0), H - ch); k = idx(src)
-    f.append(f"[{k}:v]trim={a}:{b},setpts=(PTS-STARTPTS)*{d/(b-a):.5f},crop={cw:.1f}:{ch:.1f}:{x:.1f}:{y:.1f},scale={W}:{H}:flags=lanczos,"
+    lento = 'minterpolate=fps=30:mi_mode=mci:mc_mode=aobmc:vsbmc=1,' if d / (b - a) > 1.35 else ''
+    f.append(f"[{k}:v]trim={a}:{b},setpts=(PTS-STARTPTS)*{d/(b-a):.5f},{lento}crop={cw:.1f}:{ch:.1f}:{x:.1f}:{y:.1f},scale={W}:{H}:flags=lanczos,"
              f"setsar=1,fps=30,tpad=stop_mode=clone:stop_duration=0.1,trim=0:{d:.4f},setpts=PTS-STARTPTS[v{i}]")
     f.append(f"[{k}:a]atrim={a}:{b},asetpts=PTS-STARTPTS,atempo={(b-a)/d:.5f},aresample=48000,aformat=channel_layouts=stereo,apad,atrim=0:{d:.4f},"
              f"volume={vol},afade=t=in:d=0.03,afade=t=out:st={d-0.05:.3f}:d=0.05[a{i}]")
@@ -34,7 +35,7 @@ for j, (t, p0, p1) in enumerate(C['textos']):
     f.append(f"[c{j}][{idx(C['tmp']+f'_t{j}.png')}:v]overlay=0:0:enable='between(t,{P[p0]:.3f},{P[p1+1]-0.001:.3f})'[c{j+1}]")
 pd = P[C['plano_drop']]; off = C['drop'] - pd
 assert off >= 0
-f.append(f"[{idx(C['cancion'])}:a]atrim={off:.3f}:{off+T:.3f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-16:TP=-2:LRA=20,aresample=48000,"
+f.append(f"[{idx(C['cancion'])}:a]atrim={off:.3f}:{off+T:.3f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-14.5:TP=-1.5:LRA=20,aresample=48000,"
          f"volume='if(lt(t,{pd-0.03:.3f}),{C.get('bajo',0.45)},1)':eval=frame,afade=t=in:d=0.15,afade=t=out:st={T-0.8:.3f}:d=0.8[m]")
 f.append("[m][amb]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.84:level=false,volume=1.0[a]")
 cmd = ['ffmpeg', '-v', 'error', '-y'] + sum((['-i', x] for x in files), []) + ['-filter_complex', ';'.join(f), '-map', f"[c{len(C['textos'])}]", '-map', '[a]',
