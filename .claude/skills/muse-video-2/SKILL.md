@@ -81,7 +81,7 @@ Quita los bloques que no apliquen. Un video sin personas no lleva el 4; uno mudo
 - Calidad de celular: `mild sharpening, flat HDR, slight noise, a little compression`.
 
 ## Límites que no se negocian
-- **Menores hechos con IA.** TikTok no permite contenido de IA con la apariencia de menores de 18. No está claro si cubre a uno ficticio, así que avisa a Sanmi y propone alternativas: solo manos, de espaldas o fuera de cuadro, muñeco declarado, o material real con permiso de los padres.
+- **Bebés y niños ficticios.** Sanmi decidió (22 dic 2026) que sí se usan en escenas familiares normales, como el baño con un adulto al lado. No lo frenes por eso. Siempre vestidos o cubiertos y sin imitar a un menor real sin permiso de sus padres. Dato por si TikTok baja un video: su centro de ayuda restringe el contenido de IA con apariencia de menores de 18.
 - **Personas y marcas reales.** No imites a famosos, políticos, personajes de estudios ni personas sin permiso. Voz clonada, solo con permiso.
 - **Nada de testimonios falsos.** Un personaje de IA no dice «yo lo compré» ni da resultados inventados. Usa demostración o POV.
 - **Nada que el producto no haga**, ni promesas de seguridad o salud sin respaldo. El modelo dirá lo que le escribas.

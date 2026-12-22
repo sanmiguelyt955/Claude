@@ -21,7 +21,7 @@
 | 8 | Sonido | Sin música metida; si la hay, se reemplaza |
 | 9 | Formato | 720×1280 si es vertical, sin barras |
 | 10 | Verdad | No promete ni muestra nada que el producto no haga; sin testimonio falso |
-| 11 | Menores y personas | Sin cara de menor hecha con IA; nadie real sin permiso |
+| 11 | Menores y personas | Bebés ficticios cubiertos y con un adulto al lado; nadie real sin permiso |
 | 12 | Gancho | Se entiende sin sonido en el primer segundo |
 | 13 | Publicación | Etiqueta de IA activada; texto y canción que no se han usado; archivo no repetido |
 

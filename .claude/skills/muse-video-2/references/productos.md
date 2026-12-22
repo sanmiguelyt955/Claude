@@ -51,4 +51,4 @@ Con esas dos fotos en modo `referencia` el producto salió igual en 5 de 5 video
 
 **No decir ni mostrar:** «seguro», «cero sustos», «a prueba de accidentes», «puedes soltarlo»; bebé solo o adulto que se aleja. La CPSC trata los asientos de baño como ayuda, no como dispositivo de seguridad, y ha emitido alertas por ahogamiento. En la descripción: «Nunca dejes al bebé solo en el agua, ni un segundo».
 
-**Bebé:** evita caras de bebé hechas con IA (ver «Límites» en SKILL.md).
+**Bebé:** se puede usar un bebé ficticio (ver «Límites» en SKILL.md), cubierto y siempre con el adulto al alcance.
