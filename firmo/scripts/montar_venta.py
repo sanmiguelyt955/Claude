@@ -2,7 +2,8 @@
 Uso: python3 montar_venta.py config.json
 planos: [archivo, inicio, fin, beats, zoom, cx, cy, volumen_original]
 textos: [texto, primer_plano, último_plano]   drop: segundo de la canción que cae al empezar plano_drop
-bajo: volumen de la canción antes del drop."""
+bajo: volumen de la canción antes del drop.
+risa: [archivo, inicio, fin, volumen] se oye justo ANTES del drop, sin verse (corte en J de Murch)."""
 import json, subprocess, sys, os
 C = json.load(open(sys.argv[1])); B = C['beat']; W, H = 720, 1280
 F = '/home/user/Claude/firmo/fuentes/SistemaInterDisplay-ExtraBold.otf'
@@ -37,7 +38,12 @@ pd = P[C['plano_drop']]; off = C['drop'] - pd
 assert off >= 0
 f.append(f"[{idx(C['cancion'])}:a]atrim={off:.3f}:{off+T:.3f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,loudnorm=I=-14.5:TP=-1.5:LRA=20,aresample=48000,"
          f"volume='if(lt(t,{pd-0.03:.3f}),{C.get('bajo',0.45)},1)':eval=frame,afade=t=in:d=0.15,afade=t=out:st={T-0.8:.3f}:d=0.8[m]")
-f.append("[m][amb]amix=inputs=2:duration=first:normalize=0,alimiter=limit=0.84:level=false,volume=1.0[a]")
+R = C.get('risa'); extra = ''
+if R:
+    dr = R[2] - R[1]; ms = int((pd - dr) * 1000); extra = '[risa]'
+    f.append(f"[{idx(R[0])}:a]atrim={R[1]}:{R[2]},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume={R[3]},"
+             f"afade=t=in:d=0.12,adelay={ms}:all=1,apad[risa]")
+f.append(f"[m][amb]{extra}amix=inputs={3 if R else 2}:duration=first:normalize=0,alimiter=limit=0.84:level=false,volume=1.0[a]")
 cmd = ['ffmpeg', '-v', 'error', '-y'] + sum((['-i', x] for x in files), []) + ['-filter_complex', ';'.join(f), '-map', f"[c{len(C['textos'])}]", '-map', '[a]',
        '-c:v', 'libx264', '-crf', '17', '-preset', 'medium', '-pix_fmt', 'yuv420p', '-c:a', 'aac', '-b:a', '192k', '-ar', '48000', '-t', f'{T:.3f}', '-movflags', '+faststart', C['out']]
 subprocess.run(cmd, check=True)
