@@ -17,3 +17,9 @@ Respaldo en GitHub de la nota de Obsidian «Psicología de ventas del texto en v
 7. Los ejemplos de lecciones y de videos de referencia son **ejemplos, no reglas**.
 
 Textos usados en los 4 videos de Firmo: ver `firmo/scripts/editar_con_editor.js` (`VIDEOS`).
+
+## Corrección de Sanmi (22 dic 2026): vender, no explicar
+- Un video que solo enseña cómo funciona el producto **no es para subir**: tiene que dar ganas de comprarlo.
+- Antes de generar o montar: releer esta nota y `angulo-avatar-concepto.md`, elegir avatar y ángulo, y **proponer los textos para que Sanmi elija**.
+- Guion de venta: dolor de él o ella (tú) → alivio → momento emocional con el bebé en el producto → un solo CTA.
+- La función (botón, piezas) solo aparece como apoyo del beneficio, nunca como tema del video.
