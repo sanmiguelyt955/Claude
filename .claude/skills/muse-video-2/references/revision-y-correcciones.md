@@ -56,3 +56,14 @@ Si falla 1, 10 u 11, no se publica.
 
 ## Registro de cada generación
 Guarda en las notas del proyecto: fecha, plataforma, `task_id`, prompt completo, referencias, modo, duración, costo, qué salió bien, qué falló y qué se cambió. Si la lección sirve para todo, añádela a esta skill.
+
+## Lo aprendido con las demos de Firmo (22 dic 2026)
+| Prueba | Resultado |
+|---|---|
+| v1: solo la foto del producto, modo `referencia` | Producto y movimiento correctos, pero luz y fondo de estudio. Audio casi mudo |
+| v2: foto realista de arranque + foto del producto, modo `mixto` | Mucho más real: piel, baño vivido, aspecto de celular. Producto fiel |
+
+- **Fallo de v2:** pedir «gives the arm one gentle press» tras el «clic» hizo que el brazo se hundiera solo (5,3 a 6,5 s). Parece que el producto no aguanta.
+- **Regla:** en piezas que se ajustan, la última acción es el clic. Después, manos quietas, y se escribe «the arm stays locked at the new height until the end; the tube length does not change».
+- **Revisión:** mide la pieza móvil al principio, tras el clic y al final. Si cambia sola, corta antes del fallo o repite.
+- Dos acciones seguidas en 8 s ya es mucho: mejor una sola.

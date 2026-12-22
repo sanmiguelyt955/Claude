@@ -23,6 +23,11 @@ Lee siempre `registros.md` antes de escribir un prompt, y `revision-y-correccion
 1. **Entender.** Deduce del pedido: qué es, para quién, qué debe sentir, dónde se publica, duración, si hay producto o persona real y si alguien habla. Pregunta solo lo que cambie el resultado y no puedas deducir. Si es para vender, usa ángulo + avatar + concepto y un solo mensaje por video.
 2. **Comprobar que Muse es el adecuado** (tabla de abajo). Si no lo es, dilo y propone otro.
 3. **Preparar referencias.** Mira de verdad cada foto antes de describirla. Si hay producto, haz su ficha (`productos.md`).
+   **Regla de Sanmi (22 dic 2026): el video sale tan real como la imagen de la que parte.** Por eso, si hay una persona:
+   - Crea antes la imagen de arranque con la skill `foto-realista-persona` (12 piezas + revisor), en 9:16, con la foto del producto en `image_urls`. Cuesta 0,085 créditos.
+   - Mírala a tamaño completo: manos, producto, piel, fondo. Si falla algo, corrige la foto, que es lo barato, no el video.
+   - Úsala en modo `mixto`: la foto abre el video (`@Image1`) y la foto limpia del producto lo fija (`@Image2`). El prompt solo dice qué se mueve y qué queda igual.
+   - Sin imagen de referencia, el realismo depende del prompt: usa el registro completo, con todo el detalle.
 4. **Escribir el prompt** con la estructura de abajo y el registro elegido.
 5. **Cotizar y pedir permiso.** Muestra modelo, plataforma, duración, formato, número de tomas, costo total y qué es cada `@ImageN`. Espera el sí. Un sí vale para ese pedido, no para los siguientes.
 6. **Generar.** Una idea nueva: 1 toma de prueba y, si va bien, 2 o 3 más para elegir.

@@ -29,13 +29,15 @@ La lista «qué no es» se usa al revisar. Solo si el error se repite, añade un
 ---
 
 ## Firmo (soporte de baño para bebé que ya se para)
-**Forma en inglés:**
+**Forma en inglés** (corregida el 22 dic 2026 mirando la foto: el pilar va atrás y la pieza crema es un botón, no un clip):
 ```
 The product is the pink standing baby bath support from the reference images, and only one of it:
-a flat oval pink base resting on the bottom of the tub, with two small whale-like eyes on its rim;
-a single thick pink central pillar rising from the base, with a cream adjustable clip on it; and a
-pink C-shaped arm at the height of a baby's chest. Its shape, colors, proportions and parts stay
-exactly the same in every frame. It carries no text and no logo.
+a wide low oval pink base, like a shallow tray with a raised rounded rim, a thin cream trim around
+its bottom edge and two small round black-and-white whale eyes on the front of the rim; one thick
+pink pillar rising from the back of the base; a small cream button on the side of the pillar; a
+smooth cream tube that slides up out of the pillar; and on top a padded pink C-shaped arm, open
+toward the front, with a round cream cap. Its shape, colors, proportions and parts stay exactly the
+same in every frame. It carries no text and no logo.
 ```
 **Qué no es:** asiento con aro, silla, banquito con patas, andadera. El bebé va **de pie**, agarrado del brazo.
 
