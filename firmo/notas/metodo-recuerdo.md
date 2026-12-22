@@ -30,3 +30,10 @@ Estructura: **dolor → alivio → pico (risa) → recuerdo + CTA**. 12–14 s, 
 | C · papá empapado | Sunday Best, Surfaces | 16,72 s | `scripts/variantes/venta-C.json` |
 
 Receta: foto realista (dolor, alivio, toalla) → Muse Video 2 (5 s + 10 s + 4 s) → `montar_venta.py`.
+
+## Lecciones de producción (22 dic 2026)
+- Por historia: 3 fotos y 3 clips. Dolor 5 s y toalla 4 s en `primer_cuadro`; alivio 10 s en `mixto` con la foto del producto. Unos 0,25 USD.
+- La foto de alivio es la referencia de la foto de la toalla (misma familia).
+- El mecanismo del producto no se mueve; pedir «No visible breath or steam» y sonido real sin música.
+- Evitar besos cerca de la boca; el filtro rechaza escenas de forcejeo con bebés.
+- Es una hipótesis: la confirman las vistas y las ventas a las 48-72 h.
