@@ -1,0 +1,109 @@
+{
+ "out": "/home/user/Claude/firmo/videos/muse/venta_C_papa.mp4",
+ "cancion": "/tmp/claude-0/s/158292683066/scratchpad/venta/mus/sunday.wav",
+ "beat": 0.5341,
+ "drop": 16.72,
+ "plano_drop": 3,
+ "bajo": 0.6,
+ "risa": [
+  "/home/user/Claude/firmo/videos/muse/vC_dolor.mp4",
+  3.0,
+  3.5,
+  1
+ ],
+ "planos": [
+  [
+   "/home/user/Claude/firmo/videos/muse/vC_dolor.mp4",
+   0.25,
+   2.95,
+   5,
+   1,
+   0.5,
+   0.5,
+   0.9
+  ],
+  [
+   "/home/user/Claude/firmo/videos/muse/vC_alivio.mp4",
+   3.55,
+   5.05,
+   3,
+   1.1,
+   0.5,
+   1,
+   2
+  ],
+  [
+   "/home/user/Claude/firmo/videos/muse/vC_alivio.mp4",
+   2.4,
+   3.45,
+   2,
+   1.1,
+   0.4,
+   0.3,
+   2
+  ],
+  [
+   "/home/user/Claude/firmo/videos/muse/vC_alivio.mp4",
+   5.15,
+   7.25,
+   4,
+   1,
+   0.5,
+   0.5,
+   2
+  ],
+  [
+   "/home/user/Claude/firmo/videos/muse/vC_alivio.mp4",
+   0.2,
+   2.3,
+   4,
+   1.05,
+   0.5,
+   0.3,
+   2
+  ],
+  [
+   "/home/user/Claude/firmo/videos/muse/vC_alivio.mp4",
+   7.4,
+   9.2,
+   3,
+   1,
+   0.5,
+   0.5,
+   2
+  ],
+  [
+   "/home/user/Claude/firmo/videos/muse/vC_toalla.mp4",
+   0.8,
+   3.6,
+   5,
+   1,
+   0.5,
+   0.5,
+   2
+  ]
+ ],
+ "textos": [
+  [
+   "POV: tu bebé ya se para\ny el bañado eres tú 😅",
+   0,
+   0
+  ],
+  [
+   "Dale su propio lugar\nen la tina",
+   1,
+   2
+  ],
+  [
+   "Y el baño se vuelve su\nhora favorita con papá 🛁",
+   3,
+   4
+  ],
+  [
+   "Gánate tú esa risa\nInfo en mi perfil 🔗",
+   5,
+   6
+  ]
+ ],
+ "tmp": "/tmp/claude-0/s/158292683066/scratchpad/venta/C"
+}
