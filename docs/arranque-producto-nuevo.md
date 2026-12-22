@@ -4,9 +4,20 @@ Alias: empezar producto, chat nuevo, memoria del chat, handoff, siguiente produc
 
 > Resume lo aprendido con Firmo para usarlo con cualquier producto. Un chat = un producto.
 
+## El proceso, en orden (dicho por Sanmi, 22 dic 2026)
+No se salta ningún paso y no se hacen videos antes del paso 5.
+
+| # | Skill | Qué sale | Qué pasa al siguiente |
+|---|---|---|---|
+| 1 | `/priorizar-productos` | orden para probar los productos (hasta 10, uno por mensaje) | el producto número 1 |
+| 2 | `/identidad-cuenta` | nombre, @, descripción, foto de perfil y colores | nombre, colores y logo |
+| 3 | `/crear-tienda-shopify` | tienda de un solo producto | marca, precio, ángulo y textos |
+| 4 | `/descripcion-pas-infografias` | descripción PAS e infografías de la ficha | ángulo, objeción y estilo |
+| 5 | `/workflowoe` | videos, textos, canciones y tanda de subida | vistas para corregir |
+
 ## Prompt para pegar
 ```
-Hola, Claude. Vamos a empezar con un PRODUCTO NUEVO de dropshipping orgánico. Firmo (el asiento de baño) ya terminó: usa lo que aprendimos, pero no copies sus textos, públicos ni canciones.
+Hola, Claude. Vamos a empezar con PRODUCTOS NUEVOS de dropshipping orgánico. Firmo (el asiento de baño) ya terminó: usa lo que aprendimos, pero no copies sus textos, públicos ni canciones.
 
 ANTES DE NADA, carga la memoria:
 1. En el repo sanmiguelyt955/claude, trae el trabajo anterior a tu rama de esta sesión, porque main no lo tiene:
@@ -15,44 +26,59 @@ ANTES DE NADA, carga la memoria:
 2. En Obsidian 2.0, lee estas notas:
    - indice.md, memoria/perfil.md y memoria/LEEME-para-IAs.md
    - guias/Arranque de producto nuevo (prompt para chat nuevo).md
-   - memoria/Preferencias de edición de Sanmi (videos).md
-   - 2do cerebro dropshipping/03 Guiones y contenido/Método recuerdo - vender el momento, no el objeto (22 dic 2026).md
-   - guias/Muse Video 2/00 Skill Muse Video 2 - índice y flujo.md
-3. Lee CLAUDE.md y los SKILL.md de .claude/skills: video-claude, muse-video-2 y foto-realista-persona. Usa también la skill workflowoe.
+3. Lee CLAUDE.md.
+
+EL PROCESO, EN ESTE ORDEN Y SIN SALTARTE NINGUNO:
+1. /priorizar-productos
+2. /identidad-cuenta
+3. /crear-tienda-shopify
+4. /descripcion-pas-infografias (si no te sale como skill, lee .claude/skills/descripcion-pas-infografias/SKILL.md)
+5. /workflowoe
+Usa cada skill completa. Al terminar cada paso, dime qué quedó listo, guárdalo en Obsidian y espera mi sí para pasar al siguiente. No hagas videos antes del paso 5.
+
+PARA QUE LOS PASOS NO SE PISEN:
+- El nombre, los colores y el logo se deciden en el paso 2. En los pasos 3 y 5 reutilízalos, no propongas otros.
+- No me pidas publicar el tema de Shopify hasta terminar el paso 4: después de publicarlo ya no puedes escribir en él.
+- En el paso 4 todavía no tendré un video viral mío. Usa el ángulo elegido y un viral de referencia del nicho solo para aprender cómo habla la gente. No pongas sus comentarios como si fueran de mis clientes.
+- Antes del paso 5, lee en Obsidian memoria/Preferencias de edición de Sanmi (videos).md, el Método recuerdo y la guía de Muse Video 2, y en el repo las skills video-claude, muse-video-2 y foto-realista-persona.
 
 REGLAS:
 - Háblame en español y claro. Corrígeme y enséñame cuando algo se pueda mejorar.
-- Antes de gastar créditos o de cambiar el método, dime qué harás y cuánto cuesta, y espera mi sí.
-- El video debe hacer que quieran comprarlo, no solo explicar cómo funciona.
-- No inventes medidas, funciones, reseñas ni promesas. Si falta un dato, pregúntamelo.
+- Antes de gastar créditos, publicar algo o cambiar el método, dime qué harás y cuánto cuesta, y espera mi sí.
+- No inventes medidas, funciones, reseñas, valoraciones, ventas ni escasez. Si falta un dato, pregúntamelo.
 - Los videos que te mande se ven siempre con tu herramienta, a 30 fps y 1000 ms.
 - Nunca uses herramientas de Gemini.
 - Al terminar, sube todo a Obsidian y a GitHub.
 
-EMPIEZA ASÍ: dime en pocas líneas qué memoria cargaste y qué no pudiste cargar. Después analiza el producto y propónme 3 públicos en orden, con el porqué de cada uno (puedes agregar un cuarto). Todavía no generes nada.
-
-MI PRODUCTO:
-- Qué es:
-- País donde lo venderé:
-- Precio:
-- Medidas y materiales:
-- Tienda o cuenta (si ya existe):
-- Fotos y capturas del proveedor: (las adjunto)
-- Videos virales de referencia: (los adjunto o te paso la carpeta de Drive)
+EMPIEZA ASÍ: dime en pocas líneas qué memoria cargaste y qué no pudiste cargar. Después arranca con el paso 1, /priorizar-productos, y pídeme los productos uno por uno.
 ```
 
-## Flujo, paso a paso
-1. **Ficha del producto:** fotos limpias, medidas reales, cómo se usa, qué hace y qué no hace.
-2. **Públicos:** 3 o 4, en orden, con palabras clave verificadas en TikTok, Shorts, Reels y Facebook. Sanmi elige.
-3. **Referencias:** virales vistos a 30 fps y 1000 ms. Son ejemplos, no reglas.
-4. **Guion por público** (método recuerdo): dolor → alivio → pico → recuerdo → llamado. Se muestran ejemplos y se espera el sí.
-5. **Fotos:** skill foto-realista-persona. La foto del producto va siempre de referencia.
-6. **Clips en Muse Video 2** (APIMART, por el conector DropCut): dolor 5 s, alivio 10 s, recuerdo 4 s. Unos 0,25 USD por historia.
-7. **Canción:** famosa y acorde a la emoción y al público. Primero DropCut con YouTube, después SoundCloud y después otras. Una distinta por video.
-8. **Edición:** `firmo/scripts/montar_venta.py` con un JSON como `firmo/scripts/variantes/venta-C.json`. Hay que cambiar `out`, `tmp`, `cancion` y los clips: las rutas viejas ya no existirán.
-9. **Revisión** a 30 fps, entrega en el chat y en Drive (límite de unos 7 MB por archivo).
-10. **Subida:** Instagram → Facebook → TikTok → YouTube, con descripción y 5 hashtags. Nunca el mismo archivo dos veces.
-11. **Corrección:** con las vistas y la nota [[Fase 1 - Corrección de videos según las vistas (curso de Marc)]].
+## Qué tener listo en cada paso
+1. **Priorizar:** foto de cada producto, nombre, qué hace y si el contenido va en inglés.
+2. **Identidad:** foto, para qué sirve, a quién se le vende (o «no»), idioma y dominio (o «no lo tengo»).
+3. **Tienda:** foto limpia de al menos 800 px, ángulo de venta y precio. El conector de Shopify encendido, el tema de Zendrop instalado y una copia del tema sin publicar.
+4. **PAS e infografías:** ángulo, viral de referencia con 5 a 15 comentarios, medidas, qué trae la caja, colores, modo de uso y garantía. Lo que no se sepa no se pone.
+5. **WorkFlowOE:** pantallazo del proveedor, país y de 3 a 5 virales en archivo de video.
+
+## Cómo se conectan (para que no se pisen)
+- **Nombre:** sale del paso 2. La parada 1 de la tienda (5 nombres) se salta.
+- **Logo:** el del paso 2 es un icono sin letras, para la foto de perfil. La tienda necesita además el nombre escrito para el encabezado: se hace en su parada 2, con los mismos colores.
+- **Imágenes:** los 4 banners de la tienda no llevan texto y van junto a los bloques PAS. Las del paso 4 llevan texto y van en la galería. Son distintas. Si el PAS cambia en el paso 4, revisar que los banners sigan coincidiendo.
+- **Tema:** se publica al terminar el paso 4, porque la API no escribe en un tema publicado.
+- **Paso 4 se hace dos veces:** la primera con el ángulo elegido. La segunda, cuando un video propio se haga viral, con su gancho y sus comentarios reales. Solo entonces se usan las plantillas de comentarios reales (P11) y «Viral en TikTok».
+- **Ojo con la tienda:** la skill 3 trae por defecto «4,8/5 +1000», «SOMOS VIRALES | ÚLTIMAS UNIDADES» y un precio tachado al doble. En una tienda nueva no son ciertos: cambiarlos por datos reales, como la garantía.
+
+## Paso 5 por dentro: lo aprendido con Firmo
+1. **Públicos:** 3 o 4, en orden, con palabras clave verificadas en TikTok, Shorts, Reels y Facebook. Sanmi elige.
+2. **Referencias:** virales vistos a 30 fps y 1000 ms. Son ejemplos, no reglas.
+3. **Guion por público** (método recuerdo): dolor → alivio → pico → recuerdo → llamado. Se muestran ejemplos y se espera el sí.
+4. **Fotos:** skill foto-realista-persona. La foto del producto va siempre de referencia.
+5. **Clips:** Muse Video 2 (APIMART, por el conector DropCut): dolor 5 s, alivio 10 s, recuerdo 4 s. Unos 0,25 USD por historia.
+6. **Canción:** famosa y acorde a la emoción y al público. Primero DropCut con YouTube, después SoundCloud y después otras. Una distinta por video.
+7. **Edición:** `firmo/scripts/montar_venta.py` con un JSON como `firmo/scripts/variantes/venta-C.json`. Hay que cambiar `out`, `tmp`, `cancion` y los clips: las rutas viejas ya no existirán.
+8. **Revisión** a 30 fps, entrega en el chat y en Drive (límite de unos 7 MB por archivo).
+9. **Subida:** Instagram → Facebook → TikTok → YouTube, con descripción y 5 hashtags. Nunca el mismo archivo dos veces.
+10. **Corrección:** con las vistas y la nota [[Fase 1 - Corrección de videos según las vistas (curso de Marc)]].
 
 ## Reglas de edición, en corto
 - Letra Sistema blanca de 44 px con contorno negro aparte, sin fondo, centrada, siempre a la misma altura (12 %), en 2 o 3 líneas.
