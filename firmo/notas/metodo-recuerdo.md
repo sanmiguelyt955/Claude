@@ -37,3 +37,4 @@ Receta: foto realista (dolor, alivio, toalla) → Muse Video 2 (5 s + 10 s + 4 s
 - El mecanismo del producto no se mueve; pedir «No visible breath or steam» y sonido real sin música.
 - Evitar besos cerca de la boca; el filtro rechaza escenas de forcejeo con bebés.
 - Es una hipótesis: la confirman las vistas y las ventas a las 48-72 h.
+- El llamado va SOLO en pantalla al final (≥2 s): «Más info en mi perfil 🔗», sin mezclarlo con la frase emotiva (Sanmi, 22 dic 2026).
