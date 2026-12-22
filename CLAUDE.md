@@ -47,3 +47,9 @@
 - Implementa y usa toda herramienta que, estando segura de que mejora o completa el trabajo, no dependa de Gemini.
 - Si una tarda mucho para lo que aporta, haz excepciones y documenta en qué casos se usa (tabla en `.claude/skills/video-claude/references/ver-y-oir.md` §0c).
 - Una transcripción con una cifra rara puede ser Whisper oyendo mal una frase rápida (caso «250 a 1.000» → «250.000»): contrasta con el contexto antes de decir quién se equivocó.
+
+## Proceso de producto nuevo (Sanmi, 22 dic 2026): recordárselo siempre
+
+- Orden obligatorio: 1) `/priorizar-productos` → 2) `/identidad-cuenta` → 3) `/crear-tienda-shopify` → 3.1) `/politicas-legales-tienda` → 4) `/descripcion-pas-infografias` → 5) `/workflowoe`. No se hacen videos antes del paso 5.
+- Cuando Sanmi pregunte por el proceso o empiece un producto, recuérdale el orden y el paso que toca. Si se salta uno, díselo antes de seguir.
+- El mod `proceso-producto` lleva la cuenta (`/proceso`). Detalle: `docs/arranque-producto-nuevo.md`.

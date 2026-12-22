@@ -1,0 +1,1 @@
+{ "name": "proceso-producto", "version": "0.1.0", "description": "Recuerda el proceso de producto nuevo (skills 1, 2, 3, 3.1, 4 y 5) y avisa si se salta un paso (/proceso)", "types": "./types/index.d.ts" }

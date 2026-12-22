@@ -21,9 +21,7 @@ No se salta ningún paso y no se hacen videos antes del paso 5.
 Hola, Claude. Vamos a empezar con PRODUCTOS NUEVOS de dropshipping orgánico. Firmo (el asiento de baño) ya terminó: usa lo que aprendimos, pero no copies sus textos, públicos ni canciones.
 
 ANTES DE NADA, carga la memoria:
-1. En el repo sanmiguelyt955/claude, trae el trabajo anterior a tu rama de esta sesión, porque main no lo tiene:
-   git fetch origin claude/upbeat-goodall-16hs88 && git merge --no-edit FETCH_HEAD
-   Si falla, dímelo y no sigas a ciegas.
+1. Trabaja en el repo sanmiguelyt955/claude. La rama main ya tiene todo lo anterior: comprueba que existan docs/arranque-producto-nuevo.md y las skills de .claude/skills. Si faltan, dímelo y no sigas a ciegas.
 2. En Obsidian 2.0, lee estas notas:
    - indice.md, memoria/perfil.md y memoria/LEEME-para-IAs.md
    - guias/Arranque de producto nuevo (prompt para chat nuevo).md
@@ -87,6 +85,11 @@ EMPIEZA ASÍ: dime en pocas líneas qué memoria cargaste y qué no pudiste carg
 8. **Revisión** a 30 fps, entrega en el chat y en Drive (límite de unos 7 MB por archivo).
 9. **Subida:** Instagram → Facebook → TikTok → YouTube, con descripción y 5 hashtags. Nunca el mismo archivo dos veces.
 10. **Corrección:** con las vistas y la nota [[Fase 1 - Corrección de videos según las vistas (curso de Marc)]].
+
+## Recordatorio del proceso
+- Mod `proceso-producto`: `/proceso` (en qué paso vas), `/proceso listo`, `/proceso ir 3.1`, `/proceso reiniciar`. Avisa si se salta un paso. El avance es de cada chat.
+- Para tenerlo en todos los chats: subir `dist/plugins/proceso-producto.zip` a la cuenta, en Customize → Plugins. También están ahí las skills 3.1 y 4.
+- Sin el mod, `CLAUDE.md` ya le pide a Claude recordar el orden.
 
 ## Reglas de edición, en corto
 - Letra Sistema blanca de 44 px con contorno negro aparte, sin fondo, centrada, siempre a la misma altura (12 %), en 2 o 3 líneas.

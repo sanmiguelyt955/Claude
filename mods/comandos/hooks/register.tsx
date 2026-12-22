@@ -9,6 +9,16 @@ type Group = { icon: string; mod: string; accent: string; cmds: Cmd[] }
 // espacio necesita texto después y no lleva botón.
 const GROUPS: Group[] = [
   {
+    icon: '🧭',
+    mod: 'Proceso de producto',
+    accent: 'claude',
+    cmds: [
+      { text: '/proceso', what: 'Los pasos en orden y en cuál vas' },
+      { text: '/proceso listo', what: 'Terminar el paso actual' },
+      { text: '/proceso ir ', what: 'Saltar a un paso: /proceso ir 3.1' },
+    ],
+  },
+  {
     icon: '📝',
     mod: 'Notas',
     accent: 'suggestion',
@@ -57,7 +67,7 @@ const GROUPS: Group[] = [
   },
 ]
 
-const KNOWN = ['notas', 'cache-timer', 'modo-privado', 'modelo-recomendado', 'autoguardado', 'comandos']
+const KNOWN = ['proceso-producto', 'notas', 'cache-timer', 'modo-privado', 'modelo-recomendado', 'autoguardado', 'comandos']
 
 // El texto que queda guardado en el chat (y el que se ve si la tarjeta no se dibuja).
 function markdown() {
