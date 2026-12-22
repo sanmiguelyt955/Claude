@@ -23,6 +23,10 @@ Camina más. Busca menos bancos.
 Tu bastón que se abre en asiento
 Consíguelo aquí 👇
 
-## Logo
-donpausa-logo.png / .svg. Fondo #F0EAD6, icono #4F772D. Sirve con cualquiera de los 5 nombres.
-Dibujado en vector: APIMART se quedó sin saldo y Flux no respetó formas ni colores.
+## Logo (con el prompt LOGO de la skill workflowoe, pedido de Sanmi)
+- donpausa-logo.png: nombre + símbolo, fondo blanco. donpausa-logo-transparente.png: para la tienda y la caja.
+- donpausa-perfil.png: foto de perfil, símbolo solo, sacada por código del mismo logo.
+- Colores: #4F772D sobre blanco o #F0EAD6.
+- Generado con Flux (FLUX.2 klein) porque APIMART no tenía saldo; colores corregidos por código.
+- alternativa-icono-geometrico.*: primera versión, sin nombre.
+- Si cambia el nombre, hay que rehacer el logo; la foto de perfil sirve igual.
