@@ -84,3 +84,9 @@ Carpeta «Dropshipping → Firmo - videos Muse 2 (20 dic 2026)»: https://drive.
 - Se midió la línea más ancha de cada video: a 44 px ocupa 612 de 720 px (margen de ~55 px por lado). A 49 px llegaba a 682 y quedaba pegada al borde, por eso no se usó.
 - Regla práctica: antes de subir el tamaño, medir la línea más ancha; si pasa de ~620 px en 720, partir el texto en 3 líneas.
 - Videos para subir en Drive: «(PARA SUBIR, letra Sistema grande)».
+
+## Canciones: primero DropCut con YouTube (Sanmi, 22 dic 2026)
+- Orden: DropCut con YouTube (original oficial) → DropCut con SoundCloud → otras fuentes → una versión, solo si la original no se puede.
+- Desde la nube: `editor-videos/servidor-canciones/servidor.py` con CLAVE temporal y `/descargar?url=`. Si YouTube pide comprobar que no eres un robot, no se salta: la baja Sanmi en su app.
+- Video A: Louis Armstrong, «What a Wonderful World» (youtube rBrd_3VMC3c). Beat 0,836 s (71,8 BPM); «and I think to myself» desde 19,8 s; subida de +7 dB en 25,2 s, donde entra «what a wonderful world»: ahí va la risa.
+- «Sunday Best» (youtube Xt3m04Tscc8) quedó bloqueada desde la nube.
