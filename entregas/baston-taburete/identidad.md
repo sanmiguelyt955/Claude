@@ -1,9 +1,9 @@
 # Bastón taburete: identidad de cuenta (paso 2)
 
 Producto: bastón de acero que se abre en taburete de tres patas. Primero de la lista de 10 priorizada en otro chat.
-Contenido en español. Público: sin cerrar. Dominio: pendiente.
+Contenido en español. Público: sin cerrar. Dominio: pendiente. idilo.com está registrado; idilostore.com, idiloshop.com, somosidilo.com, tiendaidilo.com y miidilo.com no lo estaban el 22 dic 2026.
 
-## Nombres (pendiente de que Sanmi elija; recomendado: DonPausa)
+## Nombres (ELEGIDO por Sanmi: Idilo)
 1. Olsenda: @olsenda.es, @somosolsenda
 2. Caminela: @caminela.es, @caminela_store
 3. DonPausa: @donpausa.es, @somosdonpausa
@@ -23,10 +23,10 @@ Camina más. Busca menos bancos.
 Tu bastón que se abre en asiento
 Consíguelo aquí 👇
 
-## Logo (con el prompt LOGO de la skill workflowoe, pedido de Sanmi)
-- donpausa-logo.png: nombre + símbolo, fondo blanco. donpausa-logo-transparente.png: para la tienda y la caja.
-- donpausa-perfil.png: foto de perfil, símbolo solo, sacada por código del mismo logo.
-- Colores: #4F772D sobre blanco o #F0EAD6.
-- Generado con Flux (FLUX.2 klein) porque APIMART no tenía saldo; colores corregidos por código.
-- alternativa-icono-geometrico.*: primera versión, sin nombre.
-- Si cambia el nombre, hay que rehacer el logo; la foto de perfil sirve igual.
+## Logo (símbolo hecho con el prompt LOGO de la skill workflowoe)
+- idilo-logo.png: nombre + símbolo, fondo blanco. idilo-logo-transparente.png: tienda y caja.
+- idilo-perfil.png: foto de perfil, símbolo solo.
+- Colores: #4F772D sobre blanco o #F0EAD6. Tipografía: Fredoka 600 (licencia abierta OFL).
+- En el logo va en minúsculas: con "I" mayúscula se leía "ldilo". El nombre del perfil se escribe Idilo.
+- Símbolo de Flux; el texto se puso por código porque Flux bloqueó el prompt con "Idilo".
+- descartados/: logos de DonPausa y primera versión geométrica.
