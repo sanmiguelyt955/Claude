@@ -1,0 +1,58 @@
+# Revisar y corregir
+
+## Cómo revisar
+1. Baja el archivo antes de que caduque el enlace.
+2. `python3 -I .claude/skills/video-claude/scripts/ver_video.py "<ruta>" --salida <carpeta>` y mira las hojas.
+3. Las hojas estiran los videos 9:16: saca cuadros reales con ffmpeg para juzgar proporciones, manos y producto.
+4. Compara el producto con la foto real en el primer cuadro, a la mitad y en el último.
+5. Escucha: idioma, acento, frases repetidas, música no pedida.
+6. Di a Sanmi qué revisaste, qué falla y si sirve. No digas «perfecto» si hay un defecto.
+
+## Lista de revisión
+| # | Punto | Pasa si… |
+|---|---|---|
+| 1 | Producto | Mismas piezas, forma, color y escala que la foto, en todo el video; solo uno |
+| 2 | Texto inventado | No hay letras, logos ni etiquetas que nadie pidió |
+| 3 | Manos | Dedos correctos, agarre creíble, nada atraviesa ni desaparece |
+| 4 | Cara | Igual al inicio y al final; piel con textura; rasgos pedidos |
+| 5 | Física | Agua, tela, peso y sombras se comportan bien |
+| 6 | Cámara | Sin cortes no pedidos; el encuadre se siente humano |
+| 7 | Diálogo | Una vez cada frase, acento correcto, labios a tiempo |
+| 8 | Sonido | Sin música metida; si la hay, se reemplaza |
+| 9 | Formato | 720×1280 si es vertical, sin barras |
+| 10 | Verdad | No promete ni muestra nada que el producto no haga; sin testimonio falso |
+| 11 | Menores y personas | Sin cara de menor hecha con IA; nadie real sin permiso |
+| 12 | Gancho | Se entiende sin sonido en el primer segundo |
+| 13 | Publicación | Etiqueta de IA activada; texto y canción que no se han usado; archivo no repetido |
+
+Si falla 1, 10 u 11, no se publica.
+
+## Qué cambiar según el error
+| Sale… | Cambia |
+|---|---|
+| Piel de plástico | Quita «beautiful», «cinematic», «8K»; añade poros, brillo, pelo suelto |
+| Cámara de robot | Un error de encuadre y reacción tardía |
+| Persona posando | Dale una tarea y empieza a mitad de ella |
+| Otro producto | Revisa las fotos primero; luego la descripción pieza por pieza; prueba `referencia` en vez de solo texto |
+| Producto que se deforma | Producto quieto, movimiento más lento, clip más corto |
+| Objeto que desaparece | Menos acción; nombra qué sostiene cada mano en cada tramo |
+| Etiqueta inventada | «It carries no text and no logo» y foto sin letras |
+| Acción atropellada | Menos tramos o más segundos |
+| Corte no pedido | `one continuous shot, no cuts` y menos de 15 s |
+| Acento equivocado | El acento antes de **cada** línea |
+| Frase repetida o inventada | `Say each quoted line just once`; deja menos tiempo vacío o llénalo con una acción |
+| Alguien habla sin pedirlo | `no speech` |
+| Música | `No music`; si insiste, cambia el audio en la edición |
+| Izquierda y derecha al revés | Según el espectador, desde el primer cuadro, sin objetos duplicados |
+| Escena oscura que sale clara | Foto del lugar ya iluminado como referencia |
+| Texto dibujado en pantalla | Quita notas de producción y palabras como «trailer», «TikTok» o «ad» |
+| Rasgos distintos a los pedidos | Describe piel, ojos, cejas y pelo; mejor, ficha de personaje |
+
+## Cómo corregir sin gastar de más
+- Cambia **una** cosa por intento y anota cuál.
+- Si falla un solo plano, haz un clip de 4 s con las mismas referencias y sustitúyelo en la edición.
+- Arregla en la edición lo que se pueda: recorte, sonido, texto, velocidad.
+- Tras tres intentos con el mismo error, para. Cambia el planteamiento o el modelo y díselo a Sanmi.
+
+## Registro de cada generación
+Guarda en las notas del proyecto: fecha, plataforma, `task_id`, prompt completo, referencias, modo, duración, costo, qué salió bien, qué falló y qué se cambió. Si la lección sirve para todo, añádela a esta skill.

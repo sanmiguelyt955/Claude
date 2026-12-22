@@ -1,0 +1,89 @@
+---
+name: muse-video-2
+description: Crear videos con Muse Video 2 (Meta) para CUALQUIER uso - UGC con celular, anuncios y demos de producto, ganchos, persona hablando a cámara, ASMR, cámara escondida, cine y tráilers por género, ambientes y b-roll, series con el mismo personaje. Escribe el prompt, prepara referencias, cotiza, genera (DropCut/APIMART, vidIQ o Higgsfield), revisa el resultado cuadro por cuadro y corrige. Úsala SIEMPRE que Sanmi mencione Muse, Muse 2 o Muse Video, pida un video hiperrealista con IA, un prompt de video para Muse, o quiera corregir o repetir un video hecho con Muse. No es para editar o ponerle música a un video ya hecho (eso es video-claude).
+---
+
+# Muse Video 2: del pedido al video terminado
+
+Responde en español. **Los prompts van en inglés; los diálogos, en el idioma del público** (por defecto, español mexicano).
+
+La idea central: el realismo no sale de adjetivos («ultra realistic, 8K»). Sale de **dirigir un momento concreto e imperfecto** como si le hablaras a alguien que está grabando.
+
+## Qué archivo leer
+| Necesitas… | Lee |
+|---|---|
+| Elegir dónde generar, parámetros, costos, límites | `references/plataformas.md` |
+| La plantilla del tipo de video (UGC, demo, gancho, cine…) | `references/registros.md` |
+| Fijar un producto real, o hacer uno de Firmo | `references/productos.md` |
+| Revisar un video o corregir una toma mala | `references/revision-y-correcciones.md` |
+
+Lee siempre `registros.md` antes de escribir un prompt, y `revision-y-correcciones.md` antes de entregar un video.
+
+## Flujo
+1. **Entender.** Deduce del pedido: qué es, para quién, qué debe sentir, dónde se publica, duración, si hay producto o persona real y si alguien habla. Pregunta solo lo que cambie el resultado y no puedas deducir. Si es para vender, usa ángulo + avatar + concepto y un solo mensaje por video.
+2. **Comprobar que Muse es el adecuado** (tabla de abajo). Si no lo es, dilo y propone otro.
+3. **Preparar referencias.** Mira de verdad cada foto antes de describirla. Si hay producto, haz su ficha (`productos.md`).
+4. **Escribir el prompt** con la estructura de abajo y el registro elegido.
+5. **Cotizar y pedir permiso.** Muestra modelo, plataforma, duración, formato, número de tomas, costo total y qué es cada `@ImageN`. Espera el sí. Un sí vale para ese pedido, no para los siguientes.
+6. **Generar.** Una idea nueva: 1 toma de prueba y, si va bien, 2 o 3 más para elegir.
+7. **Bajar el archivo enseguida** (los enlaces caducan) y **revisarlo** con `video-claude` (todos los cuadros a 30 fps, audio cada 1000 ms). Mira las hojas y cuadros reales; no digas que salió bien sin verlo.
+8. **Corregir solo lo que falló.** Lo que ya funciona no se toca.
+9. **Editar y guardar.** Textos, música y cortes según las preferencias de Sanmi en Obsidian (`memoria/Preferencias de edición de Sanmi (videos)`). Guarda prompt, costo, resultado y lo aprendido en el repo y en Obsidian.
+
+## Cuándo sí y cuándo no
+| Toma | ¿Muse? |
+|---|---|
+| Persona real con un celular, reacciones, gestos, manos con objetos en acciones lentas | **Sí, es su fuerte** |
+| Escena con sonido ambiente, diálogo corto, varios planos en un clip | Sí |
+| Persona fija hablando a cámara con labios perfectos | Mejor Kling 4.x |
+| Logo, etiqueta o texto exactos | Ninguno es fiable: capa real en la edición |
+| Entrega nativa en 1080p o 4K | No, Muse solo da 720p (Kling 4.5, Seedance 2.5) |
+| Acción rápida con objetos en las manos | Con cuidado: pueden desaparecer |
+| Estilo dibujo o anime a partir de referencia | Con cuidado: tiende a volverlo realista |
+| Cambiar algo en un video ya hecho | `apimart_editar_video` (Wan 2.7) |
+
+El modelo es del 16 dic 2026: comparaciones y precios envejecen rápido. Si pasó más de un mes, verifica antes de afirmar.
+
+## Estructura del prompt
+```
+[1 GÉNERO]     qué clase de grabación es, formato, y que la acción ya empezó
+[2 REFERENCIAS] papel de cada imagen: "Ana from @Image1", "the bottle from @Image2"
+[3 LUGAR Y LUZ] sitio concreto, hora, fuentes de luz reales, tres colores
+[4 PERSONA]    rasgos, piel, pelo, ropa (idéntico en todas las tomas de la serie)
+[5 PRODUCTO]   forma, piezas, colores, escala; "stays exactly the same in every frame"
+[6 TRAMOS]     0-3s, 3-7s, 7-10s: una acción + una frase con su hablante + cámara
+[7 SONIDO]     dos a cuatro sonidos atados a acciones; idioma y acento
+[8 CIERRE]     "No music, no voiceover. No captions, graphics, logos or recording interface."
+```
+Quita los bloques que no apliquen. Un video sin personas no lleva el 4; uno mudo lleva «no speech».
+
+## Reglas que más pesan
+1. **Unos 10 s por clip.** Meta lo da como punto óptimo. Desde unos 20 s puede meter cortes: escribe `one continuous shot, no cuts`. Para algo largo, varios clips unidos en edición.
+2. **Una acción por tramo.** Si hay demasiado para la duración, la atropella o se la salta.
+3. **Unas 2 palabras de diálogo por segundo**, cada frase entre comillas, una vez, con quién la dice. `Say each quoted line just once, in order.` Deja sin palabras el último segundo.
+4. **Pide 9:16 siempre que sea vertical.** El valor por defecto es 16:9.
+5. **Describe en positivo.** Nombrar un objeto que no quieres puede hacerlo aparecer. Los «no» sirven solo para audio y para lo que se superpone (music, captions, logos).
+6. **Nada de notas de producción** («leave room for text»): las puede dibujar en el cuadro.
+7. **Lo que muestran las imágenes manda sobre el texto.** Una foto mala no se arregla con palabras.
+8. **Izquierda y derecha, según el espectador** (`on the viewer's left`), y con la persona presente desde el primer cuadro.
+9. **Rasgos físicos, no etiquetas.** «Latina» no bastó en nuestra prueba: describe tono de piel, ojos, cejas y pelo.
+10. **Acento en cada línea.** Repite `in neutral Mexican Spanish` antes de cada diálogo; una sola mención puede salir con acento de España.
+11. **Pocos objetos.** Un vaso, una puerta, una caja. Di cuántos hay.
+12. **Descripción idéntica, palabra por palabra**, de persona y producto en todas las tomas de una serie.
+
+## Trucos contra el «look de IA»
+- Empieza a mitad de la acción, no con la persona lista y posando.
+- Dale una **tarea física**; que hable mientras la hace. El producto va en las manos, no frente a la cámara.
+- La cámara reacciona **un poco tarde** y comete **un** error humano (encuadre torcido, zoom de más).
+- Da una razón para que se esté grabando (se lo manda a su hermana, apoyó el celular en el lavabo).
+- Actuación en tres partes: qué siente, cómo lo disimula, dónde se le nota.
+- Piel con poros y brillo, pelo suelto, ropa usada; casa vivida; luz de ventana o foco normal.
+- Calidad de celular: `mild sharpening, flat HDR, slight noise, a little compression`.
+
+## Límites que no se negocian
+- **Menores hechos con IA.** TikTok no permite contenido de IA con la apariencia de menores de 18. No está claro si cubre a uno ficticio, así que avisa a Sanmi y propone alternativas: solo manos, de espaldas o fuera de cuadro, muñeco declarado, o material real con permiso de los padres.
+- **Personas y marcas reales.** No imites a famosos, políticos, personajes de estudios ni personas sin permiso. Voz clonada, solo con permiso.
+- **Nada de testimonios falsos.** Un personaje de IA no dice «yo lo compré» ni da resultados inventados. Usa demostración o POV.
+- **Nada que el producto no haga**, ni promesas de seguridad o salud sin respaldo. El modelo dirá lo que le escribas.
+- **Etiqueta de IA** activada al publicar contenido realista.
+- **Claves y tokens** nunca en el repo, en notas ni en el chat.
