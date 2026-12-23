@@ -52,7 +52,7 @@ A realistic full-body phone photo of a 70-year-old Latin American mother and her
 ```
 
 ## 7. Referencias de España y México (pedido de Sanmi, 23 dic 2026) y prompt listo
-Objetos que conviven en un mismo festival: carrito de elotes (México), puesto de churros (los dos), abanico rojo (España). Sin foto nueva. **Pendiente: su sí al video de 13 s, 1,56 créditos.**
+Objetos que conviven en un mismo festival: carrito de elotes (México), puesto de churros (los dos), abanico rojo (España). Sin foto nueva. Aprobado por Sanmi; tarea task_01MAH38ZESZRCYEAXJ92H88W4J.
 
 ```
 Vertical 9:16 phone video, 13 seconds, four shots joined by three hard cuts, all at the same school festival. It starts exactly on @Image1. It looks like an ordinary home video recorded by a relative: slight natural hand shake, mild sharpening, flat HDR, slight noise. The camera keeps its distance in every shot: full heads always in frame, below the top quarter of the picture; feet and product well above the bottom edge.
