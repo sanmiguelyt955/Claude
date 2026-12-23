@@ -66,3 +66,9 @@ Background of the festival, small and slightly out of focus: a street cart selli
 Both lines are in neutral Latin American Spanish, clear and warm, like dubbed movies, no regional slang. There are exactly two spoken lines; say each quoted line just once, in order.
 Sound: low, even schoolyard murmur, the loud plastic crack, a soft metallic click when the cane opens, then children's steps and clapping. No music, no voiceover. No captions, graphics, signs with text or logos.
 ```
+
+## 8. Resultado
+`video3-nitorelo.mp4`: 12,4 s, 1080x1920, 24 FPS, -14,1 LUFS. Una sola toma (`video3/toma1-13s.mp4`), 1,56 creditos; con las dos fotos, 1,73. Montaje: `video3/montar_video3.py` y despues -2,3 dB.
+Se quitaron 0,58 s (7,875-8,458) porque madre e hija miraban a la camara. Cortes finales: 3,04 / 5,46 / 7,88. Golpe de la cancion (segundo 14,45 del fragmento) en el corte al baile.
+Bien: la silla se rompe a 0,8 s, dos patas plateadas y una negra, mango visible, la abuela de espaldas mirando a la nieta.
+Fallo: en la escena 2 la camara se acerca y corta las cabezas pese al candado; el texto va al pecho porque arriba tapa las caras. Al fondo, unos letreros sin sentido y pequenos.

@@ -141,3 +141,8 @@ keeps one single color along its whole length, above and below the joint, from f
 - **Nada que el producto no haga**, ni promesas de seguridad o salud sin respaldo. El modelo dirá lo que le escribas.
 - **Etiqueta de IA** activada al publicar contenido realista.
 - **Claves y tokens** nunca en el repo, en notas ni en el chat.
+
+### Candados aprendidos en el Video 3 (23 dic 2026)
+- **La escena donde se abre el bastón se acerca sola y corta cabezas** (Videos 2 y 3): decir solo «full heads» no bastó. Probar `wide static shot from 4 meters, both women visible from head to shoes, the camera does not move or zoom`.
+- **Al terminar la frase miran a la cámara:** añadir `they never look at the camera` y acabar la escena justo tras la frase.
+- **Puestos del fondo sin letreros:** `plain stands with no signs` (salieron palabras inventadas).
