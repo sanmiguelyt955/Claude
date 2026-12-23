@@ -74,4 +74,17 @@ fabric triangle at knee height. Colors and parts stay the same from the first fr
 - Abierto: `https://cdn.shopify.com/s/files/1/1007/0825/4014/files/nitorelo-referencia.png?v=1797994145`
 - Cerrado: `https://cdn.shopify.com/s/files/1/1007/0825/4014/files/nitorelo-referencia-cerrado.png?v=1797995331`
 
+- Hoja de planos (provisional, fotos del proveedor): `entregas/baston-taburete/referencias/hoja-planos-provisional.png`
+
+**PENDIENTE, color de la tercera pata:** el anuncio la muestra negra, pero un comprador del anuncio de AliExpress 1005010042721583 (mismas fotos que las nuestras) recibió las tres plateadas, con gomas azul grisáceas. Falta que lo confirme el proveedor de Sanmi. Hasta entonces, la descripción de arriba es la del anuncio.
+
+**Postura correcta según el fabricante:** el mango queda **delante, entre las piernas**, y las manos se apoyan en él. Marca como incorrecta la del mango detrás. En los videos 04 a 06 salió al lado o no se ve. En el prompt:
+```
+She sits facing the handle: the handle tube rises in front of her, between her knees, and both
+hands rest on the T-shaped handle.
+```
+**Cómo se abre (video del proveedor):** suelta la correa negra de la tela, separa los tubos con las dos manos, apoya las tres patas y se sienta.
+
+**Duda real de compradores:** varios dicen que el asiento es bajo; una persona de más de 80 años necesitó ayuda para levantarse. No prometer que cualquiera se levanta sin ayuda.
+
 **No decir ni mostrar:** que cura, que evita caídas o que sustituye un andador; nadie de pie sobre el asiento.
