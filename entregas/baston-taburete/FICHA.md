@@ -13,3 +13,7 @@
 
 | Pieza | Archivo | Prompt vigente | Estado |
 |---|---|---|---|
+
+## ESPIAR (en curso)
+- Mercado de los videos (Sanmi, 23 dic 2026): México y cualquier hispanohablante.
+- Virales propuestos por Claude: `virales.md`. Faltan los que grabó Sanmi; se eligen comparando ambos.
