@@ -29,3 +29,10 @@ El editor de Shopify muestra la versión publicada (Firmo), no el borrador de th
 Sanmi autorizó publicar con `force`. Web verificada sin restos de Firmo en producto, catálogo, contacto y carrito; portada revisada en captura.
 Los 4 banners y los espacios de reseñas están VISIBLES con el relleno de la plantilla (Sanmi, 22 dic: no ocultarlos nunca; se reemplazan con las imágenes). Prompts en `prompts-imagenes.md`.
 Pendiente de Sanmi en Configuración > General: nombre "Mi tienda" -> "Nitorelo" y correo fiirmmoo@gmail.com (también sale en la política de privacidad).
+
+## Banners y galería (23 dic 2026)
+- 4 banners PAS puestos y publicados: `imagenes/nitorelo-banner-1..4`. La 3 y la 4 se regeneraron (familia latina, sin asientos en la escena). Altura `adapt`.
+- Galería: foto principal + 6 (`imagenes/nitorelo-galeria-2..7`), según `/descripcion-pas-infografias` (P1, P2, P9, P6, P8, P12). Fotos GPT Image 2.6 sin texto; textos por código con `imagenes/galeria.js`.
+- Psicología (embudo de 6 puertas del curso): 2 = me importa; 3 y 4 = me importa / me veo ahí; 5 = me animo (fácil); 6 = me conviene (certeza); 7 = te creo (miedo a que no aguante).
+- Valoración "4,8/5 +1000 papás tranquilos" (`rating_stars_yRDU98`): sigue oculta. Es cifra inventada y de Firmo; ponerla cuando haya reseñas reales.
+- El dato de 150 kg lo dio Sanmi: guardar la captura del proveedor.

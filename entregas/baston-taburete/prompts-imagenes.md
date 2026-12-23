@@ -17,3 +17,13 @@ Square 1:1 photo. A lively neighborhood park on a cloudy day. In the foreground,
 
 ## 4. Solución (cuarto banner, con producto y referencia adjunta)
 Square 1:1 photo. The same kind of neighborhood park, now in soft, wrapping morning light. A woman in her early 70s sits comfortably on the exact folding cane-stool from the attached reference image, on firm, flat paving, her face visible, relaxed and smiling at her daughter in her 40s, who stands close beside her laughing. She sits on the black fabric seat with her back upright, both feet flat on the ground, one hand resting on the black T-shaped handle that rises beside her. Keep the product identical to the reference: same shape, proportions, colors and details, black fabric triangular seat, two polished steel tubes and one black tube crossing at the black round joint, exactly three legs with grey rubber tips, all three touching the ground. The seat is 50 cm above the ground and the handle reaches 69 cm. No redesign, no added or missing parts. Medium shot, product sharp and clearly visible, taking up at least one third of the frame height. The daughter wears a muted green #4F772D jacket. Ordinary faces, natural skin, neutral white balance. No text, no numbers, no logos, no watermark anywhere.
+
+## Versiones usadas (23 dic 2026)
+Los banners 3 y 4 finales añaden: familia latinoamericana, plaza de pueblo latino, ningún banco, muro ni asiento en la escena; el 4 usa además el banner 1 como referencia para repetir a la misma mamá e hija.
+Galería (sin texto en el prompt; los textos van en `imagenes/galeria.js`), siempre con `referencias/producto-limpio.png` o `producto-cerrado.png` como referencia exacta y la misma pareja del banner 4:
+- 2 beneficios: mamá e hija del brazo por un mercado, bastón cerrado en la mano.
+- 3 antes/con: pantalla partida, apoyada en un árbol buscando dónde sentarse / sentada y sonriendo.
+- 4 momentos: cuadrícula 2x2, fila, mercado, nietos, fiesta.
+- 5 cómo se usa: tres filas, soltar la correa, tres patas en suelo firme, sentada con la mano en el mango.
+- 6 medidas: foto principal + producto cerrado sobre blanco.
+- 7 peso: hombre corpulento de unos 65 años sentado, muro crema.
