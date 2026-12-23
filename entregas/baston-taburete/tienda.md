@@ -24,3 +24,8 @@ Pedido de prueba #1001 por cancelar (Sanmi). Imagen principal + 4 imágenes de l
 `nitorelo-foto-principal.png`, GPT Image 2.6 EXT sunburst, 0,085 créditos, primer intento. Referencia limpia: `referencias/producto-limpio.png`,
 también en https://cdn.shopify.com/s/files/1/1007/0825/4014/files/nitorelo-referencia.png (sirve para las 4 imágenes del paso 4).
 El editor de Shopify muestra la versión publicada (Firmo), no el borrador de theme_commit.
+
+## PUBLICADO (23 dic 2026)
+Sanmi autorizó publicar con `force`. Web verificada sin restos de Firmo en producto, catálogo, contacto y carrito; portada revisada en captura.
+Los 4 banners y sus 2 divisores están ocultos (`disabled`) hasta tener las imágenes del paso 4: reactivarlos en product.json.
+Pendiente de Sanmi en Configuración > General: nombre "Mi tienda" -> "Nitorelo" y correo fiirmmoo@gmail.com (también sale en la política de privacidad).
