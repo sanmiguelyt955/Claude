@@ -68,3 +68,9 @@ Antes de volver a editar el tema: theme_bash action=rebase, la copia de trabajo 
 - Carrito: ya es de Nitorelo, sin restos de Firmo. Detalles pendientes en el tema: en celular la X de cerrar es blanca sobre blanco (`assets/zendrop.css`, `.custom-header .drawer__close`), y el título en computadora dice "Cart:" en inglés (`snippets/cart-drawer.liquid`).
 - Pantalla de pago: logo de Firmo y acento/botones rosas. API sin permiso; lo cambia Sanmi (logo `nitorelo-logo-horizontal.png`, `#4F772D`). Volver a comprobar después.
 - Sanmi dice que las reseñas son reales de AliExpress y pidió dejar la página así. Los textos de las 7 tarjetas son de Claude, no de AliExpress; pendiente el link para poner los textos reales.
+
+## Barrido completo de Firmo (23 dic 2026)
+- Tema "Copia de Zendrop": 0 restos de nombre, rosa `#CD798E`, fotos o textos de bebé. Publicados el título "Tu carrito" y la X verde del carrito.
+- Contenido: limpio. Quedan sin mostrarse al público el producto de Firmo (borrador) y sus fotos en Archivos.
+- Pendiente de Sanmi: pantalla de pago (logo y rosa de Firmo) y revisar correos.
+- Colecciones vacías de la plantilla, en inglés y públicas en /collections: Shoes, Jewelry, Clothing, Clothing Accessories, Handbags. No son de Firmo; se propuso borrarlas.

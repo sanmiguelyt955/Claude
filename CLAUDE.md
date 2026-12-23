@@ -66,3 +66,4 @@
 - No ocultes los banners de la plantilla: se reemplazan con las imágenes generadas.
 - Detalle: Obsidian, `guias/Flujo de prueba social Shopify (UI-UX y prompts Claude).md`.
 - **Carrito y pantalla de pago siempre con la marca del producto** (Sanmi, 23 dic 2026): al terminar la tienda, mete el producto en el carrito y entra a la pantalla de pago, sin pagar, para comprobar logo, colores y textos. No debe quedar nada de la marca anterior. La pantalla de pago y los correos no se cambian desde el tema: la API no da permiso, así que dale a Sanmi la ruta de clics, el logo y el color exacto.
+- **Barrido de la tienda entera al cambiar de producto** (Sanmi, 23 dic 2026): busca nombre, color exacto, fotos y temas de la marca anterior en el tema, el contenido (productos, páginas, colecciones, menús, políticas, SEO) y la web publicada, y adáptalo al producto actual. El producto anterior queda en borrador; no borres nada sin permiso.
