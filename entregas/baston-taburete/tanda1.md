@@ -40,3 +40,8 @@ Bastón que se vuelve asiento, para papás y abuelos que se cansan de estar de p
 
 ## Versiones 2 (solo si el video no funciona a las 24-48 h)
 Misma toma con otro texto, otra cancion y espejada. No cuesta creditos.
+
+## Publicado el miercoles 23 dic 2026 (hora de CDMX, aproximada)
+- 11:00 La silla que se rompe (video3) · 13:00 Los papas que ya no salen (video1) · 15:00 El gol del nieto (video2, textos centrados).
+- En Instagram, Facebook, TikTok y YouTube. Faltan los enlaces.
+- Medir a las 24 h: jueves 24 a las 11:00, 13:00 y 15:00. A las 48 h: viernes 25.
