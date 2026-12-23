@@ -3,13 +3,13 @@ import subprocess, sys, os
 from PIL import Image, ImageDraw, ImageFont
 T, OUT, MUS = sys.argv[1:4]; D = os.path.dirname(os.path.abspath(__file__)); W, H, TAM = 1080, 1920, 66
 GOL, GOLPE = 9.95, float(os.environ.get("GOLPE", "25.06"))
-# texto, emoji, inicio, fin, centro x (se corre para no tapar caras)
+# texto, emoji, inicio, fin, centro x (siempre 540: textos centrados)
 TXT = [("¿Tu papá ya no aguanta\nmucho de pie?", "🥺", 0, 2.958, 540), ("Regálale un bastón\nque se vuelve asiento", "", 3.75, 5.5, 540),
-       ("Se cansa, lo abre\ny se sienta", "", 5.5, 9.25, 430), ("Y no se pierde\nni un gol", "🥹", 9.25, 12.0, 600), ("Más info en\nmi perfil", "🔗", 12.0, 14.0, 770)]
+       ("Se cansa,\nlo abre\ny se sienta", "", 5.5, 9.25, 540), ("Y no se pierde\nni un gol", "🥹", 9.25, 12.0, 540), ("Más info en\nmi perfil", "🔗", 12.0, 14.0, 540)]
 fu = ImageFont.truetype("/home/user/Claude/firmo/fuentes/SistemaInterDisplay-ExtraBold.otf", TAM); em = ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf", 109)
 f = [f"[0:v]scale={W}:{H}:flags=lanczos,setsar=1[o]"]; c = "[o]"
 for k, (tx, e, a, b, cx) in enumerate(TXT):
-    im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); y = 168; L = tx.split("\n")
+    im = Image.new("RGBA", (W, H)); d = ImageDraw.Draw(im); L = tx.split("\n"); y = 168 if len(L) < 3 else 110
     for j, l in enumerate(L):
         w = d.textlength(l, font=fu); ult = e and j == len(L) - 1; x = cx - (w + (86 if ult else 0)) / 2
         d.text((x, y), l, font=fu, fill="white", stroke_width=8, stroke_fill="black")
