@@ -2,7 +2,7 @@
 Objetivo: que la gente del país se reconozca, se quede y comente. Las redes aprenden de quién ve y reacciona; que reconozcan un objeto en la imagen y por eso lo prioricen **no está confirmado**. Por eso la señal va también en el idioma, el texto, los hashtags y la ubicación.
 
 ## Reglas
-1. Un país por video. Mezclar señales confunde a todos.
+1. **Prioridad: España y México a la vez** (Sanmi, 23 dic 2026; antes decía un país por video). Solo objetos que puedan convivir de verdad en el mismo lugar: puesto de churros (los dos), abanico (España), carrito de elotes (México), balón y camisetas lisas. Nada que choque, como dos banderas o dos plazas distintas.
 2. Dos o tres, discretas y en el fondo o la ropa. La historia y el producto van primero.
 3. Cosas de diario, no de postal ni de tradición: un carrito de elotes sí; que la historia sea un baile folklórico, no. Quien es de otro país no debe sentir que el video no es para él (Sanmi, 23 dic 2026).
 4. **Banderas del país: sí** (Sanmi, 23 dic 2026), pequeñas y al fondo: en un puesto, un kiosco, una escuela o una ventana. Una por video basta. Revisar colores y orden: la IA deforma el escudo, así que mejor lejos o desenfocada.
