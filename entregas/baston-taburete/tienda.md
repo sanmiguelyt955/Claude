@@ -72,5 +72,5 @@ Antes de volver a editar el tema: theme_bash action=rebase, la copia de trabajo 
 ## Barrido completo de Firmo (23 dic 2026)
 - Tema "Copia de Zendrop": 0 restos de nombre, rosa `#CD798E`, fotos o textos de bebé. Publicados el título "Tu carrito" y la X verde del carrito.
 - Contenido: limpio. Quedan sin mostrarse al público el producto de Firmo (borrador) y sus fotos en Archivos.
-- Pendiente de Sanmi: pantalla de pago (logo y rosa de Firmo) y revisar correos.
+- Pantalla de pago: cambiada por Sanmi y comprobada en celular y computadora (logo Nitorelo, `#4F772D`, 0 restos de Firmo). Pendiente: revisar correos.
 - Colecciones vacías de la plantilla, en inglés y sin publicar (nadie las ve): Shoes, Jewelry, Clothing, Clothing Accessories, Handbags. No son de Firmo.
