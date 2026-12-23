@@ -10,6 +10,7 @@ Objetivo: que la gente del país se reconozca, se quede y comente. Las redes apr
    Playeras deportivas: colores lisos, sin escudo de equipo, de federación ni marca (son registrados).
    Sin marcas, logos ni letreros con texto (la IA los escribe mal).
 5. **Habla neutra, sin modismos** (Sanmi, 23 dic 2026; antes decía lo contrario): español latino neutro con acento mexicano suave. Prompt: `in neutral Latin American Spanish, clear and warm, like dubbed movies, no regional slang`. Usa papá, mamá, hijo, hija, cuidado, un momento, silla, bastón. La columna «Habla» de la tabla solo sirve si Sanmi pide un video exclusivo para ese país.
+7. **Personas latinas en general** (Sanmi, 23 dic 2026): rasgos variados entre videos y en el fondo, ropa actual sin prendas típicas. En el prompt, `Latin American` y rasgos concretos (piel, ojos, cabello), nunca una nacionalidad.
 6. No cambia lo que pasa en el viral ni lo que hace el producto.
 
 ## Ideas para elegir (comprobar las de países que no conocemos bien)
