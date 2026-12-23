@@ -1,0 +1,15 @@
+# FICHA · Nitorelo (WorkFlowOE)
+✅ EMPEZAR · ✅ MARCA · ⬜ ESPIAR · ⬜ CONTENIDO · ⬜ VIDEO · ⬜ TANDA · ⬜ CORRECCION
+
+- **Producto:** bastón de acero que se abre en taburete de tres patas. 60 USD, envío gratis.
+- **Medidas reales (proveedor):** asiento a 50 cm del suelo y 32 cm de ancho; 69 cm abierto; 86 cm cerrado; hasta 150 kg según el fabricante. Falta el peso.
+- **Aspecto:** asiento triangular de tela negra, dos tubos de acero y uno negro, junta redonda negra, tres patas con gomas grises, mango negro en T.
+- **Colocación:** abierto, las tres patas en suelo firme y plano; cerrado, en la mano como bastón, goma en el piso. Solo uno por escena.
+- **Ángulo:** hijo o hija que compra para su mamá o papá, que ya no quiere salir porque se cansa y no sabe dónde sentarse.
+- **Mercado de los videos:** por confirmar (la tienda vende a todos los países; idioma español).
+- **Referencias:** `referencias/producto-limpio.png` (abierto), `referencias/producto-cerrado.png` (cerrado). Logo: `nitorelo-logo.png`. Caja: no hecha (opcional).
+- **Genera en:** APIMART. Higgsfield: por preguntar en la primera réplica.
+- **No decir:** "ligero" (falta el peso), "no resbala", ni reseñas o cifras inventadas.
+
+| Pieza | Archivo | Prompt vigente | Estado |
+|---|---|---|---|
