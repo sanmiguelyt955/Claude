@@ -146,3 +146,4 @@ keeps one single color along its whole length, above and below the joint, from f
 - **La escena donde se abre el bastón se acerca sola y corta cabezas** (Videos 2 y 3): decir solo «full heads» no bastó. Probar `wide static shot from 4 meters, both women visible from head to shoes, the camera does not move or zoom`.
 - **Al terminar la frase miran a la cámara:** añadir `they never look at the camera` y acabar la escena justo tras la frase.
 - **Puestos del fondo sin letreros:** `plain stands with no signs` (salieron palabras inventadas).
+- **Las caídas salen en cámara lenta** (lo notó Sanmi): pedir `she drops in a split second, real-time gravity, no slow motion`, y medirlo al revisar: caer desde una silla dura unos 0,3 s. Si sale lento, se arregla gratis con `entregas/baston-taburete/video3/acelerar_caida.py`.
