@@ -82,3 +82,7 @@ Propuesta: 1.º step.havenn, con las escenas llevadas a México. 2.º lumarenza.
 ### Enlaces y comentarios de lumarenza.55
 - https://www.instagram.com/reel/DgtwFklz3_d/ (7,5 M, publicado el 9 dic 2026, con #mexico y #regalonavidad).
 - 12 comentarios con texto leídos de 699: 6 preguntan cómo conseguirlo, el precio o dicen que lo quieren ("Muy necesario para mayores Dónde y precio", "Cómo se consigue y precio", "Abuela quiero uno urgente"). Señal de interés, no prueba de ventas.
+
+### Enlaces de miezinook.de
+- https://www.instagram.com/reel/DgK5OGxNvUi/ (12,6 M, 25 nov 2026) · https://www.instagram.com/reel/DgK4cJfu_n9/ (4,3 M).
+- Publicó muchas versiones del mismo formato entre el 23 nov y el 3 dic: 12,6 M, 4,3 M, 2,8 M y 2,3 M, y muchas otras con menos de 150 mil. Una sola versión no dice si el formato sirve.

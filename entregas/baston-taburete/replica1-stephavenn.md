@@ -10,5 +10,10 @@ Costo estimado: 0,012 USD/s medido en una prueba de 15 s; foto 0,085 créditos. 
 | 3 | Hijo ayuda a su mamá en la banqueta | 4 s | 1,6 s |
 | 4 | Tres amigas en una alameda, caminan y se sientan | 8 s | 4,4 s |
 
-Frases propuestas (sin confirmar por Sanmi): "Mira nomás, qué buena idea" y "Espérenme tantito, me duele la cadera".
-Estado: pedido del clip 1 revisado sin cobrar. Falta el sí de Sanmi. Se prueba primero el clip 1, que es el más difícil (abrir el bastón).
+Escenas y frases aprobadas por Sanmi (23 dic 2026): "Mira nomás, qué buena idea" y "Espérenme tantito, me duele la cadera".
+Estado: pedido del clip 1 revisado sin cobrar. Falta su sí al gasto. Se prueba primero el clip 1, que es el más difícil (abrir el bastón).
+
+## Foto de arranque del clip 1 (gpt-image-2.6-ext, sunburst, 1K, 9:16, con el bastón cerrado como referencia)
+```
+A realistic full-body phone photo of a 68-year-old Mexican man standing in line inside a small neighborhood pharmacy in Mexico. Warm brown skin, dark brown eyes, a thick grey mustache, short grey hair, slightly messy, a few age spots on his forehead. He wears a light blue cotton guayabera with a loose fit, dark navy cotton trousers and worn black leather shoes. He leans on one closed walking cane with his right hand: exactly the cane from the reference image, black T-shaped handle, folded steel tubes, black fabric gathered around the middle, grey rubber tip on the floor, waist high. His left hand rests on his lower back. He looks down toward the floor beside him, face clearly visible in three-quarter view, with a tired, slightly asymmetrical expression. Behind him in line stand an older man in a beige shirt and an older woman with a brown handbag. Lived-in place: white shelves full of small medicine boxes, a glass counter with a few leaflets, a pharmacist in a white coat behind it, beige floor tiles with subtle scuff marks. Light: ceiling tubes plus soft daylight coming in from the open door on the left, slightly uneven. Visible pores, subtle redness on the cheeks, small natural blemishes. Natural wrinkles and folds in the clothes. Whole body in frame from head to shoes with floor visible below. Shot on a phone with a 26mm lens at chest height, unedited real photograph, not retouched, not airbrushed, no text.
+```
