@@ -24,7 +24,8 @@ Datos del 21-22 dic 2026. Los precios cambian: cotiza o verifica antes de cada t
 - **El enlace dura 72 horas:** baja el video enseguida.
 - Si una llamada da error o se corta, **consulta la tarea antes de repetir**, para no pagar dos veces.
 - Las imágenes locales necesitan un enlace público. El repo es público: lo que subas ahí lo ve cualquiera. No subas fotos privadas; usa data URI si caben.
-- Hoy el Worker no expone último cuadro, extender, editar con Muse, audio de referencia ni quitar el sonido. La API de APIMART sí los documenta (`last_frame_image`, `extend_from_task_id`, `generation_type: edit`, `audio_urls`, `generate_audio: false`), así que se podría ampliar.
+- **Desde el 23 dic 2026 acepta video de guía** (`videos`, modo `video_guia`), además de `editar`, `extender`, `primer_ultimo`, audios de guía, `sin_sonido` y duración `auto`. Detalle: `editor-videos/conector/APIMART.md`.
+- **Replicar un viral:** súbelo con `apimart_preparar_subida`, ponlo en `videos`, las fotos del producto en `imagenes`, y pide personas y lugares nuevos. Nunca el producto, la marca ni la cara de la cuenta original.
 - El conector viejo «APIMART» (`crear_video`) dio 1280×720 horizontal: evítalo para vertical.
 
 ## Cambiar algo en un video hecho (`apimart_editar_video`)

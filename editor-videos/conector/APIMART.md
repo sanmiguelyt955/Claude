@@ -25,14 +25,21 @@ Dos herramientas nuevas en el conector «editor-videos» (`conector/worker.js`):
 ## Prueba
 `node pruebas/test_apimart.mjs` (fetch simulado: no gasta ni llama a APIMART).
 
-## Muse Video 2 (agregado 18 dic 2026)
+## Muse Video 2 (ampliado 23 dic 2026)
 - Documentación: https://docs.apimart.ai/en/api-reference/videos/muse-video-ext/generation.md
-- Hasta **10 imágenes** (https o data URI de PNG/JPG/WebP), **11 MB en total**.
-- `modo`: `referencia` (por defecto si hay imágenes; ideal para que el producto salga igual), `primer_cuadro` (1 imagen que abre el video), `mixto` (la 1.ª abre y las demás guían).
-- 4–30 s, solo 720p, siempre con sonido. **No** acepta video de referencia (para eso, `apimart_editar_video`).
-- Cada envío lleva `Idempotency-Key` nueva para que un reintento no cobre dos veces.
-- El precio por segundo no está en la documentación pública: se ve en la cuenta de APIMART.
+- Acepta hasta 20 imágenes, **5 videos de guía** (40 MB y 120 s cada uno) y 5 audios. En el prompt: `@Image1`, `@Video1`, `@Audio1`.
+- `modo`: `referencia`, `primer_cuadro`, `primer_ultimo`, `mixto`, **`video_guia`** (replicar un viral), `editar`, `extender`.
+- `continuar_tarea`: usa un video de Muse ya terminado. `duracion`: 4–30 s o `auto`. `sin_sonido` y `negativo`.
+- `apimart_preparar_subida`: enlace de un solo uso (15 min) para subir un archivo local de hasta 40 MB; APIMART lo borra a los 3 días. Así no se publica ningún video ajeno en el repo.
+- `apimart_ver_tarea` devuelve también el costo real (`costo_usd`) y los segundos.
+- Sin confirmar: si APIMART cobra también los segundos del video de guía. Mirar `costo_usd` en la primera réplica.
+- Los modos no aceptan cualquier mezcla: con video de guía no se usa `primer_cuadro`, `primer_ultimo` ni `mixto`.
 
 ## Estado (19 dic 2026)
 - Worker `editor-videos` **publicado** con las herramientas de APIMART (Wan y Muse). Se subió solo el código (endpoint `/content`), sin tocar los enlaces CLAVE, DATOS e IA.
-- **Falta el secreto `APIMART_API_KEY`**: hasta que Sanmi lo agregue en Cloudflare, las herramientas responden con un aviso claro y no gastan nada.
+- (Resuelto: el secreto ya está puesto, comprobado el 23 dic 2026.) Antes faltaba `APIMART_API_KEY`: hasta que Sanmi lo agregue en Cloudflare, las herramientas responden con un aviso claro y no gastan nada.
+
+## Estado (23 dic 2026)
+- Publicado con los modos nuevos. Solo se cambió el código; claves, datos e IA siguen igual.
+- Para volver atrás: versión anterior del Worker `d9b93f1b-c976-46d4-84fa-7e082b034bdc`.
+- Tras cambiar las herramientas, Claude no las ve hasta volver a conectar DropCut o abrir un chat nuevo.

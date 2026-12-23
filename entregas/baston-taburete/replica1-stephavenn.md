@@ -1,5 +1,5 @@
 # Réplica 1 · step.havenn con Muse Video 2 (recreada desde cero)
-Muse no acepta video de referencia: se copian la estructura, los tiempos y la idea, no el video.
+**Plan vigente (23 dic 2026): plan A, una tirada con el video original de guía.** El plan por clips de abajo queda de reserva.
 Vía: DropCut → APIMART (`muse-video-2-ext`), 720p, 9:16, modo `mixto`: `@Image1` foto de la escena, `@Image2` bastón abierto, `@Image3` bastón cerrado.
 Costo estimado: 0,012 USD/s medido en una prueba de 15 s; foto 0,085 créditos. 4 fotos + 4 clips (24 s) ≈ 0,32 USD con una toma de cada uno.
 
@@ -16,4 +16,17 @@ Estado: pedido del clip 1 revisado sin cobrar. Falta su sí al gasto. Se prueba 
 ## Foto de arranque del clip 1 (gpt-image-2.6-ext, sunburst, 1K, 9:16, con el bastón cerrado como referencia)
 ```
 A realistic full-body phone photo of a 68-year-old Mexican man standing in line inside a small neighborhood pharmacy in Mexico. Warm brown skin, dark brown eyes, a thick grey mustache, short wavy grey hair, slightly messy, light stubble, a small mole on his left cheek, a few age spots on his forehead. He wears a light blue cotton guayabera with a loose fit, dark navy cotton trousers and worn black leather shoes. He leans on one closed walking cane with his right hand: exactly the cane from the reference image, black T-shaped handle, folded steel tubes, black fabric gathered around the middle, grey rubber tip on the floor, waist high. His left hand rests on his lower back. He looks down toward the floor beside him, face clearly visible in three-quarter view, with a tired, slightly asymmetrical expression. Behind him in line stand an older man in a beige shirt and an older woman with a brown handbag. The place is a lived-in, slightly messy small pharmacy: white shelves full of small medicine boxes, a wall shelf with a small dusty fan, a glass counter with a few leaflets, a pharmacist in a white coat behind it, beige floor tiles with subtle scuff marks. Soft natural daylight coming in from the side, through the open door on the left, mixed with ceiling tubes, slightly uneven. Visible pores, subtle redness on the cheeks, small natural blemishes. Natural wrinkles and folds in the clothes. Whole body in frame from head to shoes with floor visible below. Shot on a phone with a 26mm lens at chest height, unedited real photograph, not retouched, not airbrushed, no text.
+```
+
+## Plan A · v1 · una tirada con video de guía (sin generar)
+DropCut `apimart_video_referencias`, modo `video_guia`, 12 s, 9:16. `videos`: el reel original (DfmzmW6gCPK, 11,9 s). `imagenes`: 1) bastón abierto, 2) bastón cerrado.
+```
+Recreate @Video1 as a new vertical 9:16 phone video. Follow its five shots in the same order, with the same framing, camera movement, actions and timing, but with new people and new places in Mexico. It looks like ordinary home video from a phone: slight hand shake, mild sharpening, flat HDR, slight noise, natural skin with visible pores, worn everyday clothes.
+Product: every cane in the video is the exact product from @Image1 (open as a stool) and @Image2 (closed as a cane): a black T-shaped handle, two steel tubes and one black tube, a round black joint in the middle, a triangular black fabric seat and three legs with grey rubber tips. Closed it is waist high; open, the seat is knee high and the three tips rest flat on the floor. Its shape, colors, proportions and parts stay exactly the same in every frame.
+Shot 1, 0-3s: a small neighborhood pharmacy in Mexico, white shelves with medicine boxes, glass counter. A 68-year-old Mexican man, warm brown skin, thick grey mustache, short wavy grey hair, light blue guayabera, dark trousers, opens the cane and sits down in line. An older man behind him says once, in neutral Mexican Spanish: "Mira nomás, qué buena idea."
+Shot 2, 3-6s: hard cut. The sidewalk outside a Mexican public elementary school with a painted wall and a metal gate, families waiting in line. An 80-year-old Mexican grandmother, brown skin, white hair in a low bun, flowered blouse, grey skirt, opens the cane and sits.
+Shot 3, 6-7.5s: hard cut. A Mexican street with market stalls and colored tarps. A man of about 30, short black hair, grey t-shirt, holds the arm of his mother, 70, grey hair, beige cardigan, as she sits on the open stool.
+Shot 4, 7.5-10s: hard cut. A sunny Mexican alameda with big trees and a bandstand. Three Mexican women of about 70, in a cream blouse, a beige cardigan and a navy polo, walk side by side, each with one closed cane. The one in the middle says once, in neutral Mexican Spanish: "Espérenme tantito, me duele la cadera."
+Shot 5, 10-12s: same place. The three sit on their open stools and laugh together.
+Sound: soft clicks as the seats open, footsteps, quiet voices and the ambience of each place. Say each quoted line just once, in order. No music, no voiceover. No captions, on-screen text, graphics or logos.
 ```

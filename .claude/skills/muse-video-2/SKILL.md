@@ -45,7 +45,8 @@ Lee siempre `registros.md` antes de escribir un prompt, y `revision-y-correccion
 | Entrega nativa en 1080p o 4K | No, Muse solo da 720p (Kling 4.5, Seedance 2.5) |
 | Acción rápida con objetos en las manos | Con cuidado: pueden desaparecer |
 | Estilo dibujo o anime a partir de referencia | Con cuidado: tiende a volverlo realista |
-| Cambiar algo en un video ya hecho | `apimart_editar_video` (Wan 2.7) |
+| Replicar un viral con el video original de guía | Sí: modo `video_guia` (desde el 23 dic 2026; aún sin probar) |
+| Cambiar algo en un video ya hecho | Muse en modo `editar`, o `apimart_editar_video` (Wan 2.7) |
 
 El modelo es del 16 dic 2026: comparaciones y precios envejecen rápido. Si pasó más de un mes, verifica antes de afirmar.
 
