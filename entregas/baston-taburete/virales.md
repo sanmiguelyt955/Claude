@@ -49,3 +49,29 @@ LUFS -14.1
 - FreezenSlush: 26 s, 5 planos según vidIQ (sin medir con archivo); en inglés y con regalo de Navidad.
 - No se pudieron ver: sitcane.co (vidIQ no lo encontró) y walkrest1 (TikTok lo da como privado).
 - Propuesta para replicar primero: step.havenn.
+
+## Virales que grabó Sanmi (23 dic 2026)
+Grabación de pantalla: 101,5 s, 21 hojas a 30 FPS vistas de 21 (del ms 14.300 al final; los primeros 14,3 s son step.havenn, ya medido con su archivo original). ms contados en la grabación; dBFS medios por escena.
+
+| Video | Visitas | Me gusta | Comentarios | Envíos | Envíos/visitas | Escenas | Dura |
+|---|---|---|---|---|---|---|---|
+| step.havenn (el mismo que propuso Claude) | 8 M | 96,2 mil | 3.122 | 27,5 mil | 0,34 % | 5 | 12 s |
+| miezinook.de | 12,6 M | 50,4 mil | 509 | 6.920 | 0,05 % | 8 | 18,5 s |
+| lumarenza.55 | 7,5 M | 42,3 mil | 699 | 3.590 | 0,05 % | 4 | 13,6 s |
+| restigova (OTRO producto) | 8,8 M | 42,1 mil | 358 | 6.600 | 0,08 % | 7 | 14 s |
+| alame.confort (Navidad) | 632 mil | 11 mil | 48 | 521 | 0,08 % | 4 | 18,2 s |
+| step.havenn 2 (amigas) | 126 mil | 1.095 | 112 | 387 | 0,31 % | 2 | 11,7 s |
+
+Escenas y volumen:
+- **miezinook.de**: 14.733-18.667 se cae con el asiento de madera (-20,2 dB) · 18.700-20.067 saca el bastón de la caja (-19,9) · 20.067-22.000 manos lo abren (-18,8) · 22.033-24.267 bar (-14,6) · 24.300-27.200 mercado (-15,4) · 27.200-28.800 joven ayuda a señora (-15,4) · 28.800-33.233 tres amigas (-15,3 / -15,8). Canción: Dean Martin, Let It Snow!
+- **lumarenza.55**: 34.067-37.900 abuela cae en la fila (-21,8) · 37.900-42.433 abre la caja (-18,2) · 42.433-45.067 abre el bastón en un mercado de calle (-13,2) · 45.100-47.700 se sienta con el celular (-14,3). Canción: Mariah Carey. Empieza con una nota sostenida sin graves; los graves entran hacia el segundo 7,7 del video, justo antes de enseñarlo en uso.
+- **restigova**: 69.967-73.800 se cae · 73.833-75.933 caja · 75.967-77.267 plegado · 77.300-78.900 se sienta · 78.933-80.033 camina · 80.067-81.033 detalle · 81.067-83.900 tres amigos se sientan. Asiento rígido y un tubo: no es nuestro producto.
+- **alame.confort**: 49.733-57.833 abre el regalo · 57.867-61.367 con los nietos · 61.400-64.400 pista de hielo · 64.433-67.933 parque y abrazo.
+- **step.havenn 2**: 88.933-96.700 dos amigas se cansan y se sientan (-16,7) · 96.700-100.633 viendo a unos músicos (-20,2).
+
+Interpretación (no medido):
+- El formato "asiento de antes (se cae) contra el de ahora" se repite en 4 videos de 3 cuentas, con entre 4,3 y 12,6 M. Funciona por vergüenza ajena y sorpresa, y luego alivio; la música sube con el alivio.
+- step.havenn se envía unas 6 veces más por visita que los de "antes/ahora": se reconoce a los padres y se manda a un hermano. Es la señal más cercana a intención, pero no prueba ventas.
+- lumarenza.55 es el de ambiente más parecido a México (mercado con lonas, sandalias, vestido de flores).
+
+Propuesta: 1.º step.havenn, con las escenas llevadas a México. 2.º lumarenza.55, sin su caja y sin música navideña.

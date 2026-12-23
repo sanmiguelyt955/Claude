@@ -116,6 +116,7 @@ Regla de Sanmi: usar TODAS las herramientas que mejoren el trabajo y no sean de 
 | Prosodia (tono, velocidad, volumen por frase) | Ritmo y énfasis aproximado | ~19 s para 207 s de video | SIEMPRE (va en `ver_video.py`) |
 | Sonidos por segundo (AST/AudioSet) | Música, efectos, risas, aplausos | ~1x la duración (3 min 56 s para 207 s) | Cuando haya música/efectos: videos de referencia, de competencia y nuestros exports. EXCEPCIÓN automática: si hablan ≥90 % del tiempo (voz sola) se omite porque solo diría «Speech»; `--oido-completo` lo fuerza |
 | `oir` (Gemma 4 E2B, local) | Emoción, tono, énfasis, intención en lenguaje natural | Modelo ~9 s por consulta, pero la primera vez en un video tarda >2 min (calcula sonidos de todo el video) | Por tramos de ≤30 s cuando importe cómo se dice algo; 1–3 tramos clave por video, no todo |
+| **`scripts/oir_mezcla.py`** (LFM3-Omni 2B, local) | Ve los cuadros y oye la mezcla completa (música + voz + efectos) A LA VEZ, y dice por escena qué pasa, cómo suena y qué ánimo da | ~20 s por escena (13,6 s de video en 4 escenas: ~80 s); 2,4 GB la primera vez | SIEMPRE en virales y en nuestros videos cortos. Mira 1 cuadro por segundo: NO sustituye a las hojas de 30 fps |
 | `preguntar_audio` (CLAP) | Confirma un sonido concreto | Rápido | Cuando dudes de un sonido |
 | Emoción de wav2vec2 | 4 clases, se sesga a «enfadado» | Incluida en la prosodia | NO fiarse; contrastar con `oir` |
 | Conector `Gemini_Video` y `gemini-vision/` | — | Error de cuota | NUNCA |
@@ -126,6 +127,12 @@ Nota: la transcripción del conector (faster-whisper small) es peor que la de la
 - Haz preguntas abiertas («¿cómo suena su voz? ¿dónde enfatiza?»), sin dictarle las palabras: si las nombras, las repite como si las hubiera oído; con preguntas muy descriptivas a veces solo devuelve tu pregunta. Contrasta siempre con volumen por segundo, pausas y velocidad (palabras/s) medidos.
 - El detector de sonidos puede dar falsos positivos con la voz (ej. «oveja/balido» en una imitación).
 - Mientras el conector corra con el código viejo, crea antes `datos/vision/<id>/` (el id aparece en el error); el arreglo en `vision_local.py` aplica al reiniciarlo.
+
+### Oír la mezcla junto con la imagen (23 dic 2026)
+- `python3 -I .claude/skills/video-claude/scripts/oir_mezcla.py video.mp4 --cortes 3.8,8.4,11.0` (sin `--cortes` los busca solo). El video no sale de la máquina.
+- Es un modelo de 2B: puede equivocarse (llamó «andador» y «muleta» al bastón, y «azotea nevada» a un mirador). Contrasta con los dB, `escuchar_audio`, `preguntar_audio` y las hojas. No uses lo que diga como dato medido.
+- Licencia LFM1.0: uso comercial permitido mientras la empresa no llegue a 10 M USD de ingresos al año.
+- Probados y descartados: Music Flamingo (acierta mucho en música, pero su licencia prohíbe el uso comercial y tarda ~95 s por 14 s), `nemotron-3-nano-omni` en NVIDIA (con audio inventó sonidos; con video dio error 503), demos Qwen Omni (usan la API cerrada de Alibaba).
 
 ### Emoción de la MÚSICA (aprendido el 13 dic 2026)
 - **`oir` (Gemma 4 E2B) no sirve para música.** Responde «no puedo escuchar música». Úsalo solo para la voz.

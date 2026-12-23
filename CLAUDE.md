@@ -39,6 +39,7 @@
 ## Oído (sonidos y emoción): solo modelos abiertos, NUNCA Gemini (pedido de Sanmi, 12 dic 2026)
 
 - `ver_video.py` ya corre un paso de oído local (sonidos por segundo + tono/velocidad por frase). Para emoción, tono o énfasis usa `oir` (Gemma 4 E2B local) por tramos de ≤30 s; para sonidos concretos, `preguntar_audio`/`escuchar_audio`. Siempre que Sanmi lo pida, úsalas.
+- **Oír la mezcla junto con la imagen** (Sanmi, 23 dic 2026): en virales y en nuestros videos usa siempre `scripts/oir_mezcla.py` de video-claude, que ve y oye cada escena a la vez, en local. Es una estimación: contrástala con los dB y las hojas a 30 fps.
 - NO uses herramientas que dependan de la API de Gemini (conector `Gemini_Video`, carpeta `gemini-vision/`): a Sanmi siempre le da error de cuota.
 - La emoción de wav2vec2 (en `oido.txt`) es poco fiable (tiende a «enfadado»); contrástala con `oir`.
 
