@@ -79,4 +79,5 @@ Guarda en las notas del proyecto: fecha, plataforma, `task_id`, prompt completo,
 | Toma 2, con los candados | Solo habla el de atrás y el tubo queda firme hasta el final. Falta: un tubo plateado sale negro debajo de la unión |
 
 - Es una sola prueba con candados: ayudan, no garantizan. Hay que revisar igual.
-- «Each tube keeps one single color above and below the joint» se añadió después de la toma 2. En foto funcionó (clip 2, v1); en video está sin probar.
+- «Each tube keeps one single color above and below the joint» se añadió después de la toma 2. Funcionó en la foto y en el video del clip 2.
+- En fotos de personas mayores no pidas «scar»: salió como una herida reciente y recuerda a una caída. Usa lunares, manchas de edad y arrugas.
