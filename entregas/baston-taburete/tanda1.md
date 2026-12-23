@@ -45,3 +45,18 @@ Misma toma con otro texto, otra cancion y espejada. No cuesta creditos.
 - 11:00 La silla que se rompe (video3) · 13:00 Los papas que ya no salen (video1) · 15:00 El gol del nieto (video2, textos centrados).
 - En Instagram, Facebook, TikTok y YouTube. Faltan los enlaces.
 - Medir a las 24 h: jueves 24 a las 11:00, 13:00 y 15:00. A las 48 h: viernes 25.
+
+### Perfiles y enlaces
+Instagram y TikTok: @nitoorelo · YouTube: @nitorelo · Facebook: facebook.com/nitorelo
+| Video | Instagram | TikTok (hora exacta) | YouTube |
+|---|---|---|---|
+| 01 La silla | reel/DhTHcFkxSoP | 7722548863604739335 (11:14) | I_c6Sc7zMWE |
+| 02 Los papas | reel/DhTVP4uxBWm | 7722576549668605236 (13:01) | AWYmbMrLf-k |
+| 03 El gol | reel/DhTi25TKIH1 | 7722607309045665042 (15:00) | QBGQbobgQxM |
+Facebook pide iniciar sesion: faltan esos tres enlaces.
+
+Primeros numeros, miercoles 23 a las 15:10 (01 llevaba 4 h, 02 llevaba 2 h, 03 recien subido; NO son los de 24 h):
+01: YouTube 1.349, TikTok 179, Instagram 161 · 02: YouTube 634, TikTok 43, Instagram 175 · 03: sin datos aun.
+Me gusta en YouTube: 42 y 22.
+
+Pendiente: no aparece el enlace a la tienda en Instagram, TikTok ni YouTube, y el pais del canal de YouTube sale como Tayikistan (TJ).
