@@ -66,6 +66,7 @@ Quita los bloques que no apliquen. Un video sin personas no lleva el 4; uno mudo
 
 ## Reglas que más pesan
 0. **Un video = una sola generación de 14-15 s, lista para subir, y máximo 1,8 créditos** (Sanmi, 23 dic 2026). Muse cobra 0,12 créditos por segundo. Antes, un guion con tabla de tiempos: cada escena de 2 a 4 s con una acción que empieza en su primer cuadro y termina justo en el corte. Pide `hard cut` entre escenas y suma los tiempos. Nada de risas ni pausas de más de 1,5 s. La última escena termina en acción.
+0b. **Deja aire para el texto:** cabezas por debajo del 25 % superior del cuadro en todas las escenas (`clear headroom above everyone, heads below the top quarter of the frame`). En el Video 1 no lo hicimos y el texto tuvo que bajar al pecho. No escribas «room for text»: lo dibuja.
 1. **Unos 10 s por clip.** Meta lo da como punto óptimo. Desde unos 20 s puede meter cortes: escribe `one continuous shot, no cuts`. Para algo largo, varios clips unidos en edición.
 2. **Una acción por tramo.** Si hay demasiado para la duración, la atropella o se la salta.
 3. **Unas 2 palabras de diálogo por segundo**, cada frase entre comillas, una vez, con quién la dice. `Say each quoted line just once, in order.` Deja sin palabras el último segundo.

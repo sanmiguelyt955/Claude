@@ -120,7 +120,7 @@ A realistic full-body phone photo of a 70-year-old Mexican mother and her 32-yea
 | 1/4 | Farmacia | Listo: toma 2 aprobada |
 | 2/4 | Abuela en la escuela | Listo: toma 1 aprobada |
 | 3/4 | Hijo y mamá en el tianguis | Listo: toma 1 aprobada |
-| 4/4 | Tres amigas en la alameda | Toma 1 generada, falta el visto bueno de Sanmi |
+| 4/4 | Tres amigas en la alameda | Listo: toma 1 usada en el video |
 
 Clip 2/4 aprobado por Sanmi (23 dic 2026).
 
@@ -175,3 +175,11 @@ Resultado del Clip 4/4, toma 1 (0,96 créditos, 122 s; 24 FPS, 192 cuadros, 2 es
 ## Textos propuestos para el Video 1 (falta que Sanmi elija)
 - A: Si tu papá ya no aguanta las filas, mira esto 👀 / Su bastón se abre y es su asiento / Descansa donde quiera, y tú más tranquilo / Para que siga saliendo con los suyos 🥹 / Más info en mi perfil 🔗
 - B (recomendada): ¿Tus papás ya casi no salen porque se cansan? 🥺 / Llevan su asiento en el bastón / Se sientan donde quieran, y tú más tranquilo / Y vuelves a escuchar: «¿a dónde vamos hoy?» 🥹 / Más info en mi perfil 🔗
+
+## VIDEO 1 TERMINADO (23 dic 2026): `video1-nitorelo.mp4`
+- 14,88 s, 1080x1920, 24 FPS, 357 cuadros, hojas 5 de 5, -17,4 LUFS. Textos B aprobados por Sanmi. Clip 4/4 usado con esa aprobación.
+- Escenas: farmacia 0-3,75 · escuela 3,75-6,38 · tianguis 6,38-8,58 · alameda 8,58-14,88. Llamado al perfil solo, 12,88-14,88.
+- Texto al 37 % (pecho) y no al 12 %: arriba tapaba los ojos en tres escenas.
+- Partes sin diálogo aceleradas de 1,45 a 1,55 veces; frases a velocidad normal.
+- Sin canción dentro del archivo. Propuesta: «Lean on Me», Bill Withers (el estribillo), puesta desde la app al subirlo, bajita bajo las voces. YouTube pidió confirmar que no era un robot; no se saltó.
+- Se rehace con `python3 replica1/montar_video1.py <temporal> <salida>`.
