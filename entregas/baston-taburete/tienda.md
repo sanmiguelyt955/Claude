@@ -1,7 +1,21 @@
 # Nitorelo: tienda (paso 3)
 
-Se recicla la tienda de Firmo (vdbbwc-gh.myshopify.com), decisión de Sanmi. Precio: 60 USD.
+Se recicla la tienda de Firmo (vdbbwc-gh.myshopify.com), decisión de Sanmi. Precio: 60 USD, envío incluido, sin precio tachado.
 Ángulo inicial: hijos cuyo padre o madre ya no quiere salir porque se cansa y no hay dónde sentarse.
-Datos del proveedor: soporta 150 kg (dato de Sanmi); asiento a 50 cm, 32 cm de ancho; 69 cm de alto abierto; 86 cm cerrado.
-Estado: preview enviado, pendiente de confirmar. Nada escrito en Shopify.
-Plan: escribir en el tema sin publicar "Zendrop"; "Copia de Zendrop" (en vivo, Firmo) queda de respaldo.
+Datos: soporta 150 kg (dato de Sanmi); asiento a 50 cm, 32 cm de ancho; 69 cm de alto abierto; 86 cm cerrado.
+Garantía 90 días. Preparación 1 a 3 días hábiles + entrega 4 a 8 (confirmado por Sanmi). Usar lo mismo en las políticas.
+
+## Hecho (23 dic 2026)
+- Producto "Bastón plegable con asiento para descansar": gid://shopify/Product/12857059213630, handle `baston-plegable-con-asiento`, activo en todos los canales. Sin fotos todavía.
+- Producto de Firmo (12821311357246): en borrador, no borrado.
+- Logos y favicon subidos a Archivos de Shopify por API (stagedUploadsCreate + PUT + fileCreate funciona, no hace falta que Sanmi suba fotos).
+- Tema "Copia de Zendrop" (190111940926, el publicado): cambios guardados con theme_commit, SIN publicar. La web sigue mostrando Firmo.
+- Quitado: valoración y testimonios de Firmo, "últimas unidades", contador del carrito, upsell, barra de envío y código de descuento.
+- Respaldo del tema de Firmo: `entregas/firmo-respaldo-tema/`.
+
+## Ojo al publicar
+La copia de trabajo de theme_bash estaba desfasada con el tema en vivo (choca en settings_data, index y product.json), así que theme_publish
+pedirá `force`. Lo que faltaba del tema en vivo, el bloque custom_liquid de TikTok (abrir en navegador), se devuelve a mano; md5 del texto con salto final: c5e7b53efe16e4cd7ceb49ba767aea30.
+
+## Falta
+Pedido de prueba #1001 por cancelar (Sanmi). Imagen principal + 4 imágenes de los banners. Políticas (3.1). Nombre de la tienda y correo. Publicar al terminar el paso 4.

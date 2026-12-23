@@ -1,0 +1,724 @@
+
+{
+  "sections": {
+    "main": {
+      "type": "main-product",
+      "blocks": {
+        "custom_liquid_YfRG8X": {
+          "type": "custom_liquid",
+          "settings": {
+            "custom_liquid": "<script>\n(function() {\n// 1. Detección del navegador interno de TikTok\nvar ua = navigator.userAgent || navigator.vendor || window.opera;\nvar esTikTok = ua.indexOf(\"TikTok\") !== -1 || ua.indexOf(\"musical_ly\") !== -1;\n\nif (esTikTok) {\n// 2. Rastreo UTM para Shopify\ntry {\nif (window.location.search.indexOf('utm_source=tiktok') === -1) {\nvar conector = window.location.search ? '&' : '?';\nvar nuevaURL = window.location.pathname + window.location.search + conector +\n'utm_source=tiktok&utm_medium=popup_bloqueo' + window.location.hash;\nwindow.history.replaceState(null, '', nuevaURL);\n}\n} catch (e) {\nconsole.log('Error en registro');\n}\n\n// 3. Diccionario de traducciones\nvar traducciones = {\nes: {\nintro: \"Para visualizar de forma correcta esta web:\",\nstep1: \"Toca los tres puntos (<b>...</b>) en la esquina superior derecha.\",\nstep2: \"Selecciona la opción <b>\\\"Abrir en el navegador\\\"</b>.\"\n},\nen: {\nintro: \"To view this website correctly:\",\nstep1: \"Tap the three dots (<b>...</b>) in the top right corner.\",\nstep2: \"Select the <b>\\\"Open in browser\\\"</b> option.\"\n},\n\nde: {\nintro: \"Um diese Website korrekt anzuzeigen:\",\nstep1: \"Tippe auf die drei Punkte (<b>...</b>) oben rechts.\",\nstep2: \"Wählen Sie die Option <b>\\\"Im Browser öffnen\\\"</b>.\"\n},\nit: {\nintro: \"Per visualizzare correttamente questo sito web:\",\nstep1: \"Tocca i tre puntini (<b>...</b>) nell'angolo in alto a destra.\",\nstep2: \"Seleziona l'opzione <b>\\\"Apri nel browser\\\"</b>.\"\n},\npt: {\nintro: \"Para visualizar corretamente este site:\",\nstep1: \"Toque nos três pontos (<b>...</b>) no canto superior direito.\",\nstep2: \"Selecione a opção <b>\\\"Abrir no navegador\\\"</b>.\"\n},\nfr: {\nintro: \"Pour afficher correctement ce site web :\",\nstep1: \"Appuyez sur les trois points (<b>...</b>) en haut à droite.\",\nstep2: \"Sélectionnez l'option <b>\\\"Ouvrir dans le navigateur\\\"</b>.\"\n}\n};\n\nvar idiomaUsuario = (navigator.language || navigator.userLanguage).substring(0,\n2).toLowerCase();\nvar lang = traducciones[idiomaUsuario] ? idiomaUsuario : 'en';\n\n// 4. Inyectar estilos CSS\nvar estilo = document.createElement('style');\nestilo.textContent = ''\n+ '#tiktok-overlay {'\n+ 'position: fixed !important; top: 0 !important; left: 0 !important;'\n\n+ 'width: 100% !important; height: 100% !important;'\n+ 'background: rgba(10, 10, 10, 0.98) !important;'\n+ 'z-index: 9999999 !important; color: white !important;'\n+ 'font-family: -apple-system, BlinkMacSystemFont, \"Segoe UI\", Roboto, Helvetica, Arial,\nsans-serif !important;'\n+ 'padding: 20px !important; box-sizing: border-box !important; display: block !important;'\n+ '}'\n+ '@keyframes resplandorEstatico {'\n+ '0%, 100% { filter: drop-shadow(0 0 2px rgba(255, 0, 80, 0.3)); opacity: 0.5; }'\n+ '50% { filter: drop-shadow(0 0 15px rgba(255, 0, 80, 1)) drop-shadow(0 0 30px\nrgba(255, 0, 80, 0.8)); opacity: 1; }'\n+ '}'\n+ '.flecha-animada {'\n+ 'position: absolute !important; top: 20px !important; right: 5px !important;'\n+ 'width: 150px !important; height: 150px !important; color: #ff0050 !important;'\n+ 'transform: rotate(25deg) !important; transform-origin: center !important;'\n+ 'animation: resplandorEstatico 2s infinite ease-in-out !important;'\n+ '}'\n+ '.contenedor-instrucciones {'\n+ 'max-width: 400px !important; margin: 170px auto 0 auto !important;'\n+ 'text-align: left !important; font-size: 16px !important; line-height: 1.6 !important;'\n+ '}'\n+ '.contenedor-instrucciones p {'\n+ 'font-size: 19px !important; font-weight: 600 !important; margin-bottom: 25px\n!important;'\n+ 'text-align: center !important; color: #ffffff !important;'\n+ '}'\n+ '.contenedor-instrucciones ol { padding-left: 20px !important; }'\n+ '.contenedor-instrucciones li {'\n+ 'margin-bottom: 18px !important; color: #e0e0e0 !important; font-size: 16px !important;'\n+ '}';\ndocument.head.appendChild(estilo);\n\n// 5. Crear e inyectar el HTML\nvar overlay = document.createElement('div');\noverlay.id = 'tiktok-overlay';\noverlay.innerHTML = ''\n+ '<svg class=\"flecha-animada\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\"\nstroke-width=\"2.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">'\n+ '<line x1=\"12\" y1=\"22\" x2=\"12\" y2=\"3\"></line>'\n+ '<polyline points=\"5 10 12 3 19 10\"></polyline>'\n+ '</svg>'\n+ '<div class=\"contenedor-instrucciones\">'\n+ '<p>' + traducciones[lang].intro + '</p>'\n+ '<ol>'\n+ '<li>' + traducciones[lang].step1 + '</li>'\n+ '<li>' + traducciones[lang].step2 + '</li>'\n+ '</ol>'\n+ '</div>';\ndocument.body.insertBefore(overlay, document.body.firstChild);\n}\n})();\n</script>"
+          }
+        },
+        "urgency_Cy48Ac": {
+          "type": "urgency",
+          "settings": {
+            "position": "center",
+            "padding": 0,
+            "urgency": "SOMOS VIRALES | ÚLTIMAS UNIDADES",
+            "text_color": "#ffffff",
+            "background_color": "#cd798e"
+          }
+        },
+        "rating_stars_yRDU98": {
+          "type": "rating_stars",
+          "settings": {
+            "rating": 4.8,
+            "star_color": "#ffcc00",
+            "bg_star_color": "#ececec",
+            "bg_stars_style": "full",
+            "label": "4,8/5 +1000 papás tranquilos",
+            "alignment": "flex-start",
+            "scroll_id": ""
+          }
+        },
+        "title": {
+          "type": "title",
+          "settings": {}
+        },
+        "text_kN8c9a": {
+          "type": "text",
+          "settings": {
+            "text": "🧼 Altura ajustable para bañar",
+            "text_style": "body"
+          }
+        },
+        "text_XHah9B": {
+          "type": "text",
+          "settings": {
+            "text": "🤲 Tus manos libres para cuidarlo",
+            "text_style": "body"
+          }
+        },
+        "text_UGRVHL": {
+          "type": "text",
+          "settings": {
+            "text": "🚚 Envío gratis solo hoy",
+            "text_style": "body"
+          }
+        },
+        "price": {
+          "type": "price",
+          "settings": {}
+        },
+        "quantity_selector_CBnrq3": {
+          "type": "quantity_selector",
+          "disabled": true,
+          "settings": {}
+        },
+        "variant_picker": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button"
+          }
+        },
+        "buy_buttons": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": false,
+            "show_gift_card_recipient": true
+          }
+        },
+        "reviews_UwxAAn": {
+          "type": "reviews",
+          "settings": {
+            "display_stars": true,
+            "star_color": "#ffcc00",
+            "avatar_alignment": "top",
+            "author_1": "Alejandra M.&nbsp;",
+            "text_1": "<p>Ahora puedo bañar a mi hijo mientras los dos disfrutamos juntos , excelente para madres primerizas</p>",
+            "image_1": "shopify://shop_images/family-on-marry-go-round.jpg",
+            "author_2": "",
+            "text_2": "",
+            "author_3": "",
+            "text_3": ""
+          }
+        },
+        "collapsible_tab_cbWxXb": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "50% de descuento activo",
+            "icon": "price_tag",
+            "content": "<p>Una vez termine el descuento, el producto volverá a su precio original.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_t3tiPC": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "90 días de garantía",
+            "icon": "return",
+            "content": "<p>Pruébalo gratis y si no te gusta te devolvemos el 100% del dinero, sin preguntas.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_tab_wWxiwe": {
+          "type": "collapsible_tab",
+          "settings": {
+            "heading": "Información de envío",
+            "icon": "truck",
+            "content": "<p>El envío tiene un tiempo de procesamiento de 1 a 3 días hábiles y la entrega será efectuada en un plazo de entre <strong>4 a 8 días hábiles</strong> según país y ciudad.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "custom_liquid_YfRG8X",
+        "urgency_Cy48Ac",
+        "rating_stars_yRDU98",
+        "title",
+        "text_kN8c9a",
+        "text_XHah9B",
+        "text_UGRVHL",
+        "price",
+        "quantity_selector_CBnrq3",
+        "variant_picker",
+        "buy_buttons",
+        "reviews_UwxAAn",
+        "collapsible_tab_cbWxXb",
+        "collapsible_tab_t3tiPC",
+        "collapsible_tab_wWxiwe"
+      ],
+      "settings": {
+        "enable_sticky_info": true,
+        "color_scheme": "scheme-1",
+        "media_size": "medium",
+        "constrain_to_viewport": true,
+        "media_fit": "contain",
+        "gallery_layout": "thumbnail_slider",
+        "media_position": "left",
+        "image_zoom": "none",
+        "mobile_thumbnails": "show",
+        "hide_variants": false,
+        "enable_video_looping": true,
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_slider_cg4z9w": {
+      "type": "image-slider",
+      "blocks": {
+        "image_slide_7HYFjf": {
+          "type": "image_slide",
+          "settings": {}
+        },
+        "image_slide_hK8jYV": {
+          "type": "image_slide",
+          "settings": {}
+        },
+        "image_slide_FCkhHK": {
+          "type": "image_slide",
+          "settings": {}
+        },
+        "image_slide_CJb6aQ": {
+          "type": "image_slide",
+          "settings": {}
+        }
+      },
+      "block_order": [
+        "image_slide_7HYFjf",
+        "image_slide_hK8jYV",
+        "image_slide_FCkhHK",
+        "image_slide_CJb6aQ"
+      ],
+      "disabled": true,
+      "name": "Image/Video Slider",
+      "settings": {
+        "heading": "",
+        "infinite": true,
+        "autoplay": true,
+        "dots": true,
+        "arrows": true,
+        "center_align": false,
+        "slides_to_show": 2,
+        "slides_to_show_mobile": 2,
+        "slides_to_scroll": 1,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    },
+    "section_divider_UG9h7K": {
+      "type": "section-divider",
+      "name": "Section divider",
+      "settings": {
+        "shape": "waves_3",
+        "flip_horizontal": false,
+        "flip_vertical": false,
+        "background_color": "#ffffff",
+        "shape_color": "#cd798e",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "collapsible_content_zDM9pd": {
+      "type": "collapsible-content",
+      "blocks": {
+        "collapsible_row_LY8CRp": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "¿Qué incluye?",
+            "icon": "question_mark",
+            "row_content": "<p>El asiento de pie que ves en la foto.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_LVmhq6": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "¿Cómo ayuda con el dolor de espalda?",
+            "icon": "question_mark",
+            "row_content": "<p>El bebé se sostiene del asiento, así que ya no tienes que levantarlo ni agacharte.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_hjG76n": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "¿Cómo se usa?",
+            "icon": "question_mark",
+            "row_content": "<p>El bebé se para sobre la base y se sujeta de los brazos del asiento, mientras tú lo bañas.</p>",
+            "page": ""
+          }
+        },
+        "collapsible_row_P4HJwA": {
+          "type": "collapsible_row",
+          "settings": {
+            "heading": "¿Cuánto tarda el envío?",
+            "icon": "question_mark",
+            "row_content": "<p>De 1 a 3 días de procesamiento y 4 a 8 de entrega, según país y ciudad.</p>",
+            "page": ""
+          }
+        }
+      },
+      "block_order": [
+        "collapsible_row_LY8CRp",
+        "collapsible_row_LVmhq6",
+        "collapsible_row_hjG76n",
+        "collapsible_row_P4HJwA"
+      ],
+      "name": "t:sections.collapsible_content.presets.name",
+      "settings": {
+        "caption": "",
+        "heading": "",
+        "heading_size": "h1",
+        "heading_alignment": "center",
+        "layout": "none",
+        "color_scheme": "scheme-3",
+        "container_color_scheme": "scheme-2",
+        "open_first_collapsible_row": false,
+        "image_ratio": "adapt",
+        "desktop_layout": "image_second",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "section_divider_ytGMqc": {
+      "type": "section-divider",
+      "name": "Section divider",
+      "settings": {
+        "shape": "waves_3",
+        "flip_horizontal": true,
+        "flip_vertical": true,
+        "background_color": "#ffffff",
+        "shape_color": "#cd798e",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_eAp3N4": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_EYwB4k": {
+          "type": "heading",
+          "settings": {
+            "heading": "¿Te duele la espalda cada vez que bañas a tu bebé?",
+            "heading_size": "h1"
+          }
+        },
+        "text_m3cGDz": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Lo cargas, te agachas y el baño se vuelve una carrera contra el cansancio.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_EYwB4k",
+        "text_m3cGDz"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 8,
+        "padding_bottom": 8
+      }
+    },
+    "image_banner_4HGpWC": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Mother_bathing_baby_in_bathtub_c3aa6a26.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "section_divider_WX49bH": {
+      "type": "section-divider",
+      "name": "Section divider",
+      "settings": {
+        "shape": "waves_3",
+        "flip_horizontal": false,
+        "flip_vertical": false,
+        "background_color": "#ffffff",
+        "shape_color": "#cd798e",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "image_banner_MCf3A3": {
+      "type": "image-banner",
+      "blocks": {
+        "heading_dNYWVt": {
+          "type": "heading",
+          "settings": {
+            "heading": "",
+            "heading_size": "h1"
+          }
+        },
+        "text_hKQAHr": {
+          "type": "text",
+          "settings": {
+            "text": "",
+            "text_style": "body"
+          }
+        }
+      },
+      "block_order": [
+        "heading_dNYWVt",
+        "text_hKQAHr"
+      ],
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Gold_guarantee_seal_medal_close-up_8e273dc0.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "scheme-3",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "section_divider_H3pcaL": {
+      "type": "section-divider",
+      "name": "Section divider",
+      "settings": {
+        "shape": "waves_3",
+        "flip_horizontal": false,
+        "flip_vertical": true,
+        "background_color": "#ffffff",
+        "shape_color": "#cd798e",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_Ag2Tn7": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_Ag2a01": {
+          "type": "heading",
+          "settings": {
+            "heading": "Cada baño es más pesado que el anterior.",
+            "heading_size": "h1"
+          }
+        },
+        "text_Ag2b02": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Muchas mamás primerizas cargan al bebé mojado y resbaladizo, y el cuerpo lo paga día tras día.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_Ag2a01",
+        "text_Ag2b02"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 8
+      }
+    },
+    "image_banner_Ag8Kd2": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Tired_mother_comforting_crying_baby_533ba6d7.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "section_divider_Tk1Nb4": {
+      "type": "section-divider",
+      "name": "Section divider",
+      "settings": {
+        "shape": "waves_3",
+        "flip_horizontal": false,
+        "flip_vertical": false,
+        "background_color": "#ffffff",
+        "shape_color": "#cd798e",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "horizontal_ticker_Bn5Qw3": {
+      "type": "horizontal-ticker",
+      "blocks": {
+        "text_gwErGr": {
+          "type": "text",
+          "settings": {
+            "title": "Envío gratis solo hoy"
+          }
+        },
+        "text_DGmDze": {
+          "type": "text",
+          "settings": {
+            "title": "50% de descuento"
+          }
+        },
+        "text_tic9DY": {
+          "type": "text",
+          "settings": {
+            "title": "+1000 papás tranquilos"
+          }
+        }
+      },
+      "block_order": [
+        "text_gwErGr",
+        "text_DGmDze",
+        "text_tic9DY"
+      ],
+      "name": "Horizontal Ticker",
+      "settings": {
+        "speed": 3,
+        "mobile_spacing": 60,
+        "desktop_spacing": 100,
+        "background": "#cd798e",
+        "text": "#fff",
+        "mobile_text_size": 16,
+        "desktop_text_size": 18,
+        "italic_text": false,
+        "uppercase_text": false,
+        "bold_text": false,
+        "mobile_padding_top": 12,
+        "mobile_padding_bottom": 12,
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16
+      }
+    },
+    "section_divider_Tk2Nb5": {
+      "type": "section-divider",
+      "name": "Section divider",
+      "settings": {
+        "shape": "waves_3",
+        "flip_horizontal": false,
+        "flip_vertical": true,
+        "background_color": "#ffffff",
+        "shape_color": "#cd798e",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "rich_text_JWiPiK": {
+      "type": "rich-text",
+      "blocks": {
+        "heading_jBcBQ3": {
+          "type": "heading",
+          "settings": {
+            "heading": "Con Firmo, el bebé se para solo y tus manos quedan libres.",
+            "heading_size": "h1"
+          }
+        },
+        "text_4MLhKE": {
+          "type": "text",
+          "settings": {
+            "text": "<p>Lo sujetas de los brazos del asiento mientras tú lo enjabonas, lo enjuagas y le hablas.</p>"
+          }
+        }
+      },
+      "block_order": [
+        "heading_jBcBQ3",
+        "text_4MLhKE"
+      ],
+      "name": "t:sections.rich-text.presets.name",
+      "settings": {
+        "desktop_content_position": "center",
+        "content_alignment": "center",
+        "color_scheme": "",
+        "full_width": true,
+        "padding_top": 40,
+        "padding_bottom": 8
+      }
+    },
+    "image_banner_WWQkQL": {
+      "type": "image-banner",
+      "name": "t:sections.image-banner.presets.name",
+      "settings": {
+        "image": "shopify://shop_images/Baby_standing_in_bathtub_support_65b6d95f.jpg",
+        "image_overlay_opacity": 0,
+        "image_height": "medium",
+        "desktop_content_position": "middle-center",
+        "show_text_box": true,
+        "desktop_content_alignment": "center",
+        "color_scheme": "",
+        "image_behavior": "none",
+        "mobile_content_alignment": "center",
+        "stack_images_on_mobile": true,
+        "show_text_below": true
+      }
+    },
+    "section_divider_yzLFhq": {
+      "type": "section-divider",
+      "name": "Section divider",
+      "settings": {
+        "shape": "waves_3",
+        "flip_horizontal": false,
+        "flip_vertical": false,
+        "background_color": "#ffffff",
+        "shape_color": "#cd798e",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "horizontal_ticker_Hy78PJ": {
+      "type": "horizontal-ticker",
+      "blocks": {
+        "text_gwErGr": {
+          "type": "text",
+          "settings": {
+            "title": "Bañas sin cargarlo"
+          }
+        },
+        "text_DGmDze": {
+          "type": "text",
+          "settings": {
+            "title": "Manos libres para cuidarlo"
+          }
+        },
+        "text_tic9DY": {
+          "type": "text",
+          "settings": {
+            "title": "Sin agacharte ni hacer fuerza"
+          }
+        }
+      },
+      "block_order": [
+        "text_gwErGr",
+        "text_DGmDze",
+        "text_tic9DY"
+      ],
+      "name": "Horizontal Ticker",
+      "settings": {
+        "speed": 3,
+        "mobile_spacing": 60,
+        "desktop_spacing": 100,
+        "background": "#cd798e",
+        "text": "#fff",
+        "mobile_text_size": 16,
+        "desktop_text_size": 18,
+        "italic_text": false,
+        "uppercase_text": false,
+        "bold_text": false,
+        "mobile_padding_top": 12,
+        "mobile_padding_bottom": 12,
+        "desktop_padding_top": 16,
+        "desktop_padding_bottom": 16
+      }
+    },
+    "section_divider_GhdG7X": {
+      "type": "section-divider",
+      "name": "Section divider",
+      "settings": {
+        "shape": "waves_3",
+        "flip_horizontal": false,
+        "flip_vertical": true,
+        "background_color": "#ffffff",
+        "shape_color": "#cd798e",
+        "padding_top": 0,
+        "padding_bottom": 0
+      }
+    },
+    "testimonials_GCb9pY": {
+      "type": "testimonials",
+      "blocks": {
+        "column_wWfpcN": {
+          "type": "column",
+          "settings": {
+            "title": "Excelente compra",
+            "text": "<p>Ahora puedo bañarlo sin ayuda de alguien más. Es de muy buena calidad y se puede doblar para hacerlo más compacto.</p>",
+            "image": "shopify://shop_images/Captura_de_pantalla_2026-12-11_141721.png",
+            "image_pos": "below_description",
+            "author": "Alicia S."
+          }
+        },
+        "column_h7AU7d": {
+          "type": "column",
+          "settings": {
+            "title": "Se siente seguro",
+            "text": "<p>Mi bebé se mueve mucho y nunca se ha volteado. La base es firme.</p>",
+            "image": "shopify://shop_images/Parent_adjusting_bathroom_assist__cbe8f7d9.jpg",
+            "image_pos": "below_description",
+            "author": "Renata J."
+          }
+        },
+        "column_tkfgkj": {
+          "type": "column",
+          "settings": {
+            "title": "Fácil de guardar",
+            "text": "<p>Se puede doblar para hacerlo más compacto. Cabe en cualquier rincón del baño.</p>",
+            "image": "shopify://shop_images/Pink_whale_bathroom_product_photo_0c2ed2a9.jpg",
+            "image_pos": "below_description",
+            "author": "Emmanuel R."
+          }
+        },
+        "column_VVNxej": {
+          "type": "column",
+          "settings": {
+            "title": "Vale cada peso",
+            "text": "<p>Pensé que era caro, pero ya no tengo que bañarlo inclinada. Lo recomiendo.</p>",
+            "image": "shopify://shop_images/Product_in_bathtub_48f89391.jpg",
+            "image_pos": "below_description",
+            "author": "Isabel R."
+          }
+        }
+      },
+      "block_order": [
+        "column_wWfpcN",
+        "column_h7AU7d",
+        "column_tkfgkj",
+        "column_VVNxej"
+      ],
+      "name": "Testimonials",
+      "settings": {
+        "title": "",
+        "testimonials_per_row": 3,
+        "gap": 20,
+        "show_stars": true,
+        "stars_color": "#ffd700",
+        "background_color": "#f8f8f9",
+        "show_quotes": true,
+        "padding_top": 36,
+        "padding_bottom": 36
+      }
+    }
+  },
+  "order": [
+    "main",
+    "image_slider_cg4z9w",
+    "section_divider_UG9h7K",
+    "collapsible_content_zDM9pd",
+    "section_divider_ytGMqc",
+    "rich_text_eAp3N4",
+    "image_banner_4HGpWC",
+    "section_divider_WX49bH",
+    "image_banner_MCf3A3",
+    "section_divider_H3pcaL",
+    "rich_text_Ag2Tn7",
+    "image_banner_Ag8Kd2",
+    "section_divider_Tk1Nb4",
+    "horizontal_ticker_Bn5Qw3",
+    "section_divider_Tk2Nb5",
+    "rich_text_JWiPiK",
+    "image_banner_WWQkQL",
+    "section_divider_yzLFhq",
+    "horizontal_ticker_Hy78PJ",
+    "section_divider_GhdG7X",
+    "testimonials_GCb9pY"
+  ]
+}

@@ -1,0 +1,61 @@
+
+{
+  "sections": {
+    "featured_product_DUEQK8": {
+      "type": "featured-product",
+      "blocks": {
+        "title_Bw8Y3F": {
+          "type": "title",
+          "settings": {
+            "heading_size": "h1"
+          }
+        },
+        "price_XxgkPR": {
+          "type": "price",
+          "settings": {}
+        },
+        "variant_picker_DFPCY8": {
+          "type": "variant_picker",
+          "settings": {
+            "picker_type": "button",
+            "swatch_shape": "circle"
+          }
+        },
+        "quantity_selector_CHEANa": {
+          "type": "quantity_selector",
+          "settings": {}
+        },
+        "buy_buttons_jCqKGB": {
+          "type": "buy_buttons",
+          "settings": {
+            "show_dynamic_checkout": true,
+            "show_gift_card_recipient": true
+          }
+        }
+      },
+      "block_order": [
+        "title_Bw8Y3F",
+        "price_XxgkPR",
+        "variant_picker_DFPCY8",
+        "quantity_selector_CHEANa",
+        "buy_buttons_jCqKGB"
+      ],
+      "settings": {
+        "product": "asiento-de-pie-para-banar-bebe-sin-cansarte",
+        "color_scheme": "scheme-1",
+        "secondary_background": false,
+        "media_size": "small",
+        "constrain_to_viewport": true,
+        "media_position": "left",
+        "image_zoom": "lightbox",
+        "hide_variants": false,
+        "enable_video_looping": false,
+        "padding_top": 32,
+        "padding_bottom": 20
+      }
+    }
+  },
+  "order": [
+    "featured_product_DUEQK8"
+  ]
+}
