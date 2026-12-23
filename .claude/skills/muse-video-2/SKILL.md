@@ -98,7 +98,7 @@ Con varias frases, repite el bloque en cada tramo: quién habla y quién calla. 
 Fallos vistos y su candado (sin probar todavía):
 ```
 In the shot where the cane opens, the camera keeps the same distance: both full heads stay in frame.
-Count the legs on the floor in every shot: exactly two silver legs and only one black leg.
+Count the legs on the floor in every shot: exactly three silver legs.
 When he sits, the long silver tube with the black handle still rises beside his hip, visible above the seat.
 ```
 
@@ -117,7 +117,7 @@ visible beside him until the last frame.
 
 **Colores por pieza:**
 ```
-It has [three] tubes: [one is silver steel, two is silver steel, three is matte black]. Each tube
+It has [three] tubes: [one is silver steel, two is silver steel, three is silver steel]. Each tube
 keeps one single color along its whole length, above and below the joint, from first to last frame.
 ```
 
