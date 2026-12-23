@@ -156,3 +156,9 @@ keeps one single color along its whole length, above and below the joint, from f
 - **No difuminar caras del fondo en la foto de inicio:** Muse copia el borrón. Recortar o repetir la foto.
 - **Funciona:** `Real-time speed and real gravity` + describir rebotes y rodado: postes, naranjas y agua cayeron creíbles a la primera.
 - `wide static shot from 4 meters... head to shoes` mantuvo los cuerpos completos al abrir el bastón.
+
+## Candados del 23 dic 2026 (rechazo de los videos 04 a 06)
+- **Voz a tiempo:** `At 0.5s he starts to lose his balance; from 0.6s to 1.5s, while he is still falling and before anyone touches him, the son shouts: "…". The son's hand reaches his arm only at 1.6s.` Frase de 2 o 3 palabras.
+- **Agua u otro cambio gradual:** `The fountain is already running low from the first frame; the water rises little by little during two full seconds.` No usar `suddenly shoots up`.
+- **Producto protagonista:** visible en cada escena, entero y sin que lo tape nadie; abrirlo dura unos 3,5 s.
+- **Fondo y bordes nítidos** en la foto de arranque: ampliar las cuatro orillas antes de animarla.

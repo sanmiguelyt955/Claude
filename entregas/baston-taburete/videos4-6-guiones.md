@@ -1,5 +1,7 @@
 # Guiones de los videos 4, 5 y 6 (23 dic 2026)
 
+**Rechazados por Sanmi. Ver `videos4-6-guiones-v2.md`.**
+
 Cada uno: 13 s de un tiron, 4 escenas, 1 foto de arranque. 1,56 + 0,085 = **1,645 creditos** (tope 1,8). Los tres: 4,935.
 **Pendiente:** que Sanmi elija frases y apruebe el gasto de las fotos.
 Estructura tomada de los virales «antes falla / ahora se sienta» (miezinook, lumarenza) y de step.havenn (padres que dejan de salir).
