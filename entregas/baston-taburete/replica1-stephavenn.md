@@ -120,7 +120,7 @@ A realistic full-body phone photo of a 70-year-old Mexican mother and her 32-yea
 | 1/4 | Farmacia | Listo: toma 2 aprobada |
 | 2/4 | Abuela en la escuela | Listo: toma 1 aprobada |
 | 3/4 | Hijo y mamá en el tianguis | Listo: toma 1 aprobada |
-| 4/4 | Tres amigas en la alameda | Foto aprobada; toma 1 generándose |
+| 4/4 | Tres amigas en la alameda | Toma 1 generada, falta el visto bueno de Sanmi |
 
 Clip 2/4 aprobado por Sanmi (23 dic 2026).
 
@@ -166,3 +166,12 @@ Sound: footsteps and rubber tips on stone, birds, distant park murmur, then soft
 | Clip 3/4 | 0,48 |
 | Clip 4/4 | 0,96 |
 | **Total** | **5,38 (0,54 USD)** |
+
+Resultado del Clip 4/4, toma 1 (0,96 créditos, 122 s; 24 FPS, 192 cuadros, 2 escenas con corte en 3,96 s, hojas 3 de 3; -17,6 LUFS): `replica1/clip4-toma1-8s.mp4`
+- Bien: solo habla la del suéter vino, frase exacta (~1,6-3,9 s); bastones correctos; risas; kiosco, globos, papel picado, esquites y bandera con colores en orden.
+- Mal, menor: sentadas, el mango de la derecha sube por delante de su pierna y el de en medio no se ve.
+- Tramo sugerido: 1,3-3,9 s (frase) y 5,0-8,0 s (risas y bandera).
+
+## Textos propuestos para el Video 1 (falta que Sanmi elija)
+- A: Si tu papá ya no aguanta las filas, mira esto 👀 / Su bastón se abre y es su asiento / Descansa donde quiera, y tú más tranquilo / Para que siga saliendo con los suyos 🥹 / Más info en mi perfil 🔗
+- B (recomendada): ¿Tus papás ya casi no salen porque se cansan? 🥺 / Llevan su asiento en el bastón / Se sientan donde quieran, y tú más tranquilo / Y vuelves a escuchar: «¿a dónde vamos hoy?» 🥹 / Más info en mi perfil 🔗
