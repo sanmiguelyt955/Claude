@@ -76,5 +76,5 @@ Antes de volver a editar el tema: theme_bash action=rebase, la copia de trabajo 
 - Colecciones vacías de la plantilla, en inglés y sin publicar (nadie las ve): Shoes, Jewelry, Clothing, Clothing Accessories, Handbags. No son de Firmo.
 
 ## Sello de garantía (23 dic 2026)
-- En celular quedaba pegado arriba con 90 px vacíos debajo, por la caja de texto vacía. Arreglado en `assets/zendrop.css`; guardado en el tema, pendiente de publicar.
-- El orden de secciones coincide con la skill. El slider de 4 fotos está desactivado y sin imágenes.
+- En celular quedaba pegado arriba con 90 px vacíos debajo, por la caja de texto vacía. Arreglado en `assets/zendrop.css`; publicado y comprobado.
+- El orden de secciones coincide con la skill. El slider estaba oculto y vacío: ya está publicado con 4 fotos de la galería (momentos, antes y con, cómo se usa, medidas), una por pantalla en celular.

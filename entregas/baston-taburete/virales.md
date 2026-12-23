@@ -11,3 +11,41 @@ Mercado de los videos: México, en español que entienda cualquier hispanohablan
 | 5 | FreezenSlush (YouTube, 26 s) | 8,9 M | 410 | "Comment CANE if your parents need one" | https://www.youtube.com/shorts/Jd8m5JVHHVw |
 
 Reserva: getmeltora (2,7 M, 58x, mismo gancho que el 1) https://www.instagram.com/reel/DfpruM6Kcjm · vereda.oficial_ (1,6 M, 26x) https://www.instagram.com/reel/DfFRosSCuOY · mykalyraa (1 M, 32x, regalo) https://www.instagram.com/reel/DggGeTasqbt · joe172663 (TikTok, 11 s, 81 mil, 36x) https://www.tiktok.com/@joe172663/video/7705771095256861974
+
+# Medición escena por escena (23 dic 2026)
+Vistos los 1.048 cuadros a 30 FPS (15 hojas de 15). Decibelios en dBFS (0 = máximo digital).
+
+```
+## DfhhiXJOzsY 480 x 854 fps 30.000 cuadros 330 dur video 11.000000 audio 11.030998 44100 Hz
+escena 1: cuadros 0-64 (65) | 0-2167 ms = 2167 ms | medio -16.4 dBFS pico -3.6
+escena 2: cuadros 65-116 (52) | 2167-3900 ms = 1733 ms | medio -16.2 dBFS pico -3.1
+escena 3: cuadros 117-179 (63) | 3900-6000 ms = 2100 ms | medio -15.7 dBFS pico -3.2
+escena 4: cuadros 180-259 (80) | 6000-8667 ms = 2667 ms | medio -19.6 dBFS pico -4.0
+escena 5: cuadros 260-329 (70) | 8667-11000 ms = 2333 ms | medio -13.7 dBFS pico -2.5
+por segundo: [-16.0, -16.7, -15.9, -16.3, -15.8, -15.8, -16.4, -27.2, -19.2, -12.8, -14.0]
+LUFS -14.1
+## DfmzmW6gCPK 1080 x 1920 fps 30.000 cuadros 358 dur video 11.933333 audio 11.960000 44100 Hz
+escena 1: cuadros 0-89 (90) | 0-3000 ms = 3000 ms | medio -17.2 dBFS pico -0.4
+escena 2: cuadros 90-177 (88) | 3000-5933 ms = 2933 ms | medio -16.5 dBFS pico -0.2
+escena 3: cuadros 178-226 (49) | 5933-7567 ms = 1633 ms | medio -17.5 dBFS pico -1.0
+escena 4: cuadros 227-301 (75) | 7567-10067 ms = 2500 ms | medio -16.5 dBFS pico -2.2
+escena 5: cuadros 302-357 (56) | 10067-11933 ms = 1867 ms | medio -15.7 dBFS pico -1.8
+por segundo: [-17.5, -16.2, -18.1, -16.5, -17.4, -15.2, -16.7, -20.7, -15.4, -16.5, -17.1]
+LUFS -14.1
+## DfpruM6Kcjm 1080 x 1920 fps 30.000 cuadros 360 dur video 12.000000 audio 12.006009 44100 Hz
+escena 1: cuadros 0-87 (88) | 0-2933 ms = 2933 ms | medio -18.0 dBFS pico -1.7
+escena 2: cuadros 88-177 (90) | 2933-5933 ms = 3000 ms | medio -17.2 dBFS pico -2.9
+escena 3: cuadros 178-227 (50) | 5933-7600 ms = 1667 ms | medio -15.0 dBFS pico -1.0
+escena 4: cuadros 228-300 (73) | 7600-10033 ms = 2433 ms | medio -15.9 dBFS pico -1.0
+escena 5: cuadros 301-359 (59) | 10033-12000 ms = 1967 ms | medio -16.2 dBFS pico -1.1
+por segundo: [-20.2, -16.3, -18.1, -18.5, -16.0, -17.2, -14.1, -19.2, -16.5, -14.2, -16.1, -16.3]
+LUFS -14.1
+```
+
+- DfmzmW6gCPK = step.havenn · DfpruM6Kcjm = getmeltora · DfhhiXJOzsY = careride_
+- step.havenn y getmeltora son el MISMO video con otras personas: mismos fondos, movimientos y casi los mismos cortes. Apunta a réplica con IA (vidIQ dijo que no había).
+- Textos de step.havenn: 0-6000 ms "Evita que tus padres salgan sin esto" · 6000-9500 "Los míos ahora salen siempre sin miedo a cansarse" · 9500-final "Comenta PADRES si lo necesitan".
+- careride_ enseña OTRO producto: negro, asiento ovalado rígido y un solo tubo al cerrarse. Descartado para réplica entera.
+- FreezenSlush: 26 s, 5 planos según vidIQ (sin medir con archivo); en inglés y con regalo de Navidad.
+- No se pudieron ver: sitcane.co (vidIQ no lo encontró) y walkrest1 (TikTok lo da como privado).
+- Propuesta para replicar primero: step.havenn.
