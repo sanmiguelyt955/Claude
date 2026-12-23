@@ -31,7 +31,7 @@ Las fotografías son orientativas: el color puede variar ligeramente según la p
 
 ## 5. Uso del producto
 
-Nuestro bastón con asiento es un artículo de apoyo para caminar y descansar. No es un producto sanitario ni sustituye la indicación de un profesional de la salud. Respeta siempre las instrucciones de uso y el peso máximo indicado.
+Nuestro bastón con asiento es un artículo de apoyo para caminar y descansar. No sustituye la indicación de un profesional de la salud. Respeta siempre las instrucciones de uso y el peso máximo indicado.
 
 ## 6. Disponibilidad y enlaces externos
 
