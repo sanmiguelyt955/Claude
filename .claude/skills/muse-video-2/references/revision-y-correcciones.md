@@ -40,6 +40,10 @@ Si falla 1, 10 u 11, no se publica.
 | Acción atropellada | Menos tramos o más segundos |
 | Corte no pedido | `one continuous shot, no cuts` y menos de 15 s |
 | Acento equivocado | El acento antes de **cada** línea |
+| Mueve la boca quien no debe | Candado «Quién habla» de SKILL.md: quién habla, quién calla y con los labios cerrados |
+| Una pieza cambia al quedar tapada (tubo que se vuelve correa) | Candado «Pieza rígida»: recta, su color y visible hasta el último cuadro |
+| Colores de piezas cambiados | Candado «Colores por pieza», una por una |
+| Copia el viral entero | Quita el video original; foto propia de cada escena |
 | Frase repetida o inventada | `Say each quoted line just once`; deja menos tiempo vacío o llénalo con una acción |
 | Alguien habla sin pedirlo | `no speech` |
 | Música | `No music`; si insiste, cambia el audio en la edición |
@@ -67,3 +71,12 @@ Guarda en las notas del proyecto: fecha, plataforma, `task_id`, prompt completo,
 - **Regla:** en piezas que se ajustan, la última acción es el clic. Después, manos quietas, y se escribe «the arm stays locked at the new height until the end; the tube length does not change».
 - **Revisión:** mide la pieza móvil al principio, tras el clic y al final. Si cambia sola, corta antes del fallo o repite.
 - Dos acciones seguidas en 8 s ya es mucho: mejor una sola.
+
+## Lo aprendido con Nitorelo (23 dic 2026)
+| Clip 1 (farmacia, 6 s, `mixto`) | Resultado |
+|---|---|
+| Toma 1 | Se abre bien. Desde 3,5 s el tubo del mango se vuelve correa; los dos señores mueven la boca; dos patas negras y una plateada |
+| Toma 2, con los candados | Solo habla el de atrás y el tubo queda firme hasta el final. Falta: un tubo plateado sale negro debajo de la unión |
+
+- Es una sola prueba con candados: ayudan, no garantizan. Hay que revisar igual.
+- «Each tube keeps one single color above and below the joint» se añadió después de la toma 2 y está sin probar.

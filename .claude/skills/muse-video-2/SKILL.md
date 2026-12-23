@@ -77,6 +77,36 @@ Quita los bloques que no apliquen. Un video sin personas no lleva el 4; uno mudo
 11. **Pocos objetos.** Un vaso, una puerta, una caja. Di cuántos hay.
 12. **Descripción idéntica, palabra por palabra**, de persona y producto en todas las tomas de una serie.
 
+13. **Di quién habla y quién calla** (pedido de Sanmi, 23 dic 2026). Si hay más de una persona, usa siempre el bloque «Quién habla» de abajo.
+14. **Objeto que se transforma o se tapa:** cuenta sus piezas, di el color de cada una y que siguen igual hasta el último cuadro, también las que quedan detrás de la persona.
+
+## Candados: pégalos en cada prompt que los necesite (pedido de Sanmi, 23 dic 2026)
+Salen de fallos reales. Antes de generar, repasa la lista y añade los que toquen. Cada fallo nuevo suma aquí su candado.
+
+**Quién habla** (dos o más personas en cuadro). Señala a cada una por su ropa y su lugar, no solo como «the man»:
+```
+Only [the older man in the beige shirt, standing behind] speaks. He alone says, in neutral Mexican
+Spanish: "[frase]". [The seated man in the light blue shirt] only listens: his lips stay closed the
+whole time. Nobody else speaks or moves their lips. Say the quoted line just once.
+```
+Con varias frases, repite el bloque en cada tramo: quién habla y quién calla. Si nadie en cuadro debe hablar: `off-camera voice, nobody on screen moves their lips`.
+
+**Pieza rígida que queda detrás del cuerpo:**
+```
+The [long silver steel tube with the black handle] stays rigid, straight and [shiny silver], fully
+visible beside him until the last frame.
+```
+
+**Colores por pieza:**
+```
+It has [three] tubes: [one is silver steel, two is silver steel, three is matte black]. Each tube
+keeps one single color along its whole length, above and below the joint, from first to last frame.
+```
+
+**Movimiento de apertura:** mira antes cómo se abre el producto real y descríbelo en orden: qué mano, qué pieza, hacia dónde, qué se despliega solo y qué clic suena.
+
+**Réplica de un viral:** no mandes el video original como guía, porque lo copia. Usa una foto propia por escena.
+
 ## Trucos contra el «look de IA»
 - Empieza a mitad de la acción, no con la persona lista y posando.
 - Dale una **tarea física**; que hable mientras la hace. El producto va en las manos, no frente a la cámara.

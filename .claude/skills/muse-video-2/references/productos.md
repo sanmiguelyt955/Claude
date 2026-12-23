@@ -54,3 +54,24 @@ Con esas dos fotos en modo `referencia` el producto salió igual en 5 de 5 video
 **No decir ni mostrar:** «seguro», «cero sustos», «a prueba de accidentes», «puedes soltarlo»; bebé solo o adulto que se aleja. La CPSC trata los asientos de baño como ayuda, no como dispositivo de seguridad, y ha emitido alertas por ahogamiento. En la descripción: «Nunca dejes al bebé solo en el agua, ni un segundo».
 
 **Bebé:** se puede usar un bebé ficticio (ver «Límites» en SKILL.md), cubierto y siempre con el adulto al alcance.
+
+---
+
+## Nitorelo (bastón que se abre en taburete de tres patas)
+**Forma en inglés:**
+```
+The product is one single rigid object that changes from cane to stool. Closed, it looks like
+[@ImageN cerrado]. Open, it looks exactly like [@ImageN abierto]. It has three straight rigid metal
+tubes that cross at one round black joint: tube one is the longest, shiny silver steel, and carries
+the black T-shaped handle at its top end; tube two is shiny silver steel; tube three is matte black.
+Each tube keeps one single color along its whole length, above and below the joint. On the floor
+there are two silver legs and one black leg, each with a grey rubber tip. The seat is a flat black
+fabric triangle at knee height. Colors and parts stay the same from the first frame to the last.
+```
+**Cómo se abre:** la mano sigue en el mango y lo inclina hacia un lado; los tubos giran en la unión como tijeras, las patas se separan y la tela se estira sola. Después suelta el mango y se sienta.
+
+**Fotos:**
+- Abierto: `https://cdn.shopify.com/s/files/1/1007/0825/4014/files/nitorelo-referencia.png?v=1797994145`
+- Cerrado: `https://cdn.shopify.com/s/files/1/1007/0825/4014/files/nitorelo-referencia-cerrado.png?v=1797995331`
+
+**No decir ni mostrar:** que cura, que evita caídas o que sustituye un andador; nadie de pie sobre el asiento.

@@ -74,3 +74,8 @@ Product: the man's cane is one single rigid object that changes from cane to sto
 The camera steps back slightly to keep his whole body, the handle and the three legs in frame. Nobody looks at the camera.
 Sound: a clear metallic click as the seat opens, the creak of fabric as he sits, a quiet pharmacy with a fan humming and low chatter. Say the quoted line just once. No music, no voiceover. No captions, graphics or logos.
 ```
+
+Resultado de la toma 2 (0,072 USD, 102 s; 24 FPS, 144 cuadros, hojas 2 de 2; -16,9 LUFS): `replica1/clip1-toma2-6s.mp4`
+- Bien: solo mueve la boca el señor de atrás (frase de ~3,5 a 5,1 s, exacta); tubo del mango firme hasta el final; se abre bien.
+- Mal, menor: un tubo plateado sale negro debajo de la unión, así que se ven dos patas negras. Después se sienta y casi no se nota.
+- Recomendada sobre la toma 1. Tramo útil 0,4-5,2 s; en la edición se acelera el momento de sentarse. Pendiente del visto bueno de Sanmi.
