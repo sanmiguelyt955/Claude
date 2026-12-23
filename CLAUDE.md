@@ -77,5 +77,6 @@
 - Por escena: cuadros, FPS, milisegundos y decibelios (`.claude/skills/video-claude/scripts/medir_escenas.py`). Mirar todas las hojas y decir cuántas se vieron de cuántas.
 - **Explicar lo que transmite**, no solo lo que se ve: qué emoción da cada escena, qué engancha en el primer segundo, por qué pudo hacerse viral y qué podría hacer que venda (dolor → alivio, identificación, curiosidad, prueba, llamada a la acción).
 - Separar lo medido de lo interpretado. Muchas visitas no prueban ventas: decirlo, y buscar señales de compra en los comentarios cuando se puedan leer.
+- **Comentarios con vidIQ, siempre** (Sanmi, 23 dic 2026): el video se ve con nuestra herramienta y los comentarios se leen con `vidiq_instagram_comment_list` o `vidiq_tiktok_comment_list` (5 créditos por página, necesita el enlace del video). Contar cuántos preguntan dónde se compra o cuánto cuesta, y anotar las dudas. Son pocos y salen primero los más relevantes: es una señal, no prueba ventas. La 2.ª página repitió casi todo: con la primera suele bastar.
 - Lo que diga vidIQ son tiempos redondeados y puede fallar al decir si algo es IA: decir siempre cuándo un dato viene de ahí.
 - Los videos ajenos no se suben al repo: solo el análisis.

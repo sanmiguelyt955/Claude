@@ -131,6 +131,7 @@ Nota: la transcripción del conector (faster-whisper small) es peor que la de la
 ### Oír la mezcla junto con la imagen (23 dic 2026)
 - `python3 -I .claude/skills/video-claude/scripts/oir_mezcla.py video.mp4 --cortes 3.8,8.4,11.0` (sin `--cortes` los busca solo). El video no sale de la máquina.
 - Es un modelo de 2B: puede equivocarse (llamó «andador» y «muleta» al bastón, y «azotea nevada» a un mirador). Contrasta con los dB, `escuchar_audio`, `preguntar_audio` y las hojas. No uses lo que diga como dato medido.
+- Papel: SEGUNDA opinión. La base sigue siendo `ver_video.py`, `medir_escenas.py`, Whisper, `escuchar_audio` y CLAP; si se contradicen, mandan ellas (en step.havenn 2 no mencionó las voces que Whisper sí transcribió).
 - Licencia LFM1.0: uso comercial permitido mientras la empresa no llegue a 10 M USD de ingresos al año.
 - Probados y descartados: Music Flamingo (acierta mucho en música, pero su licencia prohíbe el uso comercial y tarda ~95 s por 14 s), `nemotron-3-nano-omni` en NVIDIA (con audio inventó sonidos; con video dio error 503), demos Qwen Omni (usan la API cerrada de Alibaba).
 
