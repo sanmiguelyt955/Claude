@@ -73,5 +73,5 @@ Se quitaron 0,58 s (7,875-8,458) porque madre e hija miraban a la camara. Cortes
 Bien: la silla se rompe a 0,8 s, dos patas plateadas y una negra, mango visible, la abuela de espaldas mirando a la nieta.
 Fallo: en la escena 2 la camara se acerca y corta las cabezas pese al candado; el texto va al pecho porque arriba tapa las caras. Al fondo, unos letreros sin sentido y pequenos.
 
-## 9. Correccion de Sanmi: la caida se veia lenta (sin gastar creditos)
-`video3/acelerar_caida.py`: el primer 1,5 s pasa a 0,79 s (la caida, de 0,75 a 0,33 s), con salto de camara y golpe grave al tocar el suelo. El video queda en 11,7 s; cortes en 2,33 / 4,75 / 7,17.
+## 9. Aprobado (version de 12,4 s)
+Se probo acelerar la caida al editar: se notaba, y Sanmi eligio la version original. Aprendido: pedir la fisica real en el prompt, y que la historia necesite el baston (aqui bastaba con otra silla).
