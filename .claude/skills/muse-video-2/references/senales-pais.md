@@ -6,6 +6,8 @@ Objetivo: que la gente del país se reconozca, se quede y comente. Las redes apr
 2. Dos o tres, discretas y en el fondo o la ropa. La historia y el producto van primero.
 3. Cosas de diario, no de postal: tianguis sí, mariachi con sombrero no.
 4. **Banderas del país: sí** (Sanmi, 23 dic 2026), pequeñas y al fondo: en un puesto, un kiosco, una escuela o una ventana. Una por video basta. Revisar colores y orden: la IA deforma el escudo, así que mejor lejos o desenfocada.
+   **También en objetos de diario** (Sanmi, 23 dic 2026): camisa o playera con los colores del país, gorra, pulsera, morral, taza, llavero, pin, paliacate, o puesto con mercancía. Mejor los colores que el escudo. Lo lleva alguien del fondo o el personaje, nunca el producto.
+   Playeras deportivas: colores lisos, sin escudo de equipo, de federación ni marca (son registrados).
    Sin marcas, logos ni letreros con texto (la IA los escribe mal).
 5. La forma de hablar es la señal más clara: una frase que solo se dice así allá.
 6. No cambia lo que pasa en el viral ni lo que hace el producto.
