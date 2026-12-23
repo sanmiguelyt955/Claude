@@ -62,3 +62,15 @@ Resultado (0,072 USD, 81 s; 720x1280, 24 FPS, 144 cuadros, hojas 2 de 2):
 - Mal: desde ~3,5 s el tubo del mango se convierte en una correa negra; al hablar mueven la boca los dos señores; dos patas salen negras y una de acero (el real: dos de acero y una negra).
 - Arreglo sin costo: `replica1/clip1-toma1-3s.mp4`, cuadros 10-81 (0,42-3,42 s) con la frase encima desde 1,3 s, como voz fuera de cuadro. -15,9 LUFS. Pendiente del visto bueno de Sanmi.
 - Para los siguientes: decir "two silver steel legs and one black leg", "the steel handle tube stays rigid and silver behind him" y que el sentado tenga la boca cerrada.
+
+## Clip 1, toma 2 (23 dic 2026, pedida por Sanmi): `task_01MAGYXPGBZXKJ50YPTG4YJ42P`
+Mismas imágenes y ajustes que la toma 1; cambia el prompt.
+```
+Vertical 9:16 phone video, one continuous shot, no cuts, that starts exactly on @Image1. It looks like an ordinary home video recorded by a relative standing in the same pharmacy: slight natural hand shake, mild sharpening, flat HDR, slight noise. Same man, same clothes, same people, same pharmacy and same light as @Image1 in every frame.
+Product: the man's cane is one single rigid object that changes from cane to stool. Closed, it looks like @Image3. Open, it looks exactly like @Image2. It has three straight rigid metal tubes that cross at one round black joint: tube one is the longest, shiny silver steel, and carries the black T-shaped handle at its top end; tube two is shiny silver steel; tube three is matte black. So on the floor there are two silver legs and one black leg, each with a grey rubber tip. The seat is a flat black fabric triangle at knee height. The tube colors stay the same from the first frame to the last.
+0-2s: Still holding the handle with his right hand, the man tilts it outward, toward the viewer's left. The tubes pivot at the round black joint like scissors, the three legs spread apart on the floor and the black fabric unfolds and stretches into the flat triangular seat, in one smooth motion.
+2-3.5s: He lets go of the handle, turns his hips and lowers himself onto the black seat, both hands on his thighs. The long silver steel tube with the black handle stays rigid, straight and shiny silver, leaning outward behind his back, fully visible beside him until the last frame. The three tips stay still on the floor.
+3.5-6s: Seated, his shoulders drop and his face relaxes into a small closed-mouth smile. His lips stay closed under his mustache; he is only listening. The older man in the beige shirt standing behind him leans a little to look at the stool, raises his eyebrows, and he alone speaks, in neutral Mexican Spanish: "Mira nomás, qué buena idea."
+The camera steps back slightly to keep his whole body, the handle and the three legs in frame. Nobody looks at the camera.
+Sound: a clear metallic click as the seat opens, the creak of fabric as he sits, a quiet pharmacy with a fan humming and low chatter. Say the quoted line just once. No music, no voiceover. No captions, graphics or logos.
+```
