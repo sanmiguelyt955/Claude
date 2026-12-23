@@ -144,7 +144,15 @@ keeps one single color along its whole length, above and below the joint, from f
 
 ### Candados aprendidos en el Video 3 (23 dic 2026)
 - **La escena donde se abre el bastón se acerca sola y corta cabezas** (Videos 2 y 3): decir solo «full heads» no bastó. Probar `wide static shot from 4 meters, both women visible from head to shoes, the camera does not move or zoom`.
+- **La escena sentada también se acerca** (Sanmi lo marcó en el Video 01: a la hija se le cortó la cabeza): repetir en CADA escena, no solo en la de abrir, `wide static shot from 4 meters, both people visible from head to shoes, the camera does not move or zoom`.
 - **Al terminar la frase miran a la cámara:** añadir `they never look at the camera` y acabar la escena justo tras la frase.
 - **Puestos del fondo sin letreros:** `plain stands with no signs` (salieron palabras inventadas).
 - **Las caídas salen en cámara lenta** (lo notó Sanmi): describir la física en el prompt: `real-time gravity, no slow motion: the leg snaps, she loses balance and drops in a third of a second, arms fly out, her body bounces slightly on impact, the plastic pieces skid away`. Lo mismo con peso, líquidos, telas o viento. Acelerar el tramo al editar se probó y se nota: no usarlo.
 - **Prueba del producto necesario:** si la historia se arregla sin el producto (con otra silla), el guion no sirve.
+
+### Aprendido en los Videos 04 a 06 (23 dic 2026)
+- **Sentado puede salir un segundo bastón cerrado, o el tubo del mango hasta el suelo.** Añadir en la escena sentada: `there is no other cane anywhere; the handle tube ends at the seat and does not reach the floor`.
+- Si sale, no hace falta repetir: se borra en edición siguiendo el movimiento de cámara (`entregas/baston-taburete/video4/quitar_baston_repetido.py` y `video6/quitar_cuarta_pata.py`, modelo LaMa en ONNX).
+- **No difuminar caras del fondo en la foto de inicio:** Muse copia el borrón. Recortar o repetir la foto.
+- **Funciona:** `Real-time speed and real gravity` + describir rebotes y rodado: postes, naranjas y agua cayeron creíbles a la primera.
+- `wide static shot from 4 meters... head to shoes` mantuvo los cuerpos completos al abrir el bastón.

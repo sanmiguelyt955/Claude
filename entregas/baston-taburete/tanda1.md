@@ -53,7 +53,7 @@ Instagram y TikTok: @nitoorelo · YouTube: @nitorelo · Facebook: facebook.com/n
 | 01 La silla | reel/DhTHcFkxSoP | 7722548863604739335 (11:14) | I_c6Sc7zMWE |
 | 02 Los papas | reel/DhTVP4uxBWm | 7722576549668605236 (13:01) | AWYmbMrLf-k |
 | 03 El gol | reel/DhTi25TKIH1 | 7722607309045665042 (15:00) | QBGQbobgQxM |
-Facebook pide iniciar sesion: faltan esos tres enlaces.
+Facebook: 01 reel/1489060592622305 (11:04) · 02 reel/1741601020880483 (13:03) · 03 reel/1491381512381551 (15:02).
 
 Primeros numeros, miercoles 23 a las 15:10 (01 llevaba 4 h, 02 llevaba 2 h, 03 recien subido; NO son los de 24 h):
 01: YouTube 1.349, TikTok 179, Instagram 161 · 02: YouTube 634, TikTok 43, Instagram 175 · 03: sin datos aun.
