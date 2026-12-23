@@ -25,21 +25,13 @@ Dos herramientas nuevas en el conector «editor-videos» (`conector/worker.js`):
 ## Prueba
 `node pruebas/test_apimart.mjs` (fetch simulado: no gasta ni llama a APIMART).
 
-## Muse Video 2 (ampliado 23 dic 2026)
-- Documentación: https://docs.apimart.ai/en/api-reference/videos/muse-video-ext/generation.md
-- Acepta hasta 20 imágenes, **5 videos de guía** (40 MB y 120 s cada uno) y 5 audios. En el prompt: `@Image1`, `@Video1`, `@Audio1`.
-- `modo`: `referencia`, `primer_cuadro`, `primer_ultimo`, `mixto`, **`video_guia`** (replicar un viral), `editar`, `extender`.
-- `continuar_tarea`: usa un video de Muse ya terminado. `duracion`: 4–30 s o `auto`. `sin_sonido` y `negativo`.
-- `apimart_preparar_subida`: enlace de un solo uso (15 min) para subir un archivo local de hasta 40 MB; APIMART lo borra a los 3 días. Así no se publica ningún video ajeno en el repo.
-- `apimart_ver_tarea` devuelve también el costo real (`costo_usd`) y los segundos.
-- Sin confirmar: si APIMART cobra también los segundos del video de guía. Mirar `costo_usd` en la primera réplica.
-- Los modos no aceptan cualquier mezcla: con video de guía no se usa `primer_cuadro`, `primer_ultimo` ni `mixto`.
+## Muse Video 2 (versión anterior, solo imágenes)
+- `apimart_video_referencias`: hasta 10 imágenes, modos `referencia`, `primer_cuadro` y `mixto`. No acepta video de guía.
+- **Para generar videos se usa el conector APIMART** (`conector-apimart/`), no este. DropCut es para editar (Sanmi, 23 dic 2026).
 
 ## Estado (19 dic 2026)
 - Worker `editor-videos` **publicado** con las herramientas de APIMART (Wan y Muse). Se subió solo el código (endpoint `/content`), sin tocar los enlaces CLAVE, DATOS e IA.
 - (Resuelto: el secreto ya está puesto, comprobado el 23 dic 2026.) Antes faltaba `APIMART_API_KEY`: hasta que Sanmi lo agregue en Cloudflare, las herramientas responden con un aviso claro y no gastan nada.
 
 ## Estado (23 dic 2026)
-- Publicado con los modos nuevos. Solo se cambió el código; claves, datos e IA siguen igual.
-- Para volver atrás: versión anterior del Worker `d9b93f1b-c976-46d4-84fa-7e082b034bdc`.
-- Tras cambiar las herramientas, Claude no las ve hasta volver a conectar DropCut o abrir un chat nuevo.
+- Se agregaron aquí por error los modos nuevos de Muse y el mismo día se quitaron. El código publicado es el mismo del 19 dic.

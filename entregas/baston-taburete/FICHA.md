@@ -20,5 +20,5 @@
 
 ## CONTENIDO (en curso)
 - Orden de réplicas (Sanmi, 23 dic 2026): primero step.havenn y después por visitas: miezinook.de (12,6 M), restigova (8,8 M, otro bastón: propuesto saltarlo), lumarenza.55 (7,5 M).
-- Modelo (Sanmi, 23 dic 2026): Muse Video 2 por DropCut, en lugar de Wan.
+- Modelo (Sanmi, 23 dic 2026): Muse Video 2 por el conector APIMART, en lugar de Wan.
 - Réplica 1, step.havenn: ver `replica1-stephavenn.md`.

@@ -12,7 +12,6 @@
  *
  * Datos en KV (binding DATOS, llave "datos"): { moldes: [], textos: [], publicaciones: [], borrados: { id: fecha } }.
  * Binding IA = Workers AI (cuota diaria gratis).
- *  - /subir/{boleto}      → PUT con un video o imagen: lo pasa al almacén temporal de APIMART (boleto de un solo uso, 15 min).
  * La CLAVE es un secreto del Worker (no está en este archivo). Quien no la sepa recibe 404.
  * Secretos opcionales: AUDD (huella de canciones) y YT_API_KEY (búsqueda en YouTube Data API v3).
  * El audio no se baja aquí: lo baja el servidor de canciones (yt-dlp), que es donde se configura PROXY_URL.
@@ -179,20 +178,14 @@ const TOOLS_VIDEO = [
     semilla: { type: 'number', description: 'Mismo número = resultado parecido (útil para repetir).' },
     confirmo_gasto: { type: 'boolean', description: 'true SOLO después de que Sanmi aprobó el precio.' },
   } } },
-  { name: 'apimart_video_referencias', description: 'Crea, edita o extiende un video con Muse Video 2 en APIMART (muse-video-2-ext). Acepta imágenes, VIDEOS y audios de guía, así que sirve para REPLICAR un viral: modo «video_guia» con el video original en «videos» y las fotos del producto en «imagenes». También anima una foto (primer_cuadro), va de una foto a otra (primer_ultimo), cambia algo de un video (editar) o lo continúa (extender). En el prompt cada archivo se nombra por tipo y orden: @Image1, @Video1, @Audio1. 4–30 s, 720p. Para dar enlace a un archivo local usa antes apimart_preparar_subida. CUESTA DINERO: sin «confirmo_gasto: true» solo devuelve el pedido y NO genera nada. Pide siempre el visto bueno de Sanmi antes de confirmar. Devuelve un task_id: consulta con apimart_ver_tarea.', inputSchema: { type: 'object', required: ['prompt'], properties: {
-    prompt: { type: 'string', description: 'Qué pasa en el video, en inglés (los diálogos, en el idioma del público). Di qué papel tiene cada archivo: «follow the shots and timing of @Video1», «the product from @Image1».' },
-    imagenes: { type: 'array', items: { type: 'string' }, description: 'Hasta 20 imágenes: enlaces https públicos o data URI (PNG/JPG/WebP).' },
-    videos: { type: 'array', items: { type: 'string' }, description: 'Hasta 5 videos de guía: enlaces https públicos (MP4, MOV, WebM), de hasta 40 MB y 120 s cada uno.' },
-    audios: { type: 'array', items: { type: 'string' }, description: 'Hasta 5 audios de guía: enlaces https públicos (MP3, WAV, M4A), de hasta 32 MB.' },
-    modo: { type: 'string', enum: ['referencia', 'primer_cuadro', 'primer_ultimo', 'mixto', 'video_guia', 'editar', 'extender'], description: 'referencia (por defecto si no hay videos) = los archivos solo guían; primer_cuadro = 1 imagen abre el video; primer_ultimo = la 1.ª abre, la 2.ª cierra y las demás guían; mixto = la 1.ª abre y las demás guían; video_guia (por defecto si hay videos) = crea uno nuevo a partir del video; editar = cambia lo que pida el prompt en el video; extender = crea solo la continuación.' },
-    continuar_tarea: { type: 'string', description: 'task_id de un video de Muse ya terminado en esta cuenta, en lugar de «videos». Solo para video_guia, editar o extender (por defecto, extender).' },
-    duracion: { type: ['number', 'string'], description: 'De 4 a 30 segundos, o «auto». Por defecto 10.' },
-    formato: { type: 'string', enum: ['9:16', '16:9', '1:1', '4:3', '3:4', '3:2', '2:3', '21:9', 'auto'], description: 'Por defecto 9:16 (Reels/TikTok).' },
-    sin_sonido: { type: 'boolean', description: 'true = video sin pista de audio.' },
-    negativo: { type: 'string', description: 'Lo que NO debe aparecer.' },
+  { name: 'apimart_video_referencias', description: 'Crea un video NUEVO con Muse Video 2 en APIMART (muse-video-2-ext) usando de 1 a 10 imágenes de referencia: ideal para que el PRODUCTO salga igual en todo el video (modo «referencia») o para animar una foto (modo «primer_cuadro»). 4–30 s, 720p, siempre con sonido; NO acepta video de referencia (para replicar un video usa apimart_editar_video). CUESTA DINERO: sin «confirmo_gasto: true» solo devuelve el pedido y NO genera nada; el precio exacto se ve en APIMART. Pide siempre el visto bueno de Sanmi antes de confirmar. Devuelve un task_id: consulta con apimart_ver_tarea.', inputSchema: { type: 'object', required: ['prompt'], properties: {
+    prompt: { type: 'string', description: 'Qué pasa en el video (escena, avatar, fondo, cámara, sonido). En modo referencia di qué es cada imagen: «el asiento rosa de las imágenes es el producto; mantenlo idéntico».' },
+    imagenes: { type: 'array', items: { type: 'string' }, description: 'De 1 a 10 imágenes: enlaces https públicos o data URI (PNG/JPG/WebP). Máx. 11 MB entre todas.' },
+    modo: { type: 'string', enum: ['referencia', 'primer_cuadro', 'mixto'], description: 'referencia (por defecto con imágenes) = solo guían, el modelo arma la escena; primer_cuadro = 1 imagen que abre el video; mixto = la 1.ª abre el video y las demás guían.' },
+    duracion: { type: 'number', description: 'De 4 a 30 segundos. Por defecto 10.' },
+    formato: { type: 'string', enum: ['9:16', '16:9', '1:1', '4:3', '3:4', '3:2', '2:3', '21:9'], description: 'Por defecto 9:16 (Reels/TikTok).' },
     confirmo_gasto: { type: 'boolean', description: 'true SOLO después de que Sanmi aprobó el gasto.' },
   } } },
-  { name: 'apimart_preparar_subida', description: 'Da un enlace de UN SOLO USO (15 minutos) para subir un archivo local (video o imagen, hasta 40 MB) al almacén temporal de APIMART, que lo borra a los 3 días. Sube el archivo con: curl -T archivo.mp4 -H "content-type: video/mp4" "<enlace>". La respuesta trae «url»: úsala en «videos» o «imagenes». No genera videos.', inputSchema: { type: 'object', properties: {} } },
   { name: 'apimart_ver_tarea', description: 'Consulta una tarea de APIMART (edición con Wan o video con Muse) por su task_id. Devuelve en_proceso, listo (con el enlace del video, válido 72 horas) o fallo. Suele tardar 4–5 minutos; no consultes más de una vez cada 30 s.', inputSchema: { type: 'object', required: ['task_id'], properties: { task_id: { type: 'string' } } } },
 ];
 const INSTRUCCIONES = 'Conector del «Editor de videos» de Sanmi (app web en su iPhone). Aquí se guardan los MOLDES: plantillas de video vertical 720×1280. Un molde tiene una «estructura» (partes gancho → cuerpo → showcase con su duración, velocidad y zoom), textos y comentarios que aparecen en segundos concretos, zonas tapadas, el volumen del audio original y el de la canción. En la app se usa con «Usar molde»: se eligen clips para cada parte y luego «Multiplicar» crea muchos videos sin repetir combinación. El drop de la canción cae al empezar el primer showcase. Usa «||» dentro de un texto para variantes (video 1 usa la primera, video 2 la segunda…). Después de crear o cambiar algo, dile a Sanmi que toque «Sincronizar ahora» en la app (Ajustes → Conexiones).';
@@ -231,81 +224,33 @@ function armarPedidoEdicion(a) {
 /** Precio estimado: se cobra por segundo del resultado. Si la duración es 0 (todo el video) se calcula con el máximo, 10 s. */
 const precioEdicion = (cuerpo) => +(((cuerpo.duration || 10)) * PRECIO_SEG[cuerpo.resolution]).toFixed(2);
 
-/* ---------- APIMART: Muse Video 2 (crear, replicar, editar y extender) ----------
- * Documentación (revisada el 23 dic 2026): https://docs.apimart.ai/en/api-reference/videos/muse-video-ext/generation.md
- * Hasta 30 archivos y 200 MiB: 20 imágenes, 5 videos (40 MiB y 120 s cada uno) y 5 audios (32 MiB). 4–30 s o «auto», 720p. */
-const MODOS_MUSE = { referencia: 'reference', primer_cuadro: 'first_frame', primer_ultimo: 'first_last', mixto: null, video_guia: 'video_to_video', editar: 'edit', extender: 'extend' };
-const MODOS_CON_VIDEO = ['video_guia', 'editar', 'extender'];
-const FORMATOS_MUSE = ['9:16', '16:9', '1:1', '4:3', '3:4', '3:2', '2:3', '21:9', 'auto'];
-const MAX_DATOS_MUSE = 30 * 1048576; // tope propio para data URI: un pedido más grande no cabe bien en el Worker
+/* ---------- APIMART: video nuevo con Muse Video 2 e imágenes de referencia ----------
+ * Documentación: https://docs.apimart.ai/en/api-reference/videos/muse-video-ext/generation.md
+ * Hasta 10 imágenes (11 MiB en total), 4–30 s, 720p, siempre con sonido. Sin video de referencia. */
+const MODOS_MUSE = { referencia: 'reference', primer_cuadro: 'first_frame', mixto: null };
+const FORMATOS_MUSE = ['9:16', '16:9', '1:1', '4:3', '3:4', '3:2', '2:3', '21:9'];
 const esImagen = (u) => esHttps(u) || /^data:image\/(png|jpe?g|webp);base64,/i.test(String(u));
-const listaDe = (x) => (Array.isArray(x) ? x : []).map(String);
 /** Valida y arma el cuerpo para muse-video-2-ext. Lanza Error con un mensaje claro si algo no cuadra. */
 function armarPedidoMuse(a) {
   const prompt = String(a.prompt || '').trim();
-  if (!prompt) throw new Error('Falta «prompt»: Muse lo exige aunque haya imágenes o videos.');
-  const fotos = listaDe(a.imagenes), videos = listaDe(a.videos), audios = listaDe(a.audios);
-  const continuar = a.continuar_tarea ? String(a.continuar_tarea) : '';
-  if (fotos.length > 20) throw new Error('Muse Video 2 acepta hasta 20 imágenes.');
-  if (videos.length > 5) throw new Error('Muse Video 2 acepta hasta 5 videos de guía.');
-  if (audios.length > 5) throw new Error('Muse Video 2 acepta hasta 5 audios de guía.');
+  if (!prompt) throw new Error('Falta «prompt»: Muse lo exige aunque haya imágenes.');
+  const fotos = (Array.isArray(a.imagenes) ? a.imagenes : []).map(String);
+  if (fotos.length > 10) throw new Error('Muse Video 2 acepta hasta 10 imágenes de referencia.');
   if (fotos.some((u) => !esImagen(u))) throw new Error('Cada imagen debe ser un enlace https público o un data URI de PNG, JPG o WebP.');
-  if ([...videos, ...audios].some((u) => !esHttps(u))) throw new Error('Cada video o audio debe ser un enlace https público. Para un archivo local usa apimart_preparar_subida.');
   const datos = fotos.filter((u) => u.startsWith('data:')).reduce((n, u) => n + Math.floor((u.length - u.indexOf(',') - 1) * 3 / 4), 0);
-  if (datos > MAX_DATOS_MUSE) throw new Error('Las imágenes en data URI pasan de 30 MB en total: súbelas con apimart_preparar_subida.');
-  if (continuar && !/^task_[A-Za-z0-9_-]{1,120}$/.test(continuar)) throw new Error('«continuar_tarea» no es un task_id válido.');
-  if (continuar && videos.length) throw new Error('Usa «videos» o «continuar_tarea», no los dos.');
-  const hayVideo = videos.length > 0 || !!continuar;
-  const modo = a.modo || (continuar ? 'extender' : videos.length ? 'video_guia' : (fotos.length || audios.length) ? 'referencia' : null);
-  if (modo && !Object.hasOwn(MODOS_MUSE, modo)) throw new Error('«modo» es ' + Object.keys(MODOS_MUSE).join(', ') + '.');
-  if (MODOS_CON_VIDEO.includes(modo) && !hayVideo) throw new Error(`El modo ${modo} necesita un video en «videos» o un «continuar_tarea».`);
-  if (continuar && !MODOS_CON_VIDEO.includes(modo)) throw new Error('«continuar_tarea» solo sirve con video_guia, editar o extender.');
-  if (modo === 'referencia' && !(fotos.length + videos.length + audios.length)) throw new Error('El modo referencia necesita al menos una imagen, un video o un audio.');
-  if (['primer_cuadro', 'primer_ultimo', 'mixto'].includes(modo)) {
-    if (videos.length) throw new Error(`El modo ${modo} no usa videos. Con un video de guía usa video_guia.`);
-    if (modo === 'primer_cuadro' && fotos.length !== 1) throw new Error('El modo primer_cuadro usa exactamente 1 imagen.');
-    if (modo === 'primer_ultimo' && fotos.length < 2) throw new Error('El modo primer_ultimo necesita 2 imágenes: la que abre y la que cierra.');
-    if (modo === 'mixto' && !fotos.length) throw new Error('El modo mixto necesita al menos una imagen.');
-  }
-  const duracion = a.duracion == null ? 10 : a.duracion === 'auto' ? 'auto' : Math.round(Number(a.duracion));
-  if (duracion !== 'auto' && !(duracion >= 4 && duracion <= 30)) throw new Error('«duracion» va de 4 a 30 segundos, o «auto».');
+  if (datos > 11534336) throw new Error('Las imágenes en data URI pasan de 11 MB en total (límite de APIMART).');
+  const modo = a.modo || (fotos.length ? 'referencia' : null);
+  if (modo && !(modo in MODOS_MUSE)) throw new Error('«modo» es referencia, primer_cuadro o mixto.');
+  if (modo && !fotos.length) throw new Error('Ese modo necesita al menos una imagen en «imagenes».');
+  if (modo === 'primer_cuadro' && fotos.length !== 1) throw new Error('El modo primer_cuadro usa exactamente 1 imagen.');
+  const duracion = a.duracion == null ? 10 : Math.round(Number(a.duracion));
+  if (!(duracion >= 4 && duracion <= 30)) throw new Error('«duracion» va de 4 a 30 segundos.');
   const formato = a.formato || '9:16';
   if (!FORMATOS_MUSE.includes(formato)) throw new Error('«formato» no válido: ' + FORMATOS_MUSE.join(', ') + '.');
   const cuerpo = { model: 'muse-video-2-ext', prompt, duration: duracion, resolution: '720p', aspect_ratio: formato };
   if (fotos.length) cuerpo.image_urls = fotos;
-  if (videos.length) cuerpo.video_urls = videos;
-  if (audios.length) cuerpo.audio_urls = audios;
-  if (continuar) cuerpo.extend_from_task_id = continuar;
   if (modo && MODOS_MUSE[modo]) cuerpo.generation_type = MODOS_MUSE[modo];
-  if (a.sin_sonido === true) cuerpo.generate_audio = false;
-  if (a.negativo) cuerpo.negative_prompt = String(a.negativo).slice(0, 1000);
   return cuerpo;
-}
-
-/* ---------- Subir un archivo local a APIMART con un boleto de un solo uso ----------
- * El boleto evita enseñar la CLAVE del conector y la llave de APIMART. El archivo no se guarda aquí: pasa directo a APIMART (3 días). */
-const TIPOS_SUBIDA = { 'video/mp4': ['videos', 'mp4'], 'video/quicktime': ['videos', 'mov'], 'video/webm': ['videos', 'webm'], 'image/jpeg': ['images', 'jpg'], 'image/png': ['images', 'png'], 'image/webp': ['images', 'webp'] };
-const MAX_SUBIDA = 40 * 1048576;
-async function crearBoleto(env) {
-  const boleto = crypto.randomUUID();
-  await env.DATOS.put('subida:' + boleto, '1', { expirationTtl: 900 });
-  return boleto;
-}
-async function recibirSubida(request, env, boleto) {
-  if (!/^[0-9a-f-]{36}$/.test(boleto) || !(await env.DATOS.get('subida:' + boleto))) return json({ error: 'Enlace de subida vencido o ya usado. Pide otro.' }, 404);
-  const tipo = (request.headers.get('content-type') || '').split(';')[0].trim().toLowerCase();
-  const destino = Object.hasOwn(TIPOS_SUBIDA, tipo) ? TIPOS_SUBIDA[tipo] : null;
-  if (!destino) return json({ error: 'Manda el content-type del archivo: ' + Object.keys(TIPOS_SUBIDA).join(', ') + '.' }, 415);
-  if (Number(request.headers.get('content-length') || 0) > MAX_SUBIDA) return json({ error: 'El archivo pasa de 40 MB.' }, 413);
-  if (!env.APIMART_API_KEY) return json({ error: 'Falta el secreto APIMART_API_KEY en el Worker.' }, 501);
-  await env.DATOS.delete('subida:' + boleto);
-  const datos = await request.arrayBuffer();
-  if (!datos.byteLength || datos.byteLength > MAX_SUBIDA) return json({ error: 'El archivo está vacío o pasa de 40 MB.' }, 413);
-  const f = new FormData(); f.append('file', new Blob([datos], { type: tipo }), 'referencia.' + destino[1]);
-  const r = await fetch(`${APIMART}/v1/uploads/${destino[0]}?retention_days=3`, { method: 'POST', headers: { authorization: 'Bearer ' + env.APIMART_API_KEY }, body: f });
-  const j = await r.json().catch(() => null);
-  if (!r.ok || !j?.url) return json({ error: `APIMART respondió ${r.status}: ${String(j?.error?.message || 'sin detalle').slice(0, 300)}` }, 502);
-  return json({ url: j.url, bytes: j.bytes ?? datos.byteLength, vence: j.expires_at ? new Date(j.expires_at * 1000).toISOString() : null });
 }
 
 async function apimart(env, metodo, ruta, cuerpo) {
@@ -328,7 +273,7 @@ async function consultarTarea(env, tarea) {
   const t = (await apimart(env, 'GET', '/v1/tasks/' + tarea))?.data || {};
   if (t.status === 'completed') {
     const u = t.result?.videos?.[0]?.url; const url = Array.isArray(u) ? u[0] : u;
-    return url ? { estado: 'listo', url, segundos: t.result.videos[0].seconds ?? null, costo_usd: t.cost ?? null, creditos: t.credits_cost ?? null, nota: 'El enlace dura 72 horas: bájalo o cópialo antes.' } : { estado: 'fallo', error: 'Terminó pero no trae enlace de video.' };
+    return url ? { estado: 'listo', url, nota: 'El enlace dura 72 horas: bájalo o cópialo antes.' } : { estado: 'fallo', error: 'Terminó pero no trae enlace de video.' };
   }
   if (t.status === 'failed') return { estado: 'fallo', error: t.error?.message || 'APIMART marcó la tarea como fallida.' };
   return { estado: 'en_proceso', estado_apimart: t.status || 'desconocido', progreso: t.progress ?? null };
@@ -498,7 +443,7 @@ async function buscarConCache(env, q, n, ctx) {
   return res;
 }
 
-async function llamar(env, id, nombre, a, origen = '') {
+async function llamar(env, id, nombre, a) {
   const d = await leerDatos(env);
   const buscar = () => { const m = d.moldes.find((x) => x.id === a.id); if (!m) throw new Error(`No existe el molde «${a.id}». Usa listar_moldes.`); return m; };
   switch (nombre) {
@@ -554,13 +499,12 @@ async function llamar(env, id, nombre, a, origen = '') {
     }
     case 'apimart_video_referencias': {
       const cuerpo = armarPedidoMuse(a);
-      const resumen = { modelo: 'Muse Video 2', segundos: cuerpo.duration, formato: cuerpo.aspect_ratio, imagenes: (cuerpo.image_urls || []).length, videos: (cuerpo.video_urls || []).length, audios: (cuerpo.audio_urls || []).length, modo: Object.keys(MODOS_MUSE).find((k) => MODOS_MUSE[k] && MODOS_MUSE[k] === cuerpo.generation_type) || a.modo || 'solo texto' };
-      if (a.confirmo_gasto !== true) return ok(id, { generado: false, ...resumen, aviso: 'No se generó nada. El precio por segundo lo muestra APIMART (con video de guía puede cobrar también sus segundos); pide el «sí» de Sanmi y vuelve a llamar con confirmo_gasto: true.', pedido: cuerpo });
+      const resumen = { modelo: 'Muse Video 2', segundos: cuerpo.duration, formato: cuerpo.aspect_ratio, imagenes: (cuerpo.image_urls || []).length, modo: a.modo || (cuerpo.image_urls ? 'referencia' : 'solo texto') };
+      if (a.confirmo_gasto !== true) return ok(id, { generado: false, ...resumen, aviso: 'No se generó nada. El precio por segundo lo muestra APIMART; pide el «sí» de Sanmi y vuelve a llamar con confirmo_gasto: true.', pedido: cuerpo });
       const tarea = await enviarEdicion(env, cuerpo);
       return ok(id, { generado: true, task_id: tarea, ...resumen, siguiente: 'Consulta con apimart_ver_tarea cada 30 s o más. El enlace del video caduca: bájalo en cuanto esté listo.' });
     }
     case 'apimart_ver_tarea': return ok(id, await consultarTarea(env, a.task_id));
-    case 'apimart_preparar_subida': return ok(id, { enlace: `${origen}/subir/${await crearBoleto(env)}`, vale: 'un solo uso, 15 minutos', como: 'curl -T archivo.mp4 -H "content-type: video/mp4" "<enlace>"' });
     case 'borrar_texto': {
       const tid = 't:' + String(a.texto || '').trim(); d.textos = d.textos.filter((t) => t.id !== tid); d.borrados[tid] = ahora(); await guardarDatos(env, d);
       return ok(id, 'Texto quitado.');
@@ -576,8 +520,6 @@ export default {
     if (request.method === 'GET' && url.pathname === '/') return json({ servicio: 'editor-videos', estado: 'ok' });
     if (!env.CLAVE) return new Response('No encontrado', { status: 404 });
     const base = `/${env.CLAVE}`;
-
-    if (url.pathname.startsWith('/subir/') && request.method === 'PUT') return recibirSubida(request, env, url.pathname.slice(7));
 
     if (url.pathname === `${base}/api/datos`) {
       if (request.method === 'GET') return json(await leerDatos(env));
@@ -627,7 +569,7 @@ export default {
     if (method === 'ping') return json({ jsonrpc: '2.0', id, result: {} });
     if (method === 'tools/list') return json({ jsonrpc: '2.0', id, result: { tools: [...TOOLS, ...TOOLS_PUB, ...TOOLS_VIDEO] } });
     if (method === 'tools/call') {
-      try { return await llamar(env, id, params?.name || '', params?.arguments || {}, url.origin); }
+      try { return await llamar(env, id, params?.name || '', params?.arguments || {}); }
       catch (e) { return json({ jsonrpc: '2.0', id, result: { content: [{ type: 'text', text: 'Error: ' + e.message }], isError: true } }); }
     }
     return err(id, `Método no soportado: ${method}`, -32601);

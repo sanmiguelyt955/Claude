@@ -8,12 +8,18 @@ Datos del 21-22 dic 2026. Los precios cambian: cotiza o verifica antes de cada t
 ## Cuál usar
 | Vía | Cuándo | Costo |
 |---|---|---|
-| **DropCut → APIMART** (por defecto) | Casi todo: producto con fotos, foto animada, 9:16 | 0,18 USD por 15 s en nuestra prueba (≈ 0,012 USD/s) |
+| **Conector APIMART** (por defecto) | Casi todo: producto con fotos, foto animada, 9:16 | 0,18 USD por 15 s en nuestra prueba (≈ 0,012 USD/s) |
 | **Higgsfield** | Fichas de personaje, varias escenas, cine | ≈ 30 créditos por 30 s según una guía externa, sin verificar |
 | **vidIQ** (`muse-video-2`) | Si hay créditos de sobra | 130 créditos por 10 s |
 | **Meta directo** | Solo si hace falta algo que las otras no dan | 0,08 USD/s, más el video de entrada |
 
-## DropCut (`mcp__DropCut__apimart_video_referencias`)
+## Conector APIMART (`mcp__APIMART__crear_video`): la vía por defecto desde el 23 dic 2026
+- Sanmi: **APIMART genera, DropCut edita.** Donde esta guía diga DropCut para generar, usa APIMART.
+- Muse Video 2 con fotos, **video de guía** (`modo: video_guia`), `editar`, `extender`, `primer_ultimo` y audios. Detalle: `conector-apimart/README.md`.
+- **Replicar un viral:** súbelo con `preparar_subida`, ponlo en `video_urls`, las fotos del producto en `image_urls`, y pide personas y lugares nuevos. Nunca el producto, la marca ni la cara de la cuenta original.
+- Sin `confirmo_gasto: true` solo muestra el pedido.
+
+## DropCut (`mcp__DropCut__apimart_video_referencias`): ya no se usa para generar
 - `prompt` (obligatorio), `imagenes` (1 a 10; enlaces https públicos o data URI; **11 MB entre todas**), `duracion` (4–30), `formato` (por defecto 9:16), `modo`, `confirmo_gasto`.
 - `modo`:
   - `referencia`: las imágenes guían y el modelo arma la escena. **Lo mejor para que un producto salga igual.**
@@ -24,9 +30,6 @@ Datos del 21-22 dic 2026. Los precios cambian: cotiza o verifica antes de cada t
 - **El enlace dura 72 horas:** baja el video enseguida.
 - Si una llamada da error o se corta, **consulta la tarea antes de repetir**, para no pagar dos veces.
 - Las imágenes locales necesitan un enlace público. El repo es público: lo que subas ahí lo ve cualquiera. No subas fotos privadas; usa data URI si caben.
-- **Desde el 23 dic 2026 acepta video de guía** (`videos`, modo `video_guia`), además de `editar`, `extender`, `primer_ultimo`, audios de guía, `sin_sonido` y duración `auto`. Detalle: `editor-videos/conector/APIMART.md`.
-- **Replicar un viral:** súbelo con `apimart_preparar_subida`, ponlo en `videos`, las fotos del producto en `imagenes`, y pide personas y lugares nuevos. Nunca el producto, la marca ni la cara de la cuenta original.
-- El conector viejo «APIMART» (`crear_video`) dio 1280×720 horizontal: evítalo para vertical.
 
 ## Cambiar algo en un video hecho (`apimart_editar_video`)
 Usa **Wan 2.7**, no Muse. Video público de 2 a 10 s, hasta 4 fotos, ≈ 0,07 USD/s en 720P. Sirve para cambiar producto, fondo o ropa.

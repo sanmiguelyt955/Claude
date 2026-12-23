@@ -1,6 +1,6 @@
 # Réplica 1 · step.havenn con Muse Video 2 (recreada desde cero)
 **Plan vigente (23 dic 2026): plan A, una tirada con el video original de guía.** El plan por clips de abajo queda de reserva.
-Vía: DropCut → APIMART (`muse-video-2-ext`), 720p, 9:16, modo `mixto`: `@Image1` foto de la escena, `@Image2` bastón abierto, `@Image3` bastón cerrado.
+Vía: conector APIMART (`muse-video-2-ext`), 720p, 9:16, modo `mixto`: `@Image1` foto de la escena, `@Image2` bastón abierto, `@Image3` bastón cerrado.
 Costo estimado: 0,012 USD/s medido en una prueba de 15 s; foto 0,085 créditos. 4 fotos + 4 clips (24 s) ≈ 0,32 USD con una toma de cada uno.
 
 | Clip | Escena (propuesta) | Se genera | Se usa |
@@ -19,7 +19,7 @@ A realistic full-body phone photo of a 68-year-old Mexican man standing in line 
 ```
 
 ## Plan A · v1 · una tirada con video de guía (sin generar)
-DropCut `apimart_video_referencias`, modo `video_guia`, 12 s, 9:16. `videos`: el reel original (DfmzmW6gCPK, 11,9 s). `imagenes`: 1) bastón abierto, 2) bastón cerrado.
+Conector APIMART `crear_video`, modo `video_guia`, 12 s, 9:16. `video_urls`: el reel original (DfmzmW6gCPK, 11,9 s). `image_urls`: 1) bastón abierto, 2) bastón cerrado.
 ```
 Recreate @Video1 as a new vertical 9:16 phone video. Follow its five shots in the same order, with the same framing, camera movement, actions and timing, but with new people and new places in Mexico. It looks like ordinary home video from a phone: slight hand shake, mild sharpening, flat HDR, slight noise, natural skin with visible pores, worn everyday clothes.
 Product: every cane in the video is the exact product from @Image1 (open as a stool) and @Image2 (closed as a cane): a black T-shaped handle, two steel tubes and one black tube, a round black joint in the middle, a triangular black fabric seat and three legs with grey rubber tips. Closed it is waist high; open, the seat is knee high and the three tips rest flat on the floor. Its shape, colors, proportions and parts stay exactly the same in every frame.
