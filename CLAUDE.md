@@ -65,3 +65,4 @@
 - **No ocultes nunca el bloque de estrellas (`rating_stars`)** ni otro bloque de la plantilla (Sanmi, 23 dic 2026): se deja visible y se adapta. Mientras no haya reseñas reales, lleva estrellas en gris y un texto cierto, como «Nuevo · Sé de los primeros en opinar». La nota y la cantidad se ponen cuando existan; no las inventes.
 - No ocultes los banners de la plantilla: se reemplazan con las imágenes generadas.
 - Detalle: Obsidian, `guias/Flujo de prueba social Shopify (UI-UX y prompts Claude).md`.
+- **Carrito y pantalla de pago siempre con la marca del producto** (Sanmi, 23 dic 2026): al terminar la tienda, mete el producto en el carrito y entra a la pantalla de pago, sin pagar, para comprobar logo, colores y textos. No debe quedar nada de la marca anterior. La pantalla de pago y los correos no se cambian desde el tema: la API no da permiso, así que dale a Sanmi la ruta de clics, el logo y el color exacto.
