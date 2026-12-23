@@ -1,15 +1,15 @@
 # Tanda 1 de Nitorelo: orden, descripciones y hashtags (23 dic 2026)
 
-Tienda y videos listos. Cuenta nueva: el primer dia solo 2 videos, con unas 2 horas entre ellos.
-Hora de partida (se ajusta con las estadisticas): 13:00 en Ciudad de Mexico = 20:00 en España = 14:00 en Nueva York.
+Tienda y videos listos. Sanmi pidio minimo 3 al dia, tambien el primero: los 3 van el dia 1, con 2 horas entre ellos.
+Horas de partida (se ajustan con las estadisticas), CDMX / España / Nueva York: 11/18/12, 13/20/14 y 15/22/16.
 
 | Orden | Dia y hora (CDMX) | Archivo | Red |
 |---|---|---|---|
-| 1 | Dia 1, 13:00 | video3-nitorelo.mp4 | Instagram y Facebook |
-| 2 | Dia 1, 15:00 | video1-nitorelo.mp4 | Instagram y Facebook |
-| 3 | Dia 2, 13:00 | video2-nitorelo.mp4 | Instagram y Facebook |
+| 1 | Dia 1, 11:00 | video3-nitorelo.mp4 | Instagram y Facebook |
+| 2 | Dia 1, 13:00 | video1-nitorelo.mp4 | Instagram y Facebook |
+| 3 | Dia 1, 15:00 | video2-nitorelo.mp4 | Instagram y Facebook |
 
-El 3 y el 2 abren parecido (un asiento que falla): por eso van en dias distintos.
+El 3 y el 2 abren parecido (un asiento que falla): por eso el 1 va en medio.
 
 ## 1 · Video 3
 Comparte esto con alguien que siempre lleva a su mamá a todas partes 💚

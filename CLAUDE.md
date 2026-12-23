@@ -101,6 +101,8 @@
 - Carpeta: Dropshipping > Videos > Videos hechos con IA > Videos hechos con IA (Editados) > «[Producto] - Videos Subidos» > una carpeta por día, con la fecha real al estilo de Firmo («Jueves 10 De diciembre 2026»). Antes de publicar se llama «Día N - por subir».
 - En cada día: los videos («01 - Producto - Tema.mp4», numerados por orden de subida) y un documento con descripciones, hashtags y hora sugerida.
 - En la carpeta del producto: la hoja «[Producto] - Registro de videos», una fila por video y por red, con hora real, enlace, gancho, canción, visitas a 24 h, 48 h y 7 días, y ventas. Usarla en `CORRECCION` para buscar patrones, separando dato de suposición: con pocos videos no hay patrón.
+- **Mínimo 3 videos al día, también el primer día de una cuenta nueva** (Sanmi, 23 dic 2026; manda sobre los 2 de `/workflowoe`). Tener siempre listos los del día siguiente.
+- **Descripciones siempre en los dos sitios** (Sanmi, 23 dic 2026): en el chat, en bloques para copiar, y en el documento del día en Drive. Darlas al entregar cada video, sin que las pida.
 - **Orden con cada video** (Sanmi, 23 dic 2026): 1) al entregarle un video para publicar, recordarle que mire la hora al subirlo; 2) Sanmi avisa «ya lo subí»; 3) pedirle hora, red y enlace (vale una captura); 4) entonces Claude lo sube a Drive, en la carpeta con la fecha real, y llena la hoja. Nunca poner en Drive un video que aún no se ha publicado, ni inventar la hora.
 - El conector de Drive solo sube archivos de hasta unos 7 MB: a Drive va una copia ligera como archivo (Sanmi pidió que lo suba Claude). A las redes, siempre el original.
 - Nitorelo: carpeta `1V8-X4-LXyIX-CAZUZjTKj-Yj8t1e_bCG`, hoja `1TSerz34P71Z9m6dAx0xZ_lLfAyfTKoxoZjVqI0xyZZM`.
