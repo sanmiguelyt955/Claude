@@ -58,6 +58,7 @@
 
 - Al usar `/crear-tienda-shopify`, haz siempre la sección inferior (encima del pie de página) con **7 tarjetas**: foto, título y texto corto. Nunca vacía ni oculta. Cada tarjeta responde una duda emocional o de uso real que no esté ya en la galería ni en las FAQ.
 - Son bloques de uso real, no reseñas: sin nombres inventados, sin comillas y sin estrellas.
+- Tono: situaciones del día a día contadas como habla la gente, sin adjetivos de venta. Nada en primera persona, para que no parezca una reseña.
 - Genera tú las 7 fotos en APIMART (`gpt-image-2.6-ext`, 1K, 1:1), con la foto limpia del producto como referencia. Di los créditos gastados.
 - **Regla exacta:** en cada producto nuevo, cuando una foto ilustrativa de uso real incluya personas, deben salir de cuerpo completo y con la cara visible; si la toma no necesita personas, se enfoca solo en el producto.
 - **Línea superior** (donde la plantilla trae «4,8/5 +1000…»): frase de confianza dirigida a quien compra, sin datos técnicos ni cifras inventadas. La valoración con estrellas solo se enciende con reseñas reales.

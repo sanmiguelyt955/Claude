@@ -45,3 +45,13 @@ Pendiente de Sanmi en Configuración > General: nombre "Mi tienda" -> "Nitorelo"
 - Falta el peso del bastón (en kg): por eso la tarjeta 3 no dice "ligero".
 - APIMART: 10 imágenes, 0,85 créditos.
 - Correo de la tienda ya cambiado por Sanmi.
+
+## Textos de las tarjetas, versión cotidiana (23 dic 2026)
+Sanmi: los anteriores sonaban a folleto. Ahora cada tarjeta describe una situación del hijo o la hija con su mamá o papá, sin adjetivos de venta y sin primera persona (para que no parezca reseña).
+Títulos: Cuando dice que el bastón es de viejitos · Cuando vas viendo dónde pisa · Cuando ya no quiere cargar nada · Para que no termine en el clóset · Cuando regresa todo empolvado · Cuando el paseo se alarga · Cuando salen a comer.
+
+Preguntas de WhatsApp para compradores reales:
+1. ¿Cómo le ha ido a tu mamá o papá con el bastón?
+2. ¿En qué momento lo ha usado más?
+3. ¿Hubo algo que no te gustó o que cambiarías?
+Pedir aparte el permiso para publicar la respuesta. Se copia tal cual, también si trae algo malo.
