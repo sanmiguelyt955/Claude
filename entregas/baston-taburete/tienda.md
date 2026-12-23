@@ -19,3 +19,8 @@ pedirá `force`. Lo que faltaba del tema en vivo, el bloque custom_liquid de Tik
 
 ## Falta
 Pedido de prueba #1001 por cancelar (Sanmi). Imagen principal + 4 imágenes de los banners. Políticas (3.1). Nombre de la tienda y correo. Publicar al terminar el paso 4.
+
+## Foto principal (23 dic 2026)
+`nitorelo-foto-principal.png`, GPT Image 2.6 EXT sunburst, 0,085 créditos, primer intento. Referencia limpia: `referencias/producto-limpio.png`,
+también en https://cdn.shopify.com/s/files/1/1007/0825/4014/files/nitorelo-referencia.png (sirve para las 4 imágenes del paso 4).
+El editor de Shopify muestra la versión publicada (Firmo), no el borrador de theme_commit.
