@@ -15,6 +15,7 @@ La idea central: el realismo no sale de adjetivos («ultra realistic, 8K»). Sal
 | Elegir dónde generar, parámetros, costos, límites | `references/plataformas.md` |
 | La plantilla del tipo de video (UGC, demo, gancho, cine…) | `references/registros.md` |
 | Fijar un producto real, o hacer uno de Firmo | `references/productos.md` |
+| Señales del país al que se vende (siempre que haya lugar o personas) | `references/senales-pais.md` |
 | Revisar un video o corregir una toma mala | `references/revision-y-correcciones.md` |
 
 Lee siempre `registros.md` antes de escribir un prompt, y `revision-y-correcciones.md` antes de entregar un video.

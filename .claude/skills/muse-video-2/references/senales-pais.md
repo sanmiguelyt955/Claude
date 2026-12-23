@@ -1,0 +1,21 @@
+# Señales del país (pedido de Sanmi, 23 dic 2026)
+Objetivo: que la gente del país se reconozca, se quede y comente. Las redes aprenden de quién ve y reacciona; que reconozcan un objeto en la imagen y por eso lo prioricen **no está confirmado**. Por eso la señal va también en el idioma, el texto, los hashtags y la ubicación.
+
+## Reglas
+1. Un país por video. Mezclar señales confunde a todos.
+2. Dos o tres, discretas y en el fondo o la ropa. La historia y el producto van primero.
+3. Cosas de diario, no de postal: tianguis sí, mariachi con sombrero no.
+4. Sin marcas, logos, banderas en primer plano ni letreros con texto (la IA los escribe mal).
+5. La forma de hablar es la señal más clara: una frase que solo se dice así allá.
+6. No cambia lo que pasa en el viral ni lo que hace el producto.
+
+## Ideas para elegir (comprobar las de países que no conocemos bien)
+| País | Lugar y objetos | Comida | Habla |
+|---|---|---|---|
+| México (principal) | tianguis con lonas rosas, alameda con kiosco, globero, papel picado, combi, rebozo, guayabera, uniforme escolar | esquites, tamales, pan dulce, aguas frescas | «mira nomás», «tantito», «ándale» |
+| Colombia | tienda de barrio, buseta, ruana, ciclovía | tinto, arepa, empanada | «¡qué chévere!», «mijo» |
+| Argentina | plaza con feria, vereda con baldosas, kiosco de barrio | mate, facturas | «mirá qué bueno», «che» |
+| Chile | feria libre, micro, cordillera al fondo | marraqueta, sopaipilla | «al tiro», «mamita» |
+| Perú | mercado, mototaxi, malecón | emoliente, chicha morada | «qué bacán», «causa» |
+| España | plaza con terraza, mercado municipal, banco de parque | churros, café en vaso | «venga», «¡qué bien!» |
+| Latinos en EE. UU. | parque de barrio, lavandería, estacionamiento de súper | pan dulce, tacos en la calle | español mexicano neutro |
