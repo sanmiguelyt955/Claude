@@ -55,3 +55,7 @@ Preguntas de WhatsApp para compradores reales:
 2. ¿En qué momento lo ha usado más?
 3. ¿Hubo algo que no te gustó o que cambiarías?
 Pedir aparte el permiso para publicar la respuesta. Se copia tal cual, también si trae algo malo.
+
+## Maqueta de reseñas (23 dic 2026)
+`templates/product.maqueta.json` en "Copia de Zendrop": copia de la página con las 7 tarjetas en primera persona, marcadas `[Ejemplo de diseño]` y `[Nombre del Cliente]`. Se ve en `/products/baston-plegable-con-asiento?view=maqueta`. La página normal conserva los textos cotidianos.
+No asignar esta plantilla al producto ni quitarle la marca a los ejemplos: se sustituyen por opiniones reales y se borra la maqueta.
