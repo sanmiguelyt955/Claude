@@ -78,3 +78,7 @@ Propuesta: 1.º step.havenn, con las escenas llevadas a México. 2.º lumarenza.
 
 ### Comentarios de step.havenn (vidIQ, 23 dic 2026)
 14 comentarios distintos leídos de unos 3.100 (los más relevantes primero). 6 de 14 quieren comprarlo o preguntan dónde y cuánto: "Quiero saber a dónde puedo conseguir esas sillas bastones" (98 me gusta), "Gracias me puede informar dónde conseguir costos" (31), "Donde vendes esas sillas portatiles?" (29), "Donde se venden?" (29 me gusta, 22 respuestas), "Onde está a venda amei" (16), "Estou precisando dessa cadeira, para caminhar comigo" (5). Ninguna queja ni duda de precio, peso o seguridad en esos 14. Hay público de Brasil. Es señal de interés, no prueba de ventas.
+
+### Enlaces y comentarios de lumarenza.55
+- https://www.instagram.com/reel/DgtwFklz3_d/ (7,5 M, publicado el 9 dic 2026, con #mexico y #regalonavidad).
+- 12 comentarios con texto leídos de 699: 6 preguntan cómo conseguirlo, el precio o dicen que lo quieren ("Muy necesario para mayores Dónde y precio", "Cómo se consigue y precio", "Abuela quiero uno urgente"). Señal de interés, no prueba de ventas.

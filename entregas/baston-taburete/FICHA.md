@@ -20,4 +20,5 @@
 
 ## CONTENIDO (en curso)
 - Orden de réplicas (Sanmi, 23 dic 2026): primero step.havenn y después por visitas: miezinook.de (12,6 M), restigova (8,8 M, otro bastón: propuesto saltarlo), lumarenza.55 (7,5 M).
-- Réplica 1, step.havenn: 5 escenas, 12 s, 1 tirada, ~0,85 $. Pendiente: que Sanmi apruebe escenas y frases.
+- Modelo (Sanmi, 23 dic 2026): Muse Video 2 por DropCut, en lugar de Wan.
+- Réplica 1, step.havenn: ver `replica1-stephavenn.md`.
