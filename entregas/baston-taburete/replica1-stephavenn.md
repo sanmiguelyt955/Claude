@@ -39,3 +39,8 @@ Sound: soft clicks as the seats open, footsteps, quiet voices and the ambience o
 - El bastón se abre bien, pero viene del original: esta toma no prueba que Muse sepa hacer el nuestro.
 - Causa probable: `video_to_video` conserva el video de entrada. Es una sola prueba.
 - **Siguiente:** plan por clips, con foto propia de cada escena y sin mandar el video original. Primero foto + clip 1 (6 s): unos 0,08 USD.
+
+## Foto del clip 1, v1 (23 dic 2026): pendiente del visto bueno de Sanmi
+- `replica1/clip1-farmacia-v1.png`, 941x1672. Tarea `task_01MAGX2XSM189WZHCG6JY1TEBG`: 0,0085 USD.
+- Bien: bastón igual a la referencia, manos, cuerpo completo, cara visible, farmacia y gente creíbles.
+- Detalle menor: un botón de la guayabera sale doble.
