@@ -59,7 +59,7 @@ Nobody looks at the camera. There are exactly two spoken lines; say each quoted 
 Sound: low, even market murmur, a wooden creak, a soft metallic click when the cane opens, then a ball kick and a short cheer from the families. No music, no voiceover. No captions, graphics or logos.
 ```
 
-## 8. Resultado (23 dic 2026): `video2-nitorelo.mp4`, falta el visto bueno de Sanmi
+## 8. Resultado (23 dic 2026): `video2-nitorelo.mp4`, terminado y aprobado por Sanmi
 - Una sola toma, sin recortes. 14 s, 336 cuadros, hojas 5 de 5. Gasto real 1,68 + 0,085 = **1,765 créditos**. Cuatro escenas con cortes en 2,96 · 5,5 · 9,25 (pedidos 2,2 · 5 · 9).
 - Bien: apertura del bastón, mismas personas en las 4 escenas, habla solo quien toca, gol y abrazo, gorra tricolor, sin música generada.
 - Fallos: abierto en el tianguis sale con dos patas negras y una plateada (el real, al revés); al sentarse en la escena 3 desaparece el tubo del mango; en la escena 2 la cámara se acercó y corta las cabezas, por eso el texto 2 entra en 3,75. La frase suena «Ya ’ta, traigo mi silla, mijo» o «Ya hasta traigo…»: Whisper oye «ya está».

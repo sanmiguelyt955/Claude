@@ -1,4 +1,4 @@
-# Video 2 · versión 2 (falta el sí de Sanmi)
+# Video 2 · versión 2 (NO se genera: Sanmi dio por terminado el Video 2 el 23 dic 2026; sirve de reserva)
 Corrige lo que pidió el 23 dic 2026: gancho más fuerte (el banco se rompe y se cae) y que en la cancha mire el gol, aunque dé la espalda.
 La toma 1 no se puede aprovechar por partes: el banquito sale entero en las escenas 2 y 3. Se genera completo: 14 s, 1,68 + foto nueva 0,085 = 1,765 (con lo ya gastado, 3,53 en total).
 
