@@ -1,5 +1,5 @@
 # Réplica 1 · step.havenn con Muse Video 2 (recreada desde cero)
-**Plan vigente (23 dic 2026): plan A, una tirada con el video original de guía.** El plan por clips de abajo queda de reserva.
+**Plan vigente (23 dic 2026): por clips, con foto propia de cada escena.** El plan A (video original de guía) se probó y copió el viral: descartado.
 Vía: conector APIMART (`muse-video-2-ext`), 720p, 9:16, modo `mixto`: `@Image1` foto de la escena, `@Image2` bastón abierto, `@Image3` bastón cerrado.
 Costo estimado: 0,012 USD/s medido en una prueba de 15 s; foto 0,085 créditos. 4 fotos + 4 clips (24 s) ≈ 0,32 USD con una toma de cada uno.
 
@@ -56,3 +56,9 @@ Product: the man's cane is one single object that changes from cane to stool. Cl
 The camera tilts down a little late to keep his whole body and the stool in frame. Nobody looks at the camera.
 Sound: a soft metallic click as the seat opens, the creak of fabric as he sits, a small sigh, a quiet pharmacy with a fan humming. Say the quoted line just once. No music, no voiceover. No captions, graphics or logos.
 ```
+
+Resultado (0,072 USD, 81 s; 720x1280, 24 FPS, 144 cuadros, hojas 2 de 2):
+- Bien: el bastón se abre sin romperse; personas, manos y farmacia estables; frase exacta y una sola vez.
+- Mal: desde ~3,5 s el tubo del mango se convierte en una correa negra; al hablar mueven la boca los dos señores; dos patas salen negras y una de acero (el real: dos de acero y una negra).
+- Arreglo sin costo: `replica1/clip1-toma1-3s.mp4`, cuadros 10-81 (0,42-3,42 s) con la frase encima desde 1,3 s, como voz fuera de cuadro. -15,9 LUFS. Pendiente del visto bueno de Sanmi.
+- Para los siguientes: decir "two silver steel legs and one black leg", "the steel handle tube stays rigid and silver behind him" y que el sentado tenga la boca cerrada.
