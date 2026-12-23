@@ -95,3 +95,11 @@
 - **Candados en los prompts de video** (Sanmi, 23 dic 2026): antes de generar, añadir los de `.claude/skills/muse-video-2/SKILL.md` que toquen. Sobre todo, decir **qué persona habla** (por su ropa y su lugar) y que las demás solo escuchan con la boca cerrada. Cada fallo nuevo se convierte en un candado.
 - Lo que diga vidIQ son tiempos redondeados y puede fallar al decir si algo es IA: decir siempre cuándo un dato viene de ahí.
 - Los videos ajenos no se suben al repo: solo el análisis.
+
+## Registro de videos subidos en Google Drive (Sanmi, 23 dic 2026)
+
+- Carpeta: Dropshipping > Videos > Videos hechos con IA > Videos hechos con IA (Editados) > «[Producto] - Videos Subidos» > una carpeta por día, con la fecha real al estilo de Firmo («Jueves 10 De diciembre 2026»). Antes de publicar se llama «Día N - por subir».
+- En cada día: los videos («01 - Producto - Tema.mp4», numerados por orden de subida) y un documento con descripciones, hashtags y hora sugerida.
+- En la carpeta del producto: la hoja «[Producto] - Registro de videos», una fila por video y por red, con hora real, enlace, gancho, canción, visitas a 24 h, 48 h y 7 días, y ventas. Usarla en `CORRECCION` para buscar patrones, separando dato de suposición: con pocos videos no hay patrón.
+- El conector de Drive solo sube archivos de hasta unos 7 MB: los videos los arrastra Sanmi. No comprimirlos sin preguntarle.
+- Nitorelo: carpeta `1V8-X4-LXyIX-CAZUZjTKj-Yj8t1e_bCG`, hoja `1TSerz34P71Z9m6dAx0xZ_lLfAyfTKoxoZjVqI0xyZZM`.
