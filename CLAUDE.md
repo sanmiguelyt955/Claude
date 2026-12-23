@@ -68,9 +68,13 @@
 - **Carrito y pantalla de pago siempre con la marca del producto** (Sanmi, 23 dic 2026): al terminar la tienda, mete el producto en el carrito y entra a la pantalla de pago, sin pagar, para comprobar logo, colores y textos. No debe quedar nada de la marca anterior. La pantalla de pago y los correos no se cambian desde el tema: la API no da permiso, así que dale a Sanmi la ruta de clics, el logo y el color exacto.
 - **Barrido de la tienda entera al cambiar de producto** (Sanmi, 23 dic 2026): busca nombre, color exacto, fotos y temas de la marca anterior en el tema, el contenido (productos, páginas, colecciones, menús, políticas, SEO) y la web publicada, y adáptalo al producto actual. El producto anterior queda en borrador; no borres nada sin permiso.
 
-## Buscar virales: verlos siempre, no solo sus datos (Sanmi, 23 dic 2026)
+## Buscar virales: descargarlos y verlos siempre (Sanmi, 23 dic 2026)
 
-- Al buscar virales, no te quedes con los datos de vidIQ: mira los videos. Primero `vidiq_watch_shortform_content` (10 créditos; si una cuenta de vidIQ está en 0, revisa las otras) y después el archivo con `video-claude`.
-- Por cada escena da: cuadros, FPS, milisegundos y decibelios. Se mide con `.claude/skills/video-claude/scripts/medir_escenas.py` y se miran todas las hojas a 30 FPS.
-- vidIQ redondea los tiempos y se equivoca al decir si algo es IA: contrástalo con los cuadros.
-- Si una plataforma bloquea la descarga, no te lo saltes: pide a Sanmi la grabación de pantalla.
+- Cuando Claude busque los videos, no se queda con los datos (visitas, descripciones): los mira. Orden obligatorio:
+  1. **Descargar el video** (Instagram, TikTok, YouTube u otra) con `yt-dlp` y mirarlo con `video-claude`: todos los cuadros a 30 FPS, audio cada 1000 ms y decibelios.
+  2. **Solo si la plataforma lo impide**, usar vidIQ (`vidiq_watch_shortform_content`, 10 créditos; si una cuenta está en 0, revisar las otras). No saltarse bloqueos. Si vidIQ tampoco puede, pedir a Sanmi la grabación de pantalla.
+- Por escena: cuadros, FPS, milisegundos y decibelios (`.claude/skills/video-claude/scripts/medir_escenas.py`). Mirar todas las hojas y decir cuántas se vieron de cuántas.
+- **Explicar lo que transmite**, no solo lo que se ve: qué emoción da cada escena, qué engancha en el primer segundo, por qué pudo hacerse viral y qué podría hacer que venda (dolor → alivio, identificación, curiosidad, prueba, llamada a la acción).
+- Separar lo medido de lo interpretado. Muchas visitas no prueban ventas: decirlo, y buscar señales de compra en los comentarios cuando se puedan leer.
+- Lo que diga vidIQ son tiempos redondeados y puede fallar al decir si algo es IA: decir siempre cuándo un dato viene de ahí.
+- Los videos ajenos no se suben al repo: solo el análisis.
