@@ -155,3 +155,14 @@ Shot 2, 4-8s: Hard cut to the same path. The three women are already seated side
 Nobody looks at the camera. After the quoted line nobody talks, they only laugh. Say the quoted line just once.
 Sound: footsteps and rubber tips on stone, birds, distant park murmur, then soft shared laughter. No music, no voiceover. No captions, graphics or logos.
 ```
+
+## Créditos del Video 1 (tope de Sanmi: 1,8 por video, desde el Video 2)
+| Pieza | Créditos |
+|---|---|
+| Toma que copió el viral (no sirve) | 1,44 |
+| 4 fotos | 0,34 |
+| Clip 1/4, tomas 1 y 2 | 1,44 |
+| Clip 2/4 | 0,72 |
+| Clip 3/4 | 0,48 |
+| Clip 4/4 | 0,96 |
+| **Total** | **5,38 (0,54 USD)** |

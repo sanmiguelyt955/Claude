@@ -65,6 +65,7 @@ El modelo es del 16 dic 2026: comparaciones y precios envejecen rápido. Si pas�
 Quita los bloques que no apliquen. Un video sin personas no lleva el 4; uno mudo lleva «no speech».
 
 ## Reglas que más pesan
+0. **Tope de Sanmi: 1,8 créditos por video** (23 dic 2026). 3 clips de 4 s + 3 fotos = 1,7. Muse cobra 0,12 créditos por segundo pedido, se use o no: pide solo lo que va a salir en la edición (mínimo 4 s). La foto de arranque ya muestra la acción a punto de ocurrir, y el prompt empieza con «from the very first frame».
 1. **Unos 10 s por clip.** Meta lo da como punto óptimo. Desde unos 20 s puede meter cortes: escribe `one continuous shot, no cuts`. Para algo largo, varios clips unidos en edición.
 2. **Una acción por tramo.** Si hay demasiado para la duración, la atropella o se la salta.
 3. **Unas 2 palabras de diálogo por segundo**, cada frase entre comillas, una vez, con quién la dice. `Say each quoted line just once, in order.` Deja sin palabras el último segundo.
