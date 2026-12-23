@@ -44,3 +44,15 @@ Sound: soft clicks as the seats open, footsteps, quiet voices and the ambience o
 - `replica1/clip1-farmacia-v1.png`, 941x1672. Tarea `task_01MAGX2XSM189WZHCG6JY1TEBG`: 0,0085 USD.
 - Bien: bastón igual a la referencia, manos, cuerpo completo, cara visible, farmacia y gente creíbles.
 - Detalle menor: un botón de la guayabera sale doble.
+
+## Clip 1, toma 1 (23 dic 2026): `task_01MAGXFPYBHJE5FZ2YY5FCTBWW`
+Foto aprobada por Sanmi. Modo `mixto`: 1) foto de la farmacia, 2) bastón abierto, 3) bastón cerrado. 6 s, 9:16.
+```
+Vertical 9:16 phone video, one continuous shot, no cuts, that starts exactly on @Image1. It looks like an ordinary home video recorded by a relative standing in the same pharmacy: slight natural hand shake, mild sharpening, flat HDR, slight noise. Same man, same clothes, same people, same pharmacy and same light as @Image1 in every frame.
+Product: the man's cane is one single object that changes from cane to stool. Closed, it looks like @Image3. Open, it looks exactly like @Image2: black T-shaped handle at the top of one long steel tube that leans outward, a black triangular fabric seat at knee height, a round black joint in the middle where three tubes cross, two steel tubes and one black tube, three legs with grey rubber tips flat on the floor. The number of tubes, the colors and the proportions stay the same.
+0-2s: Still holding the handle with his right hand, the man tilts it outward, toward the viewer's left. The tubes pivot at the round black joint like scissors, the three legs spread apart on the floor and the black fabric unfolds and stretches into the flat triangular seat, in one smooth motion.
+2-4s: He lets go of the handle, turns his hips and slowly lowers himself onto the black seat, one hand on his thigh. The seat holds him firmly and the three tips stay still on the floor.
+4-6s: Seated, his shoulders drop, he breathes out and his face relaxes. The older man in the beige shirt behind him looks down at the stool, raises his eyebrows, and with lips moving says in neutral Mexican Spanish: "Mira nomás, qué buena idea."
+The camera tilts down a little late to keep his whole body and the stool in frame. Nobody looks at the camera.
+Sound: a soft metallic click as the seat opens, the creak of fabric as he sits, a small sigh, a quiet pharmacy with a fan humming. Say the quoted line just once. No music, no voiceover. No captions, graphics or logos.
+```
