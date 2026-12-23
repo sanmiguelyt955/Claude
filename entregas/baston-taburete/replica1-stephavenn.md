@@ -179,7 +179,7 @@ Resultado del Clip 4/4, toma 1 (0,96 créditos, 122 s; 24 FPS, 192 cuadros, 2 es
 ## VIDEO 1 TERMINADO (23 dic 2026): `video1-nitorelo.mp4`
 - 14,88 s, 1080x1920, 24 FPS, 357 cuadros, hojas 5 de 5, -17,4 LUFS. Textos B aprobados por Sanmi. Clip 4/4 usado con esa aprobación.
 - Escenas: farmacia 0-3,75 · escuela 3,75-6,38 · tianguis 6,38-8,58 · alameda 8,58-14,88. Llamado al perfil solo, 12,88-14,88.
-- Texto al 37 % (pecho) y no al 12 %: arriba tapaba los ojos en tres escenas.
+- Versión 2: textos arriba (9 %). Se bajó la imagen en farmacia, escuela y tianguis con `bajar_imagen.py` para no tapar caras.
 - Partes sin diálogo aceleradas de 1,45 a 1,55 veces; frases a velocidad normal.
-- Sin canción dentro del archivo. Propuesta: «Lean on Me», Bill Withers (el estribillo), puesta desde la app al subirlo, bajita bajo las voces. YouTube pidió confirmar que no era un robot; no se saltó.
+- Canción puesta: «Lean on Me», Bill Withers, fragmento oficial de 30 s de SoundCloud. Baja bajo las voces; la batería entra en «Más info». -13,8 LUFS. 357 cuadros revisados.
 - Se rehace con `python3 replica1/montar_video1.py <temporal> <salida>`.
