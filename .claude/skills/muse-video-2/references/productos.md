@@ -63,20 +63,21 @@ Con esas dos fotos en modo `referencia` el producto salió igual en 5 de 5 video
 The product is one single rigid object that changes from cane to stool. Closed, it looks like
 [@ImageN cerrado]. Open, it looks exactly like [@ImageN abierto]. It has three straight rigid metal
 tubes that cross at one round black joint: tube one is the longest, shiny silver steel, and carries
-the black T-shaped handle at its top end; tube two is shiny silver steel; tube three is matte black.
-Each tube keeps one single color along its whole length, above and below the joint. On the floor
-there are two silver legs and one black leg, each with a grey rubber tip. The seat is a flat black
+the black T-shaped handle at its top end; tubes two and three are the same shiny silver steel.
+All three tubes are silver along their whole length, above and below the joint. On the floor there
+are exactly three silver legs, each with one blue-grey rubber tip. The seat is a flat black
 fabric triangle at knee height. Colors and parts stay the same from the first frame to the last.
 ```
 **Cómo se abre:** la mano sigue en el mango y lo inclina hacia un lado; los tubos giran en la unión como tijeras, las patas se separan y la tela se estira sola. Después suelta el mango y se sienta.
 
 **Fotos:**
-- Abierto: `https://cdn.shopify.com/s/files/1/1007/0825/4014/files/nitorelo-referencia.png?v=1797994145`
+- Abierto (mockup corregido, generado): `https://raw.githubusercontent.com/sanmiguelyt955/claude/claude/beautiful-noether-03j74j/entregas/baston-taburete/referencias/mockup-abierto.png`
 - Cerrado: `https://cdn.shopify.com/s/files/1/1007/0825/4014/files/nitorelo-referencia-cerrado.png?v=1797995331`
 
-- Hoja de planos (provisional, fotos del proveedor): `entregas/baston-taburete/referencias/hoja-planos-provisional.png`
+- Hoja de planos (5 fotos reales + el mockup): `https://raw.githubusercontent.com/sanmiguelyt955/claude/claude/beautiful-noether-03j74j/entregas/baston-taburete/referencias/hoja-planos.png`
+- **No usar** `nitorelo-referencia.png`: tiene una pata negra que el producto real no tiene.
 
-**PENDIENTE, color de la tercera pata:** el anuncio la muestra negra, pero un comprador del anuncio de AliExpress 1005010042721583 (mismas fotos que las nuestras) recibió las tres plateadas, con gomas azul grisáceas. Falta que lo confirme el proveedor de Sanmi. Hasta entonces, la descripción de arriba es la del anuncio.
+**Color confirmado por Sanmi (23 dic 2026): las tres patas son plateadas.** La pata negra del anuncio era un error de esas fotos.
 
 **Postura correcta según el fabricante:** el mango queda **delante, entre las piernas**, y las manos se apoyan en él. Marca como incorrecta la del mango detrás. En los videos 04 a 06 salió al lado o no se ve. En el prompt:
 ```

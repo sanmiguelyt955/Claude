@@ -1,5 +1,7 @@
 # Videos 04, 05 y 06: guiones v2 (23 dic 2026)
 
+**EN ESPERA (Sanmi, 23 dic 2026): no se genera nada hasta ver las visitas de los videos 01 a 03. Son solo ideas.**
+
 Las v1 NO se publican (rechazadas por Sanmi). Fallos medidos:
 - 04: cara borrosa en el borde izquierdo (0-0,5 s): difumine una cara en la foto de arranque y Muse copio el borron; dije que el reencuadre lo quitaba y no era cierto. «Papa» empieza en 1,48 s, con el hijo ya sujetandolo.
 - 05: el baston se abre en ~1 s de 13 y los ultimos 5 s son la comida, con el baston cerrado en una esquina.
