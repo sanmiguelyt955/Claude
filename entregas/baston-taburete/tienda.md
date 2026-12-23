@@ -36,3 +36,12 @@ Pendiente de Sanmi en Configuración > General: nombre "Mi tienda" -> "Nitorelo"
 - Psicología (embudo de 6 puertas del curso): 2 = me importa; 3 y 4 = me importa / me veo ahí; 5 = me animo (fácil); 6 = me conviene (certeza); 7 = te creo (miedo a que no aguante).
 - Valoración "4,8/5 +1000 papás tranquilos" (`rating_stars_yRDU98`): sigue oculta. Es cifra inventada y de Firmo; ponerla cuando haya reseñas reales.
 - El dato de 150 kg lo dio Sanmi: guardar la captura del proveedor.
+
+## Tarjetas y línea superior (23 dic 2026, publicado)
+- Sección `testimonials_GCb9pY`: 7 tarjetas de uso real con foto, sin estrellas ni comillas. Fotos: `imagenes/nitorelo-tarjeta-1..7` (1, 3 y 7 son `-v2`: cuerpo completo y cara visible; las primeras están en `descartados/tarjetas-sin-cara/`).
+- `sections/testimonials.liquid` cambiado: la foto salía dos veces; ahora una, arriba, a 1080 px, y la última fila centrada.
+- Línea superior: bloque `text_confianza`, "★ Hijos tranquilos, papás en movimiento". `rating_stars_yRDU98` sigue apagado hasta tener reseñas reales.
+- Banners: `show_text_box: false`, porque en computadora salía un recuadro verde vacío sobre el sello.
+- Falta el peso del bastón (en kg): por eso la tarjeta 3 no dice "ligero".
+- APIMART: 10 imágenes, 0,85 créditos.
+- Correo de la tienda ya cambiado por Sanmi.
