@@ -27,5 +27,5 @@ El editor de Shopify muestra la versión publicada (Firmo), no el borrador de th
 
 ## PUBLICADO (23 dic 2026)
 Sanmi autorizó publicar con `force`. Web verificada sin restos de Firmo en producto, catálogo, contacto y carrito; portada revisada en captura.
-Los 4 banners y sus 2 divisores están ocultos (`disabled`) hasta tener las imágenes del paso 4: reactivarlos en product.json.
+Los 4 banners y los espacios de reseñas están VISIBLES con el relleno de la plantilla (Sanmi, 22 dic: no ocultarlos nunca; se reemplazan con las imágenes). Prompts en `prompts-imagenes.md`.
 Pendiente de Sanmi en Configuración > General: nombre "Mi tienda" -> "Nitorelo" y correo fiirmmoo@gmail.com (también sale en la política de privacidad).
