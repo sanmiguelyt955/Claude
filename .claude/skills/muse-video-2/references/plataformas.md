@@ -16,7 +16,7 @@ Datos del 21-22 dic 2026. Los precios cambian: cotiza o verifica antes de cada t
 ## Conector APIMART (`mcp__APIMART__crear_video`): la vía por defecto desde el 23 dic 2026
 - Sanmi: **APIMART genera, DropCut edita.** Donde esta guía diga DropCut para generar, usa APIMART.
 - Muse Video 2 con fotos, **video de guía** (`modo: video_guia`), `editar`, `extender`, `primer_ultimo` y audios. Detalle: `conector-apimart/README.md`.
-- **Replicar un viral:** súbelo con `preparar_subida`, ponlo en `video_urls`, las fotos del producto en `image_urls`, y pide personas y lugares nuevos. Nunca el producto, la marca ni la cara de la cuenta original.
+- **Probado el 23 dic 2026: `video_guia` devolvió casi el mismo video** (mismas personas, lugares y audio, pese a pedir otros). No sirve para replicar un viral ajeno con gente nueva. Para eso: foto propia de la escena y clip desde esa foto, copiando solo la idea y los tiempos.
 - Sin `confirmo_gasto: true` solo muestra el pedido.
 
 ## DropCut (`mcp__DropCut__apimart_video_referencias`): ya no se usa para generar

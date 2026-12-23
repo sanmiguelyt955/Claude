@@ -31,4 +31,11 @@ Shot 5, 10-12s: same place. The three sit on their open stools and laugh togethe
 Sound: soft clicks as the seats open, footsteps, quiet voices and the ambience of each place. Say each quoted line just once, in order. No music, no voiceover. No captions, on-screen text, graphics or logos.
 ```
 
-- Toma 1 enviada el 23 dic 2026: `task_01MAGW3C7F8JPBVBV3VT3S6XC1`.
+## Resultado de la toma 1 (23 dic 2026): NO publicar
+- Tarea `task_01MAGW3C7F8JPBVBV3VT3S6XC1`. 0,144 USD (1,44 créditos); el video de guía no se cobró. Tardó 504 s.
+- 720x1280, 24 FPS, 288 cuadros, 12 s. Hojas vistas: 4 de 4.
+- **Muse devolvió casi el mismo video**: mismas personas, ropa, lugares y encuadres. Solo quitó los textos. Ignoró el cambio a México.
+- **El audio es el del original** (correlación 1,0, desfase 0 ms): ni las frases B y B ni el ambiente pedido.
+- El bastón se abre bien, pero viene del original: esta toma no prueba que Muse sepa hacer el nuestro.
+- Causa probable: `video_to_video` conserva el video de entrada. Es una sola prueba.
+- **Siguiente:** plan por clips, con foto propia de cada escena y sin mandar el video original. Primero foto + clip 1 (6 s): unos 0,08 USD.
