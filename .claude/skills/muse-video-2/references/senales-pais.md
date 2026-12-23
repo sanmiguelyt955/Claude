@@ -5,14 +5,15 @@ Objetivo: que la gente del país se reconozca, se quede y comente. Las redes apr
 1. Un país por video. Mezclar señales confunde a todos.
 2. Dos o tres, discretas y en el fondo o la ropa. La historia y el producto van primero.
 3. Cosas de diario, no de postal: tianguis sí, mariachi con sombrero no.
-4. Sin marcas, logos, banderas en primer plano ni letreros con texto (la IA los escribe mal).
+4. **Banderas del país: sí** (Sanmi, 23 dic 2026), pequeñas y al fondo: en un puesto, un kiosco, una escuela o una ventana. Una por video basta. Revisar colores y orden: la IA deforma el escudo, así que mejor lejos o desenfocada.
+   Sin marcas, logos ni letreros con texto (la IA los escribe mal).
 5. La forma de hablar es la señal más clara: una frase que solo se dice así allá.
 6. No cambia lo que pasa en el viral ni lo que hace el producto.
 
 ## Ideas para elegir (comprobar las de países que no conocemos bien)
 | País | Lugar y objetos | Comida | Habla |
 |---|---|---|---|
-| México (principal) | tianguis con lonas rosas, alameda con kiosco, globero, papel picado, combi, rebozo, guayabera, uniforme escolar | esquites, tamales, pan dulce, aguas frescas | «mira nomás», «tantito», «ándale» |
+| México (principal) | bandera pequeña verde, blanca y roja; tianguis con lonas rosas, alameda con kiosco, globero, papel picado, combi, rebozo, guayabera, uniforme escolar | esquites, tamales, pan dulce, aguas frescas | «mira nomás», «tantito», «ándale» |
 | Colombia | tienda de barrio, buseta, ruana, ciclovía | tinto, arepa, empanada | «¡qué chévere!», «mijo» |
 | Argentina | plaza con feria, vereda con baldosas, kiosco de barrio | mate, facturas | «mirá qué bueno», «che» |
 | Chile | feria libre, micro, cordillera al fondo | marraqueta, sopaipilla | «al tiro», «mamita» |
