@@ -30,3 +30,5 @@ Shot 4, 7.5-10s: hard cut. A sunny Mexican alameda with big trees and a bandstan
 Shot 5, 10-12s: same place. The three sit on their open stools and laugh together.
 Sound: soft clicks as the seats open, footsteps, quiet voices and the ambience of each place. Say each quoted line just once, in order. No music, no voiceover. No captions, on-screen text, graphics or logos.
 ```
+
+- Toma 1 enviada el 23 dic 2026: `task_01MAGW3C7F8JPBVBV3VT3S6XC1`.
