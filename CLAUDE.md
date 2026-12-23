@@ -61,6 +61,7 @@
 - Tono: situaciones del día a día contadas como habla la gente, sin adjetivos de venta. Nada en primera persona, para que no parezca una reseña.
 - Genera tú las 7 fotos en APIMART (`gpt-image-2.6-ext`, 1K, 1:1), con la foto limpia del producto como referencia. Di los créditos gastados.
 - **Regla exacta:** en cada producto nuevo, cuando una foto ilustrativa de uso real incluya personas, deben salir de cuerpo completo y con la cara visible; si la toma no necesita personas, se enfoca solo en el producto.
-- **Línea superior** (donde la plantilla trae «4,8/5 +1000…»): frase de confianza dirigida a quien compra, sin datos técnicos ni cifras inventadas. La valoración con estrellas solo se enciende con reseñas reales.
+- **Línea superior** (donde la plantilla trae «4,8/5 +1000…»): frase de confianza dirigida a quien compra, sin datos técnicos ni cifras inventadas.
+- **No ocultes nunca el bloque de estrellas (`rating_stars`)** ni otro bloque de la plantilla (Sanmi, 23 dic 2026): se deja visible y se adapta. Mientras no haya reseñas reales, lleva estrellas en gris y un texto cierto, como «Nuevo · Sé de los primeros en opinar». La nota y la cantidad se ponen cuando existan; no las inventes.
 - No ocultes los banners de la plantilla: se reemplazan con las imágenes generadas.
 - Detalle: Obsidian, `guias/Flujo de prueba social Shopify (UI-UX y prompts Claude).md`.

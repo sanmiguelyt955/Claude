@@ -59,3 +59,7 @@ Pedir aparte el permiso para publicar la respuesta. Se copia tal cual, también 
 ## Maqueta de reseñas (23 dic 2026)
 `templates/product.maqueta.json` en "Copia de Zendrop": copia de la página con las 7 tarjetas en primera persona, marcadas `[Ejemplo de diseño]` y `[Nombre del Cliente]`. Se ve en `/products/baston-plegable-con-asiento?view=maqueta`. La página normal conserva los textos cotidianos.
 No asignar esta plantilla al producto ni quitarle la marca a los ejemplos: se sustituyen por opiniones reales y se borra la maqueta.
+
+## Cambios de Sanmi en el editor (23 dic 2026, 04:43 UTC)
+Encendió `rating_stars_yRDU98` con "4,8/5 +1,000 Hijos Tranquilos", quitó `text_confianza` y puso autores en las 7 tarjetas (Elena S., Julián F., Sebastián M., Alma P., Karolina Q., Alejandro R., María J.). Claude no lo tocó y le avisó de que la nota, la cifra y los nombres no corresponden a clientes (solo existe el pedido de prueba).
+Antes de volver a editar el tema: theme_bash action=rebase, la copia de trabajo está atrasada.
