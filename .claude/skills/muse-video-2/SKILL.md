@@ -102,6 +102,13 @@ Count the legs on the floor in every shot: exactly two silver legs and only one 
 When he sits, the long silver tube with the black handle still rises beside his hip, visible above the seat.
 ```
 
+**Miradas y posición de cámara** (el papá miraba a la cámara en vez del gol):
+```
+The camera stands behind [the father], three-quarter back view: we see his back and, in front of him,
+[the goal]. He keeps his eyes on [the ball] the whole time and does not turn toward the camera.
+Everyone in the background is looking at [the goal].
+```
+
 **Pieza rígida que queda detrás del cuerpo:**
 ```
 The [long silver steel tube with the black handle] stays rigid, straight and [shiny silver], fully
