@@ -119,8 +119,8 @@ A realistic full-body phone photo of a 70-year-old Mexican mother and her 32-yea
 |---|---|---|
 | 1/4 | Farmacia | Listo: toma 2 aprobada |
 | 2/4 | Abuela en la escuela | Listo: toma 1 aprobada |
-| 3/4 | Hijo y mamá en el tianguis | Generado, falta el visto bueno de Sanmi |
-| 4/4 | Tres amigas en la alameda | Foto lista, falta el visto bueno de Sanmi |
+| 3/4 | Hijo y mamá en el tianguis | Listo: toma 1 aprobada |
+| 4/4 | Tres amigas en la alameda | Foto aprobada; toma 1 generándose |
 
 Clip 2/4 aprobado por Sanmi (23 dic 2026).
 
@@ -145,7 +145,7 @@ No speech: the mother and the son do not talk and their lips stay closed. Sound:
 A realistic full-body phone photo of three Mexican women friends, a 69-year-old, a 72-year-old and a 70-year-old, walking side by side toward the camera on a wide path in a sunny Mexican alameda. All three have brown skin and dark brown eyes. The woman on the viewer's left has shoulder-length dyed reddish-brown hair, slightly messy, a mole on her cheek, and wears a cream cotton blouse with a loose fit, beige cotton trousers and worn brown shoes. The woman in the middle has short grey curly hair, age spots on her forehead and thin glasses, and wears a burgundy knitted wool cardigan with a loose fit over a white blouse, black cotton trousers and black flat shoes; her left hand rests on her hip and her face is slightly asymmetrical, tired but good-humored. The woman on the viewer's right has short salt-and-pepper hair with loose strands, deep smile lines, and wears a navy blue cotton polo shirt, light grey cotton trousers and white sneakers with small stains. Every face is clearly visible. Each woman leans on exactly one closed walking cane held in her right hand, three identical canes in total: exactly the cane from the reference image, black T-shaped handle, folded silver steel tubes, black fabric gathered around the upper middle, a black round clasp below it, grey rubber tips on the ground, waist high. The two women at the sides are looking at their friend in the middle with natural smiles, one hand resting at their side; the woman in the middle stands slightly bent and looks down at the path. The place is a lived-in, slightly messy public park: big old trees, an old wooden kiosk with a table and plastic chairs, a small iron bandstand, a balloon seller and a green metal bench in the distance, dry leaves on the worn stone path. Soft natural morning daylight coming from the side, from the left, through the leaves, with uneven shade on the ground. Visible pores, wrinkles on their faces, subtle redness on the cheeks, small natural blemishes. Natural wrinkles and folds in the clothes. Three whole bodies and three whole canes in frame, from head to shoes, with path visible below and space above their heads. Shot on a phone with a 26mm lens at chest height, unedited real photograph, not retouched, not airbrushed, no text.
 ```
 
-### Clip 4/4: prompt preparado (sin generar, falta el sí de Sanmi)
+### Clip 4/4, toma 1: `task_01MAH05JJKPY0Z1KW8FSP1Q18M` (aprobado por Sanmi, 23 dic 2026)
 8 s, 9:16, `mixto`: 1) foto de la alameda, 2) bastón abierto, 3) bastón cerrado. Señales de México: kiosco, globero, papel picado, carrito de esquites y «tantito».
 ```
 Vertical 9:16 phone video of two shots joined by one hard cut. It starts exactly on @Image1. It looks like an ordinary home video recorded by a granddaughter in a Mexican alameda: slight natural hand shake, mild sharpening, flat HDR, slight noise. Same three women, same clothes, same park and same morning light as @Image1 in both shots.
