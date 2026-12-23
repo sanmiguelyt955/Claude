@@ -94,6 +94,14 @@ whole time. Nobody else speaks or moves their lips. Say the quoted line just onc
 ```
 Con varias frases, repite el bloque en cada tramo: quién habla y quién calla. Si nadie en cuadro debe hablar: `off-camera voice, nobody on screen moves their lips`.
 
+**Video de un tirón con cuatro escenas (probado, 23 dic 2026: funcionó a la primera):** 14 s, `four shots joined by three hard cuts`, cada escena con su lugar, acción y quién habla. Los cortes salen hasta 0,8 s más tarde de lo pedido: pon los textos y la canción midiendo los cortes reales.
+Fallos vistos y su candado (sin probar todavía):
+```
+In the shot where the cane opens, the camera keeps the same distance: both full heads stay in frame.
+Count the legs on the floor in every shot: exactly two silver legs and only one black leg.
+When he sits, the long silver tube with the black handle still rises beside his hip, visible above the seat.
+```
+
 **Pieza rígida que queda detrás del cuerpo:**
 ```
 The [long silver steel tube with the black handle] stays rigid, straight and [shiny silver], fully
