@@ -104,16 +104,13 @@
 - Lo que diga vidIQ son tiempos redondeados y puede fallar al decir si algo es IA: decir siempre cuándo un dato viene de ahí.
 - Los videos ajenos no se suben al repo: solo el análisis.
 
-## Que se toma de `/workflowoe` en los videos (Sanmi, 24 dic 2026)
+## Que se toma de `/workflowoe` y que es a nuestra manera (Sanmi, 24 dic 2026; aclarado por el)
 
-**De la skill, estos cinco puntos** (mandan sobre lo que diga este archivo):
-- **Modelo:** replicas con **Wan 3.0 a 480P**; ganchos y clips nuevos con personas, Wan 3.0 Prime a 720P. Ya no Muse.
-- **Referencia:** el video guia + la foto limpia del baston como imagen 1.
-- **Quien genera:** Sanmi, a mano en apimart. Claude da prompt, ajustes, archivos y precio. El conector `crear_video` no sirve para Wan: no deja poner resolucion ni video guia, y cobra 1080P (4 veces mas).
-- **Quien monta:** Sanmi en CapCut, con la hoja de montaje de Claude (clips, textos y cancion con sus segundos).
-- **Costo:** sin tope fijo de 1,8 creditos. Siempre el precio antes y esperar su si.
+**A nuestra manera, estos cinco:** modelo (**Muse Video 2**), referencia (foto de arranque + mockup y hoja de planos), quien genera (**Claude**, con el conector APIMART), quien monta (**Claude**) y costo (tope de 1,8 creditos por video, precio antes y esperar su si).
 
-**De Sanmi, lo demas:** cuerpos y caras completos en todas las escenas, y sus reglas de cambios, guion, textos, fisicas, voz a tiempo, producto y paises. Si el video original tiene planos cortados, usar como guia una toma nuestra con cuerpos completos.
+**De la skill, estos dos:** cambios (**un pilar = un solo cambio** sobre el mismo video, lo demas igual) y encuadre (seguir los planos del video original, aunque sean cercanos). El resto de reglas de Sanmi que no chocan sigue igual.
+
+**Labios sincronizados siempre** (Sanmi, 24 dic 2026): cada prompt con dialogo pide que la voz salga de los labios visibles, silaba por silaba, y dice en que segundo empieza. Nunca mover la voz en el montaje: rompe la sincronia. Si llega a destiempo, se rehace la escena (4 s = 0,48).
 
 ## Registro de videos subidos en Google Drive (Sanmi, 23 dic 2026)
 

@@ -181,3 +181,4 @@ keeps one single color along its whole length, above and below the joint, from f
 - **Una silla de plastico se rompe asi:** una pata se dobla hacia fuera, el asiento baja y se inclina, la persona cae sentada y la silla queda casi entera debajo; 2 o 3 trozos pequenos junto a ella. Mal: que se desintegre, que las piezas salgan volando o que se rompa sin peso encima (feria de noche).
 - **Contar tubos al abrir el baston:** solo el del mango sobresale por encima del asiento. Otro tubo asomando = descartar.
 - Mirar el gancho a 24 cuadros/s completos, no solo la hoja resumen.
+- **Labios sincronizados (Sanmi, 24 dic 2026):** nunca mover la voz al montar. Bloque LIP SYNC en el prompt: quien habla, cara a tres cuartos y boca despejada, segundo exacto en que se abren los labios y empieza la voz, forma de la boca por silaba, boca cerrada antes y despues. Modelo: `entregas/baston-taburete/pilares01/rehacer_v2.py`.
