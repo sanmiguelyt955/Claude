@@ -24,7 +24,7 @@ const pg={
 <div class=a style="left:0;top:0;width:623px;display:flex;justify-content:center;padding-top:20px"><div class=p style="background:#fff;color:#b3402e;display:flex;gap:14px;align-items:center;padding:8px 28px 8px 10px;font-size:36px">${xx(46)}ANTES</div></div>
 <div class=a style="left:631px;top:0;width:623px;display:flex;justify-content:center;padding-top:20px"><div class=p style="background:#fff;color:${G};display:flex;gap:14px;align-items:center;padding:8px 28px 8px 10px;font-size:36px">${ck(46)}CON NITORELO</div></div>
 `,
-'4-momentos':`<div class="a ph" style="inset:0;background-image:url(${im('grid')})"></div>${tl(24,24,'En la fila')}${tl(654,24,'En el mercado')}${tl(24,654,'Con los nietos')}${tl(654,654,'En la fiesta')}`,
+'4-momentos':`<div class="a ph" style="inset:0;background-image:url(${im('grid')})"></div>${tl(24,548,'En la fila')}${tl(654,548,'En el mercado')}${tl(24,1176,'Con los nietos')}${tl(654,1176,'En la fiesta')}`,
 '5-como-se-usa':`<div class="a ph" style="inset:0;background-image:url(${im('uso')})"></div><div class=a style="left:627px;top:0;width:627px;height:1254px;background:${C}"></div><div class=a style="left:0;top:414px;width:1254px;height:5px;background:#fff"></div><div class=a style="left:0;top:832px;width:1254px;height:5px;background:#fff"></div>${row(0,'Suelta la correa','y abre las patas')}${row(1,'Apoya las tres patas','en suelo firme y plano')}${row(2,'Siéntate con calma','con una mano en el mango')}`,
 '6-medidas':`<style>body{background:#fff}</style><div class=a style="left:0;top:0;width:1254px;text-align:center;padding-top:44px"><h1>Medidas</h1></div>
 <img class=a src="${b(__dirname+'/../nitorelo-foto-principal.png')}" style="left:60px;top:285px;width:800px;mix-blend-mode:multiply">
