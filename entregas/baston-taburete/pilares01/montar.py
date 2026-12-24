@@ -6,7 +6,8 @@ V,T,OUT,MUS,C,K=sys.argv[1:7];c1,c2,c3=map(float,C.split(','));W,H,TAM=1080,1920
 TOT=float(subprocess.run(['ffprobe','-v','error','-show_entries','format=duration','-of','csv=p=0',V],capture_output=True,text=True).stdout)
 GAN={'texto':("¿Tu mamá ya no va porque\nno hay dónde sentarse?","🥺"),'persona':("Si tu papá se sienta\ndonde puede, mira esto","😬"),'fondo':("Si tu mamá se sienta\ndonde puede, mira esto","😬")}[K]
 AL=[int(v) for v in os.environ.get('ALT','170,170,170,170,170').split(',')];p=TOT-2.4
-TXT=[(*GAN,0,c1),("Regálale un bastón\nque lleva su asiento","",c1,c2),("Lo abre y se sienta\ndonde quiera","",c2,c3),("Y no se pierde\nni un baile","🥹",c3,p),("Más info en\nmi perfil","🔗",p,TOT)]
+T1=float(os.environ.get("T1",c1))  # hasta cuando dura el primer texto
+TXT=[(*GAN,0,T1),("Regálale un bastón\nque lleva su asiento","",T1,c2),("Lo abre y se sienta\ndonde quiera","",c2,c3),("Y no se pierde\nni un baile","🥹",c3,p),("Más info en\nmi perfil","🔗",p,TOT)]
 fu=ImageFont.truetype("/home/user/Claude/firmo/fuentes/SistemaInterDisplay-ExtraBold.otf",TAM);em=ImageFont.truetype("/usr/share/fonts/truetype/noto/NotoColorEmoji.ttf",109)
 f=[f"[0:v]scale={W}:{H}:flags=lanczos,setsar=1[o]"];c="[o]"
 for k,(tx,e,a,b) in enumerate(TXT):

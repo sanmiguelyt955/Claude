@@ -25,3 +25,8 @@ Persona y Fondo se rehacen con Wan 3.0 480P sobre la toma original: falta el si 
 ## Veredicto con critico-nitorelo.md (24 dic)
 - `01-pilar-texto.mp4`: NO publicar. Pata negra y mango detras de la espalda (escenas 2 y 3 del video 01 original).
 - Persona y Fondo: CORREGIR la caida (miran a la camara).
+
+## LISTOS PARA PUBLICAR (24 dic, tarde)
+- `persona-papa-e-hijo.mp4` (v5, 12,0 s): silla 0,45 s, grito 0,70-1,60 con labios, mira al papa. 3,085 creditos.
+- `fondo-feria-de-noche.mp4` (v5, 11,5 s): silla 0,60 s, susto de la hija 0,85-1,20. Sin «¡Cuidado, mama!»: Muse la puso en 1,80, con la mama ya en el suelo, y se corto. Primer texto hasta 2,4 s (`T1=2.4`). 3,085 creditos.
+- Gasto del dia: 8,895 creditos.
