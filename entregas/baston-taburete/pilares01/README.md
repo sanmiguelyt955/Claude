@@ -16,3 +16,8 @@ Persona y Fondo se rehacen con Wan 3.0 480P sobre la toma original: falta el si 
 ## Revision de Sanmi (24 dic)
 - `fondo-feria-de-noche.mp4` y `texto-feria-manana.mp4`: DESCARTADOS. La silla se desintegra (0,42-0,63 s) y sobresale un tubo de mas al abrir. No se arregla editando.
 - `persona-papa-e-hijo.mp4` (v3): silla se rompe 0,45 s, boca 0,50, grito 0,60-1,55. Antes el grito sonaba en 0,10. Montaje: `unir_persona.sh` -> `voz_persona.py` -> `montar.py`.
+
+## Escenas rehechas (24 dic, 1,44 creditos; total del dia 7,935)
+- `escena-fondo-abrir.mp4`: APROBADA en revision (un mango, tres patas plateadas).
+- `escena-persona-caida-v1.mp4` y `escena-fondo-caida-v1.mp4`: silla y labios bien, pero gritan mirando a la camara; en Persona un nino del fondo se desvanece (0,6-0,9 s). No listas.
+- Prompt corregido en `rehacer_v2.py`. Montaje: `unir_v2.py` (sin mover voces) -> `montar.py`.

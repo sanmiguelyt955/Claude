@@ -110,6 +110,8 @@
 
 **De la skill, estos dos:** cambios (**un pilar = un solo cambio** sobre el mismo video, lo demas igual) y encuadre (seguir los planos del video original, aunque sean cercanos). El resto de reglas de Sanmi que no chocan sigue igual.
 
+**Autocritica dura al hacer, generar y revisar** (Sanmi, 24 dic 2026): revisar como el peor critico, buscando motivos para rechazar el video. Mirar completas TODAS las escenas, tambien las que no se tocaron, y comprobar una por una: fisica, voz y labios, miradas (nadie a la camara), baston (3 patas plateadas, un mango), gente del fondo que aparece o se desvanece, manos, continuidad entre escenas y bordes. Si falla algo, no se entrega como listo: se dice el fallo, de quien fue y cuanto cuesta arreglarlo.
+
 **Labios sincronizados siempre** (Sanmi, 24 dic 2026): cada prompt con dialogo pide que la voz salga de los labios visibles, silaba por silaba, y dice en que segundo empieza. Nunca mover la voz en el montaje: rompe la sincronia. Si llega a destiempo, se rehace la escena (4 s = 0,48).
 
 ## Registro de videos subidos en Google Drive (Sanmi, 23 dic 2026)

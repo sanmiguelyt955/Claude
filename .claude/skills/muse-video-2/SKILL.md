@@ -182,3 +182,4 @@ keeps one single color along its whole length, above and below the joint, from f
 - **Contar tubos al abrir el baston:** solo el del mango sobresale por encima del asiento. Otro tubo asomando = descartar.
 - Mirar el gancho a 24 cuadros/s completos, no solo la hoja resumen.
 - **Labios sincronizados (Sanmi, 24 dic 2026):** nunca mover la voz al montar. Bloque LIP SYNC en el prompt: quien habla, cara a tres cuartos y boca despejada, segundo exacto en que se abren los labios y empieza la voz, forma de la boca por silaba, boca cerrada antes y despues. Modelo: `entregas/baston-taburete/pilares01/rehacer_v2.py`.
+- **Mirada + labios:** no pedir «cara hacia la camara» para que se vea la boca: Muse hace que griten MIRANDO a camara (24 dic). Pedir perfil de tres cuartos, el mismo angulo de @Image1, ojos fijos en quien se cae. Gente del fondo: «the same people, solid, same spot from first to last frame»; en una toma un nino se desvanecio.
