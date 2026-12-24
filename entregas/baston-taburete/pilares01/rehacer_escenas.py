@@ -5,7 +5,7 @@ sys.path.insert(0,os.path.dirname(os.path.abspath(__file__)))
 from generar_videos import call,R,HOM,MUJ
 D=sys.argv[1]
 PROD="""PRODUCT, exactly ONE cane in the whole video: do not modify, redesign or restyle it. Closed it looks like @Image3; open as a stool it looks exactly like @Image2; @Image4 is a sheet with several views of the same single object, only to learn its parts. Three slim straight tubes, all shiny silver steel along their whole length, cross at one round black joint. ONLY ONE TUBE HAS A HANDLE: the longest one, with a single black T-shaped handle at its top end. The other two tubes end at the corners of the black seat and never rise above the fabric. Three legs on the floor, each with one blue-grey rubber tip.
-SIZE-LOCK: closed, the handle reaches the hip of an adult; open, the seat is at knee height, NOT bigger.
+SIZE-LOCK: closed it is 86 cm tall, the handle reaches the hip of an adult; open it is 69 cm tall, the seat is 32 cm wide and 50 cm above the ground, at knee height, NOT bigger.
 """
 CAM="""REAL CAMERA LOOK: ordinary home video from a regular phone held by a relative, everything sharp from front to back, flat natural ungraded colors, slight natural grain, realistic skin texture with pores, very slight hand sway. ZERO zoom: wide shot from 4 meters, the camera stays at the same distance from the first to the last frame, both people visible from hair to shoes with free space above their heads and below their shoes.
 """

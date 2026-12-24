@@ -1,9 +1,9 @@
 # Pilares del video 01 (24 dic 2026)
-Aprobado por Sanmi: 3 fotos y 3 videos, 4,935 creditos (0,255 + 4,68). Gastado: 4,935.
-| Version | Estado | Hojas a 30 fps vistas |
+Gastado: 6,495 creditos = 4,935 (3 fotos y 3 tomas) + 1,56 (rehacer escenas). Las dos partes, con el si de Sanmi.
+| Version | Archivo | Estado |
 |---|---|---|
-| Fondo (feria de noche) | Terminado: `fondo-feria-de-noche.mp4`, 12,4 s, -14 LUFS. Cuarta pata borrada, 0,6 s recortados | 6 de 6 |
-| Persona (papa e hijo) | Falta rehacer la escena de abrir (2,96-6,29 s): salen dos mangos. Voz a 1,4 s, algo tarde: ajustar al montar | 3 de 6 y resumen |
-| Texto | Falta rehacer escenas 2 y 4: la camara corta a la hija; letreros sin sentido | 3 de 6 y resumen |
-Propuesta sin aprobar: persona 4 s (0,48) y texto 4 + 5 s (1,08) = 1,56 creditos.
-Descripcion de Fondo: en el chat y en el documento del dia 2 en Drive.
+| Fondo (feria de noche) | `fondo-feria-de-noche.mp4`, 12,4 s | Lista. 1,645 creditos |
+| Persona (papa e hijo) | `persona-papa-e-hijo.mp4`, 12,1 s | Lista. 2,125 creditos |
+| Texto | `texto-feria-manana.mp4`, 12,4 s | Lista para el 25: toma de la feria espejada con otro gancho. Segundo y ultimo uso de esa toma |
+Texto original (`toma-texto.mp4`): descartada. La repeticion de 1,08 creditos salio mal por el prompt (ver SKILL de muse-video-2).
+Para el pilar Musica usar la toma de Persona, no la de la feria.

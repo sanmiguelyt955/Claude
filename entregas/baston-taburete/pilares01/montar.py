@@ -23,6 +23,7 @@ vol=f"if(lt(t,0.5),0.25,if(lt(t,{c1}),0.12,if(lt(t,{c2}),0.45,if(lt(t,{c3}),0.18
 f+=[f"[0:a]aresample=48000,volume='if(lt(t,{c3}),1.9,1.0)':eval=frame[v]",
  f"[{n}:a]atrim={ini:.3f}:{ini+TOT:.3f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume='{vol}':eval=frame,afade=t=in:d=0.1,afade=t=out:st={TOT-.4:.3f}:d=0.4[m]",
  "[v][m]amix=inputs=2:normalize=0:duration=first,volume=-2.3dB,alimiter=limit=0.84:level=0[a]"]
+C0=float(os.environ.get("GAN","0"));f[-1]=f[-1].replace("volume=-2.3dB",f"volume={-2.3+C0:.1f}dB")
 cmd=["ffmpeg","-v","error","-y","-i",V]
 for k in range(len(TXT)):cmd+=["-i",f"{T}/{K}{k}.png"]
 subprocess.run(cmd+["-i",MUS,"-filter_complex",";".join(f),"-map",c,"-map","[a]","-t",str(TOT),"-c:v","libx264","-crf","20","-preset","veryfast","-pix_fmt","yuv420p","-c:a","aac","-b:a","192k","-movflags","+faststart",OUT],check=True)

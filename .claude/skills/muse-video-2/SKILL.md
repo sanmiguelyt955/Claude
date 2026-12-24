@@ -169,3 +169,9 @@ keeps one single color along its whole length, above and below the joint, from f
 - **La camara se acerco y corto a la hija** (toma «texto», foto con las personas lejos): usar fotos donde ya ocupen casi toda la altura, para que el modelo no tenga que acercarse.
 - **Los restos de la silla salieron como tubos metalicos:** `the broken pieces are flat white plastic`.
 - **Cuarta pata al sentarse, con el mango delante:** `the handle tube stops at the front corner of the seat`. Si sale, se borra gratis: `entregas/baston-taburete/pilares01/quitar_cuarta_pata.py`.
+
+## Rehacer una escena suelta (24 dic 2026): lo que funciono y lo que no
+- **Funciono:** arrancar con un cuadro de la propia toma (`It starts exactly on @Image1 and continues it`), 4 s, una sola toma. Mismas personas, lugar y baston. 0,48 creditos. Prompt: `entregas/baston-taburete/pilares01/rehacer_escenas.py`.
+- **Fallo:** `@Image1 is only a reference... the video does not start on it`. Muse ignoro las fotos: otras personas, otro baston, letreros. **Siempre arrancar exactamente en @Image1**, y una escena por generacion si cada una necesita su encuadre.
+- **De la skill workflowoe, sirve con Muse:** SIZE-LOCK con medidas reales (86 cm cerrado, 69 abierto, asiento 50 x 32), PLACEMENT-LOCK, no modificar el producto dicho tres veces, REAL CAMERA LOOK y audio del telefono. **No se aplica** «la cara a un tercio del alto»: manda la regla de Sanmi de cuerpos completos.
+- **Grito a destiempo:** ver cuando abre la boca y mover solo la voz al montar (`unir_persona.sh`, -0,7 s).
