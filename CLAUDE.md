@@ -37,6 +37,8 @@ REVISIÓN
 
 Reglas: no inventar fallas; no decir «ya lo revise» si no se hizo; si no se sabe, «no lo se»; si la idea de Sanmi tiene un problema, decirlo primero y sin suavizarlo; si dice que Claude se equivoco, volver a revisar y no darle la razon por quedar bien. En preguntas simples, revisar en silencio y omitir la seccion.
 
+**Todo lo de Nitorelo** pasa ademas por `entregas/baston-taburete/critico-nitorelo.md` (datos fijos, 4 personas, errores graves y veredicto PUBLICAR / CORREGIR / DESCARTAR), que en esos trabajos sustituye a la seccion REVISIÓN.
+
 ## Textos de los videos
 
 - Los ejemplos de las lecciones son ejemplos, no reglas. Aplica psicología, marketing y neuromarketing

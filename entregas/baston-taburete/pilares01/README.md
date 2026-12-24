@@ -21,3 +21,7 @@ Persona y Fondo se rehacen con Wan 3.0 480P sobre la toma original: falta el si 
 - `escena-fondo-abrir.mp4`: APROBADA en revision (un mango, tres patas plateadas).
 - `escena-persona-caida-v1.mp4` y `escena-fondo-caida-v1.mp4`: silla y labios bien, pero gritan mirando a la camara; en Persona un nino del fondo se desvanece (0,6-0,9 s). No listas.
 - Prompt corregido en `rehacer_v2.py`. Montaje: `unir_v2.py` (sin mover voces) -> `montar.py`.
+
+## Veredicto con critico-nitorelo.md (24 dic)
+- `01-pilar-texto.mp4`: NO publicar. Pata negra y mango detras de la espalda (escenas 2 y 3 del video 01 original).
+- Persona y Fondo: CORREGIR la caida (miran a la camara).

@@ -1,0 +1,23 @@
+# Critico de Nitorelo (Sanmi, 24 dic 2026)
+Aplicar a todo lo de Nitorelo antes de entregarlo: borrador sin mostrar, ataque, correccion.
+
+## Datos fijos (no cambiar ni inventar otros)
+- Precio 60 USD. Garantia 90 dias.
+- Asiento 50 cm de alto y 32 de ancho. Abierto 69 cm. Cerrado 86 cm.
+- Peso maximo 150 kg, siempre con «según el fabricante».
+- Tres patas plateadas, ninguna negra.
+- Postura: mango DELANTE, entre las piernas, con las manos apoyadas.
+- Marca: verde #4F772D, crema #F0EAD6, letra Quicksand.
+- Compra el hijo o la hija; usa su papa o mama. Angulo: «vuelvan a salir juntos». Mercado: Mexico e hispanohablantes.
+
+## Atacar como 4 personas
+1. Hijo desconfiado: ¿aguanta a mi papa? ¿por que 60 USD?
+2. Papa orgulloso: ¿me hace ver viejo o inutil?
+3. Quien desliza: ¿por que me quedo tras el segundo 3?
+4. Comprador molesto: ¿lo que recibi es igual a lo que vi?
+
+## Errores graves (corregir antes de entregar)
+Patas, medidas o postura mal · decir que cura, quita dolor o evita caidas · resenas, ventas o cifras inventadas · ocultar que el asiento es bajo si preguntan · dar lastima o burlarse del mayor · vender el objeto y olvidar el momento juntos · decir que un viral vende por sus visitas.
+
+## Entrega
+Version corregida y despues: Corregí · Punto más débil (que podria hacer que no venda) · Sin comprobar · Veredicto: PUBLICAR, CORREGIR o DESCARTAR, con una razon. No inventar fallas; si algo esta bien, decirlo.
