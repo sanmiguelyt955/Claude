@@ -12,3 +12,7 @@ Para el pilar Musica usar la toma de Persona, no la de la feria.
 Los pilares se hacen sobre el video 01 real (`video3/toma1-13s.mp4`) cambiando UNA cosa. `01-pilar-texto.mp4` = mismo video, solo cambia el primer texto. Gratis.
 `texto-feria-manana.mp4`: no se usa como pilar (cambia texto y fondo a la vez). `persona-papa-e-hijo.mp4` y `fondo-feria-de-noche.mp4`: escenas nuevas, no aislan un pilar; quedan como «hermanos» para despues.
 Persona y Fondo se rehacen con Wan 3.0 480P sobre la toma original: falta el si de Sanmi.
+
+## Revision de Sanmi (24 dic)
+- `fondo-feria-de-noche.mp4` y `texto-feria-manana.mp4`: DESCARTADOS. La silla se desintegra (0,42-0,63 s) y sobresale un tubo de mas al abrir. No se arregla editando.
+- `persona-papa-e-hijo.mp4` (v3): silla se rompe 0,45 s, boca 0,50, grito 0,60-1,55. Antes el grito sonaba en 0,10. Montaje: `unir_persona.sh` -> `voz_persona.py` -> `montar.py`.

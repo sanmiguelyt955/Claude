@@ -174,4 +174,10 @@ keeps one single color along its whole length, above and below the joint, from f
 - **Funciono:** arrancar con un cuadro de la propia toma (`It starts exactly on @Image1 and continues it`), 4 s, una sola toma. Mismas personas, lugar y baston. 0,48 creditos. Prompt: `entregas/baston-taburete/pilares01/rehacer_escenas.py`.
 - **Fallo:** `@Image1 is only a reference... the video does not start on it`. Muse ignoro las fotos: otras personas, otro baston, letreros. **Siempre arrancar exactamente en @Image1**, y una escena por generacion si cada una necesita su encuadre.
 - **De la skill workflowoe, sirve con Muse:** SIZE-LOCK con medidas reales (86 cm cerrado, 69 abierto, asiento 50 x 32), PLACEMENT-LOCK, no modificar el producto dicho tres veces, REAL CAMERA LOOK y audio del telefono. **No se aplica** «la cara a un tercio del alto»: manda la regla de Sanmi de cuerpos completos.
-- **Grito a destiempo:** ver cuando abre la boca y mover solo la voz al montar (`unir_persona.sh`, -0,7 s).
+- **Grito a destiempo:** ver cuando abre la boca y mover solo la voz al montar (`voz_persona.py`). El primer arreglo quedo medio segundo antes de tiempo y se entrego sin medir: ver abajo.
+
+## Fallos que vio Sanmi (24 dic 2026): comprobar SIEMPRE antes de entregar
+- **La voz, en su instante exacto.** Orden: se rompe -> abre la boca -> habla mientras cae. Medir en el video FINAL, no en la toma: hoja de la boca a 12 cuadros/s con los dB debajo. La voz no puede sonar con la boca cerrada ni antes de que pase algo.
+- **Una silla de plastico se rompe asi:** una pata se dobla hacia fuera, el asiento baja y se inclina, la persona cae sentada y la silla queda casi entera debajo; 2 o 3 trozos pequenos junto a ella. Mal: que se desintegre, que las piezas salgan volando o que se rompa sin peso encima (feria de noche).
+- **Contar tubos al abrir el baston:** solo el del mango sobresale por encima del asiento. Otro tubo asomando = descartar.
+- Mirar el gancho a 24 cuadros/s completos, no solo la hoja resumen.
