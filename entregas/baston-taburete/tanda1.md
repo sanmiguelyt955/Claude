@@ -59,4 +59,4 @@ Primeros numeros, miercoles 23 a las 15:10 (01 llevaba 4 h, 02 llevaba 2 h, 03 r
 01: YouTube 1.349, TikTok 179, Instagram 161 · 02: YouTube 634, TikTok 43, Instagram 175 · 03: sin datos aun.
 Me gusta en YouTube: 42 y 22.
 
-Pendiente: no aparece el enlace a la tienda en Instagram, TikTok ni YouTube, y el pais del canal de YouTube sale como Tayikistan (TJ).
+Enlace en YouTube: linktr.ee/nitorelo (lleva a la tienda, comprobado el 24). No se ve en Instagram ni TikTok. Pais del canal: sale Taiwan (TW).
