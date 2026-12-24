@@ -7,3 +7,8 @@ Gastado: 6,495 creditos = 4,935 (3 fotos y 3 tomas) + 1,56 (rehacer escenas). La
 | Texto | `texto-feria-manana.mp4`, 12,4 s | Lista para el 25: toma de la feria espejada con otro gancho. Segundo y ultimo uso de esa toma |
 Texto original (`toma-texto.mp4`): descartada. La repeticion de 1,08 creditos salio mal por el prompt (ver SKILL de muse-video-2).
 Para el pilar Musica usar la toma de Persona, no la de la feria.
+
+## Cambio de rumbo (24 dic, tarde): manda workflowoe
+Los pilares se hacen sobre el video 01 real (`video3/toma1-13s.mp4`) cambiando UNA cosa. `01-pilar-texto.mp4` = mismo video, solo cambia el primer texto. Gratis.
+`texto-feria-manana.mp4`: no se usa como pilar (cambia texto y fondo a la vez). `persona-papa-e-hijo.mp4` y `fondo-feria-de-noche.mp4`: escenas nuevas, no aislan un pilar; quedan como «hermanos» para despues.
+Persona y Fondo se rehacen con Wan 3.0 480P sobre la toma original: falta el si de Sanmi.

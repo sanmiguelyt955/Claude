@@ -104,6 +104,13 @@
 - Lo que diga vidIQ son tiempos redondeados y puede fallar al decir si algo es IA: decir siempre cuándo un dato viene de ahí.
 - Los videos ajenos no se suben al repo: solo el análisis.
 
+## En los videos manda la skill `/workflowoe` (Sanmi, 24 dic 2026)
+
+- Cuando una regla de este archivo choque con `/workflowoe`, **manda la skill**. Lo que no choca sigue igual. Ante un choque nuevo, decirselo en una linea y seguir la skill.
+- Cambia respecto a lo anterior: modelos de la skill (replicas con **Wan 3.0 a 480P** y el mockup como imagen 1; ganchos con Wan 3.0 Prime a 720P) en vez de Muse; se respetan los planos cercanos del original en vez de exigir cuerpos completos; **un pilar = un solo cambio** sobre el mismo video; Sanmi genera a mano en apimart y Claude da el prompt, los ajustes y el precio.
+- El conector `crear_video` no sirve para Wan 3.0: no deja poner resolucion ni video de referencia, y sin resolucion se cobra 1080P (4 veces mas).
+- Siempre se dice el precio y se espera su si. El tope de 1,8 creditos no alcanza para Wan: avisarlo en cada cotizacion.
+
 ## Registro de videos subidos en Google Drive (Sanmi, 23 dic 2026)
 
 - Carpeta: Dropshipping > Videos > Videos hechos con IA > Videos hechos con IA (Editados) > «[Producto] - Videos Subidos» > una carpeta por día, con la fecha real al estilo de Firmo («Jueves 10 De diciembre 2026»). Antes de publicar se llama «Día N - por subir».
