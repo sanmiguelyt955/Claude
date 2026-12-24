@@ -36,3 +36,9 @@ Persona y Fondo se rehacen con Wan 3.0 480P sobre la toma original: falta el si 
 - Persona, escena 4: solo se ven dos patas; la tercera queda detras de su pierna.
 - Descripciones cambiadas al angulo «vuelvan a salir juntos» y sin «adultos mayores» en la frase.
 - `oir_mezcla.py` no termino en 170 s con los dos videos a la vez: sin esa comprobacion.
+
+## Tercer video del 24 dic: `juntos-papa-e-hijo.mp4` (9,75 s, 0 creditos)
+- Tomas de Persona sin la caida, en espejo y otro orden: baile, abre el baston, se sienta, abrazo. Script `montar_juntos.py`.
+- Cancion: «La vida es un carnaval» (Celia Cruz), golpe 20,8 s en el corte 7,25. Cortes 1,67/5,04/7,25. -14,7 LUFS.
+- Prueba: abrir con el momento juntos contra abrir con la caida. No subir a TikTok (repite tomas). Es el 2.o uso de la toma: no habra 3.o.
+- Defecto: se ven los restos de la silla rota detras del papa sin que se vea la caida.
