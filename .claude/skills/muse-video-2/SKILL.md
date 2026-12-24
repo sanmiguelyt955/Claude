@@ -162,3 +162,10 @@ keeps one single color along its whole length, above and below the joint, from f
 - **Agua u otro cambio gradual:** `The fountain is already running low from the first frame; the water rises little by little during two full seconds.` No usar `suddenly shoots up`.
 - **Producto protagonista:** visible en cada escena, entero y sin que lo tape nadie; abrirlo dura unos 3,5 s.
 - **Fondo y bordes nítidos** en la foto de arranque: ampliar las cuatro orillas antes de animarla.
+
+## Candados del 24 dic 2026 (pilares del video 01)
+- **Funciona a la primera:** tubos plateados, mango delante entre las rodillas, grito durante la caida (`From 0.6s to 1.4s, while still falling`), y cuerpos completos en 2 de 3 tomas con el parrafo `Framing of EVERY shot`.
+- **Segundo mango al abrirlo** (toma «persona»): anadir `only one tube has a handle; the other two tubes end at the seat corners and never rise above the fabric; one hand holds the T handle, the other hand holds a corner of the black seat`.
+- **La camara se acerco y corto a la hija** (toma «texto», foto con las personas lejos): usar fotos donde ya ocupen casi toda la altura, para que el modelo no tenga que acercarse.
+- **Los restos de la silla salieron como tubos metalicos:** `the broken pieces are flat white plastic`.
+- **Cuarta pata al sentarse, con el mango delante:** `the handle tube stops at the front corner of the seat`. Si sale, se borra gratis: `entregas/baston-taburete/pilares01/quitar_cuarta_pata.py`.
