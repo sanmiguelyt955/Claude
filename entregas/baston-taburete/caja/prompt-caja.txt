@@ -1,0 +1,17 @@
+Ultra-realistic product photography of a sealed retail box, e-commerce packshot on a pure seamless white background (#FFFFFF), soft realistic contact shadow beneath the box.
+
+REFERENCE IMAGE @Image1 = my brand logo. Reproduce this logo EXACTLY as-is on the box: a round head above a folding stool with a cane handle, and the lowercase word "nitorelo" below it. Do not redraw the artwork or the lettering.
+
+BOX SHAPE: a tall, narrow, upright retail carton for a folding cane, roughly 90 cm tall, 18 cm wide and 14 cm deep, about five times taller than wide. It stands upright. Slight 3/4 front angle so the front face and one side panel are both visible for real 3D depth. The whole box is inside the frame with white space around it. Clean sharp cardboard edges, matte print finish. Fully sealed printed box, with no window, no transparent plastic and no product visible.
+
+FRONT FACE, background in warm cream #F0EAD6:
+- Upper half: my logo in green #4F772D as the large hero graphic, high fidelity, filling most of the width.
+- Below the logo, a bold tagline in green, rounded Quicksand-style lettering, in two lines: "Vuelvan a" / "salir juntos".
+- Below it, a one-line description in smaller green text: "Bastón que se abre en asiento".
+- Bottom: a solid green #4F772D band across the front with three small simple cream line icons in a row, with no words: a folding stool, a walking person, a heart.
+
+SIDE PANEL: solid green #4F772D, with only the word "nitorelo" in cream, set vertically and large. Nothing else on it: no barcode, no small print, no other words.
+
+TEXT RULE: the only words on the whole box are "nitorelo", "Vuelvan a salir juntos" and "Bastón que se abre en asiento". Spell them exactly, with the accent in "Bastón".
+
+STYLE: warm, simple, dignified family packaging, matte cream and green, high contrast. Professional studio lighting, everything in sharp focus, crisp legible text, photorealistic packaging mockup.
