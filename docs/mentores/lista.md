@@ -2,7 +2,7 @@
 
 ## Juan Ma Ecom: 12
 - [ ] 2PQQHFgbfx0 · 22 min · 3500 visitas · This AI Creates and Installs Offers on My Store (Dropshipping)
-- [ ] LF0mWm79R3E · 27 min · 9900 visitas · This AI SPIES on My Organic Dropshipping Competitors
+- [x] LF0mWm79R3E · 27 min · 9900 visitas · This AI SPIES on My Organic Dropshipping Competitors
 - [ ] 9N-g_EFITmA · 22 min · 4600 visitas · How I Create Ads With AI Without Filming Or Editing (JUST ONE PROMPT)
 - [ ] -4PH-FyIKLY · 15 min · 7400 visitas · These AI Agents Work for You in Dropshipping
 - [ ] lbCiIb3olHI · 23 min · 8500 visitas · Create it ONCE and Sell it FOREVER (Digital Products with AI)
@@ -69,7 +69,7 @@
 - [x] PlfG-YgmagE · 15 min · 2400 visitas · Why Your Dropshipping Videos Aren't Going Viral and How to Fix It
 - [ ] 7eKdRfbQfLg · 14 min · 3400 visitas · The Mistake You're Making When Finding AI Products for Dropshipping
 - [ ] OycyFEr8OTU · 23 min · 2300 visitas · The Easiest Way to Start Dropshipping in 2026 That No One Tells You
-- [ ] QjzJE8H-8nY · 10 min · 4200 visitas · Why your AI videos don't look right and how to fix it
+- [x] QjzJE8H-8nY · 10 min · 4200 visitas · Why your AI videos don't look right and how to fix it
 - [ ] Zx0ZQEcLLTo · 14 min · 1600 visitas · How to get better results in your Dropshipping store with Claude
 - [ ] zTFm2bvUzWY · 11 min · 3200 visitas · Top 5 Winning Pet Products for DROPSHIPPING
 - [x] VE88h_NAs1g · 21 min · 4000 visitas · How I discover exactly what my customer wants to sell in Dropshipping
@@ -93,7 +93,7 @@
 - [ ] xNwrU4cwcgs · 18 min · 1700 visitas · Corrigiendo tiendas de Shopify para vender más Dropshipping Orgánico
 - [ ] 7aFtamxLJzQ · 10 min · 1500 visitas · How to Sell the Same Dropshipping Product to Different Niches
 - [ ] TeByEq6lWTI · 12 min · 1100 visitas · Best Tools and Apps for Organic Dropshipping
-- [ ] dzo_DxgKtVw · 17 min · 6100 visitas · How to Film and Edit Videos for Organic Dropshipping
+- [x] dzo_DxgKtVw · 17 min · 6100 visitas · How to Film and Edit Videos for Organic Dropshipping
 - [ ] C1BSVDz4Pcw · 10 min · 4600 visitas · Which Payment Gateways to Use for Dropshipping in Latin America
 - [ ] Jv7v3Hv0u6U · 17 min · 3400 visitas · Top 5 Winning Products to Start Dropshipping in LATAM 2026
 - [ ] Nb-EB4_x1Qg · 16 min · 2200 visitas · How to Find Winning Products
@@ -139,7 +139,7 @@
 - [ ] TkQtq4_zwtI · 16 min · 4800 visitas · SACRIFICE vs. BALANCE in dropshipping: my real experience
 - [ ] RbOveDe0qHM · 17 min · 11000 visitas · TOP productos Ganadores de dropshipping para Q4
 - [ ] EFwjNOd4TG0 · 43 min · 7500 visitas · Esta chica de 21 años factura +500K en DROPSHIPPING
-- [ ] Btru31g9npk · 24 min · 12000 visitas · Cómo conseguir tu PRIMERA VENTA en DROPSHIPPING (paso a paso)
+- [x] Btru31g9npk · 24 min · 12000 visitas · Cómo conseguir tu PRIMERA VENTA en DROPSHIPPING (paso a paso)
 - [ ] B1vucfVi5MQ · 42 min · 4300 visitas · Entrevisté a un ALUMNO que factura +1 MILLÓN en DROPSHIPPING
 - [ ] a8JFQTMGRB4 · 22 min · 6400 visitas · Balancing a JOB and DROPSHIPPING (how I did it) #5
 - [ ] mNHldizlFZ0 · 21 min · 3400 visitas · The MISTAKE you make after your first DROPSHIPPING sale

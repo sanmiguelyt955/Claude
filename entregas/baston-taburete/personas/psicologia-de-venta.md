@@ -49,5 +49,25 @@ Descartados: miedo a caerse (prometería algo de salud), lástima, burla del may
 - ¿Aguanta? 150 kg según el fabricante · ¿Alto? asiento a 50 cm, alto para quien mide menos de 1,50 m · Precio 60 USD · Garantía 90 días · Plazos de envío por país.
 - **Comentario fijado para copiar:** «Es un bastón que se abre y es asiento. Soporta hasta 150 kg, según el fabricante. Cuesta 60 USD y tiene 90 días de garantía. ¿Para quién lo buscas? Te digo cuánto tarda en llegar a tu país.»
 
+## 5. Método de los mentores aplicado a Nitorelo (Javi y Amir) [I]
+Todo lo de esta sección es deducción nuestra, salvo los comentarios citados. No hay porcentajes por nivel: no tenemos con qué medirlos.
+
+| Nivel de conciencia | Qué piensa | Qué le toca ver |
+|---|---|---|
+| 1. No lo ve | «Mamá está bien» | La señal: se recarga en todo |
+| 2. Ve el problema | «Se cansa y ya no quiere salir» | Escena reconocible + alivio |
+| 3. Conoce soluciones | Silla plegable, banca, andador | Por qué esto: ya lo lleva en la mano |
+| 4. Conoce el producto | «¿Dónde lo consigo?» | Dónde, precio, plazo, garantía |
+| 5. Casi compra | «¿Será confiable?» | Tienda clara, trato y políticas |
+
+El Video 7 habla a los niveles **1 y 2**; los comentarios y la tienda, a **4 y 5**. Falta un video para el **3**: silla plegable cargada contra bastón que ya va en la mano.
+
+**Dolor en tres capas.** Físico: se cansa y no hay dónde sentarse. Emocional: el paseo se corta y nadie dice por qué. **Identitario**: hija, «quiero ser quien se da cuenta»; mamá, «no quiero ser la que retrasa a todos».
+
+**Qué ya probó y le falló:** silla plegable (hay que cargarla), buscar banca (no siempre hay), apoyarse en el carrito (rueda), quedarse en casa (se pierde el plan).
+**Mecanismo en una frase:** «El asiento ya va en su mano: se abre y se sienta.»
+**Palabras reales de compradores** (virales, vidIQ): «¿Dónde se venden?», «Muy necesario para mayores», «Abuela, quiero uno urgente». Usarlas como guía, nunca como reseñas de Nitorelo.
+**Pendiente:** brechas de competidores y auditoría de la tienda sección por sección.
+
 ## Fuentes
 Berger y Milkman https://ideas.repec.org/a/vrs/gfkmir/v5y2013i1p18-23n1004.html · Peng https://pmc.ncbi.nlm.nih.gov/articles/PMC10568480 · TikTok https://www.tiktok.com/business/library/TikTok_Works_Performance_Creative_1_Pager.pdf y https://ads.tiktok.com/help/article/creative-best-practices · Elder y Krishna https://ideas.repec.org/a/oup/jconrs/doi10.1086-661531.html · AMA https://www.ama.org/2023/08/15/marketers-want-consumers-to-imagine-using-a-product-but-how-well-does-this-actually-work/ · Taiwán https://pmc.ncbi.nlm.nih.gov/articles/PMC7763066/ · Estigma https://pmc.ncbi.nlm.nih.gov/articles/PMC2768139 · PolyU https://ira.lib.polyu.edu.hk/bitstream/10397/107586/1/Maximo_Stigma_Use_Umbrellas.pdf · Chile https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0717-95532017000300011 · Culpa y madre https://pubmed.ncbi.nlm.nih.gov/29917098/ · Baymard https://baymard.com/lists/cart-abandonment-rate

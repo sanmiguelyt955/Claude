@@ -22,3 +22,9 @@ Leídos por transcripción automática de YouTube (tiene errores de palabras). *
 **Javi, ganchos (3rjKHWpquYk).** Casi todo el esfuerzo a los primeros 3-5 s; el gancho debe mostrar el problema de ese cliente. *Su ejemplo asusta con que el pan enferma a la familia: no copiar, es miedo sin prueba.*
 
 **Ojo con los «regalos por 1 €»** (Juanma y Amir): piden abrir otra tienda Shopify con tarjeta; a los 3 días cobra 1 €. Amir dice que es una colaboración con Shopify. No hace falta: el método se puede armar aquí.
+
+## Tercer grupo
+**Amir, por qué los videos de IA no quedan bien (QjzJE8H-8nY).** Movimiento difícil: hacer un guion gráfico cuadro por cuadro + primer y último cuadro + prompt. Cambiar persona, fondo, colores y luz al replicar. *Opción B para nosotros si el 3D no basta: hoja de cuadros sacada del propio 3D.*
+**Javi, primera venta (Btru31g9npk).** Producto validado, proveedor, análisis, web simple y 5 anuncios replicados. Vende con **anuncios pagados** en Meta (unos 50 USD al día), no orgánico: su reparto no se copia tal cual. Recomienda empezar por México. Dice que la web pesa un 5-10 % al principio y el anuncio es la clave.
+**Juanma, espiar competencia (LF0mWm79R3E).** Tres tareas: cuentas que venden lo mismo y su concepto más viral; **comentarios** separados en positivos, objeciones, compradores y usos nuevos; ganchos nuevos cada día. Regla: concepto ganador + variante nueva. *Lo de los comentarios ya lo hacemos con vidIQ. Avisa: si comentan «es IA» o «estafa», hay visitas pero no ventas.*
+**Amir, grabar y editar (dzo_DxgKtVw).** Colores del fondo que combinen con el producto, sonido real, repetir tomas, y si empieza triste **cerrar alegre**: la gente no compra tristeza.
