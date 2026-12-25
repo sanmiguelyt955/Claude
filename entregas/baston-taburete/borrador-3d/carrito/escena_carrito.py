@@ -58,29 +58,37 @@ def cuadro_c(t):
         d=dedos(J);d[0]=ag+np.array([-.01,.01,.008])
         q=dict(patas=pa,M=M,h=h,th=th,peso=0.);cam=E.cam(t,mix((.34,0,.88),(.24,0,.64),ss(s,1.4,2.3)),AZ,2.15,1.42,48)
     else:
-        s=.40+(t-6);E.L.update({k:v*(KM if k!='tob' else 1) for k,v in LG.items()});q=E.cuadro(4+s);E.L.update(LG);J,d,fa=q['J'],q['dedos'],q['falta'];cam=q['cam'];cam['fov']=49;cam['o']=cam['o']+g(-.04,0,.10)
+        s=.40+(t-6);E.L.update({k:v*(KM if k!='tob' else 1) for k,v in LG.items()});q=E.cuadro(4+s);E.L.update(LG);J,d,fa=dict(q['J']),q['dedos'],q['falta'];cam=q['cam'];v=np.array([1,-.12,-.02]);n=J['nariz']-J['cabeza'];n=mix(n/np.linalg.norm(n),v/np.linalg.norm(v),ss(s,1.55,2.05));J['nariz']=J['cabeza']+n/np.linalg.norm(n)*.118;cam['fov']=52;cam['o']=cam['o']+g(.10,0,.12);cam['p']=cam['p']+g(.10,-.12,0)
     return dict(q,t=t,ver=ver,caj=car,cam=cam,gente=[(J,d,fa),*P],falta=fa)
-def bota(t):
-    """naranja: sale del bolso con el tiron, cae con gravedad real, rebota y rueda (version por formula, para Three.js)"""
-    t0=2.02;r=.038;x0=carro(t0)+.12
-    if t<t0:return [carro(t)+.12,.22,.80]
-    u=t-t0;x=x0;z=.80;vx=1.0;vz=1.1;dt=1/480
-    for _ in range(int(u*480)):
-        vz-=9.81*dt;z+=vz*dt;x+=vx*dt
-        if z<r:z=r;vz=-vz*.42 if abs(vz)>.25 else 0;vx*=.86 if vz else .9992
-    return [x,.22-.16*min(1,u),z]
 def todos_c():return [cuadro_c(i/24) for i in range(192)]
+def girar(q,a,c=(0,0,0)):   # escena 3: todo el grupo mira mas hacia la camara, para que se vea la cara
+    R=np.array([[cos(a),-sin(a),0],[sin(a),cos(a),0],[0,0,1.]]);q=dict(q);q['patas']=[(R@p,R@u) for p,u in q['patas']];q['M']=R@q['M'];q['h']=R@np.asarray(q['h']);return q,R
+def con_fisica(Q):
+    import fisica;TR=[(0,3.6,86),(3.6,6,None),(6,8,None)];INF=[]
+    for i,(a,b) in enumerate(((0,87),(87,144),(144,192))):
+        J0=[q['gente'][0] for q in Q[a:b]];sal,inf=fisica.simular(lambda t:cuadro_c(min(t,b/24-1e-4))['gente'][0][0],a/24,b/24,KM);INF+=inf
+        for q,K,(J,d,fa) in zip(Q[a:b],sal,J0):
+            dd=[]
+            for j,s in enumerate('di'):
+                v=d[j]-J['mun_'+s];v=v/np.linalg.norm(v)*.072;dd.append(K['mun_'+s]+v)
+            q['gente'][0]=(K,dd,0.)
+            if a==87:   # la mano lleva el baston: mientras esta en el aire, el baston sigue a la mano
+                s_=.55+(q['t']-3.6);e=(K['mun_d']-J['mun_d'])*(1-ss(s_,1.75,2.4));q['patas']=[(p+e,u) for p,u in q['patas']];q['h']=np.asarray(q['h'])+e
+            if a==144:
+                g2,R=girar(q,rad(-50));q.update(patas=g2['patas'],M=g2['M'],h=g2['h']);q['gente'][0]=({k:R@v for k,v in K.items()},[R@x for x in dd],0.)
+    return INF
 def flex(J):
     o=[]
     for s in 'di':
         a=J['codo_'+s]-J['hom_'+s];b=J['mun_'+s]-J['codo_'+s];o.append(np.degrees(np.arccos(np.clip(a@b/np.linalg.norm(a)/np.linalg.norm(b),-1,1))))
     return o
 if __name__=='__main__':
-    Q=todos_c();print('estirado cm',' '.join(f"{q['t']:.2f}:{q['falta']*100:.0f}" for q in Q[::3] if q['falta']>.004) or 'nada')
-    f=np.array([flex(q['gente'][0][0]) for q in Q]);print('codo grados max',f.max(0).round(),'min',f.min(0).round())
+    Q=todos_c();INF=con_fisica(Q);print('estirado cm',' '.join(f"{q['t']:.2f}:{q['falta']*100:.0f}" for q in Q[::3] if q['falta']>.004) or 'nada')
+    f=np.array([flex(q['gente'][0][0]) for q in Q]);print('codo grados max',f.max(0).round(),'min',f.min(0).round());c=lambda k:np.array([i[k] for i in INF])
+    print('mano lejos de donde debe, cm: max',(c('mano').max(0)*100).round(1),'en',(c('mano').argmax(0)/24).round(2),'media',(c('mano').mean(0)*100).round(1),'| hombro atras max',c('hom').min(0).round(),'| rodilla',c('rod').min(0).round(),c('rod').max(0).round(),'| pie bajo el piso cm',(c('pie').min()*100).round(1))
     w=np.array([[q['gente'][0][0][k] for k in ('mun_d','mun_i','cabeza','codo_d','codo_i')] for q in Q]);v=np.linalg.norm(np.diff(w,axis=0),axis=2)*24
     for i in (86,87,143,144):v[i-1 if i in(87,144) else i]=0
     print('velocidad max m/s (muñecas, cabeza, codos)',v.max(0).round(1),'en',(v.argmax(0)/24).round(2))
     b=json.load(open(A+'/../datos.json'));r=lambda a:np.round(np.asarray(a,float),4).tolist()
-    b['cuadros']=[dict(th=r(q['th']),M=r(q['M']),h=r(q['h']),patas=[[r(a),r(c)] for a,c in q['patas']],peso=r(q['peso']),ver=q['ver'],caj={k:r(v) for k,v in q['caj'].items()},nar=r(bota(q['t']) if q['t']<3.6 else [0,0,-1]),gente=[dict(J={k:r(v) for k,v in J.items()},dedos=[r(x) for x in de]) for J,de,_ in q['gente']],cam={k:r(v) for k,v in q['cam'].items()}) for q in Q]
+    b['cuadros']=[dict(th=r(q['th']),M=r(q['M']),h=r(q['h']),patas=[[r(a),r(c)] for a,c in q['patas']],peso=r(q['peso']),ver=q['ver'],caj={k:r(v) for k,v in q['caj'].items()},nar=[0,0,-1],gente=[dict(J={k:r(v) for k,v in J.items()},dedos=[r(x) for x in de]) for J,de,_ in q['gente']],cam={k:r(v) for k,v in q['cam'].items()}) for q in Q]
     json.dump(b,open(A+'/datos.json','w'),separators=(',',':'))

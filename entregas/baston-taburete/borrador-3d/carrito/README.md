@@ -10,3 +10,9 @@ Muse copio el movimiento del 3D, errores incluidos: brazos rigidos en el tiron, 
 Tiempo medido, 192 cuadros a 540x960, 4 nucleos sin tarjeta grafica: Three.js 90 s, Blender 1158 s (19 min 18 s): 13 veces mas.
 Blender se ve mas humano (cuerpo y ropa de una pieza, sombras). El movimiento es el mismo en los dos.
 Falta: codo libre algo atras al abrir (4,3-5 s); en la escena 3 se ve de espaldas y no se nota el alivio.
+
+## Version con fisica (elegida: Three.js + MuJoCo)
+`fisica.py`: cuerpo de 62 kg con gravedad, topes en codos, rodillas, hombros y cuello, y musculos que persiguen el guion. Simular: 5 s. Grabar: 103 s. Necesita `pip install mujoco numpy`.
+Se quito la naranja: salia volando hacia delante cuando el carrito arrancaba, algo imposible, y distraia. `en_blender.py` y `en-blender.mp4` son de la version anterior, sin fisica.
+Medido: codos 31-130 grados, ningun hueso se estira, pies a 0,2 cm del piso como mucho. La mano se atrasa hasta 10 cm en los cambios rapidos (normal: es inercia).
+Prestado del guion: el carrito y el baston siguen un recorrido fijo; no los empuja la fisica.
