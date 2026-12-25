@@ -50,6 +50,12 @@ Reglas: no inventar fallas; no decir «ya lo revise» si no se hizo; si no se sa
 - Siempre que Sanmi mande un video o pida verlo, usa la herramienta de video-claude (todos los cuadros a 30 fps, audio cada 1000 ms). Mira las hojas (cuadros con MM:SS), no solo la transcripción.
 - Si no alcanzas a mirar todas las hojas, di cuántas viste de cuántas y ofrece seguir.
 
+## YouTube bloqueado: que se puede usar del editor (Sanmi, 25 dic 2026)
+
+- Sanmi pidio probar con el servidor de canciones de su editor. Revisado el 25 dic: el de Render enciende (tarda ~30 s), pero pide una clave secreta que Claude no tiene y su documentacion dice que YouTube tambien lo bloquea. No pedir la clave en el chat.
+- **Canciones:** hacer lo mismo que la app: leer el titulo y buscarla en SoundCloud (`yt-dlp "scsearch10:titulo artista"`).
+- **Videos:** transcripcion (YTAPI) e imagenes publicas, y decirlo. Para verlos enteros, grabacion de pantalla de Sanmi o su «servidor de casa» (`editor-videos/servidor-canciones/casa/`) si esta encendido y conectado.
+
 ## Oído (sonidos y emoción): solo modelos abiertos, NUNCA Gemini (pedido de Sanmi, 12 dic 2026)
 
 - `ver_video.py` ya corre un paso de oído local (sonidos por segundo + tono/velocidad por frase). Para emoción, tono o énfasis usa `oir` (Gemma 4 E2B local) por tramos de ≤30 s; para sonidos concretos, `preguntar_audio`/`escuchar_audio`. Siempre que Sanmi lo pida, úsalas.
