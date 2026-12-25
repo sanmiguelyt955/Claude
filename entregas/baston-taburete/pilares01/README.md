@@ -42,3 +42,12 @@ Persona y Fondo se rehacen con Wan 3.0 480P sobre la toma original: falta el si 
 - Cancion: «La vida es un carnaval» (Celia Cruz), golpe 20,8 s en el corte 7,25. Cortes 1,67/5,04/7,25. -14,7 LUFS.
 - Prueba: abrir con el momento juntos contra abrir con la caida. No subir a TikTok (repite tomas). Es el 2.o uso de la toma: no habra 3.o.
 - Defecto: se ven los restos de la silla rota detras del papa sin que se vea la caida.
+
+## Publicados el 24 dic 2026 (en la hoja: 07 Persona, 08 Fondo, 09 Juntos; 04-06 eran los rechazados)
+| N. | TikTok | Instagram | YouTube | Facebook |
+|---|---|---|---|---|
+| 07 | 17:56 `7723023717269343506` | 17:57 `DhWbzWExBK-` | 18:03 `FS68yoLLEG0` | falta |
+| 08 | 18:05 `7723025841034251538` | 18:05 `DhWcwPGxNM_` | 18:08 `SMc0owb5aVw` | falta |
+| 09 | 18:09 `7723026934346550535` | 18:09 `DhWdNiFRAS4` | `NWnrG4-2_8Y` (sin hora) | falta |
+- La hora de Instagram sale del codigo del enlace: aproximada.
+- Los tres salieron en unos 13 minutos y en Nochebuena: comparar con cuidado.
