@@ -1,0 +1,6 @@
+# Clips 3D de «El carrito» (video 10; en el chat, video 7) · 25 dic 2026
+`clips.html?c=1|2|3` y `clips.js`. Necesita las carpetas `repo/`, `build/`, `hdri/` y `avatares.json` (ver `../../personas/README.md`).
+Uso: `G=4.71 node clips.js <escena> <desde> <hasta> 1 <carpeta>` a 24 fps. Las 3 escenas (288 cuadros), repartidas en 4 procesos: 220 s. Montaje: `../../video10/montar.py ... --3d` (sin `--3d` sirve para los clips de Muse).
+**Corregido aqui:** el mango va de adelante hacia atras, como la foto real (antes estaba girado 90 grados en `sentarse/`, que queda solo como historial); anillo negro, puntas de goma y tela que se hunde.
+**Trucos que funcionaron:** `planFootsteps` para los pasos cortos; el tronco se inclina segun el hueco con el carrito; `solveWholeBodyReach` con un blanco suave (no la mano real) para que el cuerpo no suba y baje; `elbowPole` para que el codo no se dispare.
+Fallos conocidos: la mano izquierda empuja la pata con la palma abierta, sin agarrarla; error de mano de hasta 12 cm entre el blanco y la muneca en los primeros cuadros de la escena 2; tiempo real de apertura del baston sin comprobar; la hija y el carrito no salen en la escena 3; colillas en el suelo de la foto.

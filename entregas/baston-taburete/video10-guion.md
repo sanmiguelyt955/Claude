@@ -13,37 +13,35 @@ Prueba de todo junto: persona 3D propia + tiempos por edad + 3D como referencia 
 ## Los 6 pilares
 | Pilar | Eleccion |
 |---|---|
-| Texto | A «Tu mamá nunca te va a decir / que está cansada» · B «¿Tu mamá también / se recarga en todo?» |
+| Texto | «Tu mamá no te va a decir / que está cansada» · reserva: «¿Tu mamá también / se recarga en todo?» |
 | Musica | «Hoy puede ser un gran dia», Joan Manuel Serrat (fragmento oficial; no usada antes) |
 | Informacion | un baston que se abre y es asiento |
-| Emocion/velocidad | ternura -> susto pequeno -> alivio; 6 cortes en 9,6 s |
+| Emocion/velocidad | susto pequeno en el primer segundo -> curiosidad -> alivio; 6 cortes en 9,25 s |
 | Persona | mama de 72 e hija de 46 |
-| Fondo | parada de barrio sin banca, manana con sol. Unica senal del pais: bolsa de mandado a rayas en el carrito |
+| Fondo | calle de barrio con sol, sin ninguna banca. Unica senal del pais: bolsa de mandado a rayas |
 
-## Montaje (9,6 s, camara fija)
-| Seg | Escena | Que pasa | Miran a | Texto |
-|---|---|---|---|---|
-| 0-1,2 | 1 | Recargada con los dos brazos en el carrito, cambia el peso de pie | calle, por donde viene el camion | hook |
-| 1,2-3,2 | 1, mas cerca | El carrito rueda 35 cm; se inclina con el, da 3 pasos cortos y lo frena | el carrito | hook |
-| 3,2-4,4 | 2 | La hija llega con el baston cerrado y separa las patas | el baston | «Este bastón se abre / y es un asiento» |
-| 4,4-5,6 | 2, mas cerca | Las patas quedan firmes en el suelo; baston entero en cuadro | el baston | igual |
-| 5,6-7,3 | 3 | La mama se sienta en 1,7 s, mango delante, una mano en el | al frente y abajo | «Para volver / a salir juntas» |
-| 7,3-9,6 | 3, un poco mas cerca | Suelta el aire, sube la cara y sonrie | a su hija, fuera de cuadro | «Nitorelo / enlace en el perfil» |
+## Montaje v2 (9,25 s, camara fija), despues de la investigacion
+| Seg | Escena (desde-hasta) | Que pasa | Miran a | Texto | Que siente quien compra |
+|---|---|---|---|---|---|
+| 0-1,9 | 1 (0-1,9) | Recargada; a los 0,3 s el carrito rueda y casi se le va; pasos cortos | el carrito | Tu mamá no te va a decir que está cansada | «Asi hace la mia» + susto |
+| 1,9-2,9 | 1 cerca (1,9-2,9) | Lo frena y recupera el aire | la calle | igual | ternura, culpa suave |
+| 2,9-4,5 | 2 (0,25-1,85) | La hija abre las patas; la mama la mira | el baston | Su bastón se abre y es un asiento | curiosidad: «¿eso era un baston?» |
+| 4,5-5,3 | 2 cerca (1,85-2,65) | Aprieta el asiento con la palma | el asiento | igual | «es firme» (sin prometerlo) |
+| 5,3-6,9 | 3 (0-1,6) | La mama se sienta sola | al frente | Descansa un rato y sigue el paseo ❤️ | alivio, dignidad |
+| 6,9-9,25 | 3 cerca (1,6-3,95) | Suspira, mira a su hija y sonrie | a su hija | Más info en mi perfil 🔗 (desde 7,6) | «quiero eso para la mia» |
 
-Los «mas cerca» son ampliaciones de la misma toma (maximo 1,2x): no cuestan y con camara fija no se notan saltos raros. El baston nunca se corta.
-**Textos:** centrados, del 9 al 17 % de la altura; las cabezas quedan por debajo del 19 %.
-**Cancion:** pausa entre 14,0 y 15,0 s y entrada fuerte en 15,0 (de -22 a -12 dB). Ese golpe cae en 5,6, cuando empieza a sentarse: empieza en el 9,4 del fragmento y termina en 19,0. Baja (~35 %) hasta 4,6.
-**Sonido real:** ruedas en el cemento, clic de las patas, tela, calle suave.
-**Fisicas:** el carrito acelera poco a poco y ella lo sigue 0,35 s tarde; las patas pesan y golpean el suelo; la tela se hunde al sentarse.
+**Cancion:** el golpe (15,0 s del fragmento) cae en 5,3, al empezar a sentarse: suena de 9,7 a 18,95.
+**Cambios por la investigacion:** el susto pasa del segundo 1,2 al 0,3; el baston aparece en 2,9 s; la mama se sienta sola; el texto 3 habla de lo que gana, no de lo que le falta; se quita la parada (el fondo real es una calle).
+**Fisicas:** el carrito acelera poco a poco y ella lo sigue 0,3 s tarde; las patas giran en el anillo y la tela se estira; la tela se hunde al sentarse.
 
 ## Produccion
 3 escenas de 4 s en Muse Video 2, modo referencia: @Video1 = 3D, @Image1 = foto realista, @Image2 = mockup abierto (escena 2: hoja de planos con el cerrado), @Image3 = hoja de planos.
-Costo: 3 fotos 0,255 + 3 x 0,48 = **1,695** de un tope de 1,8. El 3D es gratis: escena 3 hecha; faltan 1 y 2.
+Costo: 3 fotos 0,255 + 3 x 0,48 = **1,695** de un tope de 1,8. El 3D es gratis y esta hecho: `video10/`.
 Orden para no gastar de mas: primero la escena 2 (abrir), la mas dificil. Si falla, se para ahi (0,565).
 
 ## Prompts
-**Escena 1.** Vertical 9:16 phone video, one continuous shot, no cuts, 4 seconds. The phone rests on a ledge: the camera is completely still. @Image1 is the opening frame: same woman, clothes, street and light. @Video1 gives only timing and body positions; ignore its 3D look and give her natural human movement. A 72-year-old woman, 1.49 m, waits at a bus stop, both forearms on the handle of a four-wheel folding shopping cart, a striped market bag inside. 0-1.2 s: she shifts her weight from one foot to the other, watching the road on the viewer's left. 1.2-2.4 s: the cart slowly starts to roll 35 cm away; a beat late, her arms and body lean after it. 2.4-3.6 s: three short steps, she stops the cart and stands steady, mouth closed, breathing out. Sound: small wheels on concrete, quiet street. No speech, no music, no captions.
+**Escena 1.** Vertical 9:16 phone video, one continuous shot, no cuts, 4 seconds. The phone rests on a ledge: the camera is completely still. @Image1 is the opening frame: same woman, clothes, street and light. @Video1 gives only timing and body positions; ignore its 3D look and give her natural human movement. A 72-year-old woman, 1.49 m, waits on a neighborhood sidewalk, both hands on the handle of a four-wheel folding shopping cart, a striped market bag inside. 0-0.3 s: she rests her weight on the handle. 0.3-1.3 s: the cart rolls 40 cm away; a beat late, her arms and trunk are pulled after it. 0.8-2.2 s: short quick steps, she catches up and stops the cart. 2.2-4 s: she stands steady, mouth closed, breathes out and looks down the street on the viewer's left. Sound: small wheels on concrete, quiet street. No speech, no music, no captions.
 
-**Escena 2.** Same style and still camera. @Image1 is the opening frame. @Video1 gives only timing and body positions. @Image2 and @Image3 are the cane stool: three silver legs, black triangular fabric seat, one black handle, one black ring where the legs cross. A 46-year-old woman in an olive T-shirt holds the folded cane by its handle, its tips on the ground. 0-1.4 s: with her other hand she pulls the legs apart; they turn around the ring and the black seat stretches flat. 1.4-2.2 s: she sets the three grey rubber tips on the ground and presses the seat once with her palm. 2.2-4 s: she keeps one hand on the handle and looks at the seat. The whole cane stool stays in frame. Sound: metal click, rubber on concrete. No speech, no music, no captions.
+**Escena 2.** Same style and still camera. @Image1 is the opening frame. @Video1 gives only timing and body positions; ignore its 3D look. @Image2 and @Image3 are the cane stool: three silver legs, black triangular fabric seat, one black handle, one black ring where the legs cross. A 46-year-old woman in an olive T-shirt holds the folded cane by its handle, its tips on the ground. Behind her on the viewer's left, her 72-year-old mother stands with the shopping cart, watching the cane. 0.3-1.5 s: with her other hand she pulls one leg outward; the three legs turn around the ring, the handle tilts to the viewer's left and the black seat stretches open; her knees and hips bend. 1.5-2.5 s: she presses the seat twice with her palm. 2.5-4 s: she stands up, one hand still on the handle, and turns to her mother with a small smile. The whole cane stool stays in frame. Sound: metal click, rubber on concrete. No speech, no music, no captions.
 
-**Escena 3.** Same style and still camera. @Image1 is the opening frame. @Video1 gives only timing and body positions. @Image2 and @Image3 are the cane stool; it stays exactly the same. The 72-year-old woman stands astride the open stool, right hand on the handle in front of her, left hand on her thigh. 0-1.7 s: she leans forward and sits down at a calm, normal pace; the fabric sinks a little. 1.7-2.4 s: she straightens and breathes out. 2.4-4 s: she lifts her face to her daughter, off frame on the viewer's left, and a small smile grows. Sound: fabric, one soft creak, quiet street. No speech, no music, no captions.
+**Escena 3.** Same style and still camera. @Image1 is the opening frame. @Video1 gives only timing and body positions; ignore its 3D look. @Image2 and @Image3 are the cane stool; it stays exactly the same. The 72-year-old woman stands astride the open stool, right hand on the handle in front of her, left hand on her thigh. 0-1.7 s: she leans forward and sits down at a calm, normal pace; the fabric sinks a little. 1.7-2.4 s: she straightens and breathes out. 2.4-4 s: she lifts her face to her daughter, off frame on the viewer's left, and a small smile grows. Sound: fabric, one soft creak, quiet street. No speech, no music, no captions.

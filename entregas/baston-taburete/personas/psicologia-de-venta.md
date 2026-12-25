@@ -1,0 +1,53 @@
+# Por qué compraría: investigación de psicología de venta (25 dic 2026)
+**[D]** = leído en la fuente original · **[S]** = visto solo en el resumen del buscador · **[I]** = deducción nuestra. Nada de esto prueba que un video vaya a vender: eso solo lo dicen nuestras visitas, comentarios y ventas.
+
+## 1. Lo que dicen los datos y qué cambia en el video
+| Hallazgo | Fuente | Qué hacemos |
+|---|---|---|
+| Lo que activa (asombro, ansiedad) se comparte más; la **tristeza sola, menos** | [D] Berger y Milkman, ~7.000 artículos de NYT | El susto del carrito va en el **primer segundo**; nada de mamá triste esperando |
+| La culpa persuade poco: g = 0,19 (26 estudios, 7.512 personas) | [D] Peng 2023 | Culpa **suave** y en segunda persona. Nada de «la tienes abandonada» |
+| Culpa fuerte de una marca puede dar enojo | [S] Turner; Pinto | Igual |
+| Enseñar el **uso** del producto: +175 % de conversión; llamada a la acción + precio: +87 % | [D] TikTok (dato suyo, correlación, método no publicado, y es de anuncios pagados) | Abrirlo y sentarse ocupan 6,3 de 9,25 s; cierre claro |
+| Propuesta en los primeros 3 s, gancho en los primeros 6 | [D] Guía de TikTok, jun 2025 | El bastón aparece en 2,9 s con un texto que dice qué es |
+| Imaginarse usando el producto sube la intención de compra; el efecto medio es pequeño | [D] Elder y Krishna 2012; [D] AMA 2023 | Mano y mango a la vista, listos para «agarrarlos» |
+| Ver el proceso, no solo el resultado, sube la intención de compra | [S] Ringler 2024 | Se ve cómo se abre, sin cortar |
+| La imagen social frena el uso de apoyos (457 encuestas) | [D] Taiwán 2020, PMC7763066 | Ella se sienta sola y con dignidad |
+| El estigma frena sobre todo en minorías; **los hispanos de EE. UU. prefieren ayuda humana**; ayudan los ejemplos positivos y los aparatos bonitos y asequibles | [D] PMC2768139 | La hija lo abre y se lo da: ayuda humana **más** producto |
+| 56 % de 391 personas observadas usaban apoyos que no parecen médicos | [D] PolyU 2024 (Hong Kong) | Se presenta como asiento para salir, no como aparato médico |
+| 48,4 % de 64 mayores chilenos: no le agrada usar bastón | [S] SciELO Chile 2017 (la fuente no abrió) | «Se abre y es un asiento», no «ya necesita bastón» |
+| Una de cada cinco personas adultas siente culpa hacia su madre (2.450, Países Bajos) | [S] The Gerontologist 2020 | Hay culpa, pero no en todas: el texto invita, no acusa |
+| Abandonan el carrito por costos extra 40 %, entrega lenta 20 %, no fiarse de dar la tarjeta 19 % (EE. UU.) | [D] Baymard 2026 | Se responde en la tienda y en los comentarios, no en el video |
+| Avisar de que es IA: resultados contradictorios | [S] varios, 2025-2026 | Etiqueta activada siempre; que se vea natural |
+
+**No encontrado:** ningún estudio sobre hijos que compran un bastón-asiento, ni cuántos mayores usan el carrito como apoyo a escondidas (hay relatos sueltos [S]; el estudio de Hong Kong **no** lo mide).
+
+**Comentarios reales de virales del mismo producto** (vidIQ, 23 dic): 6 de 14 y 6 de 12 preguntan dónde se compra o cuánto cuesta. Ninguna queja en esos. La gente ya quiere el objeto cuando lo entiende: el trabajo del video es que **se entienda rápido** y **saber dónde está**.
+
+## 2. Ponerse en su lugar [I]
+| Quién | Qué siente en el segundo 0 | Qué lo frena | Qué necesita ver |
+|---|---|---|---|
+| **Hija, 45-60 (paga)** | «Así se recarga mi mamá y nunca dice nada» | ¿La aguanta? ¿Es estafa? ¿Se va a ofender? | Que lo abre fácil, que queda firme y que su mamá lo usa contenta |
+| **Hijo, 45-60 (paga)** | No sabe qué regalar; quiere algo útil | «¿Y eso sirve o es un juguete?» | El mecanismo, claro y completo |
+| **Mamá, 72 (usa)** | «Yo no estoy tan mal» | Verse vieja o ser una carga | Que ella decide, se sienta sola y sigue el paseo |
+| **Pareja del mayor** | «Ya no caminamos como antes» | Precio, que pese | Salir los dos otra vez |
+| **Mayor que lo ve solo** | «Eso me serviría a mí» | Comprar por internet | Que se vea sencillo; preguntar por mensaje |
+| **Hermanos y nietos** | «Mándaselo a tu hermana» | Nada: es gratis compartir | Reconocer a su propia mamá en 1 segundo |
+| **Quien desliza** | Nada, está aburrido | Todo lo que parezca anuncio | Algo que se va a caer YA |
+| **Quien desconfía** | «Es IA», «es caro» | Producto raro, manos raras | Bastón idéntico al real, movimiento normal, dónde preguntar |
+
+## 3. Ángulos posibles, ordenados
+1. **Lo que mamá no dice** (este video): identificación + susto pequeño + alivio.
+2. **Vuelve a venir con nosotros**: el plan familiar que ya no hace por falta de asiento.
+3. **Una fila sin sillas**: trámite, farmacia, parada. Problema puro y rápido.
+4. **¿Eso es un bastón?**: curiosidad por el mecanismo; atrae a hijos varones.
+5. **Regalo que sí va a usar**: Día de la Madre, cumpleaños, viaje.
+6. **Los dos otra vez**: la pareja mayor.
+7. **Turista de museo o mercado**: para España y EE. UU.
+Descartados: miedo a caerse (prometería algo de salud), lástima, burla del mayor.
+
+## 4. Lo que el video NO puede resolver (va en tienda y comentarios)
+- ¿Aguanta? 150 kg según el fabricante · ¿Alto? asiento a 50 cm, alto para quien mide menos de 1,50 m · Precio 60 USD · Garantía 90 días · Plazos de envío por país.
+- **Comentario fijado para copiar:** «Es un bastón que se abre y es asiento. Soporta hasta 150 kg, según el fabricante. Cuesta 60 USD y tiene 90 días de garantía. ¿Para quién lo buscas? Te digo cuánto tarda en llegar a tu país.»
+
+## Fuentes
+Berger y Milkman https://ideas.repec.org/a/vrs/gfkmir/v5y2013i1p18-23n1004.html · Peng https://pmc.ncbi.nlm.nih.gov/articles/PMC10568480 · TikTok https://www.tiktok.com/business/library/TikTok_Works_Performance_Creative_1_Pager.pdf y https://ads.tiktok.com/help/article/creative-best-practices · Elder y Krishna https://ideas.repec.org/a/oup/jconrs/doi10.1086-661531.html · AMA https://www.ama.org/2023/08/15/marketers-want-consumers-to-imagine-using-a-product-but-how-well-does-this-actually-work/ · Taiwán https://pmc.ncbi.nlm.nih.gov/articles/PMC7763066/ · Estigma https://pmc.ncbi.nlm.nih.gov/articles/PMC2768139 · PolyU https://ira.lib.polyu.edu.hk/bitstream/10397/107586/1/Maximo_Stigma_Use_Umbrellas.pdf · Chile https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0717-95532017000300011 · Culpa y madre https://pubmed.ncbi.nlm.nih.gov/29917098/ · Baymard https://baymard.com/lists/cart-abandonment-rate
