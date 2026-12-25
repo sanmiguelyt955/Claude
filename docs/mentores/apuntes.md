@@ -1,0 +1,24 @@
+# Apuntes de los mentores de la formación (Javi, Amir, Juanma)
+Leídos por transcripción automática de YouTube (tiene errores de palabras). **No se vieron las imágenes.** Son consejos de vendedores de una formación: ideas para probar, no pruebas. Lo que está en *cursiva* es nuestro comentario.
+
+## Los dos que mandó Sanmi
+**JaviEcom, «Así hago cualquier producto ganador» (JRP9ssTY4dA).** Antes de web y videos, investigación en 4 pasos: 0) mercado y problema; 1) **nivel de conciencia** del cliente (5 niveles, de no saber que tiene el problema a solo faltarle el empujón); 2) **dolor más fuerte**; 3) **mecanismo**: qué hace distinto al producto; 4) **qué ya probó y le falló**, y qué le impide comprar. Los 4 informes van a un proyecto de Claude que escribe web y guiones. Insiste en leerlos y pensar: ChatGPT le confundió una botella con una olla en pleno video.
+**Amir, «Así descubro qué quiere mi cliente» (VE88h_NAs1g).** Seis pasos: conciencia del mercado, competidores (brechas), psicográfico (deseos, dolores, lenguaje), documento unificado, mecanismo único y ranking. Tres capas de dolor: **físico, emocional e identitario**; el identitario es el más fuerte. Usar las **palabras del cliente** en web y videos.
+
+## Primer grupo
+**Juanma, videos que parecen IA (T07077o00Eg).** La **imagen de partida es la base del realismo**. Escribir «hiperrealista» no sirve: hace falta contexto y parámetros. Mockup en varios ángulos -> foto real con luz y encuadre que gusten -> cambiar persona, objeto y decoración manteniendo la **misma luz y perspectiva** -> video. *Coincide con nuestro método. Ojo: usa fotos ajenas de Pinterest; nosotros, solo fotos libres (Poly Haven) o propias.*
+**Juanma, vender cualquier producto (92wvygCLK-k).** Manda el ángulo, no el producto. Todo el fondo habla del cliente (camión en gorra, manta, pared y alfombra). Gancho escrito que llama a alguien («Padres de bebés, esto es para ti»). Enseñar a la IA con ejemplos de entrada y salida.
+**Amir, por qué no se viralizan (PlfG-YgmagE).** La acción ya empezada en el primer cuadro; cero microsegundos de relleno; texto, corte y golpe de la canción cambian **a la vez**; zoom suave; un producto visto no está saturado, se satura el contenido.
+**Amir, ganchos con IA (-sTMgx1rUg4).** Problema o casi-accidente de 2-3 s y luego la solución. Imagen de inicio e imagen final para controlar la acción.
+**Amir, proceso completo (QI4PcaL_cXQ).** Cambiar cliente ideal o enfoque del mismo producto. «Comenta X si quieres uno». Tener web antes de 10-20 mil visitas. Publicar en las 4 redes.
+**Amir, Opus y Muse (awD8uLlxZ1I).** Replica **sus propios virales** con Muse: video + foto de referencia + «cambia esto, cambia un poco el fondo, quita textos, misma estructura». Dice que le salió bien. *Contradice nuestra prueba del 23 dic (devolvió casi el mismo video). Él usa otra plataforma (la transcripción la nombra mal). Repetir la prueba cuando toque hacer pilares.*
+
+## Segundo grupo
+**Juanma, crear virales desde cero (SsbsTnDJAVs).** Dos preguntas antes del guion: ¿quién es mi cliente?, ¿qué emoción quiero dar? De ahí salen fondo, persona, objetos, voz y gancho. Prompt con contexto, luz, cámara y escena por segundos; celular normal, sin fondo desenfocado, luz natural. Con foto de referencia real mejora mucho. Prueba a 480p. *Elogia que la mano tiemble; Sanmi pidió cámara fija: manda Sanmi.*
+**Juanma, nunca quedarse sin ideas (L_jJ3ivApwo).** Lo que se agota es el ángulo, no el producto. Ficha por ángulo: cliente + 2 ganchos + música + fondo + foto + video. Ejemplos: regalo de hija a padre, de nieto a abuelo, mudanza.
+**Amir, Muse Video 2 (EAKJCF4pUTk).** Persona, producto y prompt por escenas. La primera caída del perro salió falsa y la repitió describiendo mejor el movimiento. Se puede corregir solo el gancho.
+**Amir, Blender + IA (2Cun6eu7AP4).** Borrador 3D con siluetas para fijar cámara y ángulos, y luego video con fotos de referencia. *Es la misma idea que nuestro 3D. Él lo usa para mover la cámara; dice que un plano muy quieto aburre. Con cámara fija, el ritmo nos lo tienen que dar los cortes y los cambios de ángulo.*
+**Amir, 0 a 22K (x_xnXMWwWJw).** Buscar también en Facebook. Mirar 3-5 cuentas del producto. Error típico: replicar sin pensar y no corregir según visitas. Un mismo concepto con 100-1.000 visitas repetidas: cambiar de concepto. *Las ganancias que enseña no las comprobamos.*
+**Javi, ganchos (3rjKHWpquYk).** Casi todo el esfuerzo a los primeros 3-5 s; el gancho debe mostrar el problema de ese cliente. *Su ejemplo asusta con que el pan enferma a la familia: no copiar, es miedo sin prueba.*
+
+**Ojo con los «regalos por 1 €»** (Juanma y Amir): piden abrir otra tienda Shopify con tarjeta; a los 3 días cobra 1 €. Amir dice que es una colaboración con Shopify. No hace falta: el método se puede armar aquí.
