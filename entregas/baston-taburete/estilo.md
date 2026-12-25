@@ -5,7 +5,7 @@ Referencia: @gramstep.store DhUIJr1pSXX (hija y mama mayor). Medido con `medir_e
 |---|---|---|---|
 | Duracion | 11,1 s | 4 s (una escena) | 11-13 s |
 | Planos | 3 (3,2 / 2,0 / 6,0 s) | 1 | 3 escenas; cortes cada 2-3 s |
-| Camara | mediana 11 % del ancho/s, picos de 62 % al reaccionar | mediana 15 %, picos de 20 % | quieta-temblorosa 10-15 %, UN tiron de 40-60 % en el susto |
+| Camara | mediana 11 % del ancho/s, picos de 62 % al reaccionar | mediana 15 %, picos de 20 % | **fija, 0 %** (Sanmi, 25 dic 2026); el ritmo sale de los cortes |
 | Saturacion | 34 % | 12 % (muy apagado) | 28-35 % |
 | Casi negro | 15 % | 3 % (sin sombras) | 10-15 % |
 | Quemado (blanco) | 5 % | 0,6 % | 3-5 % |

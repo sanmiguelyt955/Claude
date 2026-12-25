@@ -32,10 +32,12 @@ Medias de la tabla de población de `parametric-human` (estatura e IMC medidos p
 |---|---|---|---|---|---|
 | Caminar a su ritmo | 1,3 m/s | 0,87-1,13 m/s | [S] Bohannon 2011: mujeres de 70-79, 1,13; [D] librería: mexicana, 0,87 | sin paseo | 0,85-1,0 m/s |
 | Mover el brazo | base | 20-70 % más lento según la tarea; menos velocidad máxima y frenado más largo | [S] enciclopedia de desempeño motor | **mano a 1,6 m/s** | máximo 0,8 m/s; alcanzar algo, 1,2-1,5 s |
-| Sentarse | 2,3 s | más lento | [D] valor de la librería para un adulto; [S] los mayores tardan más y varían más | **unos 1,3 s** | 2,8-3,2 s |
+| Sentarse | 2,3 s | más lento | [D] valor de la librería para un adulto; [S] los mayores tardan más y varían más | unos 1,3 s | **1,5-1,8 s** (corregido 25 dic; ver nota) |
 | Reaccionar | base | 30-60 % más lento | [S] National Research Council | 0,15 s | 0,3-0,4 s |
 | Casi caerse | un paso largo | varios pasos cortos, tronco más inclinado | [S] estudios de recuperación del equilibrio | dos pasos largos | 3 pasos cortos |
 Los máximos de la columna «Regla» son una decisión nuestra a partir de esos datos, no una medida.
+
+**Nota sobre sentarse:** pusimos 3 s y Sanmi lo vio demasiado lento; tenia razon. **[D]** Bohannon 2006 (pubmed 17037663): a los 70-79 anos, sentarse y levantarse 5 veces lleva unos 12,6 s como limite de lo normal, o sea 2,5 s por levantarse Y sentarse juntos, yendo deprisa. Sentarse solo, sin prisa: 1,5-1,8 s (estimacion nuestra).
 
 **Efecto en el guion:** en 8 segundos ya no caben tres acciones. Con tiempos reales: recargarse y perder el equilibrio 4 s, abrir 4 s, sentarse y descansar 4 s. Son **3 escenas de 4 s**, como ya decía la regla del 24 de diciembre.
 
