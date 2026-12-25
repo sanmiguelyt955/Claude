@@ -1,0 +1,8 @@
+# Prueba PAS «La fila» (25 dic 2026)
+8 s, sin hablar. Problema 0-2: mama cansada en una fila sin asientos, se sienta en un cajon. Agitacion 2-4: el cajon se voltea y su hija la sostiene; no toca el suelo. Solucion 4-8: la hija abre el baston (4-6) y la mama se sienta con el mango delante (6-8).
+Objetivo: saber si Muse sigue el video 3D sin copiar su aspecto. Si no funciona, se vuelve a fotos y prompt (decidido por Sanmi).
+
+- `borrador-fila.mp4`: video 3D (`@Video1`). `cuadro-inicio.png`: composicion para la foto. `foto.txt`: prompt de la foto. `prompt.txt`: prompt de Muse, modo `referencia`.
+- Textos (en edicion): «¿Tu mamá ya no aguanta las filas?» 0-2 · «Y no hay dónde sentarse» 2-4 · «Es bastón y también asiento» 4-6 · «Comenta BASTÓN» 6-8.
+- Costo: foto 0,085 + video 0,96; hasta 0,96 mas si APIMART cobra los segundos del video 3D. Total 1,045 a 2,005.
+- Repetir: `python escena_fila.py` y `DIRB=<esta carpeta> TRES=<three 0.180.0> node ../grabar.js <salida>`.
