@@ -31,18 +31,19 @@ def cam(t,obj,az,dist,alt,fov):
     p=np.array([obj[0]*0+dist*cos(az),dist*sin(az),alt])+.012*np.array([n(0,1,2),n(3,4,5),n(6,7,8)])
     return dict(p=p,o=obj+.02*np.array([n(1,5,2),n(2,0,7),n(4,8,3)]),giro=rad(-2.2)+rad(.7)*n(5,2,1),fov=fov)
 AZ=rad(-124)
+ABRE=(.9,1.8);SUELTA=(1.02,1.5);ATRAS=0.   # la fila usa otros tiempos
 def cuadro(t):
     if t<4.0:   # ESCENA A: abrirlo
-        th=TH*ss(t,.9,1.8)**.9;al=TH*ss(t,1.45,2.6)
+        th=TH*ss(t,*ABRE)**.9;al=TH*ss(t,1.45,2.6)
         hub=claves(t,[(0,(.20,.15)),(.7,(.10,.04)),(1.3,(-.02,.02)),(2.6,(0,0))])
         alza=.27*ss(t,.15,.75)*(1-ss(t,1.8,2.6))
         P,M,h=pose(th,al,hub,alza);agar=punto(P[0],LARGO-.012)
-        hip=claves(t,[(0,(.60,0,.875)),(1.8,(.60,0,.87)),(2.6,(.60,0,.79)),(3.1,(.56,0,.735)),(4,(.56,0,.735))]);incl=float(claves(t,[(0,[rad(4)]),(.7,[rad(14)]),(1.7,[rad(24)]),(2.6,[rad(46)]),(3.1,[rad(60)]),(4,[rad(56)])])[0])
+        hip=claves(t,[(0,(.60,0,.875)),(1.8,(.60,0,.87)),(2.6,(.60,0,.79)),(3.1,(.56,0,.735)),(4,(.56,0,.735))]);hip=hip+np.array([ATRAS*.4,0,0]);incl=float(claves(t,[(0,[rad(4)]),(.7,[rad(14)]),(1.7,[rad(24)]),(2.6,[rad(46)]),(3.1,[rad(60)]),(4,[rad(56)])])[0])
         e2=punto(P[2],ESQ)+np.array([0,-.01,.02]);reposo=np.array([.50,-.27,.83]);aire=np.array([.26,-.24,.88])
         cen=np.array([.045,0,.525-.018*np.sin(np.pi*ss(t,3.2,3.75))])
-        iz=mix(reposo,e2,ss(t,.35,.88));iz=mix(iz,aire,ss(t,1.02,1.5));iz=mix(iz,cen+np.array([.05,-.02,.05]),ss(t,2.55,3.15))
+        iz=mix(reposo,e2,ss(t,.35,.88));iz=mix(iz,aire,ss(t,*SUELTA));iz=mix(iz,cen+np.array([.05,-.02,.05]),ss(t,2.55,3.15))
         de=agar+np.array([.03,.03,.035])
-        J,fal=cuerpo(hip,np.pi,incl,[(.56,.13,0),(.53,-.14,0)],[de,iz],mix(agar,h+np.array([0,0,.25]),ss(t,.3,.9)),np.array([.5,0,-.2]))
+        J,fal=cuerpo(hip,np.pi,incl,[(.56+ATRAS,.15,0),(.53+ATRAS,-.17,0)],[de,iz],mix(agar,h+np.array([0,0,.25]),ss(t,.3,.9)),np.array([.5,0,-.2]))
         dedos=[agar+np.array([0,.02,.012]),mix(iz+np.array([-.05,.01,-.05]),cen,ss(t,2.6,3.15))]
         peso=.25*np.sin(np.pi*ss(t,3.2,3.75))
         obj=mix((.36,0,.93),(.20,0,.62),ss(t,1.0,1.9));c=cam(t,obj,AZ,1.95,1.42,47)
