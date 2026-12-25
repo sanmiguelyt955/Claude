@@ -18,7 +18,13 @@
 - Mira **todos los cuadros (30 fps)** y escucha **cada segundo (1000 ms)**: hojas de cambios con MM:SS, volumen por segundo y transcripción.
 - Lee las hojas y amplía los cuadros clave a tamaño completo.
 - Separa lo que se ve, lo que se dice y lo que suena. YouTube: jerarquía de la skill, sin saltarse bloqueos.
-- Para buscar herramientas nuevas usa los Sommeliers (RepoSommelier, MCPSommelier, SkillSommelier) antes de inventar.
+- Para buscar herramientas nuevas: ver «Buscar en los Sommeliers y en todo internet».
+
+## Buscar en los Sommeliers y en TODO internet, siempre (Sanmi, 25 dic 2026)
+
+- Cuando haga falta hacer, buscar o saber algo para lo que se esta trabajando, buscar en los dos sitios: los tres Sommeliers (RepoSommelier, MCPSommelier, SkillSommelier; `--no-judge`, sin Gemini) **y todo internet** (webs oficiales, documentacion, blogs, foros, videos, bibliotecas de recursos). «Usa los repos» significa las dos cosas.
+- Abrir la fuente original antes de recomendar (licencia, uso comercial, precio, fecha) y separar lo comprobado de lo que dice un vendedor. No instalar codigo desconocido sin revisarlo y sin su si.
+- Guardar lo encontrado en `docs/kits/` y en Obsidian. En preguntas simples no hace falta buscar.
 
 ## Cómo pensar (pedido de Sanmi)
 
