@@ -40,3 +40,11 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Correos (E5AJDDw8LPg).** Recordatorio a quien dejó el pago a medias (3, 12 y 24 h). Dice recuperar 10-15 %. Recomienda una app suya de confianza; *antes, mirar el aviso que ya trae Shopify. Los descuentos crecientes enseñan a esperar.*
 
 **No comprobado:** facturación, porcentajes y casos de éxito que enseña. Vende la formación.
+
+# Investigación del cliente (cuarto grupo)
+**Javi, lo que nadie cuenta (9ya-Y0YZnko).** Se copia la forma y no el porqué. Ángulo, persona y concepto por separado; cambiar primero el concepto. Ejemplo: una marca de zapatos vende el mismo par por miedo a caer, salud del pie o bienestar. *El ángulo del miedo a caer no nos sirve: sería promesa.*
+**Javi, skills (YsSb2BjIClk).** Tres pasos tras la investigación: mecanismo, ángulos y ganchos. Los ángulos nuevos, cuando ya vendes. Admite que no lee lo que le da la IA. *Eso no se copia.*
+**Javi, curso de Claude (zLMzoJubSpo).** Un proyecto por tienda con sus archivos; una skill por cada proceso que salga bien. *Ya lo tenemos con el repo y Obsidian.*
+**Javi, anuncios (C5eP60CZfhg).** Ver 30 anuncios ganadores al día; un anuncio activo 30-60 días suele ser rentable. Lo importante es el texto que vende, no el formato.
+**Marc, neuromarketing (N5RkoooUp6A).** Colores, música según la emoción, historias cortas y un elemento visual raro en los primeros segundos. *Video antiguo y sin estudios citados.*
+**Amir, mismo producto, otros nichos (7aFtamxLJzQ).** Una tienda = un nicho; mezclar varios confunde.
