@@ -1,0 +1,8 @@
+('A', 'cad') holgura cm 12.4 en 3.17 pata 0
+('A', 'rod') holgura cm 17.0 en 3.12 pata 0
+('A', 'tob') holgura cm 15.3 en 0.0 pata 1
+('B', 'cad') holgura cm 4.5 en 4.0 pata 0
+('B', 'rod') holgura cm 18.7 en 5.5 pata 1
+('B', 'tob') holgura cm 19.6 en 5.5 pata 1
+puntas {0: [np.float64(0.0), np.float64(0.0), np.float64(0.0)], 1: [np.float64(27.0), np.float64(27.1), np.float64(27.0)], 2: [np.float64(22.8), np.float64(32.2), np.float64(31.3)], 2.7: [np.float64(0.0), np.float64(0.0), np.float64(0.0)], 5: [np.float64(0.0), np.float64(0.0), np.float64(0.0)]} | brazo estirado de mas cm: 9.8
+mango: altura cerrada/abierta 86.0 69.0
