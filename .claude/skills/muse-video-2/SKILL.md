@@ -65,8 +65,8 @@ El modelo es del 16 dic 2026: comparaciones y precios envejecen rápido. Si pas�
 Quita los bloques que no apliquen. Un video sin personas no lleva el 4; uno mudo lleva «no speech».
 
 ## Reglas que más pesan
-0. **Un video = una sola generación de 14-15 s, lista para subir, y máximo 1,8 créditos** (Sanmi, 23 dic 2026). Muse cobra 0,12 créditos por segundo. Antes, un guion con tabla de tiempos: cada escena de 2 a 4 s con una acción que empieza en su primer cuadro y termina justo en el corte. Pide `hard cut` entre escenas y suma los tiempos. Nada de risas ni pausas de más de 1,5 s. La última escena termina en acción.
-0b. **Deja aire para el texto:** cabezas por debajo del 25 % superior del cuadro en todas las escenas (`clear headroom above everyone, heads below the top quarter of the frame`). En el Video 1 no lo hicimos y hubo que bajar la imagen en tres escenas. Antes del prompt, el guion ya trae los 6 pilares, los textos, la canción y su segundo fuerte (modelo: `entregas/baston-taburete/video2-guion.md`). No escribas «room for text»: lo dibuja.
+0. **Un video = 3 escenas de 4 s, cada una con su foto** (Sanmi, 24 dic 2026), montadas en 5 o 6 clips de 1 a 2,5 s. 1,695 créditos; tope 1,8. Muse cobra 0,12 por segundo. Antes, guion con tabla de tiempos y prueba muda. Si una escena falla, se repite solo esa.
+0b. **El texto no tapa ni la cara ni el bastón.** Va arriba y centrado; con cámara en mano puede quedar sobre ropa o fondo. Se planea en el guion.
 1. **Unos 10 s por clip.** Meta lo da como punto óptimo. Desde unos 20 s puede meter cortes: escribe `one continuous shot, no cuts`. Para algo largo, varios clips unidos en edición.
 2. **Una acción por tramo.** Si hay demasiado para la duración, la atropella o se la salta.
 3. **Unas 2 palabras de diálogo por segundo**, cada frase entre comillas, una vez, con quién la dice. `Say each quoted line just once, in order.` Deja sin palabras el último segundo.
@@ -97,7 +97,6 @@ Con varias frases, repite el bloque en cada tramo: quién habla y quién calla. 
 **Video de un tirón con cuatro escenas (probado, 23 dic 2026: funcionó a la primera):** 14 s, `four shots joined by three hard cuts`, cada escena con su lugar, acción y quién habla. Los cortes salen hasta 0,8 s más tarde de lo pedido: pon los textos y la canción midiendo los cortes reales.
 Fallos vistos y su candado (sin probar todavía):
 ```
-In the shot where the cane opens, the camera keeps the same distance: both full heads stay in frame.
 Count the legs on the floor in every shot: exactly three silver legs.
 When he sits, the long silver tube with the black handle still rises beside his hip, visible above the seat.
 ```
@@ -143,8 +142,6 @@ keeps one single color along its whole length, above and below the joint, from f
 - **Claves y tokens** nunca en el repo, en notas ni en el chat.
 
 ### Candados aprendidos en el Video 3 (23 dic 2026)
-- **La escena donde se abre el bastón se acerca sola y corta cabezas** (Videos 2 y 3): decir solo «full heads» no bastó. Probar `wide static shot from 4 meters, both women visible from head to shoes, the camera does not move or zoom`.
-- **La escena sentada también se acerca** (Sanmi lo marcó en el Video 01: a la hija se le cortó la cabeza): repetir en CADA escena, no solo en la de abrir, `wide static shot from 4 meters, both people visible from head to shoes, the camera does not move or zoom`.
 - **Al terminar la frase miran a la cámara:** añadir `they never look at the camera` y acabar la escena justo tras la frase.
 - **Puestos del fondo sin letreros:** `plain stands with no signs` (salieron palabras inventadas).
 - **Las caídas salen en cámara lenta** (lo notó Sanmi): describir la física en el prompt: `real-time gravity, no slow motion: the leg snaps, she loses balance and drops in a third of a second, arms fly out, her body bounces slightly on impact, the plastic pieces skid away`. Lo mismo con peso, líquidos, telas o viento. Acelerar el tramo al editar se probó y se nota: no usarlo.
@@ -155,16 +152,15 @@ keeps one single color along its whole length, above and below the joint, from f
 - Si sale, no hace falta repetir: se borra en edición siguiendo el movimiento de cámara (`entregas/baston-taburete/video4/quitar_baston_repetido.py` y `video6/quitar_cuarta_pata.py`, modelo LaMa en ONNX).
 - **No difuminar caras del fondo en la foto de inicio:** Muse copia el borrón. Recortar o repetir la foto.
 - **Funciona:** `Real-time speed and real gravity` + describir rebotes y rodado: postes, naranjas y agua cayeron creíbles a la primera.
-- `wide static shot from 4 meters... head to shoes` mantuvo los cuerpos completos al abrir el bastón.
 
 ## Candados del 23 dic 2026 (rechazo de los videos 04 a 06)
 - **Voz a tiempo:** `At 0.5s he starts to lose his balance; from 0.6s to 1.5s, while he is still falling and before anyone touches him, the son shouts: "…". The son's hand reaches his arm only at 1.6s.` Frase de 2 o 3 palabras.
 - **Agua u otro cambio gradual:** `The fountain is already running low from the first frame; the water rises little by little during two full seconds.` No usar `suddenly shoots up`.
-- **Producto protagonista:** visible en cada escena, entero y sin que lo tape nadie; abrirlo dura unos 3,5 s.
+- **Producto protagonista:** aparece a más tardar en el segundo 4; mientras se abre o se usa, entero y sin que lo tape nadie. Si abrirlo tarda, se recorta en el montaje.
 - **Fondo y bordes nítidos** en la foto de arranque: ampliar las cuatro orillas antes de animarla.
 
 ## Candados del 24 dic 2026 (pilares del video 01)
-- **Funciona a la primera:** tubos plateados, mango delante entre las rodillas, grito durante la caida (`From 0.6s to 1.4s, while still falling`), y cuerpos completos en 2 de 3 tomas con el parrafo `Framing of EVERY shot`.
+- **(Estilo anterior, de cuerpo entero: no usar su encuadre)** Funcionaron: tubos plateados, mango delante entre las rodillas, grito durante la caida (`From 0.6s to 1.4s, while still falling`), y cuerpos completos en 2 de 3 tomas con el parrafo `Framing of EVERY shot`.
 - **Segundo mango al abrirlo** (toma «persona»): anadir `only one tube has a handle; the other two tubes end at the seat corners and never rise above the fabric; one hand holds the T handle, the other hand holds a corner of the black seat`.
 - **La camara se acerco y corto a la hija** (toma «texto», foto con las personas lejos): usar fotos donde ya ocupen casi toda la altura, para que el modelo no tenga que acercarse.
 - **Los restos de la silla salieron como tubos metalicos:** `the broken pieces are flat white plastic`.
@@ -173,7 +169,7 @@ keeps one single color along its whole length, above and below the joint, from f
 ## Rehacer una escena suelta (24 dic 2026): lo que funciono y lo que no
 - **Funciono:** arrancar con un cuadro de la propia toma (`It starts exactly on @Image1 and continues it`), 4 s, una sola toma. Mismas personas, lugar y baston. 0,48 creditos. Prompt: `entregas/baston-taburete/pilares01/rehacer_escenas.py`.
 - **Fallo:** `@Image1 is only a reference... the video does not start on it`. Muse ignoro las fotos: otras personas, otro baston, letreros. **Siempre arrancar exactamente en @Image1**, y una escena por generacion si cada una necesita su encuadre.
-- **De la skill workflowoe, sirve con Muse:** SIZE-LOCK con medidas reales (86 cm cerrado, 69 abierto, asiento 50 x 32), PLACEMENT-LOCK, no modificar el producto dicho tres veces, REAL CAMERA LOOK y audio del telefono. **No se aplica** «la cara a un tercio del alto»: manda la regla de Sanmi de cuerpos completos.
+- **De la skill workflowoe, sirve con Muse:** SIZE-LOCK con medidas reales (86 cm cerrado, 69 abierto, asiento 50 x 32), PLACEMENT-LOCK, no modificar el producto dicho tres veces, REAL CAMERA LOOK y audio del telefono. Encuadre: cámara en mano y cerca (ver «Estilo celular en mano»).
 - **Grito a destiempo:** ver cuando abre la boca y mover solo la voz al montar (`voz_persona.py`). El primer arreglo quedo medio segundo antes de tiempo y se entrego sin medir: ver abajo.
 
 ## Fallos que vio Sanmi (24 dic 2026): comprobar SIEMPRE antes de entregar
@@ -181,11 +177,11 @@ keeps one single color along its whole length, above and below the joint, from f
 - **Una silla de plastico se rompe asi:** una pata se dobla hacia fuera, el asiento baja y se inclina, la persona cae sentada y la silla queda casi entera debajo; 2 o 3 trozos pequenos junto a ella. Mal: que se desintegre, que las piezas salgan volando o que se rompa sin peso encima (feria de noche).
 - **Contar tubos al abrir el baston:** solo el del mango sobresale por encima del asiento. Otro tubo asomando = descartar.
 - Mirar el gancho a 24 cuadros/s completos, no solo la hoja resumen.
-- **Labios sincronizados (Sanmi, 24 dic 2026):** nunca mover la voz al montar. Bloque LIP SYNC en el prompt: quien habla, cara a tres cuartos y boca despejada, segundo exacto en que se abren los labios y empieza la voz, forma de la boca por silaba, boca cerrada antes y despues. Modelo: `entregas/baston-taburete/pilares01/rehacer_v2.py`.
+- **Labios sincronizados, SOLO si alguien habla en cámara (por defecto nadie habla):** nunca mover la voz al montar. Bloque LIP SYNC en el prompt: quien habla, cara a tres cuartos y boca despejada, segundo exacto en que se abren los labios y empieza la voz, forma de la boca por silaba, boca cerrada antes y despues. Modelo: `entregas/baston-taburete/pilares01/rehacer_v2.py`.
 - **Mirada + labios:** no pedir «cara hacia la camara» para que se vea la boca: Muse hace que griten MIRANDO a camara (24 dic). Pedir perfil de tres cuartos, el mismo angulo de @Image1, ojos fijos en quien se cae. Gente del fondo: «the same people, solid, same spot from first to last frame»; en una toma un nino se desvanecio.
 - **Caida con mirada correcta (24 dic):** el bloque GAZE de `rehacer_v2.py` funciono en 2 de 2 tomas. El segundo del grito fallo en 1 de 2 (salio 1,1 s tarde). Salida gratis: cortar antes del grito y quedarse con el susto, que si cae a tiempo.
 
-## Estilo celular en mano (25 dic 2026)
+## Estilo celular en mano (24 dic 2026): ES EL ESTILO POR DEFECTO, manda sobre cualquier encuadre anterior
 - **Funciono a la primera:** bloque CAMERA de `entregas/baston-taburete/estilo-celular/generar.py` (familiar grabando a 2 m, temblor constante, la camara reacciona tarde y baja a las manos, puede cortar la cabeza, nunca el producto).
 - **El mango salta de lado al abrir** si en la foto de arranque esta en el lado contrario que en el mockup. Foto y mockup con el mango en el MISMO lado del cuadro.
 - **Rasgos:** «medium olive skin» no basto y salieron facciones de Asia oriental. Describir ojos, cejas, nariz y pelo de una persona latina.
