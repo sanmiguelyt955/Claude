@@ -17,7 +17,10 @@ Brazo izquierdo: le faltan hasta 9,8 cm para llegar a la lona hacia el segundo 1
 - Al abrirse, el mango baja de 86 a 69 cm y se inclina unos 37 grados.
 - Sentarse es otra escena: para tener el mango delante hay que rodear el baston; se resuelve con un corte.
 
-## Como pasa a video real (sin probar)
+## Como pasa a video real: CAMBIO del 25 dic (sin probar)
+Sanmi pidio que Muse reciba el video 3D. El modo `referencia` acepta video y fotos juntos (validado gratis): `@Video1` = movimiento y camara, `@Image1` = foto realista, `@Image2` y `@Image3` = producto. Un MP4 por escena, de 4 s. Lo de abajo, sin mandar el MP4, queda de reserva.
+
+### Reserva: solo foto y prompt
 1. `fotos/cuadro-inicio-abrir.png` + mockup y hoja de planos -> foto realista con la misma composicion (0,085).
 2. Esa foto es el primer cuadro en Muse, modo `mixto` (4 s = 0,48).
 3. Los tiempos y la camara van escritos en el prompt.
