@@ -600,3 +600,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 26 (1 video: resto026)
 **Anuncios «nativos» en Meta (ASlDvksAD14, Javi).** Foto corriente + texto largo (1.000+ palabras) en Facebook para mayores de 35: gancho, autoridad, producto, qué lo diferencia, dudas, conclusión y llamada suave; 1 campaña con presupuesto de campaña, 1 conjunto, 5 anuncios. Es publicidad de pago. ***No copiar: perfiles de personas inventadas, veterinario o experto que no existe, historia «me funcionó» falsa ni foto copiada de otra marca; son engaño y Meta puede cerrar la cuenta. Sí sirve la estructura contada como la marca, con datos ciertos.***
+
+# Marc Verdú, resto 27 (1 video: resto027)
+**Guía para principiantes (gcDEzTnsaD4).** Un producto o un problema por cuenta; 3 videos al día durante 2 semanas probando versiones distintas; repetir la que funcione; el mismo video en las 4 redes; orgánico antes que anuncios. Márgenes que da (20-60 %) sin comprobar. ***Coincide con lo nuestro: 3 al día y pilares.***
