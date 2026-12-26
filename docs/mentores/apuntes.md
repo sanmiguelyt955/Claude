@@ -698,3 +698,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Anuncios nativos (McpVGmtiKvU).** Foto + texto largo en Facebook pagado; en México vendió un producto de 40 $ a mayores de 55 (~18.650 $ en el mes según él). Su modelo usa historias en primera persona de «doctor» o «maestra»: ***no, es testimonio falso.*** ***Útil: el comprador mayor está en Facebook y lee texto largo; se puede probar una descripción larga y cierta.***
 **Dos amigos, ~100.000 $ (dpKr4AiVMKs).** Una cuenta con millones de visitas vendió cero; 2 videos al día sin fallar.
 **Fórmula de Hormozi (00OxOSz1GU4).** Resultado deseado y prueba de que se logra, arriba; tiempo y esfuerzo, abajo; garantía. ***Para Nitorelo: papá se sienta cuando quiere, sin buscar silla, prueba con la muestra real y garantía de 90 días; sin urgencia ni escasez falsas.***
+
+# Marc Verdú, resto 51 (1 video: resto051)
+**Dos hermanos en Valencia (fphodfOslkY).** ~100.000 € en orgánico (beneficio ~50 %) y ~30.000 € con anuncios (10-20 %), según ellos; el mismo video orgánico se usa como anuncio y luego se hacen variaciones; un mercado por cuenta. Grabaron gente dormida sin permiso: ***no.***
