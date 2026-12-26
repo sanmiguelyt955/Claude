@@ -1231,3 +1231,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Menor inversión (StBmSLxISQQ).** Unos 40 (producto, Shopify 1, dominio 14, reseñas 10); trucos con cuentas nuevas para el descuento de bienvenida y devolver tras grabar, que él mismo llama poco éticos (*no copiar*); Linktree si no hay dominio.
 **Familia que no apoya (G7qOx0oP1q4).** Motivación.
 ***Nitorelo: segunda confirmación del Año Nuevo chino (principios de febrero de 2027): preguntar fechas al proveedor y ajustar el plazo publicado.***
+
+# Marc Verdú, resto 157 (3 videos: resto157)
+**Progreso invisible, hablar sin saber, la suerte (0G7VeedEJOI, ra-mYjdD7U0, Sb66Mlb6L9I).** Motivación: pasar meses sin resultados es normal; hablar con datos.

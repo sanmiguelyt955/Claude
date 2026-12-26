@@ -644,13 +644,13 @@
 - [x] StBmSLxISQQ · 15 min · 10000 visitas · How to Do Dropshipping with the Lowest Possible Investment
 - [x] G7qOx0oP1q4 · 42 min · 8100 visitas · If your family doesn't support you, it's your problem | #6 Speaking frankly and simply, the podcast
 - [x] 5UOmILfe35k · 14 min · 15000 visitas · My Student Made €10,000 in 10 Days with Organic Dropshipping
-- [ ] 0G7VeedEJOI · 26 min · 9200 visitas · Invisible Progress Can Be Your Greatest Enemy | #5 Speaking Badly and Soon The Podcast
+- [x] 0G7VeedEJOI · 26 min · 9200 visitas · Invisible Progress Can Be Your Greatest Enemy | #5 Speaking Badly and Soon The Podcast
 - [x] K6OUtCUTJxo · 10 min · 15000 visitas · What Do I Do with My Dropshipping Stores and Products When They Stop Selling?
 - [x] g365o443vDg · 10 min · 15000 visitas · I Made $2,200 in 48 Hours Without Posting Videos with Organic Dropshipping
-- [ ] ra-mYjdD7U0 · 21 min · 6400 visitas · Shut Up If You Have No Idea | #4 Speaking Badly and Quickly The Podcast
+- [x] ra-mYjdD7U0 · 21 min · 6400 visitas · Shut Up If You Have No Idea | #4 Speaking Badly and Quickly The Podcast
 - [x] Wcbcrn3NdFw · 13 min · 47000 visitas · How and When Does Shopify Pay You for Your Dropshipping Sales?
 - [x] d2Zgo9h7gug · 14 min · 25000 visitas · Get Viral TikTok Videos to Make Money with Dropshipping
-- [ ] Sb66Mlb6L9I · 20 min · 7700 visitas · Luck Is the Hope of the Failures | #3 Speaking Plainly The Podcast
+- [x] Sb66Mlb6L9I · 20 min · 7700 visitas · Luck Is the Hope of the Failures | #3 Speaking Plainly The Podcast
 - [x] 26p-3HyWUiY · 17 min · 81000 visitas · How to Add Customer Reviews to Your Shopify Store (Step by Step)
 - [ ] r8LqxhjMSMM · 15 min · 19000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING ENERO
 - [ ] Flx3SykMI3c · 32 min · 12000 visitas · Todo Te Sale Mal y es Por Tu Culpa I #2 Hablando Mal y Pronto El Podcast
