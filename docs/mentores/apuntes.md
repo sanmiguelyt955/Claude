@@ -788,3 +788,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Alumna de Bolivia, 48 años, ~10.000 $ (vR2SDDiiY_U).** Grabar contenido propio fue la clave; enlace y tienda específicos por país (la gente en Latinoamérica no encontraba el enlace); 35-42 % de margen según ella; el proveedor le subió el precio y se quedó sin stock.
 **Guía para principiantes (BzYF43-Oj7s).** Tienda limpia y rápida (el código de más la vuelve lenta), prueba social, oferta; las ganas de comprar nacen en el video; orgánico antes que anuncios. *Nitorelo: revisar velocidad de la tienda en celular.* No copiar: oferta con cuenta atrás falsa, vender marcas, dejar impuestos para después.
 **Qué es dropshipping (OkbPcaNhfHA).** Sin novedad.
+
+# Marc Verdú, resto 74 (2 videos: resto074)
+**Dos socios, ~130.000 $ en 7 meses (ApcXiLg_qTM).** Ya vendían antes del curso; mejoraron conversión corrigiendo la web; ~50 % de margen según ellos; envíos 5-8 días; TikTok les tumbaba videos de un producto; mirar lo que se hace cada día, no el resultado.
+**¿Empezar en 2026? (U7Z6lbyOiQo).** Opinión: dropshipping es solo la forma de envío; lo que se aprende es marketing y tienda; aprender antes de crear marca; 1-2 % de devoluciones según él; pedir el producto para comprobar calidad.
