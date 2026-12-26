@@ -218,3 +218,6 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, orgánico 8 (1 video: org008; 3BqDioRxT9U no trajo voz)
 **Fases por visitas (wQqqmKn8RMg).** Su tabla: 0-80 = contenido repetido o resubido (dice que también penaliza reusar clips y enseñar pantallas o fuego); 80-250 = mala luz o texto sin palabras que digan de qué va; 250-2.000 = gancho (1.000 ≈ 1 s, 2.000 ≈ 2 s); 2.000-5.000 = aburre, demasiada intriga o repite; 5.000-10.000 = el final; más de 10.000 = falta interacción. Cambiar solo el tramo que falló. *Es su regla, sin comprobar. Útil: el primer texto debe decir de qué va (bastón, asiento, papá).*
+
+# Marc Verdú, orgánico 9 (1 video: org009; aRdGcATeVSg no trajo voz)
+**Entrevista a Javier (ci7OCobx4js).** Empezó con publicidad y perdió; con orgánico, un producto le dio ventas más de un año; vendió en otros países; envíos de 7-14 días dichos en la tienda. Con publicidad: 15.000 facturados y unos 1.000 de ganancia. *Facturar no es ganar; nada nuevo que aplicar. Cifras sin comprobar.*

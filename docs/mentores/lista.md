@@ -381,7 +381,7 @@
 - [ ] aRdGcATeVSg · 44 min · 8900 visitas · He Quit His Job and Earned $32,000 with Organic Dropshipping
 - [ ] p9f-h_fiqgA · 42 min · 28000 visitas · From $0 to $1.7 Million in 4 Months (My Complete Process Explained)
 - [ ] xFakhBfK5X0 · 63 min · 118000 visitas · Shopify Tutorial 2025 for Beginners (Free Complete Course)
-- [ ] ci7OCobx4js · 35 min · 11000 visitas · From Losing Money to €65,000 with Organic Dropshipping and $15,000 with Advertising
+- [x] ci7OCobx4js · 35 min · 11000 visitas · From Losing Money to €65,000 with Organic Dropshipping and $15,000 with Advertising
 - [ ] b2JHJYl7vLo · 24 min · 40000 visitas · Which Supplier is Best for Dropshipping?
 - [ ] hpH7ZTHnWCk · 64 min · 246000 visitas · Así Empecé Dropshipping con $7 y lo Grabé todo
 - [ ] MLUDs4tc49g · 23 min · 10000 visitas · Made $80,000 From Peru with Organic Dropshipping
