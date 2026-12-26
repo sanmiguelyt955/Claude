@@ -1178,3 +1178,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Expectativas (EkBJjplPuRw, en inglés).** Pedir varios productos para no depender de uno; copiar videos virales en CapCut y analizar el patrón.
 **AliExpress (m3PvX0vrStE, en inglés).** «Choice» ya envía en bolsa gris (dice que sí se puede comprar); el tope de una unidad es solo del descuento de bienvenida; proveedor 93-98 % y producto 4,5 o más; leer las reseñas malas.
 ***Nitorelo: en la nota de «evitar Choice», su versión nueva es que ya sirve (bolsa sin marca de AliExpress): confirmarlo con la muestra. Leer las reseñas de 1-3 estrellas del bastón.***
+
+# Marc Verdú, resto 147 (2 videos: resto147)
+**Un producto que salió mal (sxf2HW2Wtmw).** Probó 2 semanas: visitas 4.000-5.000, 50 seguidores, 2 pedidos, 83,90 cobrados, 4,90 de ganancia. Cambió enfoque (religión, peluche), fondos y gancho; lo que genera controversia trae comentarios y no ventas. Regla suya: 2 semanas sin señal de mejora, otro producto. Su web: foto sin fondo, 20 % por llevar dos, descripción título-texto-foto.
+**Vas a fracasar (AyF84bCVweU).** Motivación; decidir con datos y no con opiniones.
+***Nitorelo: fijar ya la regla de parada: a las 2 semanas de publicar a diario, mirar mejor video, comentarios de compra, visitas a la web y pedidos antes de decidir.***
