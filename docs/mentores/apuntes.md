@@ -634,3 +634,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 35 (1 video: resto035)
 **Entrevista a Joseph (PJNrMxnhuTk).** Colombia, vende a México y EE. UU. hispano con PayPal; 14.000-15.000 $ según él (unos 45 % de beneficio); el cambio fue ver la formación entera y tomar acción. Nada práctico nuevo. Cifras sin comprobar; video de promoción.
+
+# Marc Verdú, resto 36 (1 video: resto036)
+**Blog en Cancún (qaSbs79HXQo).** Vida personal; nada útil. Solo de paso: crear la web cuando los videos ya tengan visitas.
