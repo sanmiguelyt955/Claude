@@ -1133,3 +1133,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Productos de agosto (qLyFoHRNB90).** Lista vieja. Para él, el precio se juzga por el valor percibido; en productos caros no hace falta doblar el costo.
 **Un día de dropshipper (aQT6FxvzPlI).** Graba los tres videos del día seguidos y los publica repartidos, a las horas de EE. UU. *Video personal.*
 ***Nitorelo: grabar o generar los 3 videos del día de una vez y publicarlos repartidos; dar dos semanas antes de juzgar el producto.***
+
+# Marc Verdú, resto 139 (1 video: resto139)
+**Primera venta (MYelNVd3PNg).** Producto que ya se vende (mirar que pidan comprarlo en comentarios recientes), replicar el video ganador, no preocuparse por el proveedor antes de vender, tienda limpia con sensación de marca. En anuncios: sin segmentar y mirando cuánta gente pasa del segundo 2. Dice «copiar todo, hasta los anuncios»: *copiar la estructura sí; usar video o anuncio ajeno no.*
+***Nitorelo: mirar en virales de bastón-asiento si hay comentarios recientes de compra; vigilar la retención en los primeros 2 segundos.***
