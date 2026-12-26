@@ -736,3 +736,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 59 (2 videos: resto059)
 **Alumno de 18 años (efAVpvzz_64).** ~20.000 € en 6 meses, probó varios productos y vendió poco con casi todos hasta uno fuerte; fondo y decorado distintos según el producto; empezó con ~30 €.
 **Tutorial de Zendrop (ZMwTDqpz5FU).** Promoción pagada (él lo declara). Plan para despachar desde ~39-80 $ al mes; tarjeta de marca en el paquete; evitar bolsas con logo de Temu o Amazon. ***No contratarlo antes de vender.***
+
+# Marc Verdú, resto 60 (1 video: resto060)
+**Alumno de 23 años (KoBsiHTt-1I).** ~10.000 € en orgánico y luego un servicio propio (homologar piezas de coche). Probó 37 productos en un año y vendió con 6 o 7, según él. ***Para Nitorelo: poner límite de tiempo y dinero a la prueba.***
