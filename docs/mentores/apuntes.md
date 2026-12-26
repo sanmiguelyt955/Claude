@@ -677,3 +677,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **«Ambicioso pero vago» (arWeVfd-v0c).** Motivación: el freno es el apego al resultado. Nada práctico.
 **«Dejar tu trabajo con 1 h al día» (jkZDJTY5S-0).** Producto de un tema que se entienda, orgánico antes que anuncios, no dejar el trabajo antes de ganar. Ya apuntado antes. Promueve vender sin tener el producto: ***no: primero muestra.***
 **«Un día en mi vida» (AYAx3OS4aSk).** Vlog de lujo y promoción; cifras sin comprobar. Nada útil.
+
+# Marc Verdú, resto 47 (3 videos: resto047)
+**Entrevista a Dani (wb-LkYMTHV4).** ~75.000 € en un año según él, beneficio ~45-50 %; cortaba anuncios a los 500 de gasto; en español le fue mejor en México y EE. UU. Vendió un producto «que se convierte en silla» para montaña/playa (no dice cuál): 5.000 € en una semana y se saturó enseguida. ***Ojo: posible señal de copia rápida para asientos portátiles.***
+**«Producto ganador en 15 min» (vStOCkM_v2Q).** Buscar en aficiones propias. Nada nuevo.
+**Fábricas en China (AXRZjuLHcd8).** Se negocia calidad, no solo precio; pedir muestra; desconfiar de quien da largas con precios y no da muestras; importan peso y empaque. ***Sirve: muestra del bastón antes de vender.***

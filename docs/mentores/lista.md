@@ -298,9 +298,9 @@
 - [x] arWeVfd-v0c · 14 min · 16000 visitas · If you're ambitious but lazy, please watch this video.
 - [x] jkZDJTY5S-0 · 20 min · 25000 visitas · This is how you can quit your job thanks to dropshipping with 1 hour/day
 - [x] AYAx3OS4aSk · 31 min · 38000 visitas · This is a day in the life of someone who earns €400,000 a month
-- [ ] wb-LkYMTHV4 · 24 min · 13000 visitas · One year ago I worked in construction. Now I invoice over €75,000 with dropshipping.
-- [ ] vStOCkM_v2Q · 17 min · 37000 visitas · Cómo Encontrar un Producto Ganador en 15 Minutos para Dropshipping
-- [ ] AXRZjuLHcd8 · 18 min · 31000 visitas · If you don't want to have problems with dropshipping, check this out.
+- [x] wb-LkYMTHV4 · 24 min · 13000 visitas · One year ago I worked in construction. Now I invoice over €75,000 with dropshipping.
+- [x] vStOCkM_v2Q · 17 min · 37000 visitas · Cómo Encontrar un Producto Ganador en 15 Minutos para Dropshipping
+- [x] AXRZjuLHcd8 · 18 min · 31000 visitas · If you don't want to have problems with dropshipping, check this out.
 - [ ] ZhG-5G2tlhI · 21 min · 24000 visitas · I went to China with a student who makes $7,000,000 with Dropshipping
 - [ ] Lx4eYojbtwU · 11 min · 14000 visitas · If you want to make millions with e-commerce, stop focusing on the product.
 - [ ] HPaSqPP_ruc · 13 min · 31000 visitas · I bought a Lamborghini Urus Performante for €300,000
