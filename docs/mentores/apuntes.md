@@ -184,3 +184,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Javi Ecom, tanda 16 (4 videos: j037)
 **Estudiar al competidor antes del guion (rzwYYZRLdRQ).** Juntar los guiones de sus anuncios activos 14 días o más y sacar lo que repiten: cliente, problema, soluciones que ya le fallaron, emoción y gancho. *Vale la pena para Nitorelo: anotar en los virales qué solución fallida enseñan (buscar banco, silla plegable pesada, apoyarse de pie).*
 **Fotos para anuncios, 1.000 al día en una semana, productos de marzo (EypQF5GFRMU, 8wjQAJkUYVs, yPj-ela91mA).** Reparto suyo del peso: video 50 %, producto 20 %, estudio del cliente 20 %, tienda 10 %. *Su plazo de 48-72 horas es promesa sin respaldo; la garantía «o te devolvemos el dinero» solo se anuncia si se cumple.*
+
+# Javi Ecom, tanda 17 (2 videos: j038)
+**Estructura de campañas (UyqA7UayiVI).** Empezar con una sola campaña (presupuesto a nivel campaña), sin intereses; videos y fotos en conjuntos separados; cada concepto nuevo, conjunto aparte; unos 10 por creativo. *Para cuando paguemos publicidad.*
+**Filtrar productos (-11Kf2CT9wI).** Que resuelva un problema, más de 20 de ganancia por venta, ligero, se venda todo el año, público apasionado; evitar salud, belleza y ropa. *Nitorelo: ligero y todo el año, sí; el margen de 20 hay que comprobarlo con el costo real con envío.*

@@ -187,8 +187,8 @@
 - [x] JRP9ssTY4dA · 21 min · 15000 visitas · How I Make Any Dropshipping Product a Winner
 - [x] yPj-ela91mA · 13 min · 4300 visitas · Top 5 Winning Products from Drophipping for March
 - [x] 3rjKHWpquYk · 18 min · 9100 visitas · How to Create Viral Hooks with AI for Dropshipping
-- [ ] UyqA7UayiVI · 18 min · 5400 visitas · La Mejor Estructura de Campañas para Facebook Ads Dropshipping (ABO vs CBO)
-- [ ] -11Kf2CT9wI · 18 min · 8800 visitas · Cómo Filtrar y Encontrar Productos Ganadores para Dropshipping con Meta Ads
+- [x] UyqA7UayiVI · 18 min · 5400 visitas · La Mejor Estructura de Campañas para Facebook Ads Dropshipping (ABO vs CBO)
+- [x] -11Kf2CT9wI · 18 min · 8800 visitas · Cómo Filtrar y Encontrar Productos Ganadores para Dropshipping con Meta Ads
 
 ## Marc Verdú: 583
 - [ ] 4fHTr5H9vcc · 19 min · 15000 visitas · How to Get Dropshipping Products That NOBODY Else Has
