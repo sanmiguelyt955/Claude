@@ -481,3 +481,11 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Devoluciones (3x19vPfAdMA).** Pedir foto o video y reembolsar o reenviar rápido; reclamar al proveedor aparte (en su tienda, alrededor de 1 % de reembolsos, sin comprobar).
 **Seguimiento gratis (FSJsfjR_7BQ).** Página de seguimiento enlazada arriba y abajo.
 **Dudas del reto (JFRQO2Sakq0).** Dos virales idénticos se frenan entre sí; no decir "regalo de Navidad" si no llega a tiempo; revisar ganancia por país antes de activarlo; con cuenta de empresa o menos de 1.000 seguidores el dominio va escrito. *No copiar: ofrecer un regalo que no se va a dar.*
+
+# Marc Verdú, tiendas 23 (6 videos: tda023)
+**DSers (KupCv8WF5MY).** Automatiza los pedidos a AliExpress; revisar el método de envío antes de pagar.
+**AliExpress otra vez (A_u54V4AqEo).** Vendedor 93 % o más, con 1-2 años; evitar pedidos "Choice" sin puntuación de tienda (llegan en bolsa con el logo de AliExpress); comparar opciones de envío. ***Para Nitorelo: revisar el empaque en la unidad de muestra.***
+**Otros países (S6sykwM8dkQ).** Activar mercado y tarifa de envío por país; el país de la tienda es donde se vive.
+**Envíos largos (df4yUCDZBqw).** Una tienda con envío de hasta 25 días vende porque su producto no se consigue fácil (cifras de una app de estimación, sin comprobar; usa publicidad). ***Para Nitorelo: el bastón-taburete sí se consigue en otras tiendas; el envío largo pesa más.***
+**Políticas (In69CWoj0NI).** Términos, privacidad, reembolso y envío, y contacto, enlazadas en el pie, más cookies. ***Ya las tenemos.***
+*No copiar (ZEC40lVDQHg): reseñas escritas por uno mismo, con nombres inventados, fotos de Amazon o importadas y fecha oculta. Es engaño al comprador y puede traer sanciones.*
