@@ -291,10 +291,10 @@
 - [x] rwBbHLAuvr4 · 45 min · 16000 visitas · 52 Years Old, No Experience and €28,000 in 60 Days with Dropshipping: Interview with Pilar
 - [x] hkVPQYlIz_0 · 18 min · 11000 visitas · The mistakes that 90% of dropshipping stores that don't sell make
 - [x] I8KGOAnP0kk · 13 min · 25000 visitas · Dropshipping has never been easier than it is now.
-- [ ] f2li0W6eVcU · 33 min · NA visitas · From Taxi Driver in Peru to $304,000 with Dropshipping in 1 year
+- [x] f2li0W6eVcU · 33 min · NA visitas · From Taxi Driver in Peru to $304,000 with Dropshipping in 1 year
 - [x] YOgCnLtNgHE · 21 min · 27000 visitas · How to Easily Make Your Organic Dropshipping Videos Go Viral
 - [x] douZbdxsSVM · 40 min · 12000 visitas · How They Went from 0 to €25,000 with Organic Dropshipping
-- [ ] zqz-WUh86hs · 27 min · 47000 visitas · People Make Starting Dropshipping Way Too Complicated
+- [x] zqz-WUh86hs · 27 min · 47000 visitas · People Make Starting Dropshipping Way Too Complicated
 - [ ] arWeVfd-v0c · 14 min · 16000 visitas · If you're ambitious but lazy, please watch this video.
 - [ ] jkZDJTY5S-0 · 20 min · 25000 visitas · This is how you can quit your job thanks to dropshipping with 1 hour/day
 - [ ] AYAx3OS4aSk · 31 min · 38000 visitas · This is a day in the life of someone who earns €400,000 a month

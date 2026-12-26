@@ -668,3 +668,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 44 (2 videos: resto044)
 **Entrevista a Pilar, 52 años (rwBbHLAuvr4).** Un año subiendo 3 videos al día; con físicos menos de 6.000 € (casi todo un producto retomado en el último trimestre); luego producto digital, 28.000 € según ella. Cifras sin comprobar; promoción de la formación.
 **«Más fácil que nunca» (I8KGOAnP0kk).** Replicar virales con IA plano a plano; descripciones con Claude. Sugiere reseñas hechas con IA y personas de IA como si fueran clientas: ***no, es engaño (y está en nuestra lista de no copiar).***
+
+# Marc Verdú, resto 45 (2 videos: resto045)
+**Entrevista a Amir, mentor en Perú (f2li0W6eVcU).** ~300.000 $ en un año según él; vende sobre todo en EE. UU. y México. Nada práctico nuevo; cifras sin comprobar.
+**«La gente se complica» (zqz-WUh86hs).** Repetición de la guía: producto que se entienda, plantilla de ficha, orgánico antes que anuncios. Nada nuevo.
