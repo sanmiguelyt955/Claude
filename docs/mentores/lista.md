@@ -632,7 +632,7 @@
 - [ ] 3EElgCCYK7M · 10 min · 13000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS MARCH
 - [ ] Y2oMBq8XvXc · 12 min · 22000 visitas · At what price should I sell the products in my dropshipping store?
 - [ ] 7L473Gv6Qog · 18 min · 4300 visitas · Having a Partner and Entrepreneurship are Compatible I #10 Speaking Badly and Soon The Podcast
-- [ ] pTU2gtsj4BQ · 40 min · 32000 visitas · $48,000 in 4 Months with Organic Dropshipping at 19 Years Old
+- [x] pTU2gtsj4BQ · 40 min · 32000 visitas · $48,000 in 4 Months with Organic Dropshipping at 19 Years Old
 - [ ] 7l11A-2WV8U · 18 min · 4300 visitas · The Problem with Being a Book Reader I #9 Speaking Badly and Soon the Podcast
 - [ ] -hxY6OjsRmg · 24 min · 49000 visitas · How to Use AliExpress for Dropshipping in 2025 with Shopify
 - [ ] 1vSYf3uanMY · 38 min · 23000 visitas · Entrevista a mi Asesor Fiscal para Hablar sobre Impuestos de Dropshipping
@@ -643,10 +643,10 @@
 - [ ] ZEiCCJnsio0 · 12 min · 13000 visitas · TOP 5 WINNING PRODUCTS FROM FEBRUARY'S DROPSHIPPING
 - [ ] StBmSLxISQQ · 15 min · 10000 visitas · How to Do Dropshipping with the Lowest Possible Investment
 - [ ] G7qOx0oP1q4 · 42 min · 8100 visitas · If your family doesn't support you, it's your problem | #6 Speaking frankly and simply, the podcast
-- [ ] 5UOmILfe35k · 14 min · 15000 visitas · My Student Made €10,000 in 10 Days with Organic Dropshipping
+- [x] 5UOmILfe35k · 14 min · 15000 visitas · My Student Made €10,000 in 10 Days with Organic Dropshipping
 - [ ] 0G7VeedEJOI · 26 min · 9200 visitas · Invisible Progress Can Be Your Greatest Enemy | #5 Speaking Badly and Soon The Podcast
 - [ ] K6OUtCUTJxo · 10 min · 15000 visitas · What Do I Do with My Dropshipping Stores and Products When They Stop Selling?
-- [ ] g365o443vDg · 10 min · 15000 visitas · I Made $2,200 in 48 Hours Without Posting Videos with Organic Dropshipping
+- [x] g365o443vDg · 10 min · 15000 visitas · I Made $2,200 in 48 Hours Without Posting Videos with Organic Dropshipping
 - [ ] ra-mYjdD7U0 · 21 min · 6400 visitas · Shut Up If You Have No Idea | #4 Speaking Badly and Quickly The Podcast
 - [ ] Wcbcrn3NdFw · 13 min · 47000 visitas · How and When Does Shopify Pay You for Your Dropshipping Sales?
 - [ ] d2Zgo9h7gug · 14 min · 25000 visitas · Get Viral TikTok Videos to Make Money with Dropshipping
