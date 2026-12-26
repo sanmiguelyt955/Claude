@@ -516,3 +516,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, resto 5 (2 videos: resto005)
 **10 productos (gqUmu4DsHrA).** Lista de temporada y mucha promoción; nada para Nitorelo.
 **El primo (lTx5FhALZP4).** Replicar el viral cambiando SOLO el avatar o el público ya dio vistas; no esperar a que esté perfecto para publicar, sino publicar y corregir. ***Para Nitorelo: probar el mismo video cambiando quién lo usa.*** *No copiar: tienda recién hecha con 2.000 reseñas (no pueden ser reales).*
+
+# Marc Verdú, resto 6 (2 videos: resto006)
+**Entrevista (23958dGMpyo).** Conocer al cliente ideal Y al espectador ideal; cambiar concepto, fondo y avatar, no solo la camisa; si un video se queda en 150 vistas, revisar primero la cuenta y luego asumir que el video es flojo; prestar ideas visuales de otros nichos. Cifras sin comprobar.
+**Vlog del Lamborghini (ROHrgG_qKJM).** Sin nada útil.
