@@ -603,3 +603,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 27 (1 video: resto027)
 **Guía para principiantes (gcDEzTnsaD4).** Un producto o un problema por cuenta; 3 videos al día durante 2 semanas probando versiones distintas; repetir la que funcione; el mismo video en las 4 redes; orgánico antes que anuncios. Márgenes que da (20-60 %) sin comprobar. ***Coincide con lo nuestro: 3 al día y pilares.***
+
+# Marc Verdú, resto 28 (1 video: resto028)
+**Entrevista a David (LbzK1tkGHcI).** Barcelona, 25.000 € orgánico según él, margen 45-55 %; graba en casa con luz de ventana y el celular en un vaso; arreglar la web cuando ya hay visitas. **El «seguro de envío» añadido al carrito le bajó la conversión** y lo quitó. Desde España sus visitas iban a Latinoamérica. Cifras sin comprobar. ***Nitorelo: sin extras de pago en el carrito.***
