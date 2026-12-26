@@ -140,14 +140,14 @@
 - [x] RbOveDe0qHM · 17 min · 11000 visitas · TOP productos Ganadores de dropshipping para Q4
 - [x] EFwjNOd4TG0 · 43 min · 7500 visitas · Esta chica de 21 años factura +500K en DROPSHIPPING
 - [x] Btru31g9npk · 24 min · 12000 visitas · Cómo conseguir tu PRIMERA VENTA en DROPSHIPPING (paso a paso)
-- [ ] B1vucfVi5MQ · 42 min · 4300 visitas · Entrevisté a un ALUMNO que factura +1 MILLÓN en DROPSHIPPING
-- [ ] a8JFQTMGRB4 · 22 min · 6400 visitas · Balancing a JOB and DROPSHIPPING (how I did it) #5
-- [ ] mNHldizlFZ0 · 21 min · 3400 visitas · The MISTAKE you make after your first DROPSHIPPING sale
-- [ ] 6HlsSUczZTI · 29 min · 3000 visitas · ⁠Este CHICO hace más de 100K COMPAGINANDO DROPSHIPPING con la universidad
-- [ ] HppqB68eefM · 17 min · 3700 visitas · Si llevas MESES en DROPSHIPPING sin resultados mira ESTO #4
-- [ ] -_uccVgC564 · 29 min · 69000 visitas · HOW I create AI videos for DROPSHIPPING for under $1 (no HIGGSFIELD)
-- [ ] eEiifc2p6U8 · 47 min · 4000 visitas · How this guy went from zero organic sales to over $250k in dropshipping with ADS
-- [ ] TRCqYuYmLU4 · 17 min · 2000 visitas · Your ENVIRONMENT decides whether you SUCCEED in DROPSHIPPING
+- [x] B1vucfVi5MQ · 42 min · 4300 visitas · Entrevisté a un ALUMNO que factura +1 MILLÓN en DROPSHIPPING
+- [x] a8JFQTMGRB4 · 22 min · 6400 visitas · Balancing a JOB and DROPSHIPPING (how I did it) #5
+- [x] mNHldizlFZ0 · 21 min · 3400 visitas · The MISTAKE you make after your first DROPSHIPPING sale
+- [x] 6HlsSUczZTI · 29 min · 3000 visitas · ⁠Este CHICO hace más de 100K COMPAGINANDO DROPSHIPPING con la universidad
+- [x] HppqB68eefM · 17 min · 3700 visitas · Si llevas MESES en DROPSHIPPING sin resultados mira ESTO #4
+- [x] -_uccVgC564 · 29 min · 69000 visitas · HOW I create AI videos for DROPSHIPPING for under $1 (no HIGGSFIELD)
+- [x] eEiifc2p6U8 · 47 min · 4000 visitas · How this guy went from zero organic sales to over $250k in dropshipping with ADS
+- [x] TRCqYuYmLU4 · 17 min · 2000 visitas · Your ENVIRONMENT decides whether you SUCCEED in DROPSHIPPING
 - [ ] u4algYfDl-Q · 21 min · 6500 visitas · How I find WINNING CREATIVES for my DROPSHIPPING stores
 - [ ] gjNFoxKNzK4 · 17 min · 5400 visitas · TOP 5 Winning Dropshipping Products for August
 - [ ] UjBlRCyJVqw · 18 min · 2300 visitas · It’s not SPENDING, it’s INVESTING (Mindset for DROPSHIPPING) #2
