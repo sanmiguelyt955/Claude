@@ -803,3 +803,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 77 (1 video: resto077)
 **Guía completa (PKeSbPHqwX8).** Repite lo anterior: orgánico antes que anuncios, 3 videos al día durante 2 semanas y corregir por fases; descripción con dolor y beneficio; proveedor sin bolsas de AliExpress/Temu; devolución legal de 15-30 días según país; con anuncios, 5 creativos distintos y saber el punto de equilibrio. Promociona Zendrop.
+
+# Marc Verdú, resto 78 (2 videos: resto078)
+**Alumna Nadia, ~62.500 (OAu9cStSht4).** Tiene restaurante; meses sin vender; un producto guardado viralizó en una semana (350 pedidos en 3 días según ella); 45-50 % de margen; envíos 6-15 días; proveedor privado para despachar; revisó el producto antes porque traía reseñas de llegar dañado.
+**Lección de $3M (_atPs9zzNGY).** Sin nada nuevo: seguir aprendiendo y pedir ayuda cuando se estanca.

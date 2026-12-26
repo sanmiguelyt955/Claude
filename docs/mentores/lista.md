@@ -372,8 +372,8 @@
 - [x] 30xRkkMC4QA · 57 min · 11000 visitas · He's 46 Years Old... and Made $20,000 in One Month with Dropshipping
 - [x] V22RJse9TzM · 26 min · 15000 visitas · This Was My Weekend Surrounded by People Who Make Over $10M
 - [x] PKeSbPHqwX8 · 39 min · 255000 visitas · How to Start Dropshipping from Scratch (Complete Guide)
-- [ ] OAu9cStSht4 · 37 min · 7500 visitas · He owns a restaurant, is 36 years old, and has made €62,500 with dropshipping.
-- [ ] _atPs9zzNGY · 7 min · 17000 visitas · The Most Expensive Lesson of My Life ($3M Lost)
+- [x] OAu9cStSht4 · 37 min · 7500 visitas · He owns a restaurant, is 36 years old, and has made €62,500 with dropshipping.
+- [x] _atPs9zzNGY · 7 min · 17000 visitas · The Most Expensive Lesson of My Life ($3M Lost)
 - [x] wQqqmKn8RMg · 27 min · 72000 visitas · It's Not Luck: This Is How I Make My Dropshipping Videos Go Viral
 - [ ] 4MgYmbiCcHY · 47 min · 10000 visitas · How He Made $50,000 with $100 Dropshipping
 - [x] Zu38DR2J4_Q · 32 min · 41000 visitas · How I Turn Any Shopify Store Into a Selling Machine
