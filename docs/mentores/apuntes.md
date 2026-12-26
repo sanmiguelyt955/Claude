@@ -957,3 +957,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: nuestra regla de cambiar lugar, ropa y familia en cada video también ayuda con esto.***
 **Alumnas Isabela y Daniela, 14.882 € desde 2022 (4lajJS9J1Y4).** Un video polémico de 13 millones dio unas 30 ventas; otro de 600.000, centrado en el producto, dio lo mismo. Pasaron de grabar mucho sin pensar a decidir antes a quién le hablan y cómo. Con el humidificador: 273 pedidos, 10.800 €, ~4.000 € de beneficio, siete incidencias. Autocrítica: «si fue mal, es porque está mal».
 ***Nitorelo: 600.000 vistas de la gente correcta valen lo mismo que 13 millones de curiosos. El gancho tiene que ser del problema del papá, no un susto cualquiera.***
+
+# Marc Verdú, resto 108 (2 videos: resto108)
+**Cinco productos de abril (mVmhhnoUiNw).** Uno es un masajeador de espalda de ~80 €: se vende porque parece caro y resuelve un dolor visible. Los demás son de fans. *Recomienda vender marcas (One Piece, Pokémon) sin nombrarlas: no.*
+***Nitorelo: con 60 USD, la imagen tiene que hacer que parezca valer más: acero, cierre y asiento de cerca, con buena luz.***
+**Evento en México (AKRykjkH7rE).** El producto no se satura, sí el contenido y el ángulo. La gente entra a pasar el rato: enseñar el producto como lo haría quien lo usa, no como anuncio. Empezar con 6-15 s; importa el porcentaje visto. Pago anticipado = tienda de un solo producto que dé confianza. Sin sitio para grabar: productos de calle.
+***Nitorelo: es justamente un producto de calle; con la muestra se puede grabar en un parque sin gastar en decorado.***

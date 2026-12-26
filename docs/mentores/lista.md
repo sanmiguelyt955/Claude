@@ -464,8 +464,8 @@
 - [x] WhFhwk-Gk4s · 16 min · 32000 visitas · La Guía Definitiva para Empezar Dropshipping Digital 2026
 - [x] kkzb8U3yNrE · 30 min · 22000 visitas · A VERY REAL Day in the Life of a Dropshipper
 - [x] 4lajJS9J1Y4 · 42 min · 9400 visitas · They've Made €14,882 with Dropshipping After Trying It Since 2022
-- [ ] mVmhhnoUiNw · 19 min · 19000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS APRIL
-- [ ] AKRykjkH7rE · 21 min · 6100 visitas · The BEST Dropshipping Tips I Shared at an Event in Mexico
+- [x] mVmhhnoUiNw · 19 min · 19000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS APRIL
+- [x] AKRykjkH7rE · 21 min · 6100 visitas · The BEST Dropshipping Tips I Shared at an Event in Mexico
 - [x] HXkOKs418lg · 26 min · 9200 visitas · They earned $22,000 in Mexico with their first organic dropshipping product.
 - [ ] wFFi97kQT3Y · 29 min · 60000 visitas · How to Find Winning Dropshipping Products (Very Easy)
 - [ ] KE8laZipSYE · 25 min · 20000 visitas · How Much Money Did I Make in Mexico? | Dropshipping Around the World
