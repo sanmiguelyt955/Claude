@@ -155,9 +155,9 @@
 - [x] CYEvTn_ctJ8 · 30 min · 2600 visitas · Meet the GUY making $100,000 with a 9-to-5 JOB
 - [x] fFeplVFRpLk · 21 min · 4400 visitas · Without THIS MINDSET you will never make it in DROPSHIPPING (even if you work hard) #1
 - [x] GXaaLdBC-9k · 66 min · 11000 visitas · I Tried Dropshipping for 48 Hours and This Happened...
-- [ ] 89yrY-OwpEw · 25 min · 3000 visitas · If you do DROPSHIPPING, do THIS with your shipments or they will shut down your account
+- [x] 89yrY-OwpEw · 25 min · 3000 visitas · If you do DROPSHIPPING, do THIS with your shipments or they will shut down your account
 - [x] YsSb2BjIClk · 24 min · 8200 visitas · The BEST CLAUDE SKILLS for DROPSHIPPING in 2026
-- [ ] VGlsrGPX7jM · 49 min · 10000 visitas · FREE TRENDTRACK COURSE for DROPSHIPPING (complete guide 2026)
+- [x] VGlsrGPX7jM · 49 min · 10000 visitas · FREE TRENDTRACK COURSE for DROPSHIPPING (complete guide 2026)
 - [ ] TMfoMCXaSYE · 16 min · 5400 visitas · TOP 5 Winning Dropshipping Products for July
 - [x] zLMzoJubSpo · 37 min · 12000 visitas · FREE CLAUDE COURSE for DROPSHIPPING (complete guide 2026)
 - [ ] Ruz9of9DeZc · 27 min · 2900 visitas · From Organic to Ads: The True Story of a Guy Living off Dropshipping
