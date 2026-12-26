@@ -615,3 +615,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Entrevista a Rodrigo (PKRcRgKc4kg).** Unos 30.000 $ orgánico según él, con empleo y bebé; llevaba meses repitiendo lo mismo y las ventas llegaron al cambiar el gancho. Cifras sin comprobar.
 **Emoción antes que producto (_Gn95sdhsIw).** Abrir con la situación que provoca el sentimiento (también para quien no la ha vivido), luego el producto; vender «el agujero, no el taladro»: lo que siente quien compra; los datos van en la tienda. ***Nitorelo: empezar por el papá que no tiene dónde sentarse y lo que siente el hijo; medidas y peso en la tienda.***
 **Cobros en Latinoamérica (aLXk52yZRuk, Amir).** Moneda local hasta el pago; México puede usar Shopify Payments y sumar OXXO; en otros países PayPal o Mercado Pago. Consejo pensado para vendedores de Latinoamérica; comprobar en la documentación oficial qué vale para la cuenta de Sanmi.
+
+# Marc Verdú, resto 31 (2 videos: resto031)
+**Entrevista a Samuel (azsVEWYkWcY).** Unos 10.000 $ en Colombia, contra entrega; según Marc un millón de visitas rinde muy distinto en EE. UU. (3.000-4.000 $), España (800) y Latinoamérica (300-1.000), cifras sin comprobar. ***Refuerza priorizar España y EE. UU. hispano.***
+**Empezar con menos de 10 $ (6FrIdyH5E8c).** Una unidad para grabar, dominio .store barato el primer año (mirar la renovación). Nada nuevo para Nitorelo.

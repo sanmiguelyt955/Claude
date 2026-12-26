@@ -261,8 +261,8 @@
 - [x] PKRcRgKc4kg · 29 min · 10000 visitas · He's a dad, still working, started from 0 and makes $30,000 with Dropshipping
 - [x] _Gn95sdhsIw · 20 min · 18000 visitas · The Video Strategy That Makes Me Millions With Dropshipping
 - [x] aLXk52yZRuk · 21 min · NA visitas · Which Payment Gateways to Use for Dropshipping in Latin America
-- [ ] azsVEWYkWcY · 24 min · 9300 visitas · Meet the Guy Who Dropped Out of College to Make a Living from Dropshipping
-- [ ] 6FrIdyH5E8c · 21 min · 48000 visitas · How to Start Dropshipping with Less Than $10
+- [x] azsVEWYkWcY · 24 min · 9300 visitas · Meet the Guy Who Dropped Out of College to Make a Living from Dropshipping
+- [x] 6FrIdyH5E8c · 21 min · 48000 visitas · How to Start Dropshipping with Less Than $10
 - [x] OZQGBv-TaXw · 30 min · 41000 visitas · How to Have a Perfect Shopify Dropshipping Store in 2026
 - [ ] 9e589xQ86iA · 32 min · 11000 visitas · I Interviewed a Student Who Just Made Their First Sale
 - [ ] 0gOn8a_xFA8 · 24 min · 24000 visitas · The Secret AI Tool That Will Change Everything in Dropshipping
