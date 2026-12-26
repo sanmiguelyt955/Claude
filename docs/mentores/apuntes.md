@@ -775,3 +775,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 70 (2 videos: resto070)
 **Alumno Marc, ~130.000 con anuncios (ipNOipRbcVs).** Venía de contra reembolso; producto de salud que hay que explicar; 15-20 % de beneficio después de impuestos según él; la clave son los anuncios, no la web; hablar con las palabras del cliente; centrarse en lo que se controla.
 **Productos ganadores gratis (FhOlnlfIm58).** Sin novedad: Temu/AliExpress por relacionados, tienda del proveedor (lo nuevo), cuentas de afiliados de Amazon, cuenta "calentada"; no adivinar, probar; con anuncios, que solucione un problema.
+
+# Marc Verdú, resto 71 (2 videos: resto071)
+**La gallina de los huevos de oro (Vr4ZUMoe3Jw).** Opinión: "branded" o "IA dropshipping" no son modelos nuevos, es lo mismo con otro nombre; la IA ahorra tiempo, no hace el trabajo.
+**Alumno Gonzalo, +240.000 € (JhIxYqIeOnQ).** ~70.000 con orgánico (40-50 % de margen según él) buscando buen fondo y buena luz; retomó un producto que dejó pronto; con anuncios, 3-4 productos sin ganancia antes del bueno; envíos 7-15 días; ~1 % de reclamos según él; recomienda empezar por orgánico.
