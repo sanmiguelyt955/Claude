@@ -336,8 +336,8 @@
 - [x] I0NLqzvbJnk · 39 min · 13000 visitas · He is 22 years old and in 3 months he has made €41,000 with Dropshipping
 - [x] SbNOz__Ybv4 · 24 min · 34000 visitas · I found a product, recorded it, and set up a store in 24 minutes.
 - [x] Mm9rk9eHPDg · 26 min · 23000 visitas · Why Are Many Dropshipping Stores Not Selling? Let me explain.
-- [ ] mhlxrSPYFbo · 34 min · 11000 visitas · Share the strategy that allowed him to earn €31,000 with dropshipping
-- [ ] jhuALqnSAzQ · 14 min · 32000 visitas · The REAL Way to Find Winning Products in Dropshipping (Without Guessing)
+- [x] mhlxrSPYFbo · 34 min · 11000 visitas · Share the strategy that allowed him to earn €31,000 with dropshipping
+- [x] jhuALqnSAzQ · 14 min · 32000 visitas · The REAL Way to Find Winning Products in Dropshipping (Without Guessing)
 - [x] Od6ykaEGW-A · 28 min · 21000 visitas · Hasta que no Entiendas esto no Ganarás Dinero con Dropshipping Orgánico
 - [ ] VI2hS853hKA · 48 min · 10000 visitas · He's a taxi driver, works 12 hours a day, and has made €55,000 with dropshipping.
 - [ ] JU3s3RgTrB0 · 27 min · 51000 visitas · Dropshipping in 2026 is going to change | See this before it's too late

@@ -743,3 +743,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 61 (1 video: resto061)
 **22 años, ~41.000 € (I0NLqzvbJnk).** 4 meses sin vender; viralizó al comprar un foco de ~25 €; en EE. UU. no arrancó y en España sí, con un masajeador; ~45 % de margen; 10-15 devoluciones en ~400 pedidos, según él.
 ***Para Nitorelo: cuidar la luz; si un país no responde, probar otro.***
+
+# Marc Verdú, resto 62 (2 videos: resto062)
+**28 años, ~30.600 € (mhlxrSPYFbo).** Abandonó tras 5 productos y volvió; trabajando en el campo con dos hijos; 55-60 % de margen según él; acertó con el tercer producto de la segunda etapa.
+**Productos ganadores sin adivinar (jhuALqnSAzQ).** Elegir por lo que enseña, probar varios y corregir; no casarse con uno dos meses. ***Para Nitorelo: fijar antes cuánto se prueba y qué se aprende.***
