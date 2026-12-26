@@ -1069,3 +1069,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: mirar de qué país son las vistas antes de juzgar un video. El idioma español ya filtra parte de ese problema.***
 **Empezar con 50 $ (Tw1fOaolKp0).** Cuatro casos pequeños: 900 €, 240 €, unos 837 $ (México, con Mercado Pago) y 800 $ (Colombia, ventas casi todas de México). *Son facturación, no beneficio, y casos elegidos por él. Recomienda copiar reseñas de Amazon: no hacerlo.*
 ***Nitorelo: Mercado Pago funcionó a un vendedor de México; PayPal no tanto. Comprobar qué medios de pago admite la tienda de Sanmi.***
+
+# Marc Verdú, resto 127 (2 videos: resto127)
+**Colombia (MwWi51QsjcA).** Pago contra entrega con Dropi (proveedor con existencias en el país); AliExpress solo si llega en 15 días o menos. Confirmar cada pedido, y al segundo día avisar de que va un regalo de verdad: según él, +10-15 % de entregas. Zendrop no lo recomienda ahí por el envío caro. Tabla de fallos: 0-75 visitas, contenido ajeno o malo; 80-250, luz o palabras clave; 250-2.000, segundos 0-2; 2.000-5.000, segundos 2-5; 5.000-10.000, cierre; 10.000-150.000, falta interacción.
+***Nitorelo: si llega mucho tráfico de Colombia, valorar contra entrega solo si Dropi tiene un bastón igual y comprobado. No es prioridad.***
+**10 productos de diciembre (kHn4UUtiGMk).** Lista vieja, varios de marca (Hello Kitty «sin decirlo»: no copiar). Útil: los productos emocionales de aniversario o abuelos aguantan 50-60 USD porque el regalo justifica el precio.
+***Nitorelo: 60 USD se defienden mejor como regalo para papá o mamá que como «un bastón».***
