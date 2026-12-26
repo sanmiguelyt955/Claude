@@ -606,3 +606,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 28 (1 video: resto028)
 **Entrevista a David (LbzK1tkGHcI).** Barcelona, 25.000 € orgánico según él, margen 45-55 %; graba en casa con luz de ventana y el celular en un vaso; arreglar la web cuando ya hay visitas. **El «seguro de envío» añadido al carrito le bajó la conversión** y lo quitó. Desde España sus visitas iban a Latinoamérica. Cifras sin comprobar. ***Nitorelo: sin extras de pago en el carrito.***
+
+# Marc Verdú, resto 29 (2 videos: resto029)
+**Reto de 29 días (CG_VgkR3FKc).** 5.169 $ en México con anuncios nativos; ganancia dicha de unos 1.100. Validación: resuelve un problema, pequeño y ligero, margen ≥3 veces el costo, sin marca registrada, todo el año; tienda con los mismos puntos de dolor del anuncio. Cifras sin comprobar; publicidad de pago.
+**Arancel europeo (ehmxjQ4njUI).** Según Marc, desde el 1 de julio de 2026 los envíos de China a la UE de hasta 150 € pagan 3 € por tipo de producto; conviene que el proveedor lo pague por adelantado para que al cliente no le cobren al recibir. ***Importante para España: confirmar en fuente oficial, preguntar al proveedor si va pagado y sumarlo al costo.***

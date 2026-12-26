@@ -256,8 +256,8 @@
 - [x] ASlDvksAD14 · 58 min · NA visitas · Free Dropshipping Course with Native Ads and ChatGPT for META ADS
 - [x] gcDEzTnsaD4 · 40 min · 63000 visitas · The Easiest Guide to Starting Dropshipping as a Beginner
 - [x] LbzK1tkGHcI · 38 min · 13000 visitas · He Studies, Works, and Trains, and Still Makes €30,000 with Dropshipping
-- [ ] CG_VgkR3FKc · 44 min · NA visitas · I Tried Dropshipping from Scratch for 29 Days and This Happened...
-- [ ] ehmxjQ4njUI · 20 min · 29000 visitas · This is it... Dropshipping is dead forever
+- [x] CG_VgkR3FKc · 44 min · NA visitas · I Tried Dropshipping from Scratch for 29 Days and This Happened...
+- [x] ehmxjQ4njUI · 20 min · 29000 visitas · This is it... Dropshipping is dead forever
 - [ ] PKRcRgKc4kg · 29 min · 10000 visitas · He's a dad, still working, started from 0 and makes $30,000 with Dropshipping
 - [ ] _Gn95sdhsIw · 20 min · 18000 visitas · The Video Strategy That Makes Me Millions With Dropshipping
 - [ ] aLXk52yZRuk · 21 min · NA visitas · Which Payment Gateways to Use for Dropshipping in Latin America
