@@ -119,12 +119,12 @@
 - [x] rtwuS1sREQo · 39 min · 17000 visitas · THIS is how I replicate winning DROPSHIPPING ads with AI (for $1)
 - [x] IT0ZbjeG1e0 · 50 min · 6300 visitas · From Reselling on Wallapop to +$650k with Dropshipping
 - [x] 9ya-Y0YZnko · 20 min · 9800 visitas · What NO ONE tells you about selling any product with dropshipping
-- [ ] fU258g12TYE · 18 min · 9500 visitas · TOP Q4 dropshipping winning products
-- [ ] YTlNNfgozZU · 34 min · 9800 visitas · A week in the life of a 24-year-old dropshipper in Dubai (realistic)
-- [ ] unPZiW2ZSSk · 36 min · 4600 visitas · He was fired at 31 and today he's made over $250,000 in DROPSHIPPING
-- [ ] zoWZXlz9nO4 · 40 min · 14000 visitas · 24 HOURS testing DROPSHIPPING (real results)
-- [ ] T1oiVjhxaPw · 36 min · 5800 visitas · En 4 meses pasó de cero a vivir del DROPSHIPPING
-- [ ] e9Le0JFI0uw · 19 min · 7200 visitas · This is why you're not making money in dropshipping (and it's not the product)
+- [x] fU258g12TYE · 18 min · 9500 visitas · TOP Q4 dropshipping winning products
+- [x] YTlNNfgozZU · 34 min · 9800 visitas · A week in the life of a 24-year-old dropshipper in Dubai (realistic)
+- [x] unPZiW2ZSSk · 36 min · 4600 visitas · He was fired at 31 and today he's made over $250,000 in DROPSHIPPING
+- [x] zoWZXlz9nO4 · 40 min · 14000 visitas · 24 HOURS testing DROPSHIPPING (real results)
+- [x] T1oiVjhxaPw · 36 min · 5800 visitas · En 4 meses pasó de cero a vivir del DROPSHIPPING
+- [x] e9Le0JFI0uw · 19 min · 7200 visitas · This is why you're not making money in dropshipping (and it's not the product)
 - [ ] eQKUG19tM1g · 22 min · 14000 visitas · THIS is how I find the best Q4 products with AI (the ones no one is selling)
 - [ ] SGQyn_QGevQ · 22 min · 13000 visitas · TOP winning dropshipping products Q4
 - [ ] 2oh9ECVMt2I · 28 min · 5000 visitas · This GIRL makes over 350K in DROPSHIPPING
