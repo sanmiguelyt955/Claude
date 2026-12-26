@@ -597,3 +597,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 25 (1 video: resto025)
 **Entrevista a Valeria (4TGqev7GHq4).** Unos 3.000 $, Cali; vende por WhatsApp un accesorio que fabrica; la web sirve de respaldo de confianza aunque la venta se cierre por chat; el primer video del producto se hizo viral tras dudar si subirlo. Cifras sin comprobar. Poco para Nitorelo.
+
+# Marc Verdú, resto 26 (1 video: resto026)
+**Anuncios «nativos» en Meta (ASlDvksAD14, Javi).** Foto corriente + texto largo (1.000+ palabras) en Facebook para mayores de 35: gancho, autoridad, producto, qué lo diferencia, dudas, conclusión y llamada suave; 1 campaña con presupuesto de campaña, 1 conjunto, 5 anuncios. Es publicidad de pago. ***No copiar: perfiles de personas inventadas, veterinario o experto que no existe, historia «me funcionó» falsa ni foto copiada de otra marca; son engaño y Meta puede cerrar la cuenta. Sí sirve la estructura contada como la marca, con datos ciertos.***
