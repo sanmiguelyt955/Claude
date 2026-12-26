@@ -295,9 +295,9 @@
 - [x] YOgCnLtNgHE · 21 min · 27000 visitas · How to Easily Make Your Organic Dropshipping Videos Go Viral
 - [x] douZbdxsSVM · 40 min · 12000 visitas · How They Went from 0 to €25,000 with Organic Dropshipping
 - [x] zqz-WUh86hs · 27 min · 47000 visitas · People Make Starting Dropshipping Way Too Complicated
-- [ ] arWeVfd-v0c · 14 min · 16000 visitas · If you're ambitious but lazy, please watch this video.
-- [ ] jkZDJTY5S-0 · 20 min · 25000 visitas · This is how you can quit your job thanks to dropshipping with 1 hour/day
-- [ ] AYAx3OS4aSk · 31 min · 38000 visitas · This is a day in the life of someone who earns €400,000 a month
+- [x] arWeVfd-v0c · 14 min · 16000 visitas · If you're ambitious but lazy, please watch this video.
+- [x] jkZDJTY5S-0 · 20 min · 25000 visitas · This is how you can quit your job thanks to dropshipping with 1 hour/day
+- [x] AYAx3OS4aSk · 31 min · 38000 visitas · This is a day in the life of someone who earns €400,000 a month
 - [ ] wb-LkYMTHV4 · 24 min · 13000 visitas · One year ago I worked in construction. Now I invoice over €75,000 with dropshipping.
 - [ ] vStOCkM_v2Q · 17 min · 37000 visitas · Cómo Encontrar un Producto Ganador en 15 Minutos para Dropshipping
 - [ ] AXRZjuLHcd8 · 18 min · 31000 visitas · If you don't want to have problems with dropshipping, check this out.

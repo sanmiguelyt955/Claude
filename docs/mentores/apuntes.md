@@ -672,3 +672,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 45 (2 videos: resto045)
 **Entrevista a Amir, mentor en Perú (f2li0W6eVcU).** ~300.000 $ en un año según él; vende sobre todo en EE. UU. y México. Nada práctico nuevo; cifras sin comprobar.
 **«La gente se complica» (zqz-WUh86hs).** Repetición de la guía: producto que se entienda, plantilla de ficha, orgánico antes que anuncios. Nada nuevo.
+
+# Marc Verdú, resto 46 (3 videos: resto046)
+**«Ambicioso pero vago» (arWeVfd-v0c).** Motivación: el freno es el apego al resultado. Nada práctico.
+**«Dejar tu trabajo con 1 h al día» (jkZDJTY5S-0).** Producto de un tema que se entienda, orgánico antes que anuncios, no dejar el trabajo antes de ganar. Ya apuntado antes. Promueve vender sin tener el producto: ***no: primero muestra.***
+**«Un día en mi vida» (AYAx3OS4aSk).** Vlog de lujo y promoción; cifras sin comprobar. Nada útil.
