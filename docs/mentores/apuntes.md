@@ -426,3 +426,6 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, tiendas 10 (1 video: tda010)
 **Curso básico de Shopify (xFakhBfK5X0).** Productos, colecciones, descuentos (mejor automático que con código), mercados más tarifa de envío (sin tarifa no se puede comprar), políticas obligatorias y contacto visible, teléfono obligatorio, plan básico. *Ya lo tenemos casi todo; confirma los pendientes anteriores (tarifas, teléfono, descuento).*
+
+# Marc Verdú, tiendas 11 (1 video: tda011)
+**Guía de publicidad de pago (GcTlNs-ladI).** Validar el problema, no el producto; mismo producto, otro ángulo (hablarle al que regala en vez del que usa); partir de un guion, no de un video; sacar la publicidad solo con experiencia en orgánico, probando 3-5 anuncios distintos. ***Útil para Nitorelo: ángulos a probar en orgánico: hijo que regala, pareja, quien hace filas o conciertos, quien sale a caminar con dolor de rodillas (sin prometer que lo quita), pesca y campo.*** *No copiar: armar anuncios con clips ajenos.*
