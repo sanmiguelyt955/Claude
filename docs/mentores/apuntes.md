@@ -704,3 +704,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 52 (1 video: resto052)
 **Impuestos en España con su asesor (nvEAa81sm20).** El asesor: el alta en Hacienda corresponde desde que empieza la actividad; la de autónomo, cuando hay ingreso habitual (criterio discutido, sin comprobar); presentar tarde tiene recargo. Meter impuestos en el margen antes de vender (una alumna creyó ganar ~20.000 € y le quedaron ~3.000). Solo aplica a residentes en España; ***para vender a España desde fuera, preguntar a un gestor por el IVA.***
+
+# Marc Verdú, resto 53 (2 videos: resto053)
+**Jorge, 18 años (RK09jZlYlP4).** 33 productos antes de acertar; >100.000 $ de facturación en ~40 días con uno, margen >30 %, según él. Adapta el fondo al cliente ideal. ***Para Nitorelo: fondo que reconozca un hijo (casa de los abuelos, plaza, fila).***
+**Guía desde cero (VynhRaKQ878).** Nicho que se entienda; pedir el producto para ver calidad; replicar virales y buscar el patrón; enlace clicable en TikTok desde 1.000 seguidores. Ya apuntado.
