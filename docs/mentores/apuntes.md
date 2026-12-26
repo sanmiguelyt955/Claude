@@ -856,3 +856,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 89 (1 video: resto089)
 **Alumno Víctor, 2.ª parte, ~160.000 € (TrKnqzTIkVg).** Tras dos éxitos, 7-8 productos sin vender por grabar mucho sin analizar; volvió al revisar qué fallaba en cada video. Producto común y sin novedad: vendió por la identidad de marca y por mejorar con el proveedor los detalles de los que se quejaban. Abandonó una cafetera de cristal (llegaba rota, precio alto). Revisar las cuentas cada mañana: un viral sin enlace ni tienda lista pierde ventas.
 ***Nitorelo: al despertar, mirar qué video subió y que el enlace funcione; pasar al proveedor las quejas repetidas.***
+
+# Marc Verdú, resto 90 (3 videos: resto090)
+**2 horas al día (HtrlD4w0-lQ).** Cronómetro por bloques; apuntar ganchos y clips de otros antes de grabar; 30 min ver qué falla, 30 corregir, 30 grabar, 30 editar.
+**8 productos y su lección (_lByHz3wltI).** 25 M de vistas con polémica ajena al producto casi no vendieron; comprobar que la gente sienta el problema antes de vender la solución; un producto nuevo se entiende según cómo se muestra (problema, agravarlo, solución); no depender de nadie para grabar; movimientos lentos y fondo transmiten sin texto.
+**Alumno Lino, México, 12.000 $ con producto digital (yXZ3Cck2nNQ).** Nicho que conocía desde niño; precio alto; vendía también por WhatsApp y resolvía dudas por llamada; los comentarios le dijeron qué más ofrecer (memoria USB); su público estaba en Facebook.
+***Nitorelo: leer comentarios para saber qué falta; el gancho debe ser sobre el producto, no polémica.***
