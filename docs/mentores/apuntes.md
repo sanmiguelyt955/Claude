@@ -852,3 +852,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 88 (1 video: resto088)
 **Llamada filtrada de la formación (rZ2XkBvdzQ4).** Solo mentalidad: constancia, no juzgarse por el punto de partida, hechos antes que palabras. Sin nada nuevo para Nitorelo.
+
+# Marc Verdú, resto 89 (1 video: resto089)
+**Alumno Víctor, 2.ª parte, ~160.000 € (TrKnqzTIkVg).** Tras dos éxitos, 7-8 productos sin vender por grabar mucho sin analizar; volvió al revisar qué fallaba en cada video. Producto común y sin novedad: vendió por la identidad de marca y por mejorar con el proveedor los detalles de los que se quejaban. Abandonó una cafetera de cristal (llegaba rota, precio alto). Revisar las cuentas cada mañana: un viral sin enlace ni tienda lista pierde ventas.
+***Nitorelo: al despertar, mirar qué video subió y que el enlace funcione; pasar al proveedor las quejas repetidas.***
