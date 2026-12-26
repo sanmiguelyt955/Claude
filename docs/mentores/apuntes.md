@@ -489,3 +489,11 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Envíos largos (df4yUCDZBqw).** Una tienda con envío de hasta 25 días vende porque su producto no se consigue fácil (cifras de una app de estimación, sin comprobar; usa publicidad). ***Para Nitorelo: el bastón-taburete sí se consigue en otras tiendas; el envío largo pesa más.***
 **Políticas (In69CWoj0NI).** Términos, privacidad, reembolso y envío, y contacto, enlazadas en el pie, más cookies. ***Ya las tenemos.***
 *No copiar (ZEC40lVDQHg): reseñas escritas por uno mismo, con nombres inventados, fotos de Amazon o importadas y fecha oculta. Es engaño al comprador y puede traer sanciones.*
+
+# Marc Verdú, tiendas 24 (5 videos: tda024). Grupo de tiendas terminado
+**Apps (5pDWqlheBe0).** Oferta de segunda unidad DESPUÉS de comprar; banner de cookies; seguimiento desde la propia web, sin mostrar el enlace de China.
+**Nombre y dominio (zuEMVRmFfJU).** .com corto y general; la cuenta de redes puede llamarse distinto.
+**Shopify Payments (zooquHfROI4).** Los datos y el comprobante de domicilio deben ser de la misma persona adulta. *Dice que no existe en Latinoamérica: puede estar desactualizado.*
+**Productos (o3d_B8wwAHI).** Mira puntuación del producto, del vendedor y ventas. Sin nada para Nitorelo.
+**Revisión de tiendas (cU4QfOtb9CE).** Un solo color tenue; fotos del mismo tamaño y en español; descripción título-texto-foto corta; sin "también te puede gustar"; quitar "Tecnología de Shopify"; pantalla de pago con logo sin fondo y botón del color de la tienda; teléfono obligatorio; fijarse en las dudas de los comentarios para la descripción. ***Para Nitorelo: repasar la pantalla de pago y usar las preguntas reales de los comentarios.***
+*No copiar: reseñas copiadas de Amazon o con cifras "que gustan", "vídeo reseña" inventado, fingir caja propia.*
