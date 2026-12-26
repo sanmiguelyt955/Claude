@@ -832,3 +832,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Latinoamérica con Dropi (h4ZahGGp_LI).** Según él: México y Chile funcionan con pago anticipado y envío desde China; Colombia, Perú, Ecuador, Panamá y Paraguay venden más con pago contra entrega (hay que confirmar cada pedido por WhatsApp o llamada antes de enviar); el algoritmo mezcla toda Latinoamérica; una tienda por país y un enlace que las reúna.
 **Alumno Mingo, 45 años, carnicero, ~42.800 (XAavFlSkVb8).** Correa doble para perros; el primer video viral salió en el 5.º-6.º intento; ~500 videos después cuesta más viralizar; horarios fijos para buscar, grabar y editar; otros le copian los videos.
 ***Nitorelo: empezar por México y España con pago anticipado; contra entrega solo si el producto está en un proveedor local y hay visitas que no compran.***
+
+# Marc Verdú, resto 85 (3 videos: resto085)
+**721.000 $ en un mes con anuncios (bgUTpcypSS8).** Con equipo; 29-32 % de margen; 10-15 creativos al día; lo que gana en EE. UU. se lanza en México con pago anticipado y envío de 10-12 días; 1-1,5 % de devoluciones y contracargos.
+**¿Saturado? (Je1IKIA4v5g).** No se compite en precio sino en confianza: video propio, tienda que parezca marca, fotos distintas de las de AliExpress, reseñas; según él convierte 2,5 % de 224.000 visitas, vendiendo más caro que en Amazon.
+**Paso a paso 2026 (Fnwk0nMV-NU).** Orgánico: producto visual y no caro (el público de los videos suele ser joven); con anuncios: que resuelva un problema y permita multiplicar el precio por 3-4; copiar la estructura de los virales con clips propios. Promociona Zendrop.
+***Nitorelo: fotos de la tienda distintas de las del proveedor (ya hechas) y video propio.***
