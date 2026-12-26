@@ -301,10 +301,10 @@
 - [x] wb-LkYMTHV4 · 24 min · 13000 visitas · One year ago I worked in construction. Now I invoice over €75,000 with dropshipping.
 - [x] vStOCkM_v2Q · 17 min · 37000 visitas · Cómo Encontrar un Producto Ganador en 15 Minutos para Dropshipping
 - [x] AXRZjuLHcd8 · 18 min · 31000 visitas · If you don't want to have problems with dropshipping, check this out.
-- [ ] ZhG-5G2tlhI · 21 min · 24000 visitas · I went to China with a student who makes $7,000,000 with Dropshipping
-- [ ] Lx4eYojbtwU · 11 min · 14000 visitas · If you want to make millions with e-commerce, stop focusing on the product.
-- [ ] HPaSqPP_ruc · 13 min · 31000 visitas · I bought a Lamborghini Urus Performante for €300,000
-- [ ] khZCvwqcoJE · 25 min · 19000 visitas · He didn't even know how to turn on a computer and he's made $500,000 with dropshipping
+- [x] ZhG-5G2tlhI · 21 min · 24000 visitas · I went to China with a student who makes $7,000,000 with Dropshipping
+- [x] Lx4eYojbtwU · 11 min · 14000 visitas · If you want to make millions with e-commerce, stop focusing on the product.
+- [x] HPaSqPP_ruc · 13 min · 31000 visitas · I bought a Lamborghini Urus Performante for €300,000
+- [x] khZCvwqcoJE · 25 min · 19000 visitas · He didn't even know how to turn on a computer and he's made $500,000 with dropshipping
 - [ ] ARBTKT5aIr0 · 19 min · 51000 visitas · The Easiest Method to Make Money with Dropshipping in 1 Day
 - [ ] PLiwTMSbhPI · 7 min · 18000 visitas · If you send packages like that… forget about making money with dropshipping
 - [ ] XcZcd-ACcFs · 33 min · 14000 visitas · I spent a day with a guy who earns $50,000 with dropshipping

@@ -682,3 +682,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Entrevista a Dani (wb-LkYMTHV4).** ~75.000 € en un año según él, beneficio ~45-50 %; cortaba anuncios a los 500 de gasto; en español le fue mejor en México y EE. UU. Vendió un producto «que se convierte en silla» para montaña/playa (no dice cuál): 5.000 € en una semana y se saturó enseguida. ***Ojo: posible señal de copia rápida para asientos portátiles.***
 **«Producto ganador en 15 min» (vStOCkM_v2Q).** Buscar en aficiones propias. Nada nuevo.
 **Fábricas en China (AXRZjuLHcd8).** Se negocia calidad, no solo precio; pedir muestra; desconfiar de quien da largas con precios y no da muestras; importan peso y empaque. ***Sirve: muestra del bastón antes de vender.***
+
+# Marc Verdú, resto 48 (4 videos: resto048)
+**China con un alumno de marca propia (ZhG-5G2tlhI).** 7 M$ en orgánico según ellos; descubrieron precios inflados del proveedor al visitarlo. Lección: precio claro y márgenes calculados antes de anunciar.
+**Contar una historia (Lx4eYojbtwU).** Tienda de cremas por fecha de cumpleaños llena, la normal vacía: se vende la historia y el regalo personal, no las características. La cola hace de prueba social. ***Para Nitorelo: venderlo como regalo del hijo, con frase para la tarjeta; sin inventar historias.***
+**Compró un Lamborghini (HPaSqPP_ruc).** Nada útil.
+**Entrevista a Víctor (khZCvwqcoJE).** ~500.000 $ según él; orgánico para aprender y luego anuncios; margen con anuncios no baja de ~20 %; el mismo producto revive cambiando el enfoque; mejoró un producto con fallos comprando inventario, ya con ventas.
