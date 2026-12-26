@@ -582,3 +582,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 21 (1 video: resto021)
 **Guía completa (tGPFM_UN2N0).** Anotar ángulos, mirar 5 minutos los videos con muchos "me gusta" y replicar plano por plano (visual y texto); descripción en 3 bloques problema-agitación-solución con una foto cada uno; preguntas frecuentes en la tienda; tema Shrine o el de Sendrop (con su cobro aparte si no se desinstala).
+
+# Marc Verdú, resto 22 (2 videos: resto022)
+**Productividad (cfO1QJb0BWs).** Dejar escrita la víspera una lista corta y cumplible; resolver solo el problema actual (producto, marketing o tienda); la mitad del tiempo aprender y la otra aplicar; lo difícil en tus mejores horas.
+**Productos por problema (Db0glhbCr1I).** Partir del problema o la emoción y buscar otros objetos que la resuelvan para el mismo comprador (pedir palabras clave a una IA y buscarlas en Amazon y AliExpress). ***Sirve para el segundo producto, no para Nitorelo.***
