@@ -1239,3 +1239,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Productos de enero (r8LqxhjMSMM).** Lista vieja. Consejo: no escoger productos que solo se venden un día (Navidad, San Valentín): no se sabe cuándo llegará la viralidad.
 **La motivación (kB6CCKPLp_0).** Motivación: lista del día y cumplirla.
 ***Nitorelo: no depende de una fecha; las fechas de regalo solo como un video más, no como argumento principal.***
+
+# Marc Verdú, resto 159 (2 videos: resto159)
+**Por qué llaman estafa al dropshipping (57i2uLBodYg).** Crítica a canales que viven de códigos de afiliado; dice que una prueba gratis de AutoDS cobró 250 a espectadores (sin comprobar).
+**Reto de 21.000 en 1 semana, EE. UU. (RImTObF8EPI).** Consola retro en fin de semana de Black Friday: 30.000 visitas a la web, 443 pedidos, un video de 2,2 millones; dice 9.700 de beneficio antes de impuestos (cifras suyas). TikTok dejó de enseñar y borró videos casi iguales; abrió cuenta nueva y regrabó, sin resubir. Un video viral llega a otros países (Filipinas): revisar tráfico y envíos. PayPal dio problemas con dropshipping en volumen. Web simple, infografías, sin ventanas emergentes.
+***Nitorelo: no hacer videos casi idénticos (cambiar lugar, ropa y orden); con ventas, vigilar retenciones de PayPal. No copiar su gancho de «te damos un regalo si...» porque él mismo dice que no daba nada.***

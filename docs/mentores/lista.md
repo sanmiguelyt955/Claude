@@ -658,10 +658,10 @@
 - [x] 3x19vPfAdMA · 14 min · 18000 visitas · This is how I manage returns in my dropshipping store
 - [x] kB6CCKPLp_0 · 22 min · 19000 visitas · Motivation is the Fuel of the Poor | #1 Speaking Badly and Quickly The Podcast
 - [x] JQloponvrns · 11 min · 17000 visitas · I Earned $31,300 in 25 Days with Organic Dropshipping in the US (Update)
-- [ ] 57i2uLBodYg · 14 min · 80000 visitas · Dropshipping is a scam... Now I understand why they say that.
+- [x] 57i2uLBodYg · 14 min · 80000 visitas · Dropshipping is a scam... Now I understand why they say that.
 - [x] FSJsfjR_7BQ · 7 min · 15000 visitas · Free Hack for Your Customers to Track Their Orders in Your Shopify Store
 - [x] JFRQO2Sakq0 · 16 min · 13000 visitas · Resolving Questions About How I Made $21,000 with My Dropshipping Store in the US
-- [ ] RImTObF8EPI · 54 min · 105000 visitas · He Hecho en 1 Semana 21.000$ con Dropshipping en Estados Unidos
+- [x] RImTObF8EPI · 54 min · 105000 visitas · He Hecho en 1 Semana 21.000$ con Dropshipping en Estados Unidos
 - [ ] vfi4rSSwDQA · 19 min · 21000 visitas · I also had these doubts when I decided to start with dropshipping.
 - [ ] B9RhEGMnT-o · 15 min · 12000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS DECEMBER
 - [ ] qBQjnm106W4 · 18 min · 5300 visitas · The Truth About Entrepreneurship That No One Tells You: Is It Worth It?
