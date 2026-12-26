@@ -1203,3 +1203,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 151 (3 videos: resto151)
 **No ser víctima (BnHlqTGlGIw), no forzar (0BBInwghDyc), saber lo que no quieres (2tCrIamUUUo).** Motivación. Dato útil suelto: no dejar el trabajo ni endeudarse antes de ganar; aprender, aplicar y corregir.
+
+# Marc Verdú, resto 152 (3 videos: resto152)
+**Mi mayor desafío (A-T65kbSDyk).** Motivación: aprender sin prisa y decidir con datos, no con opinión.
+**Encontrar productos (oWgqHUDUKHE).** Búsquedas en TikTok e Instagram, cuenta solo para productos, «artículos similares» y tienda del proveedor en AliExpress, CJ, Creative Center de TikTok, Biblioteca de anuncios de Meta, rastreadores de ventas.
+**La realidad del dropshipping (ByyNUqFVlDw).** Según él, solo cerca del 10 % de sus productos funcionan; millones de visitas pueden dar 3 ventas; web ligera y sin ventanas emergentes, imágenes de calidad, texto fácil, beneficios antes que características, reseñas creíbles y reales, botón de compra siempre a mano; no hace falta agente privado al empezar.
+***Nitorelo: revisar que la web cargue rápido en celular y que el botón de compra se vea siempre. Contar con que este producto puede no funcionar (es el primero).***

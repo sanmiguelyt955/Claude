@@ -625,9 +625,9 @@
 - [x] 2tCrIamUUUo · 21 min · 4200 visitas · The Importance of Knowing What You Don't Want | #13 Speaking Badly and Soon The Podcast
 - [x] Am28kdyzadU · 10 min · 63000 visitas · How to Add a Link to Your Store on TikTok Without 1000 Followers
 - [x] Fo-_d9rm_6o · 13 min · 210000 visitas · Are you only getting 200-300 views on TikTok? Try this now!
-- [ ] A-T65kbSDyk · 22 min · 5700 visitas · Mi Mayor Desafío a la Hora de Emprender I #12 Hablando Mal y Pronto El Podcast
-- [ ] oWgqHUDUKHE · 21 min · 32000 visitas · How to Find Winning Products 2024 My Strategy
-- [ ] ByyNUqFVlDw · 19 min · 9600 visitas · The Reality of Dropshipping that Few Gurus Tell You...
+- [x] A-T65kbSDyk · 22 min · 5700 visitas · Mi Mayor Desafío a la Hora de Emprender I #12 Hablando Mal y Pronto El Podcast
+- [x] oWgqHUDUKHE · 21 min · 32000 visitas · How to Find Winning Products 2024 My Strategy
+- [x] ByyNUqFVlDw · 19 min · 9600 visitas · The Reality of Dropshipping that Few Gurus Tell You...
 - [ ] -SvlOuAY_uE · 19 min · 3800 visitas · Making Money Is Not the Key to Happiness I #11 Speaking Badly and Quickly The Podcast
 - [ ] 3EElgCCYK7M · 10 min · 13000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS MARCH
 - [x] Y2oMBq8XvXc · 12 min · 22000 visitas · At what price should I sell the products in my dropshipping store?
