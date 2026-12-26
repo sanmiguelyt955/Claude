@@ -983,3 +983,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 112 (1 video: resto112)
 **Anuncios en Meta, 865.000 USD de venta (TEQCE1gKTLA).** Beneficio declarado 20-25 %, gastando de 7.000 a 20.000 USD al día. Con anuncios se vende a diario; en orgánico, solo cuando un video sube. Aun así insiste: quien empieza sin ahorros ni tienda probada debe ir por orgánico, porque un error en la web cuesta tiempo y no dinero. Orden: aprender gratis → vender en orgánico → usar ese beneficio en anuncios.
 ***Nitorelo: confirma el plan. No tocar anuncios hasta tener ventas orgánicas y una conversión medida.***
+
+# Marc Verdú, resto 113 (1 video: resto113)
+**Alumno Genaro, profesor chileno de 40 años, ~22.000 USD (vc0YN_ROMYg).** Un producto caro y sin utilidad clara tuvo 3 millones de vistas en Chile y cero ventas; otro que faltaba en el país hizo unos 800 pedidos. El dueño de la marca le obligó a borrar los videos. *Siguió vendiéndolo con anuncios limitados a Chile: no copiar.* Llamaba a los clientes preocupados: unas 10 incidencias. Con anuncios, sus videos caseros bajaron el costo frente a los del proveedor. El público de Facebook e Instagram gasta más que el de TikTok (opinión suya).
+***Nitorelo: segundo apoyo a dar prioridad a Facebook e Instagram. El precio alto se acepta si resuelve un problema: el video debe enseñar el uso, no solo el objeto.***
