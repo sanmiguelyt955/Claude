@@ -164,3 +164,8 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Investigar la competencia antes de lanzar (psMyfVz4GIg).** Claude conectado a Trendtrack para sacar avatar, ángulo, dolor y oferta del que ya vende. No reinventar. *La idea ya la hacemos viendo virales y comentarios; no se copian anuncios ni su urgencia falsa.*
 **Claude con Shopify (KbfSDHNMpgU).** Informe de ventas y ganancia neta (costo de proveedor, comisión aprox. 7 %, publicidad), embudo (visitas, carrito, pago, compra) y revisión crítica de la tienda con captura completa. *Útil desde la primera venta: ya tenemos la conexión.*
 **Fotos para anuncios, Calendar, 48 h y productos de junio (CDwxTZXDLN8, ZasG8ZanaSc, V06hawhKKIs, Kgb6RSuXfDA).** Partir de fotos ganadoras y la foto limpia del producto; organizar el día la noche anterior. *Nada nuevo para el bastón. Sus guiones de miedo (incendio, monóxido, moho) y el «es superfalso pero los de 50 no se dan cuenta» no se copian.*
+
+# Javi Ecom, tanda 13 (3 videos: j034)
+**Empezar de cero (EJfbWeChMds).** Sin capital: orgánico. No empezar por Estados Unidos; México, España o Chile tienen menos competencia. *Coincide con nuestros países.* Replicar al competidor «casi igual»: *nosotros copiamos el mecanismo, no sus clips.*
+**Claude en el negocio (rbm6QO9eXV8).** Proyecto por producto, análisis de métricas y de anuncios. *Ya lo hacemos con el repo y la hoja de registro.*
+**10 hábitos (PYZ_J4Kd-04).** Constancia, autocrítica comparando tu video con los ganadores, rutina. *Útil la comparación lado a lado con un video que sí vendió.*

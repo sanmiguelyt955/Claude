@@ -170,9 +170,9 @@
 - [x] CDwxTZXDLN8 · 17 min · 5100 visitas · Creating dropshipping photos has never been this easy or fast
 - [x] KbfSDHNMpgU · 16 min · 5900 visitas · How I use Claude with Shopify to increase sales in my dropshipping stores
 - [x] ZasG8ZanaSc · 19 min · 6300 visitas · I connected Claude to Google Calendar and I'm 100 times more productive
-- [ ] EJfbWeChMds · 16 min · 4900 visitas · If I had to start from scratch in dropshipping in 2026, I would do this
-- [ ] rbm6QO9eXV8 · 20 min · 4800 visitas · I left ChatGPT for this AI and my dropshipping business changed
-- [ ] PYZ_J4Kd-04 · 17 min · 3000 visitas · 10 habits no one tells you about to make money with dropshipping
+- [x] EJfbWeChMds · 16 min · 4900 visitas · If I had to start from scratch in dropshipping in 2026, I would do this
+- [x] rbm6QO9eXV8 · 20 min · 4800 visitas · I left ChatGPT for this AI and my dropshipping business changed
+- [x] PYZ_J4Kd-04 · 17 min · 3000 visitas · 10 habits no one tells you about to make money with dropshipping
 - [ ] lQdPbhlMmaI · 14 min · 4500 visitas · Top 5 Winning Dropshipping Products for May
 - [ ] 1JNXG0gYiFM · 17 min · 5200 visitas · How to launch your first dropshipping campaign on Facebook Ads (2026)
 - [ ] 0GpRvLxFS3k · 19 min · 6800 visitas · This just came out and it's going to revolutionize dropshipping
