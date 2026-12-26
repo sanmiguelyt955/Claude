@@ -278,7 +278,7 @@
 - [ ] 4zxJIq3QjeY · 25 min · 21000 visitas · You're putting off the decision that will change your life.
 - [ ] kgo_CalVM3k · 25 min · 11000 visitas · I Spent a Day with a Mexican Who Makes $31,000 USD with Dropshipping
 - [x] SQFnF0cgRwk · 13 min · 109000 visitas · Probé el Dropshipping Orgánico con IA Durante 1 Semana (Resultados Reales)
-- [ ] wMtgJ8Rcqfs · 21 min · 12000 visitas · I Lived in a Garage Until Organic Dropshipping Changed Everything (My Story)
+- [x] wMtgJ8Rcqfs · 21 min · 12000 visitas · I Lived in a Garage Until Organic Dropshipping Changed Everything (My Story)
 - [ ] QbOCLdRuW5o · 34 min · 16000 visitas · How This Girl Lives Off Dropshipping Without Selling a Physical Product
 - [ ] -5U7E20GXL8 · 34 min · 162000 visitas · The Easiest Way to Start Dropshipping in 2026 for Beginners
 - [ ] FSy2VOJQWNA · 11 min · 16000 visitas · The Truth About How Much You Can Make With Dropshipping (No Lies)
@@ -292,7 +292,7 @@
 - [ ] hkVPQYlIz_0 · 18 min · 11000 visitas · The mistakes that 90% of dropshipping stores that don't sell make
 - [ ] I8KGOAnP0kk · 13 min · 25000 visitas · Dropshipping has never been easier than it is now.
 - [ ] f2li0W6eVcU · 33 min · NA visitas · From Taxi Driver in Peru to $304,000 with Dropshipping in 1 year
-- [ ] YOgCnLtNgHE · 21 min · 27000 visitas · How to Easily Make Your Organic Dropshipping Videos Go Viral
+- [x] YOgCnLtNgHE · 21 min · 27000 visitas · How to Easily Make Your Organic Dropshipping Videos Go Viral
 - [ ] douZbdxsSVM · 40 min · 12000 visitas · How They Went from 0 to €25,000 with Organic Dropshipping
 - [ ] zqz-WUh86hs · 27 min · 47000 visitas · People Make Starting Dropshipping Way Too Complicated
 - [ ] arWeVfd-v0c · 14 min · 16000 visitas · If you're ambitious but lazy, please watch this video.
