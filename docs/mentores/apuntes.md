@@ -296,3 +296,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, orgánico 29 (2 videos: org029)
 **Cristian, Canarias (Kc8Vh_WC0XM).** Unos 81.000 $ con un peluche de marca; tres tiendas: pagos retenidos y una multa por vender marca ajena. *No copiar: nada de marcas o personajes ajenos.* *Cifras sin comprobar.*
 **Guillem y Jordi (DhKBFzFLB8g).** 220.000 en unos dos meses tras 11 productos; también tuvieron pagos retenidos por el tipo de producto; siguen buscando videos distintos con el mismo producto; envíos de 10-14 días. ***Útil: cuando un video pegue, sacar versiones con ideas nuevas, no repetir el mismo.*** *Cifras sin comprobar.*
+
+# Marc Verdú, orgánico 30 (2 videos: org030)
+**TikTok Shop (ZOx6BFLkIyw).** Compra dentro del video; exige existencias en el país y entrega de 5 días o menos; creadores afiliados. *Condiciones dichas por él y sin comprobar; video antiguo.*
+**25.000 $ sin grabar él (VFHrWEYkPHQ).** Creadores graban a cambio de porcentaje; variante nueva de algo ya probado; dejó el producto porque 10-12% de compradores reclamaban; probarlo antes de vender; en mercado correcto la venta fue mejor. ***Útil: probar un bastón real antes de vender mucho y parar si las quejas suben; ya estaba pendiente pedirlo.***
