@@ -349,3 +349,9 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Reseñas en Shopify (26p-3HyWUiY).** *Enseña a escribir reseñas propias como si fueran de clientes: no lo hacemos (engaña).*
 **31.300 $ en 25 días (JQloponvrns).** Compra a ~20 y vende a 46; algunas cancelaciones antes del envío y devoluciones; proveedor con años, ventas y buena nota. ***Útil: para el proveedor del bastón, revisar antigüedad, ventas y valoraciones.*** *Cifras sin comprobar.*
 **Calendario de 66.200 $ (rd1IsyUskYM).** Producto muy visual de un solo uso. *Sin cambios para Nitorelo.*
+
+# Marc Verdú, orgánico 41 (5 videos: org041)
+**Nunca vendas estos productos (JHvmweqea1c). OJO, va contra nuestro producto.** Con orgánico en TikTok desaconseja productos para personas mayores o tipo teletienda: según él la mayoría del público de TikTok es joven, cuesta hacerlos virales y aun con millones de visitas compran muy pocos; para eso prefiere Facebook y contrareembolso. Tampoco marcas, líquidos sobre la piel, ni cosas que se encuentren en cualquier tienda. ***Para Nitorelo: es un riesgo real. No apoyarse solo en TikTok: dar peso a Facebook e Instagram, hablarle al hijo, y medir en qué red llegan visitas a la tienda y ventas. El dato de edades es suyo y sin comprobar.***
+**De querer rendirse a vender (5tYRb4YjYRs).** Video de 21 millones "gustoso de ver" que casi no vendió: unas 6.800 visitas a la web y 81 pedidos. ***Útil: que la gente mire por el producto, no por el espectáculo.***
+**Cuenta de uno o varios productos (6jS4LG1S6Es).** Una cuenta por producto, con aspecto de marca. ***Útil: las cuentas de Nitorelo, solo Nitorelo.***
+**TikTok Shop (gBAiniC7Jzs), varita (PtCYSN6aOtg), llavero (MCt7rk1qfHM).** *Promoción y productos ajenos; nada nuevo.*
