@@ -326,7 +326,7 @@
 - [x] 61xg28H52o8 · 30 min · 20000 visitas · Free Dropshipping Order and Returns Management Course
 - [x] Cp4GF4Z8Now · 23 min · 14000 visitas · How He Went From Working at McDonald's to Making $200,000 with Dropshipping
 - [x] FgAhmDvgtzk · 31 min · 46000 visitas · Everything You Need to Know Before Starting Dropshipping
-- [ ] NQhISBodoC0 · 50 min · 41000 visitas · Free Course on Finding Winning Products for Dropshipping
+- [x] NQhISBodoC0 · 50 min · 41000 visitas · Free Course on Finding Winning Products for Dropshipping
 - [ ] efAVpvzz_64 · 29 min · 25000 visitas · I spent a day with an 18-year-old boy who makes €20,000 with dropshipping
 - [x] esAvmMyqmqo · 26 min · 18000 visitas · When to Change or Leave a Product in Organic Dropshipping?
 - [ ] ZMwTDqpz5FU · 22 min · 33000 visitas · Complete Zendrop Tutorial for Dropshipping Beginners
