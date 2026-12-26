@@ -1151,3 +1151,10 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **¿Empezar con dropshipping? (WB71RtMgKQU).** Pedir la muestra evita devoluciones. Proveedor: AliExpress al empezar; agente privado solo con 20-50 pedidos diarios. Adaptar el cobro al país. Tiendas convierten 1-5 % según él. Dice «no preocuparse por los impuestos hasta ganar»: *consultar a un asesor o la fuente oficial antes de cobrar; no dar esto por cierto.*
 **Miedos (Bu96hk2WLx0).** Motivación: hacer lo que da miedo y mejorar repitiendo.
 ***Nitorelo: preguntar a un asesor el alta y los impuestos antes de la primera venta.***
+
+# Marc Verdú, resto 143 (4 videos: resto143)
+**Productos de julio (pSmlb3I04RM).** Lista vieja; los que emocionan (anillos, osos con joya) se venden más caros; los antiestrés solo a unos 10. *Usa marcas de anime y contenido de fumar: no.*
+**Problemas y estrés (kHI9iThMLXk).** Motivación; sin datos aplicables.
+**¿Está saturado? (-krVZlUCm9I).** Mirar si las cuentas que lo vendían siguen subiendo y con tienda activa. Lo que solo tiene efecto sorpresa se gasta; lo útil sigue vendiendo cambiando el enfoque.
+**3 años de dropshipping (dsjHwiRRT90).** Basta saber lo básico y aplicarlo; seguir aprendiendo.
+***Nitorelo: revisar qué cuentas de bastón-asiento siguen publicando y con tienda activa; eso dice más que las vistas.***

@@ -578,10 +578,10 @@
 - [x] WB71RtMgKQU · 22 min · 9700 visitas · Are you hesitating about starting dropshipping? Watch this video.
 - [x] Bu96hk2WLx0 · 22 min · 5400 visitas · Your Fears Prevent You From Achieving Success I #29 Speaking Badly and Quickly The Podcast
 - [x] R26fQcWlJlA · 33 min · 61000 visitas · How to Create Winning Creatives for Facebook and TikTok Ads
-- [ ] pSmlb3I04RM · 12 min · 13000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING JULIO
-- [ ] kHI9iThMLXk · 21 min · 4700 visitas · Learn to Deal with Problems and Stress I #28 Speaking Badly and Quickly
-- [ ] -krVZlUCm9I · 13 min · 9200 visitas · Cómo Saber si un Producto de Dropshipping está Saturado?
-- [ ] dsjHwiRRT90 · 16 min · 10000 visitas · I've been dropshipping for 3 years and this is what I've learned...
+- [x] pSmlb3I04RM · 12 min · 13000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING JULIO
+- [x] kHI9iThMLXk · 21 min · 4700 visitas · Learn to Deal with Problems and Stress I #28 Speaking Badly and Quickly
+- [x] -krVZlUCm9I · 13 min · 9200 visitas · Cómo Saber si un Producto de Dropshipping está Saturado?
+- [x] dsjHwiRRT90 · 16 min · 10000 visitas · I've been dropshipping for 3 years and this is what I've learned...
 - [ ] YH4zXC6-nTI · 23 min · 7300 visitas · Procrastination Is Keeping You From Succeeding I #27 Speaking Badly and Quickly The Podcast
 - [ ] Ry-wfM1HZuk · 34 min · 43000 visitas · Cómo Hacer Dropshipping con $11 en 2026 Siendo Principiante
 - [ ] rKygPh_J3Zo · 8 min · 8400 visitas · How to Dropship Without Paying in Advance in Just 8 Minutes
