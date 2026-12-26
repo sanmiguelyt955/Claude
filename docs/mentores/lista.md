@@ -288,9 +288,9 @@
 - [x] sVPmMHTrejo · 38 min · 13000 visitas · He made €50,000 in 8 months, starting from scratch with dropshipping.
 - [x] pRdPN1sbMZw · 12 min · 21000 visitas · How I Create Shopify Product Photos with AI in 1 Minute (Free)
 - [x] ef3PiICsSEM · 14 min · 18000 visitas · How to Go From $0 to $1,000/Month With Social Media (Quick Guide)
-- [ ] rwBbHLAuvr4 · 45 min · 16000 visitas · 52 Years Old, No Experience and €28,000 in 60 Days with Dropshipping: Interview with Pilar
+- [x] rwBbHLAuvr4 · 45 min · 16000 visitas · 52 Years Old, No Experience and €28,000 in 60 Days with Dropshipping: Interview with Pilar
 - [x] hkVPQYlIz_0 · 18 min · 11000 visitas · The mistakes that 90% of dropshipping stores that don't sell make
-- [ ] I8KGOAnP0kk · 13 min · 25000 visitas · Dropshipping has never been easier than it is now.
+- [x] I8KGOAnP0kk · 13 min · 25000 visitas · Dropshipping has never been easier than it is now.
 - [ ] f2li0W6eVcU · 33 min · NA visitas · From Taxi Driver in Peru to $304,000 with Dropshipping in 1 year
 - [x] YOgCnLtNgHE · 21 min · 27000 visitas · How to Easily Make Your Organic Dropshipping Videos Go Viral
 - [x] douZbdxsSVM · 40 min · 12000 visitas · How They Went from 0 to €25,000 with Organic Dropshipping

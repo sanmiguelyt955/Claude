@@ -664,3 +664,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 43 (2 videos: resto043)
 **Entrevista a Alexis (sVPmMHTrejo).** ~50.000 $ en 8 meses según él; un producto que dejó de grabar siguió vendiendo algo; con productos que no entendía, pocas ventas; empezó con poco (trípode, dos luces). Cifras sin comprobar.
 **0 a 1.000 $/mes (ef3PiICsSEM).** Panorama: tienda TikTok (España y México con 1.500 seguidores), dropshipping orgánico, IA, «clipping» (promoción de su empresa asociada). Nada que cambie nuestro plan.
+
+# Marc Verdú, resto 44 (2 videos: resto044)
+**Entrevista a Pilar, 52 años (rwBbHLAuvr4).** Un año subiendo 3 videos al día; con físicos menos de 6.000 € (casi todo un producto retomado en el último trimestre); luego producto digital, 28.000 € según ella. Cifras sin comprobar; promoción de la formación.
+**«Más fácil que nunca» (I8KGOAnP0kk).** Replicar virales con IA plano a plano; descripciones con Claude. Sugiere reseñas hechas con IA y personas de IA como si fueran clientas: ***no, es engaño (y está en nuestra lista de no copiar).***
