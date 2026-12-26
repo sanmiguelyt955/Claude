@@ -543,3 +543,8 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, resto 12 (2 videos: resto012)
 **Entrevista a Joel (WEPjmGkt_Fs).** Trabaja de 8 a 5 y hace orgánico con videos de IA; atribuye el salto a la constancia y a validar más rápido sin pedir el producto. Cifras sin comprobar.
 **Agente que busca productos (tIApr3ooLEs).** Conectar un agente de IA a Instagram y WhatsApp (usando VPN porque solo está disponible en EE. UU.) para recibir productos virales; regalo atado a registrarse en Shopify por su enlace. *No copiar: saltarse la restricción de país y dar acceso a la cuenta pone en riesgo la cuenta de Nitorelo.*
+
+# Marc Verdú, resto 13 (3 videos: resto013)
+**30 minutos al día (pNfRiPZky_w).** Con poco tiempo: cuenta aparte para anotar productos, buscar variantes, probar con videos de IA y tienda hecha con plantilla; promoción con regalo atado a Shopify.
+**Entrevista a Pedro (gyRGTS-a-WY).** Orgánico en México; tardó 6-7 meses en la primera venta; volumen de pruebas y luego adaptar creativos a otros países. Cifras sin comprobar.
+**5 productos (60bXbijGM6U).** Lista de temporada (incluye una pulsera SOS para mayores); nada para Nitorelo.

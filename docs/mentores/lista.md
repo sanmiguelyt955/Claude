@@ -221,10 +221,10 @@
 - [x] MpBmX_bBgg8 · 15 min · 35000 visitas · How to Boost Sales with Shopify Dropshipping in Q4
 - [x] WEPjmGkt_Fs · 29 min · 16000 visitas · He works from 8 to 5 and has made over €90,000 in dropshipping with AI
 - [x] tIApr3ooLEs · 24 min · NA visitas · This Changes How You Find Dropshipping Products Forever
-- [ ] pNfRiPZky_w · 19 min · 35000 visitas · What I WOULD Do If I Only Had 30 Minutes a Day for Dropshipping
-- [ ] gyRGTS-a-WY · 23 min · 17000 visitas · He Considers Himself Lazy and Has Made +$220,000 with Dropshipping
+- [x] pNfRiPZky_w · 19 min · 35000 visitas · What I WOULD Do If I Only Had 30 Minutes a Day for Dropshipping
+- [x] gyRGTS-a-WY · 23 min · 17000 visitas · He Considers Himself Lazy and Has Made +$220,000 with Dropshipping
 - [x] F54i0iDWIxU · 23 min · 28000 visitas · How to get people visiting your Dropshipping store to buy
-- [ ] 60bXbijGM6U · 15 min · 36000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS OCTOBER
+- [x] 60bXbijGM6U · 15 min · 36000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS OCTOBER
 - [ ] gX07B9Ktmdc · 43 min · 18000 visitas · He Wasn't Good at Recording, and Now He Makes +€70,000 with AI Dropshipping
 - [ ] eXSoz78o6a4 · 21 min · 54000 visitas · I Tried Dropshipping with Only $2 and AI Videos... and This Happened
 - [ ] I6G_EUdDvu0 · 104 min · 113000 visitas · Free AI Dropshipping Course: From 0 to Your First Orders in 7 Days
