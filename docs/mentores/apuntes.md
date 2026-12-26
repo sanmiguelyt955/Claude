@@ -281,3 +281,6 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, orgánico 25 (2 videos: org025)
 **Luis, mexicano en Canadá (HI_3R1ZXWvY).** 34.000 $ en mes y medio con un producto barato y simple, 50-60% de ganancia; viralizó tras cambiar lo que le corrigieron del fondo y la toma; envíos de un mes por el Año Nuevo chino. ***Útil: antes de fines de enero o febrero, preguntar al proveedor por el Año Nuevo chino y avisar plazos.*** *Cifras sin comprobar.*
 **Viralizar mal (xsH4zA5aGM0).** Experimento suyo: más de 20 millones de vistas y solo 27 pedidos por videos polémicos y por llamar "llavero" a lo que era una cámara. ***Útil: nada de morbo ni polémica; llamar al producto por lo que vale ("bastón que se vuelve asiento") y no por lo que parece.***
+
+# Marc Verdú, orgánico 26 (1 video: org026)
+**Aarón, Barcelona (-7ZirasefPg).** 23.000 € en dos meses con esferas personalizadas, 40-55% de ganancia; unas 400.000 visitas a la tienda y solo 0,15% compró: producto caro para lo que es y visitas de países donde pesa más el precio; mejoró la conversión al bajar precio y ofrecer extras; hacer la tienda antes de viralizar. ***Útil: medir cuántos de los que entran a la tienda compran, no solo las vistas; la tienda de Nitorelo ya está lista antes del video viral.*** *Cifras sin comprobar; promoción de su curso.*
