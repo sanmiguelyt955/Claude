@@ -688,3 +688,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Contar una historia (Lx4eYojbtwU).** Tienda de cremas por fecha de cumpleaños llena, la normal vacía: se vende la historia y el regalo personal, no las características. La cola hace de prueba social. ***Para Nitorelo: venderlo como regalo del hijo, con frase para la tarjeta; sin inventar historias.***
 **Compró un Lamborghini (HPaSqPP_ruc).** Nada útil.
 **Entrevista a Víctor (khZCvwqcoJE).** ~500.000 $ según él; orgánico para aprender y luego anuncios; margen con anuncios no baja de ~20 %; el mismo producto revive cambiando el enfoque; mejoró un producto con fallos comprando inventario, ya con ventas.
+
+# Marc Verdú, resto 49 (3 videos: resto049)
+**Tienda en 1 día (ARBTKT5aIr0).** Videos con IA desde la foto del proveedor y plantilla gratis de Zendrop. Dato propio suyo: un video con ~771.000 visitas dio 5 pedidos (~117 $). ***Las visitas solas no venden.*** Si se quita Zendrop sin borrar sus productos, cobra.
+**Empaques (PLiwTMSbhPI).** Preguntar al proveedor: bolsa sin letras chinas (unos céntimos), etiqueta en inglés, tarjeta de agradecimiento. ***Sirve para el pedido del bastón.***
+**Visita a Andrés (XcZcd-ACcFs).** ~50.000 $ según él, margen 35-60 %; graba en lotes; la cuenta crece al mantener el formato que funciona.
