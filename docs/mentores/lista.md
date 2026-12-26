@@ -419,9 +419,9 @@
 - [ ] Zp7YaV9pPZQ · 18 min · 33000 visitas · Cómo Saber si un Producto de Dropshipping es Ganador (Paso a Paso)
 - [x] IQG3dYD0TlM · 59 min · 10000 visitas · From Selling on Wallapop to €43,300 in 3 Months with Organic Dropshipping
 - [ ] U5lBweBcxeY · 44 min · 70000 visitas · I Bought a Dropshipping Product to Sell and Recorded Everything
-- [ ] 0Ft6DDUSDG0 · 19 min · 11000 visitas · Organic Dropshipping or Ads? 93% Lose Money by Making the Wrong Choices
+- [x] 0Ft6DDUSDG0 · 19 min · 11000 visitas · Organic Dropshipping or Ads? 93% Lose Money by Making the Wrong Choices
 - [ ] meAoC-0Vxgw · 13 min · 21000 visitas · TOP 5 WINNING PRODUCTS DROPSHIPPING JULY
-- [ ] 1tu-n1VSE6s · 29 min · 9300 visitas · From -€600 to €20,000 in 3 Months with Organic Dropshipping
+- [x] 1tu-n1VSE6s · 29 min · 9300 visitas · From -€600 to €20,000 in 3 Months with Organic Dropshipping
 - [ ] PQlJ0HvLHvc · 37 min · 28000 visitas · I set up an Organic Dropshipping Store with €1 WITHOUT Buying a Product
 - [ ] LFjx7CwZSDc · 16 min · 17000 visitas · From 0 to $155,000 in 20 Days with Dropshipping and Facebook Ads
 - [ ] GBLMX8Byxaw · 10 min · 43000 visitas · How to Dropship in JUST 10 Minutes (Step by Step)

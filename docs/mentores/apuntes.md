@@ -244,3 +244,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, orgánico 15 (1 video: org015)
 **Mario, 20 años, Málaga (IQG3dYD0TlM).** Unos 43.000 € con orgánico en 3 meses, con 50-60% de ganancia antes de impuestos; probó primero otro producto; contenido en español que también vendió en Europa y Latinoamérica; envíos de 7-10 días avisados en la tienda; alrededor del 1% de problemas. Dejó de copiar por copiar y empezó a preguntarse qué hace sentir cada toma (enseñar para qué sirve, no solo sus funciones). ***Útil: en cada clip de Nitorelo, saber qué siente quien mira, no solo qué se ve.*** *Cifras sin comprobar; video promocional.*
+
+# Marc Verdú, orgánico 16 (2 videos: org016)
+**Orgánico o publicidad (0Ft6DDUSDG0).** Primero orgánico; publicidad solo tras haber vendido y con dinero que se pueda perder (para España o EE. UU. habla de unos 1.000 €). ***Útil: coincide con lo ya acordado; no pagar anuncios todavía.*** *Vende su formación.*
+**Jesús, Huelva (1tu-n1VSE6s).** Unos 18.000 € en 3 meses, 50-60% de ganancia; en español le compran en España y EE. UU.; tenía visitas de un país que no podía pagar y abrió para ese país contra entrega con un proveedor local. ***Útil: mirar de qué países llegan las visitas y los comentarios; si un país no puede comprar, revisar pago y envío.*** *Cifras sin comprobar; video promocional.*
