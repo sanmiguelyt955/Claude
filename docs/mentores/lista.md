@@ -200,8 +200,8 @@
 - [x] UjQFJ3JzLkM · 28 min · NA visitas · Esta IA Corrige mi Tienda de Dropshipping por WhatsApp
 - [x] CmPFFj6LvZw · 39 min · 16000 visitas · He Didn't Know How to Use a Computer and Made $83,000 in 1 Month Dropshipping
 - [x] 1bt3YI27xyw · 25 min · 22000 visitas · The Strategy to Find $1M+/Month Winning Products in Dropshipping
-- [ ] 4hZg4YbJFgo · 20 min · 29000 visitas · If I Were Starting from Scratch, This Is How I'd Do Dropshipping with Little Money
-- [ ] qVBllBvpWBw · 32 min · 15000 visitas · They Were Afraid to Sell in the US and Their First Product Made Them +$400,000 with Dropshipping
+- [x] 4hZg4YbJFgo · 20 min · 29000 visitas · If I Were Starting from Scratch, This Is How I'd Do Dropshipping with Little Money
+- [x] qVBllBvpWBw · 32 min · 15000 visitas · They Were Afraid to Sell in the US and Their First Product Made Them +$400,000 with Dropshipping
 - [ ] gqUmu4DsHrA · 17 min · 24000 visitas · TOP 10 WINNING DROPSHIPPING PRODUCTS DECEMBER
 - [ ] lTx5FhALZP4 · 25 min · 43000 visitas · How I Would Build My Dropshipping Business With AI Today If I Were a Beginner
 - [x] U80YcfQCXF4 · 35 min · 23000 visitas · He Made $124,000 in 6 Days With Organic AI Dropshipping

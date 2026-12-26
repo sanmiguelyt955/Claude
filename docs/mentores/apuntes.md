@@ -508,3 +508,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, resto 3 (2 videos: resto003)
 **Entrevista (CmPFFj6LvZw).** Nunca menos de 3 videos al día. Cifras sin comprobar.
 **Ángulos (1bt3YI27xyw).** El mismo producto vende distinto según a quién le habla y qué dolor toca; buscar tiendas que ya venden la solución a ese dolor. Él cobra comisión por la herramienta (TrendTrack, de pago): *no hace falta para empezar, lo dice él mismo.* ***Para Nitorelo: probar ángulos distintos con el mismo producto (filas, caminatas, desfiles, museo, mercado).***
+
+# Marc Verdú, resto 4 (2 videos: resto004)
+**Empezar con poco (4hZg4YbJFgo).** Videos con IA a unos 0,50 dólares cada uno, 3 al día, 2 semanas por producto (unos 20 dólares), más tienda y dominio. Sin dinero para el proveedor: declarar 5-7 días de preparación (*solo si es verdad*).
+**Entrevista (qVBllBvpWBw).** El grueso de su facturación salió de un solo producto durante meses, en orgánico. Revisar que el producto no esté patentado. Cifras sin comprobar.
