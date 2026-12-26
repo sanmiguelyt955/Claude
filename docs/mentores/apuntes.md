@@ -188,3 +188,8 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Javi Ecom, tanda 17 (2 videos: j038)
 **Estructura de campañas (UyqA7UayiVI).** Empezar con una sola campaña (presupuesto a nivel campaña), sin intereses; videos y fotos en conjuntos separados; cada concepto nuevo, conjunto aparte; unos 10 por creativo. *Para cuando paguemos publicidad.*
 **Filtrar productos (-11Kf2CT9wI).** Que resuelva un problema, más de 20 de ganancia por venta, ligero, se venda todo el año, público apasionado; evitar salud, belleza y ropa. *Nitorelo: ligero y todo el año, sí; el margen de 20 hay que comprobarlo con el costo real con envío.*
+
+# Marc Verdú, orgánico 1 (3 videos: org001)
+**Enlace de TikTok (kq0bZo65WNM).** El enlace a la tienda abre en el navegador interno de TikTok y ahí el pago puede no responder; el dueño no lo nota en su propio teléfono. Su arreglo: un aviso «abrir en el navegador» en la página de producto. ***Útil ya: probar la compra de Nitorelo desde TikTok en un teléfono ajeno.*** Sin comprobar que siga pasando; no pegar código desconocido sin revisarlo.
+**Videos con IA (SQFnF0cgRwk).** Menos de 300 visitas suele ser fallo del video; no animar el mismo cuadro del original; mejor 25 buenos que 50. *Borrar datos del archivo para que no se note que es IA no se hace: nuestra etiqueta de IA va activada.*
+**Entrevista, 124.000 en 6 días (U80YcfQCXF4).** Replicar un viral y cambiar el ángulo; una tarea a la vez; si un video da millones de vistas, primero arreglar la tienda. Cifras sin comprobar y promocionan su curso.
