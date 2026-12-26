@@ -592,7 +592,7 @@
 - [x] eYLA5CkVW9c · 9 min · 6100 visitas · Por Qué los Clientes Prefieren tu TIENDA de DROPSHIPPING en Vez de ALIEXPRESS?
 - [ ] TONAmd-NLIQ · 11 min · 11000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING JUNIO
 - [ ] XHt07xcMqh4 · 18 min · 4000 visitas · The Law of Attraction is a Sham #24 Speaking Badly and Quickly The Podcast
-- [ ] 3UApFtw1XoE · 10 min · 7900 visitas · Beware of the New Scam | How to Manage High-Risk Orders in Shopify Dropshipping
+- [x] 3UApFtw1XoE · 10 min · 7900 visitas · Beware of the New Scam | How to Manage High-Risk Orders in Shopify Dropshipping
 - [ ] K5PJlXveiCY · 17 min · 10000 visitas · El DROPSHIPPING Está Muerto
 - [ ] RGt9SZewlm0 · 16 min · 4400 visitas · Stop Over-Informing Yourself, It's Killing You I #23 Speaking Badly and Soon The Podcast
 - [x] OdvHWrI2Jk8 · 16 min · 21000 visitas · How to Get More Views on Your Organic Dropshipping Videos (Very Easy)
@@ -604,7 +604,7 @@
 - [ ] DH0AIWLDM6E · 28 min · 21000 visitas · The Essential Apps to Succeed with Dropshipping
 - [x] mulZr0D5LaA · 14 min · 10000 visitas · Organic Dropshipping is the Best Business Model in 2024 for these 5 Reasons
 - [ ] 5p4u_16dEWU · 18 min · 3800 visitas · How to Stop Criticism from Affecting You? #20 Speaking Badly and Quickly: The Podcast
-- [ ] hzGH9ZgyPHw · 13 min · 81000 visitas · How to Sell to Any Country in the World with Shopify Step-by-Step
+- [x] hzGH9ZgyPHw · 13 min · 81000 visitas · How to Sell to Any Country in the World with Shopify Step-by-Step
 - [ ] 7vmzYVei33c · 9 min · 11000 visitas · TOP 5 WINNING PRODUCTS FROM MAY'S DROPSHIPPING
 - [ ] XDrywJEMpjY · 22 min · 5600 visitas · Stop Overthinking and Wake Up I #19 Speaking Badly and Quickly The Podcast
 - [x] dnMxBkkOtec · 32 min · 23000 visitas · $44,000 Selling a Handheld Console with Organic Dropshipping
@@ -612,7 +612,7 @@
 - [ ] u7OVgHthSlU · 17 min · 4200 visitas · What the Fuck Are You Doing Comparing Yourself? #18 Speaking Badly and Soon The Podcast
 - [ ] ft5sIkXpwn8 · 11 min · 13000 visitas · Cuánto Tardaré en Ganar Dinero con Dropshipping?
 - [ ] HDPUgKoLqFM · 18 min · 4500 visitas · To Be Successful, You Must Be a Problem Solver | #17 Hablando Mal y Pronto The Podcast
-- [ ] nMPyvLnhla8 · 28 min · 84000 visitas · How to Structure a Shopify Dropshipping Store in 2026
+- [x] nMPyvLnhla8 · 28 min · 84000 visitas · How to Structure a Shopify Dropshipping Store in 2026
 - [ ] CeOXj1txWfY · 16 min · 21000 visitas · How to Find €50K/Month Products for Dropshipping in 25 Minutes (Step by Step)
 - [ ] b7Qm-wnqNkM · 20 min · 4300 visitas · Be Careful How You Talk to Yourself | #16 Hablando Mal y Pronto The Podcast
 - [ ] T1GO9zP4kCY · 17 min · 66000 visitas · How to Connect a Domain to My Shopify Store?

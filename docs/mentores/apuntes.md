@@ -463,3 +463,8 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Cerrar tienda (SADanJ_LiV0).** Quitar dominio y apps de pago antes; entregar lo pendiente.
 **Legal (sTYqfMuyFO0).** Contacto visible, privacidad, términos, reembolsos y aviso de cookies. *Cuidado: dice que el aviso legal no es obligatorio; en España la ley de comercio electrónico (LSSI) sí pide identificar al vendedor. Dejarlo puesto.*
 **Por qué compran en la tienda y no en AliExpress (eYLA5CkVW9c).** Página que responde dudas sin hacer pensar; convierte entre 1 y 5 de cada 100 visitas (cifra del vendedor). ***Para Nitorelo: esperar del orden de 1-3 compras por cada 100 visitas y no juzgar antes de tener visitas suficientes.***
+
+# Marc Verdú, tiendas 20 (3 videos: tda020)
+**Pedidos de alto riesgo (3UApFtw1XoE).** Aviso rojo con varias unidades o pedidos seguidos muy parecidos: cancelar y reembolsar (fraude por contracargo); aviso amarillo o rojo de una unidad suele pasar. ***Para Nitorelo: revisar el aviso de riesgo antes de pagar cada pedido al proveedor.***
+**Vender a otros países (hzGH9ZgyPHw).** País de la tienda = donde se vive; activar mercados, tarifas y moneda local. *Cuidado: su consejo de impuestos (no mirar IVA hasta vender) no es seguro; preguntar a un gestor.*
+**Estructura (nMPyvLnhla8).** Página de producto pensada para celular, estrellas arriba, envío y garantía en desplegables, infografía con título. ***Ya lo tenemos.*** *No copiar: reseñas inventadas con fotos y nombres ajenos (es ilegal y lo prohíben también nuestras reglas).*
