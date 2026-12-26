@@ -345,9 +345,9 @@
 - [x] wTeAwkSbsNA · 49 min · 7100 visitas · He started, quit, and came back stronger than ever, making $49,000
 - [x] oZDJQU92aGk · 42 min · 43000 visitas · The Easiest Way to Start Dropshipping in 2026 Without Experience
 - [x] xc1mGyn5mUY · 25 min · 18000 visitas · This Dropshipping Store Makes Millions a Year (Copy It)
-- [ ] E5JZxMEXkG4 · 44 min · 8000 visitas · How He Went From $0 to Over $160,000 Doing Dropshipping
+- [x] E5JZxMEXkG4 · 44 min · 8000 visitas · How He Went From $0 to Over $160,000 Doing Dropshipping
 - [x] oEFWZdCw5FQ · 25 min · 13000 visitas · Is your Shopify Dropshipping Store Getting Visits But Not Selling?
-- [ ] gb9v-xMFCbM · 21 min · 26000 visitas · Don't quit your studies or job to start dropshipping
+- [x] gb9v-xMFCbM · 21 min · 26000 visitas · Don't quit your studies or job to start dropshipping
 - [ ] g-y48V4QF1s · 30 min · 11000 visitas · He is 18 years old, a beginner, and has made $47,000 in 8 days with dropshipping.
 - [x] H8wvRJtZiWs · 26 min · 11000 visitas · Will TikTok Shop kill dropshipping? My honest opinion
 - [ ] pyFgWZBbpPg · 16 min · 30000 visitas · The Only Apps You Need to Do Dropshipping in 2026

@@ -763,3 +763,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 67 (1 video: resto067)
 **Guía de dropshipping 2026 (oZDJQU92aGk).** Filtros: efecto sorpresa, que solucione algo, que no sea frágil y que se pueda grabar. 2-3 videos al día, una cuenta por producto; replicar la estructura de un viral; corregir el segundo donde se van; vender a más de ~25-30 € y ~3 veces el costo para anuncios. Con anuncios, pedir correo y hacer correos de recuperación. Promociona Zendrop (afiliado).
+
+# Marc Verdú, resto 68 (2 videos: resto068)
+**Alumno Caín, ~165.000 $ (E5JZxMEXkG4).** Pasó de un producto a 8 del mismo nicho en una tienda; ~50 % de margen según él; reutiliza clips propios con conceptos nuevos; Instagram y YouTube le rinden más que TikTok; graba por tandas; no hace email marketing; ~1 % de reclamos. Elige el producto por lo que deja por millón de visitas, no solo porque sea vistoso.
+**No dejar trabajo ni estudios (gb9v-xMFCbM).** Si no hay resultados con 1-2 horas al día, no los habrá con 8; lo que falla es cómo se usa el tiempo: autocrítica, apuntar, probar y corregir según datos.
