@@ -201,3 +201,6 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, orgánico 3 (2 videos: org003)
 **De 0 a 25.000 (douZbdxsSVM).** Alumnos: dos personas graban el mismo producto y suben a cuentas distintas que llevan a la misma tienda; tardan 30-45 min en los videos del día; no cambiar de decisión cada dos días. *Útil: constancia con un solo producto.*
 **Reto con videos de IA (mhmdgy9mKmo).** Sin mostrar caras; un video de 100.000 y luego casi el mismo resubido con ajustes dio 314.000; el tráfico de países que no compran casi no vende (41 visitas de EE. UU., 1 venta; en 11 días, 1 sola venta). *Muchas vistas no son ventas; revisar en Shopify de qué país llegan las visitas. «La gente mayor no nota que es IA» no es motivo para ocultarlo.*
+
+# Marc Verdú, orgánico 4 (1 video: org004)
+**Entrevista a Ángel, marca Bengala (R121hqARolE).** Negocio que no puede anunciarse y creció con orgánico; dedicar una hora al día a construir marca propia; resolver el problema de hoy antes que el de después. *Sin técnica de video; nada que cambiar ahora.*
