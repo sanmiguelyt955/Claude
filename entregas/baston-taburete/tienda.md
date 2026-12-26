@@ -1,6 +1,6 @@
 # Nitorelo: tienda (paso 3)
 
-Se recicla la tienda de Firmo (vdbbwc-gh.myshopify.com), decisión de Sanmi. Precio: 60 USD, envío incluido, sin precio tachado.
+Se recicla la tienda de Firmo (vdbbwc-gh.myshopify.com), decisión de Sanmi. Precio: 59,99 USD, envío incluido, sin precio tachado.
 Ángulo inicial: hijos cuyo padre o madre ya no quiere salir porque se cansa y no hay dónde sentarse.
 Datos: soporta 150 kg (dato de Sanmi); asiento a 50 cm, 32 cm de ancho; 69 cm de alto abierto; 86 cm cerrado.
 Garantía 90 días. Preparación 1 a 3 días hábiles + entrega 4 a 8 (confirmado por Sanmi). Usar lo mismo en las políticas.

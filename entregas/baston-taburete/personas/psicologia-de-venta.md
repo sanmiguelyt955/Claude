@@ -47,7 +47,7 @@ Descartados: miedo a caerse (prometería algo de salud), lástima, burla del may
 
 ## 4. Lo que el video NO puede resolver (va en tienda y comentarios)
 - ¿Aguanta? 150 kg según el fabricante · ¿Alto? asiento a 50 cm, alto para quien mide menos de 1,50 m · Precio 60 USD · Garantía 90 días · Plazos de envío por país.
-- **Comentario fijado para copiar:** «Es un bastón que se abre y es asiento. Soporta hasta 150 kg, según el fabricante. Cuesta 60 USD y tiene 90 días de garantía. ¿Para quién lo buscas? Te digo cuánto tarda en llegar a tu país.»
+- **Comentario fijado para copiar:** «Es un bastón que se abre y es asiento. Soporta hasta 150 kg, según el fabricante. Cuesta 59,99 USD (o el precio en tu moneda) y tiene 90 días de garantía. ¿Para quién lo buscas? Te digo cuánto tarda en llegar a tu país.»
 
 ## 5. Método de los mentores aplicado a Nitorelo (Javi y Amir) [I]
 Todo lo de esta sección es deducción nuestra, salvo los comentarios citados. No hay porcentajes por nivel: no tenemos con qué medirlos.
@@ -71,3 +71,17 @@ El Video 7 habla a los niveles **1 y 2**; los comentarios y la tienda, a **4 y 5
 
 ## Fuentes
 Berger y Milkman https://ideas.repec.org/a/vrs/gfkmir/v5y2013i1p18-23n1004.html · Peng https://pmc.ncbi.nlm.nih.gov/articles/PMC10568480 · TikTok https://www.tiktok.com/business/library/TikTok_Works_Performance_Creative_1_Pager.pdf y https://ads.tiktok.com/help/article/creative-best-practices · Elder y Krishna https://ideas.repec.org/a/oup/jconrs/doi10.1086-661531.html · AMA https://www.ama.org/2023/08/15/marketers-want-consumers-to-imagine-using-a-product-but-how-well-does-this-actually-work/ · Taiwán https://pmc.ncbi.nlm.nih.gov/articles/PMC7763066/ · Estigma https://pmc.ncbi.nlm.nih.gov/articles/PMC2768139 · PolyU https://ira.lib.polyu.edu.hk/bitstream/10397/107586/1/Maximo_Stigma_Use_Umbrellas.pdf · Chile https://www.scielo.cl/scielo.php?script=sci_arttext&pid=S0717-95532017000300011 · Culpa y madre https://pubmed.ncbi.nlm.nih.gov/29917098/ · Baymard https://baymard.com/lists/cart-abandonment-rate
+
+## 6. Ampliacion del 26 dic 2026 (metodo de los mentores: palabras reales, soluciones que fallaron, precio)
+| Hallazgo | Fuente | Que hacemos |
+|---|---|---|
+| **Comentan los propios mayores, no solo los hijos.** De los 5 comentarios visibles en la captura de Facebook del 25 dic, 4 preguntan donde comprar o cuanto vale. Uno se presenta: «adulto mayor 67 años artrosis en ambas rodillas»; otro escribe desde Managua | [D] captura de Sanmi (5 comentarios: es una señal, no una medida) | Video 8 habla de tu a quien lo usa |
+| Un hijo o hija pregunta por un baston con asiento para ir a Roma con su «active senior mother», «in case she gets tired», y duda entre eso y un taburete portatil | [D] foro de Rick Steves, 2023 | Video 9: la alternativa que compara es **cargar otra silla** |
+| Miedo repetido: «very unstable», «You need very good balance to use one» (hablan de bastones con asiento en general; no sabemos de que modelo) | [D] mismo foro; [D] reseña de Flipstick, un modelo de una sola pata | Enseñar las **tres patas** abiertas y la palma apretando el asiento. Sin decir que evita caidas |
+| Sirve para quien camina bien pero se cansa en las esperas; no lo recomiendan como apoyo diario. El tripode «se sostiene solo» | [D] Viajes Santa Mona, 19 oct 2026 | Decir «se abre y es asiento», nunca «ayuda para caminar» ni nada medico |
+| 47 % no esta contento con las bancas publicas (257 respuestas) | [D] Ayuntamiento de Brighton, 2024-25 (Inglaterra, no nuestro mercado) | «No hay donde sentarse» es un problema reconocible |
+| **Precio en Amazon España:** PEPE 39,99 € (630 valoraciones, «100+ comprados el ultimo mes»), Mobiclinic 26,95 € (111), KMINA aluminio 59,99 € (269), KMINA carbono 79,99 € (525) | [D] busqueda del 26 dic 2026 | Nitorelo esta en 57,95 €: **caro frente al mas vendido, con envio mas lento**. No competir por precio: vender el momento, el trato y la garantia |
+
+**Oportunidad con fecha:** Semana Santa 2027, del 21 al 28 de marzo: esperas largas de pie. [D] misma guia.
+**Sigue faltando:** 50 frases reales con enlace y las quejas de 1 a 3 estrellas de tripodes como el nuestro.
+Fuentes: https://community.ricksteves.com/travel-forum/italy/rome-cane-seat-recommendation · https://viajessantamona.com/blog/baston-silla-plegable · https://www.brighton-hove.gov.uk/health-and-wellbeing/support-age-well/age-and-dementia-survey-report-2024-2025 · https://www.desertcart.lk/products/3108001 · https://www.amazon.es/s?k=baston+silla+plegable

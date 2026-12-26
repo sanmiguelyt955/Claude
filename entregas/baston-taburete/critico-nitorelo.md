@@ -2,7 +2,7 @@
 Aplicar a todo lo de Nitorelo antes de entregarlo: borrador sin mostrar, ataque, correccion.
 
 ## Datos fijos (no cambiar ni inventar otros)
-- Precio 60 USD. Garantia 90 dias.
+- Precio 59,99 USD (MX 1.199 MXN, ES 57,95 EUR, CL 61.999 CLP). Garantia 90 dias.
 - Asiento 50 cm de alto y 32 de ancho. Abierto 69 cm. Cerrado 86 cm.
 - Peso maximo 150 kg, siempre con «según el fabricante».
 - Tres patas plateadas, ninguna negra.
