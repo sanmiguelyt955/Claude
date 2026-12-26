@@ -177,10 +177,10 @@
 - [x] 1JNXG0gYiFM · 17 min · 5200 visitas · How to launch your first dropshipping campaign on Facebook Ads (2026)
 - [x] 0GpRvLxFS3k · 19 min · 6800 visitas · This just came out and it's going to revolutionize dropshipping
 - [x] fzteXwEPPmI · 11 min · 2700 visitas · You're throwing money away doing dropshipping with Facebook and you don't know why.
-- [ ] ACyppaHZL3Y · 12 min · 2900 visitas · If you're not making money with dropshipping, it's because of your excuses, accept it.
-- [ ] 1ISlZLnDuCk · 18 min · 5400 visitas · This is how I find unique dropshipping products with zero competition
-- [ ] 0BZOH5ekCGI · 14 min · 7200 visitas · This is how I make over $100,000/month with dropshipping photos (copy me)
-- [ ] 6UOXSZr8l5g · 13 min · 4100 visitas · Top 5 Winning Dropshipping Products for April
+- [x] ACyppaHZL3Y · 12 min · 2900 visitas · If you're not making money with dropshipping, it's because of your excuses, accept it.
+- [x] 1ISlZLnDuCk · 18 min · 5400 visitas · This is how I find unique dropshipping products with zero competition
+- [x] 0BZOH5ekCGI · 14 min · 7200 visitas · This is how I make over $100,000/month with dropshipping photos (copy me)
+- [x] 6UOXSZr8l5g · 13 min · 4100 visitas · Top 5 Winning Dropshipping Products for April
 - [ ] rzwYYZRLdRQ · 18 min · 5500 visitas · By NOT DOING this crap you won't make money with dropshipping
 - [ ] EypQF5GFRMU · 17 min · 6200 visitas · This is how I generate winning ad photos for my dropshipping stores (VERY EASY)
 - [ ] 8wjQAJkUYVs · 14 min · 7600 visitas · My strategy to go from $0 to $1k/day in less than a week with dropshipping (VERY EASY)

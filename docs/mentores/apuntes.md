@@ -174,3 +174,9 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Primera campaña en Meta (1JNXG0gYiFM).** Objetivo ventas, una campaña, un conjunto, 5 videos, unos 10 por video al día, público amplio; lo que decide es el video. *Cuando paguemos publicidad; antes, tope de pérdida.*
 **Leer los datos (fzteXwEPPmI).** Hook rate (ven los 3 primeros segundos) aceptable desde 40 %; CTR por debajo de 2 % es malo; si retiene y no dan clic, entretiene pero no vende. Cifras suyas, sin comprobar. *Útil en orgánico también: mirar retención a 3 s y en qué segundo se van.*
 **UGC con Seedance (0GpRvLxFS3k) y productos de mayo (lQdPbhlMmaI).** *Nada para copiar: la persona de IA dice que el producto le llegó, o sea, testimonio falso.*
+
+# Javi Ecom, tanda 15 (4 videos: j036)
+**Excusas (ACyppaHZL3Y).** Se puede empezar con unos 100 en México, Chile o España; el primer producto casi nunca es el bueno. *Sin novedad.*
+**Productos poco vistos (1ISlZLnDuCk).** Buscar tiendas de 15 a 60 días, con 30 a 150 anuncios activos y que sigan subiendo. *Sirve para el próximo producto, no para este.*
+**Anuncios nativos (0BZOH5ekCGI).** Foto corriente y texto largo: gancho, autoridad, producto, qué lo diferencia, dudas, conclusión y llamada suave. *Sirve el orden (responder dudas antes de pedir). Su versión finge un experto o un cliente y usa reseñas falsas: no se hace.*
+**Productos de abril (6UOXSZr8l5g).** *Sus descuentos inventados («es mentira», dice él) no se copian.*
