@@ -645,22 +645,22 @@
 - [ ] G7qOx0oP1q4 · 42 min · 8100 visitas · If your family doesn't support you, it's your problem | #6 Speaking frankly and simply, the podcast
 - [x] 5UOmILfe35k · 14 min · 15000 visitas · My Student Made €10,000 in 10 Days with Organic Dropshipping
 - [ ] 0G7VeedEJOI · 26 min · 9200 visitas · Invisible Progress Can Be Your Greatest Enemy | #5 Speaking Badly and Soon The Podcast
-- [ ] K6OUtCUTJxo · 10 min · 15000 visitas · What Do I Do with My Dropshipping Stores and Products When They Stop Selling?
+- [x] K6OUtCUTJxo · 10 min · 15000 visitas · What Do I Do with My Dropshipping Stores and Products When They Stop Selling?
 - [x] g365o443vDg · 10 min · 15000 visitas · I Made $2,200 in 48 Hours Without Posting Videos with Organic Dropshipping
 - [ ] ra-mYjdD7U0 · 21 min · 6400 visitas · Shut Up If You Have No Idea | #4 Speaking Badly and Quickly The Podcast
-- [ ] Wcbcrn3NdFw · 13 min · 47000 visitas · How and When Does Shopify Pay You for Your Dropshipping Sales?
+- [x] Wcbcrn3NdFw · 13 min · 47000 visitas · How and When Does Shopify Pay You for Your Dropshipping Sales?
 - [x] d2Zgo9h7gug · 14 min · 25000 visitas · Get Viral TikTok Videos to Make Money with Dropshipping
 - [ ] Sb66Mlb6L9I · 20 min · 7700 visitas · Luck Is the Hope of the Failures | #3 Speaking Plainly The Podcast
 - [x] 26p-3HyWUiY · 17 min · 81000 visitas · How to Add Customer Reviews to Your Shopify Store (Step by Step)
 - [ ] r8LqxhjMSMM · 15 min · 19000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING ENERO
 - [ ] Flx3SykMI3c · 32 min · 12000 visitas · Todo Te Sale Mal y es Por Tu Culpa I #2 Hablando Mal y Pronto El Podcast
 - [ ] NwFJCjWFN1E · 13 min · 5400 visitas · What Are My Qualifications? Mindset vs. Business Knowledge | Q&A
-- [ ] 3x19vPfAdMA · 14 min · 18000 visitas · This is how I manage returns in my dropshipping store
+- [x] 3x19vPfAdMA · 14 min · 18000 visitas · This is how I manage returns in my dropshipping store
 - [ ] kB6CCKPLp_0 · 22 min · 19000 visitas · Motivation is the Fuel of the Poor | #1 Speaking Badly and Quickly The Podcast
 - [x] JQloponvrns · 11 min · 17000 visitas · I Earned $31,300 in 25 Days with Organic Dropshipping in the US (Update)
 - [ ] 57i2uLBodYg · 14 min · 80000 visitas · Dropshipping is a scam... Now I understand why they say that.
-- [ ] FSJsfjR_7BQ · 7 min · 15000 visitas · Free Hack for Your Customers to Track Their Orders in Your Shopify Store
-- [ ] JFRQO2Sakq0 · 16 min · 13000 visitas · Resolving Questions About How I Made $21,000 with My Dropshipping Store in the US
+- [x] FSJsfjR_7BQ · 7 min · 15000 visitas · Free Hack for Your Customers to Track Their Orders in Your Shopify Store
+- [x] JFRQO2Sakq0 · 16 min · 13000 visitas · Resolving Questions About How I Made $21,000 with My Dropshipping Store in the US
 - [ ] RImTObF8EPI · 54 min · 105000 visitas · He Hecho en 1 Semana 21.000$ con Dropshipping en Estados Unidos
 - [ ] vfi4rSSwDQA · 19 min · 21000 visitas · I also had these doubts when I decided to start with dropshipping.
 - [ ] B9RhEGMnT-o · 15 min · 12000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS DECEMBER

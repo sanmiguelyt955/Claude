@@ -474,3 +474,10 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Pasarelas (O34yk8e03Ao).** Cambia según el país; PayPal puede retener dinero. *Su información de Latinoamérica puede estar desactualizada: verificar en la documentación oficial.*
 **Precio por país (Y2oMBq8XvXc).** Mirar el costo con envío e impuestos de cada país antes de activarlo; envío gratis sumado al precio; no activar países que no dejan margen.
 **AliExpress (-hxY6OjsRmg).** Producto 4,5 o más; tienda 93-97 % positiva y con 1-2 años; entrega de 20 días o menos; ver el precio real (sin descuento de bienvenida) entre varios vendedores; pedir una unidad; anular solo antes del envío. ***Para Nitorelo: usar estos filtros al confirmar proveedor.***
+
+# Marc Verdú, tiendas 22 (5 videos: tda022)
+**Producto que no vende (K6OUtCUTJxo).** Darle dos semanas; no borrar cuentas; reutilizar la tienda; antes de cerrar, quitar dominio y apps.
+**Cobros (Wcbcrn3NdFw).** El pago con tarjeta llega en 2-5 días hábiles; PayPal puede retener 21 días la primera venta; las devoluciones se descuentan del saldo. ***Para Nitorelo: tener dinero para pagar al proveedor varios pedidos antes de cobrar, o poner 3-5 días de preparación.***
+**Devoluciones (3x19vPfAdMA).** Pedir foto o video y reembolsar o reenviar rápido; reclamar al proveedor aparte (en su tienda, alrededor de 1 % de reembolsos, sin comprobar).
+**Seguimiento gratis (FSJsfjR_7BQ).** Página de seguimiento enlazada arriba y abajo.
+**Dudas del reto (JFRQO2Sakq0).** Dos virales idénticos se frenan entre sí; no decir "regalo de Navidad" si no llega a tiempo; revisar ganancia por país antes de activarlo; con cuenta de empresa o menos de 1.000 seguidores el dominio va escrito. *No copiar: ofrecer un regalo que no se va a dar.*
