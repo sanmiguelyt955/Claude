@@ -637,3 +637,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 36 (1 video: resto036)
 **Blog en Cancún (qaSbs79HXQo).** Vida personal; nada útil. Solo de paso: crear la web cuando los videos ya tengan visitas.
+
+# Marc Verdú, resto 37 (1 video: resto037)
+**Entrevista a su pareja (Js8ibEs9xec).** Vida personal y defensa de su formación; nada útil.
