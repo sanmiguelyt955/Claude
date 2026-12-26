@@ -878,3 +878,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 *Error suyo: dice que «Mario no está registrado». Es una marca de Nintendo: no vender marcas ajenas. También recomienda usar fotos ajenas; no copiarlo.*
 **Top 5 de julio (meAoC-0Vxgw).** Productos para llenar bolsas de papilla, sudadera-mochila, cápsulas de mensajes, gafas de pesca y llaveros de películas (marcas: no). Que alguien deje un producto no prueba que no venda; mirar demanda en Amazon y comentarios de «¿dónde lo consigo?». Mostrar problema y luego solución.
 ***Nitorelo: buscar que lo compartan entre hermanos («mándaselo a tu hermano») es una llamada natural para un regalo a los padres.***
+
+# Marc Verdú, resto 94 (3 videos: resto094)
+**155.000 $ en 20 días con Facebook Ads (LFjx7CwZSDc).** Producto encontrado en orgánico. Prueba con 100 $/día en EE. UU.; perdió dinero los dos primeros días; apagó los anuncios sin ventas, subió el pedido medio de 38 a ~87 $ con ofertas y confirmó existencias con el proveedor antes de escalar. Dice 34 % de beneficio. Reconoce que otros productos fallaron por calidad o falta de existencias.
+**Guía de 10 min (GBLMX8Byxaw).** Resumen básico y promoción de Zendrop. *Recomienda descargar videos ajenos para anuncios: no copiarlo.*
+**¿5 productos en 1 hora? (P2Qki1CAlAA).** Guardar todo lo interesante y luego filtrar: reseñas, precio, si se puede grabar igual, quién lo compra. Descartó un peluche con 13 M de vistas: reseñas malas, 15 € de costo y la cuenta había quitado la tienda. Millones de vistas no bastan. *Varios productos son marcas ajenas: no.*
+***Nitorelo: preguntar al proveedor cuántas unidades tiene y cuánto tarda en reponer, antes de un viral.***
