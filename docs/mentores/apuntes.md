@@ -207,3 +207,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, orgánico 5 (1 video: org005)
 **Visita a Bengala (jkw0SCg3xYE).** Sin poder anunciarse: entretener en vez de vender, contar una historia de origen, poner la marca en todo y campañas con las piezas con defecto (venta por partes). *Útil: contenido que entretiene, con una historia cierta. Poco más que aplicar.*
+
+# Marc Verdú, orgánico 6 (2 videos: org006)
+**Grabación de producto (Fnx10kt0vNA).** Producto separado de la pared y en diagonal; luz de frente a 45° y fondo con colores que contrasten; cada clip empieza ya en movimiento; el producto se enseña pronto; cambiar distancia y ángulo, sin saltos bruscos en productos tranquilos; grabar varias tomas del gancho que funcione. ***Útil para los prompts: arrancar en movimiento y luz con lado claro.***
+**Vender no es viralizar (Od6ykaEGW-A).** Elegir para quién es, qué problema tiene y dónde lo usa; el fondo tiene que ser ese lugar; texto como habla la gente, no como anuncio; la música da la emoción, no la tendencia; no repetir información ya dada. ***Lo más útil de la tanda para Nitorelo: un público concreto y su lugar.*** *Su gancho de «mi abuela se cayó» no lo usamos: sería una historia inventada y prometería evitar caídas.*
