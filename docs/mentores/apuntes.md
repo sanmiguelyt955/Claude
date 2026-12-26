@@ -757,3 +757,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 65 (1 video: resto065)
 **Llamada de mentalidad con alumnos (NzzEwfQhuaU).** La transcripción llegó en árabe. No quejarse, hacer lo que uno mismo se propuso y no atar la acción al resultado. Sin datos de producto ni de video.
+
+# Marc Verdú, resto 66 (1 video: resto066)
+**Ecuatoriano en EE. UU., ~49.000 $ (wTeAwkSbsNA).** Vendió con el quinto producto (variante de uno ya visto); corrigió según las fases (300-400 visitas = fallo del gancho); ~750 pedidos; 60-65 % de margen según él; con proveedor privado pagó la mitad que en AliExpress.
