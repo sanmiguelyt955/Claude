@@ -512,3 +512,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, resto 4 (2 videos: resto004)
 **Empezar con poco (4hZg4YbJFgo).** Videos con IA a unos 0,50 dólares cada uno, 3 al día, 2 semanas por producto (unos 20 dólares), más tienda y dominio. Sin dinero para el proveedor: declarar 5-7 días de preparación (*solo si es verdad*).
 **Entrevista (qVBllBvpWBw).** El grueso de su facturación salió de un solo producto durante meses, en orgánico. Revisar que el producto no esté patentado. Cifras sin comprobar.
+
+# Marc Verdú, resto 5 (2 videos: resto005)
+**10 productos (gqUmu4DsHrA).** Lista de temporada y mucha promoción; nada para Nitorelo.
+**El primo (lTx5FhALZP4).** Replicar el viral cambiando SOLO el avatar o el público ya dio vistas; no esperar a que esté perfecto para publicar, sino publicar y corregir. ***Para Nitorelo: probar el mismo video cambiando quién lo usa.*** *No copiar: tienda recién hecha con 2.000 reseñas (no pueden ser reales).*
