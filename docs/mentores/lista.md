@@ -397,8 +397,8 @@
 - [x] Je1IKIA4v5g · 18 min · 27000 visitas · Is Dropshipping Overcrowded? Let me explain.
 - [x] Fnwk0nMV-NU · 29 min · 51000 visitas · How to Start Dropshipping Step by Step in 2026
 - [x] H3lX9ALseQs · 30 min · 7400 visitas · This is how he managed to invoice €25,000 with Organic Dropshipping
-- [ ] 2INIo_KE7CU · 24 min · 17000 visitas · This Is Why You Won't Be Successful With Dropshipping, Face It
-- [ ] jKWhnLV3pQE · 32 min · 26000 visitas · What you don't see behind making $25,000 a day with Dropshipping
+- [x] 2INIo_KE7CU · 24 min · 17000 visitas · This Is Why You Won't Be Successful With Dropshipping, Face It
+- [x] jKWhnLV3pQE · 32 min · 26000 visitas · What you don't see behind making $25,000 a day with Dropshipping
 - [x] SzLJb_hNqus · 39 min · 11000 visitas · From Trying 7 Times and Quitting to $61,000 in 2 Months with Organic Dropshipping
 - [ ] sjbgz-fSu20 · 18 min · 24000 visitas · This Is How I Look For Products To Make $30,000/Day With Dropshipping
 - [ ] OejOKMbSu08 · 13 min · 19000 visitas · 7 Ways to Use ChatGPT That Will Save You Hours of Dropshipping

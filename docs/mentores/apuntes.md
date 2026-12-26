@@ -838,3 +838,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **¿Saturado? (Je1IKIA4v5g).** No se compite en precio sino en confianza: video propio, tienda que parezca marca, fotos distintas de las de AliExpress, reseñas; según él convierte 2,5 % de 224.000 visitas, vendiendo más caro que en Amazon.
 **Paso a paso 2026 (Fnwk0nMV-NU).** Orgánico: producto visual y no caro (el público de los videos suele ser joven); con anuncios: que resuelva un problema y permita multiplicar el precio por 3-4; copiar la estructura de los virales con clips propios. Promociona Zendrop.
 ***Nitorelo: fotos de la tienda distintas de las del proveedor (ya hechas) y video propio.***
+
+# Marc Verdú, resto 86 (2 videos: resto086)
+**Por qué no tienes éxito (2INIo_KE7CU).** Fácil de empezar no es fácil de ganar; desconfiar de quien vende tiendas "en automático"; resolver el problema de hoy (que te vean) antes que los futuros; una sola tarea a la vez.
+**Un día de 25.000 $ (jKWhnLV3pQE).** 12-14 horas de trabajo y equipo; la tienda orgánica tuvo ese día 80 visitas y cero ventas; el correo a carritos abandonados y clientes le dio ~80.000 $ según él; PayPal le pidió documentos y le frenó cobros.
+***Nitorelo: un día sin ventas es normal en orgánico; correo de carrito abandonado solo a quien aceptó recibirlo.***
