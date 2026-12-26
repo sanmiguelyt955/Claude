@@ -527,3 +527,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, resto 8 (1 video: resto008)
 **Llamada sobre bloqueos (WJNHInGEoig).** Motivación: publicar aunque dé miedo y aprender del error; sin datos de producto ni de video. Promoción de formación.
+
+# Marc Verdú, resto 9 (2 videos: resto009)
+**5 productos (Jw2iENPPE-I).** Lista de temporada para atraer registros; nada para Nitorelo.
+**Entrevista (gNticX19mMg).** Anuncios pagados con contrarreembolso en Colombia (margen 20-25 %); el anuncio importa más que el producto. No aplica a lo orgánico. Cifras sin comprobar.
