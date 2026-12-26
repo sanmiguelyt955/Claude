@@ -268,8 +268,8 @@
 - [x] 0gOn8a_xFA8 · 24 min · 24000 visitas · The Secret AI Tool That Will Change Everything in Dropshipping
 - [x] X37h7j_JBcg · 21 min · 9500 visitas · Those Who Say Dropshipping Doesn't Work Are Lying to You
 - [x] 9LEmEsap9q0 · 34 min · 11000 visitas · I Spent a Day With a Mom Making $35,000 Dropshipping in Mexico
-- [ ] oposIsO1i90 · 29 min · 36000 visitas · Do This and Starting Dropshipping in 2026 Will Be a Breeze
-- [ ] MBkq-a32MjU · 20 min · 47000 visitas · How I Use Claude to Work Less and Earn More with Dropshipping
+- [x] oposIsO1i90 · 29 min · 36000 visitas · Do This and Starting Dropshipping in 2026 Will Be a Breeze
+- [x] MBkq-a32MjU · 20 min · 47000 visitas · How I Use Claude to Work Less and Earn More with Dropshipping
 - [ ] PJNrMxnhuTk · 39 min · 12000 visitas · He Started with Borrowed Money and Now Makes $15,000 with Dropshipping
 - [ ] qaSbs79HXQo · 57 min · 17000 visitas · A Week in the Life of a Millionaire Dropshipper in Cancun
 - [ ] Js8ibEs9xec · 43 min · 16000 visitas · My Wife Talks About Our Real Life for the First Time

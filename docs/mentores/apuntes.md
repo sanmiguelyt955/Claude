@@ -627,3 +627,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 33 (2 videos: resto033)
 **«Dicen que no funciona» (X37h7j_JBcg).** Discurso contra otros vendedores de cursos; nada práctico.
 **Entrevista a Stephanie (9LEmEsap9q0).** 31.000 $ en México según ella; una cosa a la vez; un video viral que no se centraba en el producto vendió poco; en México añadir pago en efectivo (OXXO con Mercado Pago); el proveedor le duplicó el precio al llegar el volumen. Cifras sin comprobar. ***Pedir al proveedor precio por escrito para cuando suban los pedidos.***
+
+# Marc Verdú, resto 34 (2 videos: resto034)
+**Guía 2026 (oposIsO1i90).** Elegir un producto de un nicho que se entienda; fases por visitas (cambiar el segundo que falla; con más de 5.000, una sola cosa por video); crear la tienda al llegar a unas 2.000-3.000 visitas; orden de la ficha: barra, logo, foto, infografías, reseñas, beneficios, oferta, botón, dudas, garantía. ***Ya es lo nuestro.***
+**Claude para la tienda (MBkq-a32MjU).** Sacar de la tienda competidora cliente, dolor y deseo; con Shopify conectado, **revisar mercados y tarifas de envío por país**; mirar reclamos del producto complementario antes de venderlo. Sugiere Gemini para ver videos: ***no, usamos nuestra herramienta.*** Los videos propios ya se ven con video-claude.
