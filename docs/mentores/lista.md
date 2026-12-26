@@ -133,12 +133,12 @@
 - [x] bDfs7KPTVRM · 28 min · 9300 visitas · This is how I replicate my competitors' winning ads using GPT-6 and CANVA
 - [x] f50DrCu9Cv4 · 25 min · 9200 visitas · Why NOW is the BEST time to start DROPSHIPPING
 - [x] nVQe49V89TI · 27 min · 9700 visitas · MI ESTRATEGIA para el Q4 en DROPSHIPPING (2026)
-- [ ] anMyLISULTk · 21 min · 7400 visitas · Lo que aprendí en 3 AÑOS de DROPSHIPPING (ojalá lo supiera antes)
-- [ ] d-HO1pQbBCM · 46 min · 15000 visitas · How I Create My Dropshipping Shopify Stores (I’m Giving Away My Template)
-- [ ] POSu6QIc4dk · 28 min · 10000 visitas · Cómo crear TRABAJADORES en CLAUDE para DROPSHIPPING (gratis)
-- [ ] TkQtq4_zwtI · 16 min · 4800 visitas · SACRIFICE vs. BALANCE in dropshipping: my real experience
-- [ ] RbOveDe0qHM · 17 min · 11000 visitas · TOP productos Ganadores de dropshipping para Q4
-- [ ] EFwjNOd4TG0 · 43 min · 7500 visitas · Esta chica de 21 años factura +500K en DROPSHIPPING
+- [x] anMyLISULTk · 21 min · 7400 visitas · Lo que aprendí en 3 AÑOS de DROPSHIPPING (ojalá lo supiera antes)
+- [x] d-HO1pQbBCM · 46 min · 15000 visitas · How I Create My Dropshipping Shopify Stores (I’m Giving Away My Template)
+- [x] POSu6QIc4dk · 28 min · 10000 visitas · Cómo crear TRABAJADORES en CLAUDE para DROPSHIPPING (gratis)
+- [x] TkQtq4_zwtI · 16 min · 4800 visitas · SACRIFICE vs. BALANCE in dropshipping: my real experience
+- [x] RbOveDe0qHM · 17 min · 11000 visitas · TOP productos Ganadores de dropshipping para Q4
+- [x] EFwjNOd4TG0 · 43 min · 7500 visitas · Esta chica de 21 años factura +500K en DROPSHIPPING
 - [x] Btru31g9npk · 24 min · 12000 visitas · Cómo conseguir tu PRIMERA VENTA en DROPSHIPPING (paso a paso)
 - [ ] B1vucfVi5MQ · 42 min · 4300 visitas · Entrevisté a un ALUMNO que factura +1 MILLÓN en DROPSHIPPING
 - [ ] a8JFQTMGRB4 · 22 min · 6400 visitas · Balancing a JOB and DROPSHIPPING (how I did it) #5
