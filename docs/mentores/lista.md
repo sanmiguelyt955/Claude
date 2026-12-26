@@ -410,8 +410,8 @@
 - [x] _lByHz3wltI · 14 min · 17000 visitas · I Tried Hundreds of Dropshipping Products, But These 8 Taught Me Everything
 - [x] yXZ3Cck2nNQ · 37 min · 8400 visitas · Earned $12,000 in 3 Months from Mexico with Digital Dropshipping
 - [x] GcTlNs-ladI · 50 min · 32000 visitas · The Only Video You Need to Start Shopify Dropshipping in 2026
-- [ ] YdodaC0o5q0 · 18 min · 13000 visitas · The Real Reason You're NOT Getting Ahead (Even If You Work All Day)
-- [ ] FASLm7N_PMw · 34 min · 12000 visitas · Went from 2 Orders in 5 Months to $70,000 in 4 Months with Dropshipping
+- [x] YdodaC0o5q0 · 18 min · 13000 visitas · The Real Reason You're NOT Getting Ahead (Even If You Work All Day)
+- [x] FASLm7N_PMw · 34 min · 12000 visitas · Went from 2 Orders in 5 Months to $70,000 in 4 Months with Dropshipping
 - [x] tqAnxF_c5No · 16 min · 25000 visitas · How to Organically Dropship with Instagram Reels (Step-by-Step Guide)
 - [ ] aH1e50BIjU8 · 46 min · 17000 visitas · I'm really sorry, but someone had to say it...
 - [x] nyH9RzO2Ess · 70 min · 11000 visitas · He Made €200,000 Doing Organic Dropshipping

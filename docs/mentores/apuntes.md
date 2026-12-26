@@ -862,3 +862,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **8 productos y su lección (_lByHz3wltI).** 25 M de vistas con polémica ajena al producto casi no vendieron; comprobar que la gente sienta el problema antes de vender la solución; un producto nuevo se entiende según cómo se muestra (problema, agravarlo, solución); no depender de nadie para grabar; movimientos lentos y fondo transmiten sin texto.
 **Alumno Lino, México, 12.000 $ con producto digital (yXZ3Cck2nNQ).** Nicho que conocía desde niño; precio alto; vendía también por WhatsApp y resolvía dudas por llamada; los comentarios le dijeron qué más ofrecer (memoria USB); su público estaba en Facebook.
 ***Nitorelo: leer comentarios para saber qué falta; el gancho debe ser sobre el producto, no polémica.***
+
+# Marc Verdú, resto 91 (2 videos: resto091)
+**Por qué no avanzas (YdodaC0o5q0).** Mentalidad: hacer primero la tarea más importante y difícil; ver tutoriales, retocar colores o el logo da sensación de avance sin acercar a la venta. Las cifras de estudios que cita no están comprobadas.
+**Alumno Philip, México/Barcelona, ~70.000 $ en 4 meses (FASLm7N_PMw).** Contra entrega con Dropi y anuncios en México: ganó poco. Con orgánico: pulseras de amistad (~13.000 €), bolsas (~11.000 €) y un tercero sin revelar (48.000 $), ~40-50 % de margen según él. Un proyector con todos los videos por encima de 10.000 vistas no vendió nada; reutilizó esa cuenta con otro producto y uno de sus videos llegó a ~10 M. Envíos de 8 a 16 días, 5 contracargos en 659 pedidos. Siguió probando productos mientras vendía el anterior.
+***Nitorelo: muchas vistas sin preguntas de compra = cambiar ángulo o producto, no celebrar. Tarea principal del día: los videos, no los retoques de la tienda.***
