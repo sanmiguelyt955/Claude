@@ -85,3 +85,33 @@ Berger y Milkman https://ideas.repec.org/a/vrs/gfkmir/v5y2013i1p18-23n1004.html 
 **Oportunidad con fecha:** Semana Santa 2027, del 21 al 28 de marzo: esperas largas de pie. [D] misma guia.
 **Sigue faltando:** 50 frases reales con enlace y las quejas de 1 a 3 estrellas de tripodes como el nuestro.
 Fuentes: https://community.ricksteves.com/travel-forum/italy/rome-cane-seat-recommendation · https://viajessantamona.com/blog/baston-silla-plegable · https://www.brighton-hove.gov.uk/health-and-wellbeing/support-age-well/age-and-dementia-survey-report-2024-2025 · https://www.desertcart.lk/products/3108001 · https://www.amazon.es/s?k=baston+silla+plegable
+
+## 7. Ampliacion del 26 dic 2026: por que alguien se queda, comparte y compra
+[D] dato leido en la fuente (casi siempre el resumen, no el estudio completo) · [V] dato de quien vende anuncios · [I] deduccion nuestra. Ningun estudio es de bastones ni de nuestras cuentas.
+
+| Hallazgo | Fuente | Que cambia en el guion |
+|---|---|---|
+| **Repeticion y ruptura:** se repite una situacion y la ultima vez se rompe. En 2 experimentos con anuncios de TV, mejor actitud hacia la marca e intencion de compra; parte del efecto es la sorpresa al comparar | [D] Repetition-Break, 2011; Loewenstein y Heath 2009 | **La base de los tres guiones** |
+| La sorpresa **temprana** evita que se vayan mas que la tardia; lo que mas retiene es que la alegria **vaya subiendo** | [D] resumen de Teixeira, Wedel y Pieters 2012 (28 anuncios, universitarios) | Susto en el primer segundo, risa al final |
+| La emocion **mezclada** sostiene la atencion; con una sola emocion baja con el tiempo | [D] EEG, 2024 (pmid 38257610) | Susto, curiosidad, alivio, risa |
+| 72 % de los movimientos de ojos van a lo mas sorprendente de la imagen | [D] Itti y Baldi 2009 | Una sola cosa inesperada por plano |
+| El suspenso estrecha la atencion y se recuerda mejor | [D] 2017 (pmid 28764896) | El «casi» se corta antes de resolverse |
+| Hacer que alguien **prediga** despierta curiosidad | [D] 2019 (pmid 31646002) | «¿Quien se sienta primero?» |
+| La curiosidad vaga falla: conviene informacion justa (8.977 pruebas de titulares) | [D] 2025 (pmid 39762307) | El texto dice de que va, no «no vas a creer esto» |
+| **Ver manos tocando el producto** sube la intencion de compra | [D] fMRI, 2018 (pmid 29024234) | Primer plano de manos abriendolo |
+| Ver el producto **en uso** vende mas que ver como luce, si tiene buena valoracion | [D] 2022 (pmid 35250742) | Usarlo, no exhibirlo |
+| Se comparte lo que activa (asombro, risa, ansiedad), no la tristeza tranquila | [D] Berger y Milkman 2012 | Nada de lastima |
+| El miedo convence si trae solucion clara; sin ella, la gente se defiende | [D] metaanalisis 2000 y 2015 | Tras el susto, el producto enseguida |
+| Los hijos convencen a sus padres hablando de **autonomia** y de no ser una carga | [D] 2017 (pmid 25209446; seguros, no bastones) | El mayor decide y lo abre el |
+| 1 de cada 5 hijos adultos siente culpa hacia su madre | [D] 2020 (pmid 29917098) | Insinuarla, nunca acusar |
+| A los mayores les motiva ver gente mayor comun disfrutando; prefieren ayudas que no parezcan medicas | [D] pmid 34648225 y 38912102 | Persona activa y con humor, no enferma |
+| El humor no siempre vende: depende de quien es el blanco | [D] 2023 (pmid 37837956) | La broma cae en el hijo o el amigo, **nunca en el mayor** |
+| Editar rapido y caotico sube la atencion pero baja lo que se procesa | [D] 2018 (pmid 30367947) | Cortes cada 1-2 s, pero cada uno se entiende |
+| Persona en los primeros 2 s: +50 % de enganche; mostrar el producto todo el video: +47 % intencion; llamada escrita: +205 %; 90 % del recuerdo se logra en 6 s | [V] TikTok y CreatorIQ | Persona ya en el cuadro 1, producto antes del seg. 4, llamada escrita |
+| 2 o mas planos en los primeros 5 s, encuadre cerrado | [V] Google, playbook ABCD | Corte al 1,5 s |
+| Terminar donde empieza hace que se repita | [V] varias guias de Shorts, sin estudio | El final vuelve al carrito, la caja o la silla |
+
+**Hilos agotados** (las busquedas ya repiten): sorpresa y retencion, producto en uso, emocion y compartir, miedo con solucion, primeros 3 segundos.
+**Hilos sin cerrar:** musica y ventas en video corto (no encontre un buen estudio); si Facebook premia mas de 10 s (la pagina de Meta no se pudo abrir; no lo se); compradores hispanos de este producto.
+**Aviso honesto:** «dopaminico» es una forma de hablar. La curiosidad activa zonas de recompensa [D] pmid 19619181, pero nadie midio dopamina con videos como estos.
+Fuentes: https://doi.org/10.1509/jmr.10.0353 · https://doi.org/10.1509/jmr.10.0207 · https://doi.org/10.1111/j.1551-6709.2008.01001.x · https://support.google.com/google-ads/answer/14783551 · los pmid, en https://pubmed.ncbi.nlm.nih.gov/ + numero.

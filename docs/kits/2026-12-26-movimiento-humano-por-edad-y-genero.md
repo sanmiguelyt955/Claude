@@ -42,3 +42,19 @@ En el clip 1 del Video 5, el señor se sentaba en 0,6 s (más rápido que el lí
 
 ## Fuentes
 Kerr: pubmed 11415728 · Mourey: 16296673 · Dubost: 15842189 · Thelen: 9008663 · Wojcik: 10026662 · Bohannon: 21820535 · Revisión de 17 estudios (Sadeh 2023): 37639862
+
+## Codo, alcance y mirada (ampliacion del 26 dic 2026)
+**Fallo corregido:** en el 3D el codo llegaba a 0 grados y parecia doblado al reves. Causa: el punto de agarre quedaba al 111-123 % del largo del brazo.
+| Dato | Fuente |
+|---|---|
+| Gente real, al llegar abajo: codo a 11-21 grados en mayores y 15-30 en jovenes; minimo de toda la toma, 5-10. **El brazo real si se estira casi por completo**; lo falso era el 0 exacto y el codo hacia fuera | [M] CeTI, 64 tomas, `codo.py` |
+| La mayoria de tareas diarias usan de 30 a 130 grados de flexion; atarse el zapato, 15 | [D] 1981, pmid 7240327 |
+| La gente deja 15-20 grados sin usar aunque pueda estirar mas | [D] 1994, pmid 8053798 (levantarse de una silla) |
+| Los mayores alcanzan 4,8 % menos (sentados) y usan menos el tronco cuando pueden | [D] 2008, pmid 18516833 |
+| La mano acelera y frena suave, como una campana; los tirones gastan mas energia | [D] 2021, pmid 34927584 |
+| **Los ojos llegan antes que la mano** al punto que va a tocar | [D] Johansson 2001, pmid 11517279 |
+| Al sentarse tardan mas que al levantarse y frenan justo antes del asiento; los mayores se inclinan unos 10 grados menos | [D] pmid 16296673 y 15842189 |
+| Al perder el equilibrio usan mas los brazos que los jovenes, pero agarran mas lento | [D] 2006, pmid 16926197 |
+| La gente nota si un salto no respeta la gravedad y cree que algo va a caer antes de que fisicamente caiga | [D] pmid 39288810; juicio de equilibrio (resumen) |
+
+**Regla del 3D:** minimo 24 grados (mas que lo real, a proposito: Muse exagera el brazo recto), codo atras, agarre a no mas del 90-95 % del brazo, mirada primero y mano despues.
