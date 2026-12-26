@@ -429,3 +429,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, tiendas 11 (1 video: tda011)
 **Guía de publicidad de pago (GcTlNs-ladI).** Validar el problema, no el producto; mismo producto, otro ángulo (hablarle al que regala en vez del que usa); partir de un guion, no de un video; sacar la publicidad solo con experiencia en orgánico, probando 3-5 anuncios distintos. ***Útil para Nitorelo: ángulos a probar en orgánico: hijo que regala, pareja, quien hace filas o conciertos, quien sale a caminar con dolor de rodillas (sin prometer que lo quita), pesca y campo.*** *No copiar: armar anuncios con clips ajenos.*
+
+# Marc Verdú, tiendas 12 (2 videos: tda012)
+**Tienda en 40 minutos (zQjsQ2M9LIM).** Primero videos, después tienda, perfeccionarla cuando haya visitas. El enlace del perfil va a la página de producto, no a la de inicio. Barra superior de una sola línea; tres filas desplegables (envío, garantía, oferta); miniaturas visibles en celular; teléfono obligatorio; reseñas solo cuando haya visitas. ***Para Nitorelo: comprobar que los 4 perfiles enlazan a la página del producto.*** *No copiar: fotos de Amazon o AliExpress ajenas, precio anterior inventado ni prisa falsa.*
+**Casos orgánicos (ohOcmYuDbW0).** Repetir plano por plano un viral con un producto parecido grabado por uno; cuentas de práctica "entrenadas" para que solo salgan videos de productos. Las cifras de alumnos son del vendedor, sin comprobar.

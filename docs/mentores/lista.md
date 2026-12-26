@@ -415,7 +415,7 @@
 - [x] tqAnxF_c5No · 16 min · 25000 visitas · How to Organically Dropship with Instagram Reels (Step-by-Step Guide)
 - [ ] aH1e50BIjU8 · 46 min · 17000 visitas · I'm really sorry, but someone had to say it...
 - [x] nyH9RzO2Ess · 70 min · 11000 visitas · He Made €200,000 Doing Organic Dropshipping
-- [ ] zQjsQ2M9LIM · 41 min · 63000 visitas · I set up this Shopify Dropshipping Store in 40 Minutes
+- [x] zQjsQ2M9LIM · 41 min · 63000 visitas · I set up this Shopify Dropshipping Store in 40 Minutes
 - [ ] Zp7YaV9pPZQ · 18 min · 33000 visitas · Cómo Saber si un Producto de Dropshipping es Ganador (Paso a Paso)
 - [x] IQG3dYD0TlM · 59 min · 10000 visitas · From Selling on Wallapop to €43,300 in 3 Months with Organic Dropshipping
 - [ ] U5lBweBcxeY · 44 min · 70000 visitas · I Bought a Dropshipping Product to Sell and Recorded Everything
@@ -432,7 +432,7 @@
 - [ ] P2Qki1CAlAA · 28 min · 34000 visitas · Will I Find 5 Winning Dropshipping Products in 1 Hour?
 - [ ] RyljylWt8DY · 24 min · 11000 visitas · Resuelvo tus dudas sobre Dropshipping con Ads
 - [ ] nd4qC0VCbTY · 39 min · 24000 visitas · It Will Always Be Worth It, Even If It Doesn't Seem So Today
-- [ ] ohOcmYuDbW0 · 21 min · 15000 visitas · The formula for making over €10,000 on Shopify without investing in advertising
+- [x] ohOcmYuDbW0 · 21 min · 15000 visitas · The formula for making over €10,000 on Shopify without investing in advertising
 - [ ] nrzoPGt_UPE · 21 min · 13000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS WITH PAID ADVERTISING
 - [ ] l34brLc4CTk · 11 min · 25000 visitas · How long will it take to see results if I do dropshipping today?
 - [ ] L-ShIKSS8eg · 52 min · 9400 visitas · 45-year-old butcher makes €17,500 with dropshipping
