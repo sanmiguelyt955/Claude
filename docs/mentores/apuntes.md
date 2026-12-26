@@ -1254,3 +1254,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 161 (1 video: resto161)
 **Buscar en AliExpress (I6AwFVP-PxE, en inglés).** Buscar con sesión iniciada para afinar el algoritmo; mirar "lo más vendido" de la tienda. Proveedor: 93-94 % o más (desconfía de 98-100 %), más de 1-2 años, producto 4,5 o más con 15-20 reseñas y fotos. Choice sin puntuación llega en bolsa amarilla.
+
+# Marc Verdú, resto 162 (1 video: resto162)
+**Curso gratis 2026 (4580-W11_R8).** Orden producto, contenido, tienda. En TikTok orgánico no se segmenta: evitar micronichos; precio máximo que recomienda: España 25-30, Latinoamérica 15, EE. UU. sin límite. Texto y producto en la zona central segura. Videos 6-15 s (nunca menos de 5,5), 3 al día separados 3-4 h. Plazos que da: México y Chile unos 25 días; resto de Sudamérica unos 2 meses. Políticas, contacto y cookies obligatorios; devolución 15-30 días desde que llega.
+***Nitorelo: es de nicho (mayores) y cuesta 60 USD, contra su consejo: riesgo real en TikTok; probar también Instagram y Facebook. No copiar: reseñas escritas por uno mismo, excusas falsas de "alta demanda", ocultar el origen ni poner trabas a las devoluciones.***
