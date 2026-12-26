@@ -4,7 +4,7 @@ import subprocess,sys
 from PIL import Image,ImageDraw,ImageFont
 E=sys.argv[1:4];T,OUT,MUS=sys.argv[4:7];D3='--3d' in sys.argv;W,H=1080,1920;FPS=24 if D3 else 30
 # escena, desde, hasta, zoom, x e y del recorte (fraccion). Camara fija: el corte cercano es la misma toma ampliada
-TR=[(0,0,1.9,1,0,0),(0,1.9,2.9,1.15,0,.08),(1,.25,1.85,1,0,0),(1,1.85,2.65,1.12,0,.08),(2,0,1.6,1,0,0),(2,1.6,3.95,1.15,.13,.08)]
+TR=[(0,0,1.9,1,0,0),(0,1.9,2.9,1.15,0,.08),(1,.75,2.35,1,0,0),(1,2.35,3.15,1.12,0,.08),(2,0,1.6,1,0,0),(2,1.6,3.95,1.15,.13,.08)]
 c=[0]
 for t in TR:c.append(round(c[-1]+t[2]-t[1],3))
 TOT=c[-1];GOLPE=15.0;ini=GOLPE-c[4]
@@ -22,7 +22,7 @@ for k,(tx,e,a,b) in enumerate(TXT):
             g=Image.new("RGBA",(136,128));ImageDraw.Draw(g).text((0,0),e,font=em,embedded_color=True);im.alpha_composite(g.resize((72,68),Image.LANCZOS),(int(xx+w+14),yy+6))
         yy+=82
     im.save(f"{T}/x{k}.png");f.append(f"{k0}[{k+3}:v]overlay=0:0:enable='gte(t,{a-.001})*lt(t,{b-.001})'[o{k}]");k0=f"[o{k}]"
-vol=f"if(lt(t,{c[3]+.2}),0.45,if(lt(t,{c[4]-.05}),0.25,0.85))"
+vol=f"0.84*if(lt(t,{c[3]+.2}),0.45,if(lt(t,{c[4]-.05}),0.25,0.85))"
 m=f"[7:a]atrim={ini:.3f}:{ini+TOT:.3f},asetpts=PTS-STARTPTS,aresample=48000,aformat=channel_layouts=stereo,volume='{vol}':eval=frame,afade=t=in:d=0.1,afade=t=out:st={TOT-.4:.3f}:d=0.4"
 if D3:f.append(m+",alimiter=limit=0.84:level=0[a]")
 else:
