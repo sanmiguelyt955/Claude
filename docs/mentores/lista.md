@@ -477,7 +477,7 @@
 - [x] 8tHlOSwNPH0 · 19 min · 18000 visitas · Llegamos a México con estos 3 Productos | Dropshipping por el Mundo
 - [x] 3fLFMI_Lbb0 · 2 min · 7800 visitas · Dropshipping Around the World | Mexico Trailer
 - [x] xjCpNUiG3p8 · 26 min · 18000 visitas · Ha Ganado 80.000€ haciendo Dropshipping DIGITAL con 16 Años
-- [ ] TEQCE1gKTLA · 29 min · 69000 visitas · I Tried Dropshipping with META ADS and Made $865,000
+- [x] TEQCE1gKTLA · 29 min · 69000 visitas · I Tried Dropshipping with META ADS and Made $865,000
 - [x] 8GlRNw00dxo · 14 min · 15000 visitas · Instagram is Dethroning TikTok in Organic Dropshipping
 - [ ] vc0YN_ROMYg · 47 min · 18000 visitas · From Beginner to $22,000 with Dropshipping from Chile
 - [ ] A6ufA3sdPwI · 30 min · 28000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS MARCH

@@ -979,3 +979,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: si el primer video de un formato falla, no publicar otros iguales solo porque ya están hechos. Vigilar que nuestro montaje de 5-6 cortes no sea demasiado rápido para personas de 35-55 años.***
 **Alumno Samuel, 17 años, 80.000 € con productos digitales (xjCpNUiG3p8).** Antes de publicar, repasa siempre lo básico: texto en zona segura, posición, canción a tiempo. No contarlo a quien se va a burlar. *Le cerraron varias tiendas por el enfoque; no se dice qué vendía.*
 ***Nitorelo: zona segura en nuestra lista final (texto del 9 al 17 %, nada debajo de los botones de la derecha ni de la descripción).***
+
+# Marc Verdú, resto 112 (1 video: resto112)
+**Anuncios en Meta, 865.000 USD de venta (TEQCE1gKTLA).** Beneficio declarado 20-25 %, gastando de 7.000 a 20.000 USD al día. Con anuncios se vende a diario; en orgánico, solo cuando un video sube. Aun así insiste: quien empieza sin ahorros ni tienda probada debe ir por orgánico, porque un error en la web cuesta tiempo y no dinero. Orden: aprender gratis → vender en orgánico → usar ese beneficio en anuncios.
+***Nitorelo: confirma el plan. No tocar anuncios hasta tener ventas orgánicas y una conversión medida.***
