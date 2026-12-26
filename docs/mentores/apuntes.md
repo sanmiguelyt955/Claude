@@ -843,3 +843,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Por qué no tienes éxito (2INIo_KE7CU).** Fácil de empezar no es fácil de ganar; desconfiar de quien vende tiendas "en automático"; resolver el problema de hoy (que te vean) antes que los futuros; una sola tarea a la vez.
 **Un día de 25.000 $ (jKWhnLV3pQE).** 12-14 horas de trabajo y equipo; la tienda orgánica tuvo ese día 80 visitas y cero ventas; el correo a carritos abandonados y clientes le dio ~80.000 $ según él; PayPal le pidió documentos y le frenó cobros.
 ***Nitorelo: un día sin ventas es normal en orgánico; correo de carrito abandonado solo a quien aceptó recibirlo.***
+
+# Marc Verdú, resto 87 (3 videos: resto087)
+**Buscar productos (sjbgz-fSu20).** Cuenta entrenada, variantes en "artículos similares" y validar con anuncios activos de más de una semana. Un producto se le rompió y tuvo que cambiar de variante.
+**7 usos de ChatGPT (OejOKMbSu08).** Nombre, cliente ideal, colores, descripción al beneficio, título a partir de la infografía, respuestas de atención al cliente y secciones de código (pocas: vuelven lenta la tienda).
+**517.000 $ en 31 días (ToxxOQ14bi8).** Anuncios, 30 % de margen, conversión 2,5 %. Casi todo es venta del curso.
+***Nitorelo: la muestra también sirve para ver si se rompe con el uso. Preparar respuestas tipo para "¿dónde está mi pedido?".***

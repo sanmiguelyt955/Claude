@@ -400,10 +400,10 @@
 - [x] 2INIo_KE7CU · 24 min · 17000 visitas · This Is Why You Won't Be Successful With Dropshipping, Face It
 - [x] jKWhnLV3pQE · 32 min · 26000 visitas · What you don't see behind making $25,000 a day with Dropshipping
 - [x] SzLJb_hNqus · 39 min · 11000 visitas · From Trying 7 Times and Quitting to $61,000 in 2 Months with Organic Dropshipping
-- [ ] sjbgz-fSu20 · 18 min · 24000 visitas · This Is How I Look For Products To Make $30,000/Day With Dropshipping
-- [ ] OejOKMbSu08 · 13 min · 19000 visitas · 7 Ways to Use ChatGPT That Will Save You Hours of Dropshipping
+- [x] sjbgz-fSu20 · 18 min · 24000 visitas · This Is How I Look For Products To Make $30,000/Day With Dropshipping
+- [x] OejOKMbSu08 · 13 min · 19000 visitas · 7 Ways to Use ChatGPT That Will Save You Hours of Dropshipping
 - [x] 1BVMLpjBUJY · 54 min · 10000 visitas · Has Billed $100,000 From Costa Rica with Organic Dropshipping
-- [ ] ToxxOQ14bi8 · 18 min · 25000 visitas · I Made $517,000 with Dropshipping in 31 Days (Without Recording a Video)
+- [x] ToxxOQ14bi8 · 18 min · 25000 visitas · I Made $517,000 with Dropshipping in 31 Days (Without Recording a Video)
 - [ ] rZ2XkBvdzQ4 · 26 min · 12000 visitas · I filtered a call from my training that needed to come to light
 - [ ] TrKnqzTIkVg · 55 min · 10000 visitas · Has Billed $170,000 with Dropshipping Without Investing in Advertising
 - [ ] HtrlD4w0-lQ · 17 min · 49000 visitas · How to Make Money with Dropshipping in Just 2 Hours a Day
