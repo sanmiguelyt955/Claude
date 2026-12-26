@@ -246,8 +246,8 @@
 - [x] lqt9TLhk20g · 38 min · 15000 visitas · He Didn't Know How to Make Videos or Stores and Now He Makes $65,000 with Dropshipping
 - [x] kq0bZo65WNM · 11 min · 15000 visitas · Please, if you have a Shopify link in your TikTok, watch this urgently
 - [x] Db0glhbCr1I · 22 min · 24000 visitas · How to Find Winning Dropshipping Products Using Amazon and ChatGPT
-- [ ] zIFgz_U-gPc · 30 min · 11000 visitas · Meet the Strategy That Generates Over $35,000 for Her Brand
-- [ ] jOPshd7DUhw · 34 min · 10000 visitas · Excuses and Fear Are Stopping You From Making Money in Dropshipping
+- [x] zIFgz_U-gPc · 30 min · 11000 visitas · Meet the Strategy That Generates Over $35,000 for Her Brand
+- [x] jOPshd7DUhw · 34 min · 10000 visitas · Excuses and Fear Are Stopping You From Making Money in Dropshipping
 - [x] qcmQ4VRNfuU · 23 min · 20000 visitas · Use These 8 Apps If You Want to Make Money With Your Dropshipping Store
 - [ ] -W3sTSTonRI · 27 min · 9400 visitas · I Worked 15 Hours a Day at an Oil Company and Now I Make a Living From Dropshipping
 - [ ] 8OqvpohPMvo · 33 min · 28000 visitas · This is the AI I Use to Find Winning Dropshipping Products

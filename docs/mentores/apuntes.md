@@ -586,3 +586,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 22 (2 videos: resto022)
 **Productividad (cfO1QJb0BWs).** Dejar escrita la víspera una lista corta y cumplible; resolver solo el problema actual (producto, marketing o tienda); la mitad del tiempo aprender y la otra aplicar; lo difícil en tus mejores horas.
 **Productos por problema (Db0glhbCr1I).** Partir del problema o la emoción y buscar otros objetos que la resuelvan para el mismo comprador (pedir palabras clave a una IA y buscarlas en Amazon y AliExpress). ***Sirve para el segundo producto, no para Nitorelo.***
+
+# Marc Verdú, resto 23 (2 videos: resto023)
+**Entrevista a Stefanie (zIFgz_U-gPc).** Zapatillas con su hermano por WhatsApp en Colombia: cobrar el envío por adelantado reduce pérdidas en contra entrega; reinvertir todo en colores sin probar les hundió las ventas y lo salvó personalizar lo que no salía. ***No comprar inventario sin demanda probada.*** Cifras sin comprobar.
+**Excusas (jOPshd7DUhw).** Los errores de calidad vienen de elegir lo más barato y no controlar; con envíos largos, explicar plazos y responder rápido; según Marc el algoritmo agrupa a Latinoamérica e hispanos de EE. UU. (sin comprobar). Lo de darse de alta solo al facturar de forma recurrente no se sigue sin un gestor.
