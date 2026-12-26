@@ -435,8 +435,8 @@
 - [x] ohOcmYuDbW0 · 21 min · 15000 visitas · The formula for making over €10,000 on Shopify without investing in advertising
 - [x] nrzoPGt_UPE · 21 min · 13000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS WITH PAID ADVERTISING
 - [x] l34brLc4CTk · 11 min · 25000 visitas · How long will it take to see results if I do dropshipping today?
-- [ ] L-ShIKSS8eg · 52 min · 9400 visitas · 45-year-old butcher makes €17,500 with dropshipping
-- [ ] TCE3s_KgYrw · 19 min · 22000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING JUNIO
+- [x] L-ShIKSS8eg · 52 min · 9400 visitas · 45-year-old butcher makes €17,500 with dropshipping
+- [x] TCE3s_KgYrw · 19 min · 22000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING JUNIO
 - [x] ljr36G7SLKw · 22 min · 134000 visitas · Create a Dropshipping Store with AI and a Premium Theme in 5 Minutes (FREE)
 - [x] LSv4tpNC9wk · 37 min · 10000 visitas · Made €22,000 in just 45 days with Organic Dropshipping
 - [ ] 0qudhNZT33w · 15 min · 7000 visitas · My Students Generated +€5.7M with Dropshipping | In-Person Event
