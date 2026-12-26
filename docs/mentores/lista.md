@@ -422,10 +422,10 @@
 - [x] 0Ft6DDUSDG0 · 19 min · 11000 visitas · Organic Dropshipping or Ads? 93% Lose Money by Making the Wrong Choices
 - [ ] meAoC-0Vxgw · 13 min · 21000 visitas · TOP 5 WINNING PRODUCTS DROPSHIPPING JULY
 - [x] 1tu-n1VSE6s · 29 min · 9300 visitas · From -€600 to €20,000 in 3 Months with Organic Dropshipping
-- [ ] PQlJ0HvLHvc · 37 min · 28000 visitas · I set up an Organic Dropshipping Store with €1 WITHOUT Buying a Product
+- [x] PQlJ0HvLHvc · 37 min · 28000 visitas · I set up an Organic Dropshipping Store with €1 WITHOUT Buying a Product
 - [ ] LFjx7CwZSDc · 16 min · 17000 visitas · From 0 to $155,000 in 20 Days with Dropshipping and Facebook Ads
 - [ ] GBLMX8Byxaw · 10 min · 43000 visitas · How to Dropship in JUST 10 Minutes (Step by Step)
-- [ ] ciTNh-SJld0 · 22 min · 15000 visitas · This Chilean University Student Made $40,000 with Organic Dropshipping
+- [x] ciTNh-SJld0 · 22 min · 15000 visitas · This Chilean University Student Made $40,000 with Organic Dropshipping
 - [ ] I-1HJMOqAbA · 15 min · 7600 visitas · When to Advertise an Organic Dropshipping Product? (CAUTION)
 - [ ] -zBYcWMfw2U · 28 min · 11000 visitas · You're Wasting Your Life on Social Media... Here's How You Can Make Money with TikTok
 - [ ] D7MtbLDNNNU · 48 min · 13000 visitas · From $0 to $310,000 with This Organic Dropshipping Product
