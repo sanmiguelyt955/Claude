@@ -760,3 +760,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 66 (1 video: resto066)
 **Ecuatoriano en EE. UU., ~49.000 $ (wTeAwkSbsNA).** Vendió con el quinto producto (variante de uno ya visto); corrigió según las fases (300-400 visitas = fallo del gancho); ~750 pedidos; 60-65 % de margen según él; con proveedor privado pagó la mitad que en AliExpress.
+
+# Marc Verdú, resto 67 (1 video: resto067)
+**Guía de dropshipping 2026 (oZDJQU92aGk).** Filtros: efecto sorpresa, que solucione algo, que no sea frágil y que se pueda grabar. 2-3 videos al día, una cuenta por producto; replicar la estructura de un viral; corregir el segundo donde se van; vender a más de ~25-30 € y ~3 veces el costo para anuncios. Con anuncios, pedir correo y hacer correos de recuperación. Promociona Zendrop (afiliado).
