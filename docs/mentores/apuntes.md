@@ -1225,3 +1225,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **AliExpress Choice (RAgohMfu-Qo).** Se puede comprar; mirar fotos de reseñas para ver el color de la bolsa; en los «Choice Day» ha visto que sale con bolsa amarilla de AliExpress. Él mismo dice que no es dato oficial.
 **Obsesión por el dinero (d5JBY9062mA).** Motivación.
 ***Nitorelo: mirar fotos de compradores para saber en qué bolsa llega y no pedir los primeros días de cada mes (Choice Day).***
+
+# Marc Verdú, resto 156 (3 videos: resto156)
+**Productos de febrero (ZEiCCJnsio0).** Lista vieja. Dato útil: por el Año Nuevo chino los envíos de AliExpress pueden tardar 4-5 días más; no vender marcas (bloques con logo de LEGO).
+**Menor inversión (StBmSLxISQQ).** Unos 40 (producto, Shopify 1, dominio 14, reseñas 10); trucos con cuentas nuevas para el descuento de bienvenida y devolver tras grabar, que él mismo llama poco éticos (*no copiar*); Linktree si no hay dominio.
+**Familia que no apoya (G7qOx0oP1q4).** Motivación.
+***Nitorelo: segunda confirmación del Año Nuevo chino (principios de febrero de 2027): preguntar fechas al proveedor y ajustar el plazo publicado.***
