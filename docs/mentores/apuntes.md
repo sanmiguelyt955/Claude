@@ -265,3 +265,6 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, orgánico 21 (1 video: org021)
 **Videos virales (f2fqHOj3874).** Se satura el contenido, no el producto. 1) Gancho visual distinto en 1,5-2 s. 2) Palabras del público en el texto del inicio. 3) Calidad: luz, fondo ordenado, lente limpio. 4) Fondo donde de verdad se usa el producto ("ese podría ser yo") o uno soñado. 5) Imagen, texto y música dicen lo mismo. 6) Saber qué quiere de verdad el comprador, más allá del uso. 7) Corregir por fases según visitas. ***Útil para Nitorelo: fondos donde se hace fila o se camina (mercado, parada, feria); el hijo no compra un banco, compra que su papá siga saliendo con la familia; texto del primer segundo con "papá" o "mamá".*** *Sus cifras de retención no están comprobadas.*
+
+# Marc Verdú, orgánico 22 (1 video: org022)
+**Juan, argentino en Barcelona (vcczynJif_A).** Unos 19.000 € en dos meses con dos productos, cerca del 50% de ganancia (menos en el segundo); primero viralizó sin vender (precio alto); con tres productos a la vez no vendió ninguno; otros 20 grababan el mismo peluche y aun así vendió. ***Útil: un solo producto bien hecho; si hay vistas sin ventas, mirar primero el precio. Nitorelo a 60 USD es caro para compra por impulso: hay que justificarlo en el video y en la tienda.*** *Cifras sin comprobar.*
