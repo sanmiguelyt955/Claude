@@ -1010,3 +1010,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Viaje a Dubái (7SoZYR7vnOQ).** Sin método. Advierte de que los anuncios con coche alquilado para vender cursos no prueban nada.
 **Cambiar el enfoque sin cambiar de producto (krge1TDht9o).** El mismo producto dirigido a otra persona llega a un público nuevo. La misma plancha: para ella, o como regalo de él. El repetidor de wifi se vendió a jugadores.
 ***Nitorelo, enfoques por probar, uno por video: hijo que regala · quien viaja y hace filas · abuelo en el partido del nieto · paseo o mercado. Mismo bastón, otro texto y otro lugar.***
+
+# Marc Verdú, resto 118 (2 videos: resto118)
+**Alumno Jose, 27 años, 31.805 USD en 6 meses (Ls_ifUEU01M).** Sexto producto. 107.000 visitas, 434 pedidos; la conversión cayó a 0,34 % cuando los videos se fueron a Sudáfrica y Filipinas. Tres virales de Navidad le dieron 11.000 en una semana. Unas 15 quejas, casi todas por envío y no por calidad. Un joystick se hizo viral en una cuenta que ya no miraba y perdió esas ventas. Dejó un producto porque su muestra falló. No compararse con otros.
+***Nitorelo: al leer la conversión, separar siempre por país; una media baja puede ser solo tráfico que no compra. Revisar también los videos viejos, porque pueden subir semanas después.***
+**85.000 USD con consola-proyector (-qDfu5pUH6Q).** Varias personas grabando para la misma tienda. Los pagos se bloquearon por poner datos de una persona y el documento de otra. Vendió en España, México y Chile. Con proveedor privado el costo bajó de ~60 a ~47. Cerró la tienda por el Año Nuevo chino.
+***Nitorelo, importante: el Año Nuevo chino de 2027 cae a primeros de febrero. Preguntar ya al proveedor qué días para y ajustar los plazos de la tienda. En Shopify Payments, nombre, documento y banco deben ser de la misma persona.***

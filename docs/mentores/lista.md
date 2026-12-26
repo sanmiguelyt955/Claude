@@ -491,8 +491,8 @@
 - [x] -7ZirasefPg · 42 min · 12000 visitas · Revealing the Product That Earns €23,160 with Organic Dropshipping
 - [x] 7SoZYR7vnOQ · 36 min · 23000 visitas · Viajé a Dubai para Celebrar mi Primer Millón
 - [x] krge1TDht9o · 10 min · 15000 visitas · The SECRET to SELLING MORE without Changing DROPSHIPPING Products
-- [ ] Ls_ifUEU01M · 47 min · 10000 visitas · Made $31,000 with my free YouTube content in 6 months
-- [ ] -qDfu5pUH6Q · 13 min · 65000 visitas · I'll Show You How I Made $85,000 with Dropshipping in 1 Month
+- [x] Ls_ifUEU01M · 47 min · 10000 visitas · Made $31,000 with my free YouTube content in 6 months
+- [x] -qDfu5pUH6Q · 13 min · 65000 visitas · I'll Show You How I Made $85,000 with Dropshipping in 1 Month
 - [ ] zJyTAFgTT1U · 14 min · 27000 visitas · The New Strategy with Payment Gateways in Latin America
 - [x] aMkcQz3Lnl4 · 21 min · 17000 visitas · Cómo Optimizar la Descripción de tus Productos en tu Tienda de Shopify
 - [ ] UQMHjXSg0dk · 40 min · 10000 visitas · From 0 to $15,000 at 17 Years Old from Mexico Doing Dropshipping
