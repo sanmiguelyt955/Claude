@@ -446,3 +446,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, tiendas 15 (2 videos: tda015)
 **Guía para principiantes (fPmL0R_ykSY).** Orden: producto, videos, tienda; una cuenta por producto; 2-3 videos al día separados 3-4 h; nunca menos de 6 s; sin repetir información. En Latinoamérica también se vende por WhatsApp. ***Cuidado: dice que no hace falta darse de alta ni mirar impuestos hasta tener ingresos fijos; no seguirlo sin preguntar a un gestor (en España y México las obligaciones pueden empezar con la primera venta).***
 **Apps (svITIHRkmNY).** Reseñas (Loox), traducción, seguimiento de pedido (ParcelPanel tiene plan gratis), paquetes, correo, venta adicional; para empezar no hace falta ninguna. ***Para Nitorelo: página de seguimiento gratis cuando haya pedidos.***
+
+# Marc Verdú, tiendas 16 (2 videos: tda016)
+**Black Friday de un alumno (FvOq5hT_3aY).** Anunciar la oferta 4 días antes con videos, ponerla en la web y avisar a quien ya compró. Cifras del vendedor, sin comprobar.
+**Seguimiento y posventa (yyHlSV0t3Ks).** Políticas claras, respuestas completas, no vender lo que falla, app de seguimiento (plan gratis 20 pedidos al mes) enlazada en el pie, número de seguimiento 3-4 días después de pedir, pedir video si llega roto y reembolsar. ***Para Nitorelo: correo tipo para "¿dónde está mi pedido?" y para "llegó roto".*** *No copiar: poner trabas para evitar devoluciones ni ocultar que se envía desde China; en la Unión Europea hay 14 días para desistir aunque se haya abierto y probado el producto.*

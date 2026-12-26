@@ -527,10 +527,10 @@
 - [ ] Tw1fOaolKp0 · 44 min · 13000 visitas · How to Start Dropshipping with $50 as a Beginner (Real Cases)
 - [ ] MwWi51QsjcA · 27 min · 185000 visitas · How to Start Dropshipping in Colombia in 2026 (Without Paying for Advertising)
 - [x] ZOx6BFLkIyw · 24 min · 30000 visitas · What is TikTok Shop and what do you need to get started in 2026?
-- [ ] FvOq5hT_3aY · 17 min · 12000 visitas · He made €140,000 in just 4 days with Shopify Dropshipping on Black Friday.
+- [x] FvOq5hT_3aY · 17 min · 12000 visitas · He made €140,000 in just 4 days with Shopify Dropshipping on Black Friday.
 - [x] VFHrWEYkPHQ · 25 min · 35000 visitas · I Made $25,000 with Organic Dropshipping in 30 Days without Recording Videos
 - [ ] kHn4UUtiGMk · 21 min · 17000 visitas · TOP 10 PRODUCTOS GANADORES DROPSHIPPING DICIEMBRE
-- [ ] yyHlSV0t3Ks · 31 min · 23000 visitas · How to Add Order Tracking to Your Shopify Dropshipping Store | Step by Step
+- [x] yyHlSV0t3Ks · 31 min · 23000 visitas · How to Add Order Tracking to Your Shopify Dropshipping Store | Step by Step
 - [ ] C_u1zjbTlKE · 62 min · 14000 visitas · Everything You Need to Know About Dropshipping Taxes | A Talk with Tax Advisors
 - [ ] 0xh3NHp9N8Y · 33 min · 48000 visitas · How to Do Dropshipping with Zendrop (Complete Guide)
 - [ ] i7rt2MeGYSk · 22 min · 9300 visitas · Sell More Using Pricing Psychology for Your Dropshipping Store
