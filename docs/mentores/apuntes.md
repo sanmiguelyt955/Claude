@@ -252,3 +252,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, orgánico 17 (2 videos: org017)
 **Producto digital (PQlJ0HvLHvc).** Vender una guía propia en vez de un objeto; precio bajo para compra por impulso. *No aplica a Nitorelo por ahora. Muestra reseñas puestas a mano: no se hace.*
 **Fernando, Chile (ciTNh-SJld0).** Unos 40.000 $ en año y medio con varios productos; vender primero en Latinoamérica y luego en EE. UU.; en uno tuvo millones de visitas y poca venta; PayPal le cerró la cuenta en plena racha. ***Útil: muchas visitas no son ventas si el público o el pago no acompañan.*** *Cifras sin comprobar.*
+
+# Marc Verdú, orgánico 18 (2 videos: org018)
+**Cuándo pasar a publicidad (I-1HJMOqAbA).** Antes de pagar anuncios: precio no muy bajo; contar TODOS los costos (producto, envío, comisiones) y vender a 3-4 veces; pocas devoluciones; poder sumar extras tras la compra; recuperar carritos abandonados; 5-10 videos distintos; varios ángulos (para quien lo usa y para quien lo regala); haber vendido de verdad en orgánico. ***Útil: Nitorelo tiene dos ángulos claros (hijos que regalan y el propio usuario); falta calcular el costo total; activar el correo de carrito abandonado.***
+**Ganar dinero en redes (-zBYcWMfw2U).** Afiliados y dropshipping; video simple con gancho y música. *Nada nuevo. Copiar virales ajenos: no lo hacemos tal cual.*
