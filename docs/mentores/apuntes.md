@@ -884,3 +884,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Guía de 10 min (GBLMX8Byxaw).** Resumen básico y promoción de Zendrop. *Recomienda descargar videos ajenos para anuncios: no copiarlo.*
 **¿5 productos en 1 hora? (P2Qki1CAlAA).** Guardar todo lo interesante y luego filtrar: reseñas, precio, si se puede grabar igual, quién lo compra. Descartó un peluche con 13 M de vistas: reseñas malas, 15 € de costo y la cuenta había quitado la tienda. Millones de vistas no bastan. *Varios productos son marcas ajenas: no.*
 ***Nitorelo: preguntar al proveedor cuántas unidades tiene y cuánto tarda en reponer, antes de un viral.***
+
+# Marc Verdú, resto 95 (2 videos: resto095)
+**Dudas sobre anuncios (RyljylWt8DY).** Primero orgánico, luego anuncios con un producto que ya vendió. Un video viral que no vendió en orgánico no sirve como anuncio; si vendió, añadirle llamada a la acción al final. Antes de pagar, calcular el costo máximo por compra (precio menos producto, envío y comisiones) en tres casos: malo, normal y bueno. Presupuesto según él: 10-15 $/día en Latinoamérica, 50-100 $ en EE. UU., contando con perderlo. En Facebook funciona abrir con el problema real. *Aconseja usar clips ajenos: no copiarlo.*
+**Siempre merecerá la pena (nd4qC0VCbTY).** Mentalidad. Útil: ver 15-20 virales del nicho y preguntarse qué emoción provoca cada inicio (abrir una caja = curiosidad), y luego provocar esa emoción de otra forma, no copiar el gesto.
+***Nitorelo: anuncios solo con un video que ya haya vendido y con el costo máximo por compra calculado.***

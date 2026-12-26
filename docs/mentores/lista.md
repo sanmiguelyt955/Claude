@@ -430,8 +430,8 @@
 - [x] -zBYcWMfw2U · 28 min · 11000 visitas · You're Wasting Your Life on Social Media... Here's How You Can Make Money with TikTok
 - [x] D7MtbLDNNNU · 48 min · 13000 visitas · From $0 to $310,000 with This Organic Dropshipping Product
 - [x] P2Qki1CAlAA · 28 min · 34000 visitas · Will I Find 5 Winning Dropshipping Products in 1 Hour?
-- [ ] RyljylWt8DY · 24 min · 11000 visitas · Resuelvo tus dudas sobre Dropshipping con Ads
-- [ ] nd4qC0VCbTY · 39 min · 24000 visitas · It Will Always Be Worth It, Even If It Doesn't Seem So Today
+- [x] RyljylWt8DY · 24 min · 11000 visitas · Resuelvo tus dudas sobre Dropshipping con Ads
+- [x] nd4qC0VCbTY · 39 min · 24000 visitas · It Will Always Be Worth It, Even If It Doesn't Seem So Today
 - [x] ohOcmYuDbW0 · 21 min · 15000 visitas · The formula for making over €10,000 on Shopify without investing in advertising
 - [ ] nrzoPGt_UPE · 21 min · 13000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS WITH PAID ADVERTISING
 - [ ] l34brLc4CTk · 11 min · 25000 visitas · How long will it take to see results if I do dropshipping today?
