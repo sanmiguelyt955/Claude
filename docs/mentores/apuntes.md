@@ -272,3 +272,8 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, orgánico 23 (2 videos: org023)
 **Videos buenos sin visitas (AJtpQepI5co).** Si el video se queda en 300-500 vistas, a la gente no le gustó aunque se vea bien; no culpar a la plataforma; un video muy profesional puede conectar menos que uno casero. Preguntar: ¿por qué el otro sí gustó? ***Útil: coincide con nuestro estilo celular; en CORRECCION, comparar cada video nuestro flojo con uno viral del nicho.***
 **TikTok Shop, Amazon, aranceles (MmZLS-rPOKA).** El dropshipping sigue si el producto no es el que todos venden. *Nada nuevo para hacer videos; vende su curso.*
+
+# Marc Verdú, orgánico 24 (3 videos: org024)
+**Óscar y Sebastián, México (HXkOKs418lg).** 22.000 (dólares o pesos no queda claro) en 4 meses, cerca del 50%; subían desde México y compraban sobre todo latinos de EE. UU.; primer viral al adaptar un viral al mercado mexicano. *Cifras sin comprobar.*
+**Reto en México (iBEH93zb1CU).** Vlog: varios videos, ventas con conversión muy baja por precio alto. *Nada nuevo.*
+**Instagram frente a TikTok (8GlRNw00dxo).** Subir el mismo video a las tres; en Instagram el público es mayor y conviene un ritmo más calmado; cuenta nueva con 150-300 vistas se mantiene, con 0-15 tras 2-3 días se cambia. ***Útil: nuestro comprador (hijos de 30-55) está más en Instagram y Facebook: ritmo sin brusquedad.***
