@@ -1251,3 +1251,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Emprender (qBQjnm106W4).** Motivación: tarda meses o años.
 **CJ Dropshipping (xm8FyurvI6U).** Más de 4.000-5.000 tiendas que ya lo listan = posible saturación; los plazos de CJ son días hábiles (7-15) más 1-3 de preparación.
 ***Nitorelo: publicar el plazo en días hábiles y contando la preparación.***
+
+# Marc Verdú, resto 161 (1 video: resto161)
+**Buscar en AliExpress (I6AwFVP-PxE, en inglés).** Buscar con sesión iniciada para afinar el algoritmo; mirar "lo más vendido" de la tienda. Proveedor: 93-94 % o más (desconfía de 98-100 %), más de 1-2 años, producto 4,5 o más con 15-20 reseñas y fotos. Choice sin puntuación llega en bolsa amarilla.
