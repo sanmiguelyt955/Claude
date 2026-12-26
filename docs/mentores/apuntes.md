@@ -811,3 +811,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 79 (1 video: resto079)
 **Alumno Ekain, 22 años, ~45.000-50.000 $ (4MgYmbiCcHY).** Muchos productos; uno viral con 20 M de vistas casi no vendía (vistas no son ventas). Lo que funcionó: dejar de inventar conceptos y copiar la estructura probada antes de cambiar algo; el primer video bien hecho del último producto trajo más de la mitad del beneficio; ~55 % de margen, ~1 % devoluciones, seguimiento de pedido y responder correos cada día.
 ***Nitorelo: seguir la estructura probada y cambiar un solo pilar, como ya está en las reglas.***
+
+# Marc Verdú, resto 80 (1 video: resto080)
+**Proceso con anuncios, 1,7 M en 4 meses según él (p9f-h_fiqgA).** El problema no se satura, se saturan producto y contenido; probar 8-10 ángulos antes de descartar; margen mínimo de 20 en la moneda que sea; lo que se ve sin bajar (foto, precio, oferta, botón) es lo más importante de la tienda; descripción al dolor y beneficio; variar un solo elemento del anuncio ganador (gancho, visuales, voz, guion o llamada); subir 20-25 % el presupuesto y apagar lo que pierde.
+***Nitorelo: revisar la primera pantalla en celular y listar 8-10 ángulos. No copiar: reseñas sacadas de Amazon, cuenta atrás para forzar la compra, clips ajenos, cuentas publicitarias compradas.***
