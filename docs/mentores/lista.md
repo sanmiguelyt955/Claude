@@ -209,8 +209,8 @@
 - [x] 40S8BLxvXlQ · 23 min · 21000 visitas · Why single-product Shopify stores sell more in dropshipping
 - [x] 23958dGMpyo · 36 min · 21000 visitas · He Made $85,000 in 1 Month Recording Nothing, All with AI Dropshipping
 - [x] ROHrgG_qKJM · 33 min · 201000 visitas · Picking Up My New Lamborghini Huracán STO (My Reaction)
-- [ ] igju-ogRUXk · 16 min · 55000 visitas · How to Make AI Videos on a Budget for Dropshipping
-- [ ] N5fS3PlRvKY · 32 min · 13000 visitas · I make $55,000 in dropshipping with free videos from Ecuador
+- [x] igju-ogRUXk · 16 min · 55000 visitas · How to Make AI Videos on a Budget for Dropshipping
+- [x] N5fS3PlRvKY · 32 min · 13000 visitas · I make $55,000 in dropshipping with free videos from Ecuador
 - [ ] WJNHInGEoig · 79 min · 22000 visitas · You're addicted to watching dropshipping videos but get stuck when it's time to take action
 - [ ] Jw2iENPPE-I · 15 min · 24000 visitas · I'm Giving You 5 Winning Dropshipping Products So You Can Make Money
 - [ ] gNticX19mMg · 27 min · 15000 visitas · He Was Scammed by Another Course, and Now He’s Making Over $40,000 with Me Through Dropshipping
