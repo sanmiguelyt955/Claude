@@ -819,3 +819,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 81 (1 video: resto081)
 **Proveedor: AliExpress vs Zendrop (b2JHJYl7vLo), con afiliación.** AliExpress: gratis y con más catálogo, pero puede llegar con letras chinas, llamar o mandar SMS al cliente, bloquear tarjetas al despachar mucho y no dar facturas en bloque. Zendrop: de pago (~80 $/mes según el video). Si aún no vende, empezar con AliExpress.
 ***Nitorelo: empezar sin pagar proveedor; en el pedido poner el teléfono del cliente solo si se acepta que puedan contactarle, y preguntar al vendedor por empaque sin marcas.***
+
+# Marc Verdú, resto 82 (1 video: resto082)
+**Empezar con 7 $ (hpH7ZTHnWCk).** Anotar ideas de video mientras llega el producto; grabar varios planos y cortar todo tiempo muerto (de 2:38 a 9-14 s); gente y situaciones distintas del mismo problema; texto en zona segura, mismo tamaño y lugar; 3 videos al día separados 3-4 h durante 2 semanas; palabras clave en la descripción, los hashtags importan poco según él; producto ≥4,5 con 10+ reseñas y tienda 93-98 %; dominio más barato fuera de Shopify; TikTok sin enlace hasta 1.000 seguidores, Instagram desde el inicio.
+***Nitorelo: lista de situaciones distintas (fila, parada, mercado) antes de grabar. No copiar: precio tachado inventado, "envío gratis" sin confirmarlo, mostrar como limpio algo que no quedó así.***
