@@ -389,11 +389,11 @@
 - [ ] l2a_JBvQig8 · 19 min · 23000 visitas · Si Te Rindes, Seguirás Siendo Pobre
 - [x] 3hRQmQGcJvI · 49 min · 8100 visitas · They have invoiced +40,000€ from Spain with Organic Dropshipping
 - [ ] h4ZahGGp_LI · 27 min · 60000 visitas · How to Dropship in Latin America with Dropi
-- [ ] J1Z00MaPFMk · 13 min · 25000 visitas · This is what my Shopify Dropshipping training looks like inside | Organic Ecom Explained
+- [x] J1Z00MaPFMk · 13 min · 25000 visitas · This is what my Shopify Dropshipping training looks like inside | Organic Ecom Explained
 - [ ] XAavFlSkVb8 · 32 min · 8600 visitas · He's 45 years old, a butcher... and he's already earned over €42,000 with Dropshipping.
 - [ ] bgUTpcypSS8 · 19 min · 16000 visitas · From Being Afraid of Dropshipping with Ads to Making $908,000/Month
-- [ ] 6Svi_omSSn4 · 14 min · 29000 visitas · How to Record Viral Dropshipping Videos Without Money or Equipment
-- [ ] tcXxLxYCsZ4 · 34 min · 19000 visitas · $1,000,000 in 3 Months and $4 Million Total with Your Organic Dropshipping Brand
+- [x] 6Svi_omSSn4 · 14 min · 29000 visitas · How to Record Viral Dropshipping Videos Without Money or Equipment
+- [x] tcXxLxYCsZ4 · 34 min · 19000 visitas · $1,000,000 in 3 Months and $4 Million Total with Your Organic Dropshipping Brand
 - [ ] Je1IKIA4v5g · 18 min · 27000 visitas · Is Dropshipping Overcrowded? Let me explain.
 - [ ] Fnwk0nMV-NU · 29 min · 51000 visitas · How to Start Dropshipping Step by Step in 2026
 - [ ] H3lX9ALseQs · 30 min · 7400 visitas · This is how he managed to invoice €25,000 with Organic Dropshipping

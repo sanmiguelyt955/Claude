@@ -225,3 +225,8 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, orgánico 10 (2 videos: org010)
 **Luis, desde Perú (MLUDs4tc49g).** Un solo producto personalizado dio casi todo; una cuenta de un mismo nicho permite meter después otros productos parecidos; negociar precio con agente al subir pedidos.
 **Raquel y Marta (3hRQmQGcJvI).** Vendieron al centrarse en un producto, replicar el video que funcionó y usar dos cuentas hacia la misma tienda; dejaron de vender cuando se relajaron; viralizaban sin vender por fallos de la web y por videos informativos en vez de problema → solución; vendieron en español a España y EE. UU. ***Útil: cada video es problema → solución, no información.*** *Cifras sin comprobar; video de promoción de su curso.*
+
+# Marc Verdú, orgánico 11 (3 videos: org011)
+**Su formación (J1Z00MaPFMk).** *Publicidad de su curso; nada que aplicar.*
+**Grabar sin equipo (6Svi_omSSn4).** Vaso con papel como trípode, luz de ventana sin contraluz, limpiar la lente antes de cada clip. *Útil el día que llegue el bastón real y se grabe.*
+**Marca con orgánico (tcXxLxYCsZ4).** Alumno que dice 4 millones; correo a clientes, dos o tres colaboradores buenos, delegar; no revela la marca para no crear competencia. *Cifras sin comprobar; para mucho más adelante.*
