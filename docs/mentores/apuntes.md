@@ -1044,3 +1044,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: buscar en inglés videos virales de bastón-asiento y leer si preguntan dónde se compra; copiar la estructura en español.***
 **Ansiedad y éxito (UGSYFQ2WeX0).** El éxito de hoy es el siguiente paso: la primera venta, no los 10.000 al mes. No compararse.
 ***Para Sanmi: meta actual, la primera venta de Nitorelo. Nada más.***
+
+# Marc Verdú, resto 123 (3 videos: resto123)
+**Guía de México (lcZdeq4tt6A).** AliExpress exige RFC o CURP del comprador; con un dato falso puede haber problemas en aduana. Según él, Shopify Payments ya lo pide solo a clientes de México; si no, pedirlo por correo. Si no lo dan, cancelar y devolver. Shopify: sacar México de «Internacional» y darle su propio mercado en pesos. Habla de un impuesto del 19 % a paquetes importados. *Video de principios de 2025: la tasa pudo cambiar, comprobar en fuente oficial.*
+***Nitorelo, pendiente antes de vender en México: 1) mercado propio en pesos; 2) RFC/CURP en la compra; 3) impuesto de importación vigente y quién lo paga, porque cambia el margen de 60 USD.***
+**Productos para Latinoamérica y enero 2025 (mfU8UTSPPe0, i8-coBWF_Ho).** Listas viejas. Idea: en Latinoamérica vende lo que resuelve un problema. Un producto más caro de probar tiene menos competencia.

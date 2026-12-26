@@ -509,12 +509,12 @@
 - [x] HykBFLAzqjg · 19 min · 21000 visitas · Dropshipping in 2025 Is No Longer for Dummies...
 - [x] e2yqDIRRLhY · 23 min · 10000 visitas · From 0 to €15,000 with Dropshipping Only with My Free Content on YouTube
 - [x] UGSYFQ2WeX0 · 16 min · 8400 visitas · The Danger of Wanting Everything | Constant Anxiety and Frustration
-- [ ] lcZdeq4tt6A · 17 min · 44000 visitas · Guía Definitiva para Hacer Dropshipping en México 2026
+- [x] lcZdeq4tt6A · 17 min · 44000 visitas · Guía Definitiva para Hacer Dropshipping en México 2026
 - [x] xvd1jbF24ag · 20 min · 131000 visitas · Cómo Crear TikToks Virales en 2026 Fácilmente
 - [x] VrWlPVmNd-U · 64 min · 15000 visitas · She Made $38,000 from Costa Rica and Escaped Bankruptcy with Organic Dropshipping
 - [x] wFCZ7CSWHM4 · 26 min · 18000 visitas · The DEFINITIVE List of Mistakes That Prevent You from Selling with Dropshipping
-- [ ] mfU8UTSPPe0 · 12 min · 15000 visitas · Top 5 Best Products to Start Dropshipping in Latin America 2025
-- [ ] i8-coBWF_Ho · 12 min · 19000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS JANUARY 2025
+- [x] mfU8UTSPPe0 · 12 min · 15000 visitas · Top 5 Best Products to Start Dropshipping in Latin America 2025
+- [x] i8-coBWF_Ho · 12 min · 19000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS JANUARY 2025
 - [x] Kc8Vh_WC0XM · 22 min · 9000 visitas · Made $81,000 with Organic Dropshipping, Overcoming Many Challenges | Christian Case Study
 - [ ] RiEPNfgLcgc · 53 min · 20000 visitas · MY UNTOLD STORY | 100,000 SUBSCRIBERS SPECIAL
 - [ ] RJxn39tzp_E · 12 min · 13000 visitas · Is it possible to do dropshipping in Latin America in 2026 and make money?
