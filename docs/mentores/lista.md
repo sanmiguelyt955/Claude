@@ -547,11 +547,11 @@
 - [ ] DLzrmhc2IKw · 21 min · 17000 visitas · Follower Makes €45,000 with My Free YouTube Content | Interview with María
 - [ ] wp1_QeJgTEY · 98 min · 505000 visitas · How to Create a Shopify Dropshipping Store Step by Step
 - [ ] o6R8FNd-Hms · 23 min · 17000 visitas · How to Select a Winning Dropshipping Product in 2024
-- [ ] qFnulapM8wI · 20 min · 13000 visitas · $77,000 Selling with Organic Dropshipping | Interview with Victor
-- [ ] IkOQdWXCmRU · 21 min · 24000 visitas · ⛔ NEVER sell these niches or products with organic dropshipping.
+- [x] qFnulapM8wI · 20 min · 13000 visitas · $77,000 Selling with Organic Dropshipping | Interview with Victor
+- [x] IkOQdWXCmRU · 21 min · 24000 visitas · ⛔ NEVER sell these niches or products with organic dropshipping.
 - [ ] oekmQDoi6u0 · 20 min · 8200 visitas · Have You Been Told That Dropshipping Doesn't Work Anymore? They're Lying to You
 - [ ] zGHvNE6TEqc · 11 min · 13000 visitas · €27,120 in Just 3 Months of Dropshipping | Interview with Aleix
-- [ ] Q4iJUqxpF9I · 20 min · 13000 visitas · Consejos de 6 Alumnos que Facturan €1.2M para Empezar Dropshipping Orgánico
+- [x] Q4iJUqxpF9I · 20 min · 13000 visitas · Consejos de 6 Alumnos que Facturan €1.2M para Empezar Dropshipping Orgánico
 - [ ] ts_sK7-zyts · 12 min · 17000 visitas · TOP 5 WINNING PRODUCTS DROPSHIPPING OCTOBER
 - [ ] KKFMCaYSsUg · 23 min · 58000 visitas · The Ultimate Guide to Starting Dropshipping in 2026
 - [ ] Xs0hwLWLaTI · 29 min · 24000 visitas · Cómo Hacer Dropshipping y Pasar de 0$ a 1000$ al Mes
