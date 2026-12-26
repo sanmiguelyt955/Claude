@@ -635,8 +635,8 @@
 - [x] pTU2gtsj4BQ · 40 min · 32000 visitas · $48,000 in 4 Months with Organic Dropshipping at 19 Years Old
 - [x] 7l11A-2WV8U · 18 min · 4300 visitas · The Problem with Being a Book Reader I #9 Speaking Badly and Soon the Podcast
 - [x] -hxY6OjsRmg · 24 min · 49000 visitas · How to Use AliExpress for Dropshipping in 2025 with Shopify
-- [ ] 1vSYf3uanMY · 38 min · 23000 visitas · Entrevista a mi Asesor Fiscal para Hablar sobre Impuestos de Dropshipping
-- [ ] ej3axazJDbI · 17 min · 5800 visitas · To Be Productive You Don't Need a Schedule | #8 Speaking Badly and Soon the Podcast
+- [x] 1vSYf3uanMY · 38 min · 23000 visitas · Entrevista a mi Asesor Fiscal para Hablar sobre Impuestos de Dropshipping
+- [x] ej3axazJDbI · 17 min · 5800 visitas · To Be Productive You Don't Need a Schedule | #8 Speaking Badly and Soon the Podcast
 - [ ] Rz2vl_ZIefU · 20 min · 142000 visitas · The Ultimate Guide to Starting Dropshipping in 2026
 - [ ] RAgohMfu-Qo · 13 min · 17000 visitas · Can I Dropship with AliExpress Choice?
 - [ ] d5JBY9062mA · 25 min · 7500 visitas · You Don't Make Money Because You're Obsessed With It | #7 Hablando Mal y Pronto The Podcast

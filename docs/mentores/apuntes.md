@@ -1214,3 +1214,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Dinero y felicidad, pareja, solo leer libros (-SvlOuAY_uE, 7L473Gv6Qog, 7l11A-2WV8U).** Motivación; lo único práctico: aprender haciendo.
 **Productos de marzo (3EElgCCYK7M).** Lista vieja. Dato útil: un proveedor de AliExpress Choice metía en la caja un folleto de AliExpress; lo quita si se le escribe que se hace dropshipping.
 ***Nitorelo: escribir al proveedor pidiendo sin folletos, facturas ni etiquetas de AliExpress, y comprobarlo con la muestra.***
+
+# Marc Verdú, resto 154 (2 videos: resto154)
+**Entrevista con su asesor fiscal (1vSYf3uanMY).** Para España: alta de autónomo cuando los ingresos son recurrentes (según el asesor, sin esperar al salario mínimo); IRPF trimestral; IVA según el país de venta (ventanilla única en la UE); ventas fuera de la UE también pueden deber impuesto; los bancos digitales y una LLC no esconden nada; pagar 0 % viviendo en España es fraude. Su asesor vende su despacho.
+**Sin horario (ej3axazJDbI).** Lista del día anterior y terminarla.
+***Nitorelo: sustituye a la nota de «no preocuparse hasta ganar»: en cuanto haya ventas repetidas, asesor local (según el país donde vive quien vende) y guardar facturas y cobros desde el primer pedido.***
