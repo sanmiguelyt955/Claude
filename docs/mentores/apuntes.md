@@ -993,3 +993,13 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: la caja y la tarjeta con marca pueden esperar; primero, la muestra y ventas.***
 **Ocho errores (tx9ditOeBgs).** Pensar de más, dar por buena una toma mala, dejarlo para mañana, ir con prisa, no seguir el método completo, casarse con un producto, distraerse y culpar a TikTok. Con 800 vistas falló el gancho: verlo otra vez y buscar qué falla.
 ***Nitorelo: poner desde ya una fecha para decidir si se sigue, contada desde que haya tres videos al día del estilo nuevo.***
+
+# Marc Verdú, resto 116 (1 video: resto116)
+**Curso gratis completo (o0JJRRkR4q0).** Repite el método entero. Lo que aporta:
+- Mirar los comentarios de un viral antes de elegirlo: si preguntan dónde se compra, sirve; si hablan de otra cosa (polémica, una araña), se hizo viral por algo ajeno al producto.
+- Hasta 8.000-10.000 vistas decide la retención. Después, por orden: compartidos, comentarios que etiquetan a alguien, guardados y me gusta. *Opinión suya, no dato oficial.*
+- Si 10 videos se quedan en las mismas vistas, buscar qué tienen en común en ese segundo.
+- No repetir la misma información ni reutilizar el mismo clip en varios videos de la cuenta.
+- TikTok pide 1.000 seguidores para el enlace; Instagram no. En YouTube, comentario fijado con la cuenta verificada.
+- Correos contestados el mismo día. Producto roto: dinero o reenvío inmediato. *Habla de 15 días para devolver; en España son 14 naturales.*
+***Nitorelo: cerrar algún video con una frase que invite a etiquetar a un hermano («¿Con quién sacarías a papá?»). Encaja con la compra entre hermanos y empuja lo que más pesa.***

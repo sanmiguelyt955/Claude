@@ -484,7 +484,7 @@
 - [x] DPA2yllPJWI · 28 min · 253000 visitas · Cómo Hacer tu Primera Venta con Dropshipping en 2026
 - [x] HI_3R1ZXWvY · 31 min · 12000 visitas · With $6 he made $35,000 with organic dropshipping
 - [x] tx9ditOeBgs · 28 min · 22000 visitas · If You Do This You Will NEVER Make Money With DROPSHIPPING
-- [ ] o0JJRRkR4q0 · 79 min · 147000 visitas · How to Start Dropshipping in 2026 With NO Money (Free Course)
+- [x] o0JJRRkR4q0 · 79 min · 147000 visitas · How to Start Dropshipping in 2026 With NO Money (Free Course)
 - [ ] x3XB6Sd4fiU · 33 min · 10000 visitas · De 0€ a 25.263€ en Sólo 3 Meses con Dropshipping Orgánico
 - [x] xsH4zA5aGM0 · 9 min · 20000 visitas · You Are Doing Organic Dropshipping WRONG and I'll Prove It to You
 - [x] cpdfKgnAP3M · 8 min · 244000 visitas · What is Shopify and How Does It Work?
