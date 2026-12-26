@@ -468,3 +468,9 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Pedidos de alto riesgo (3UApFtw1XoE).** Aviso rojo con varias unidades o pedidos seguidos muy parecidos: cancelar y reembolsar (fraude por contracargo); aviso amarillo o rojo de una unidad suele pasar. ***Para Nitorelo: revisar el aviso de riesgo antes de pagar cada pedido al proveedor.***
 **Vender a otros países (hzGH9ZgyPHw).** País de la tienda = donde se vive; activar mercados, tarifas y moneda local. *Cuidado: su consejo de impuestos (no mirar IVA hasta vender) no es seguro; preguntar a un gestor.*
 **Estructura (nMPyvLnhla8).** Página de producto pensada para celular, estrellas arriba, envío y garantía en desplegables, infografía con título. ***Ya lo tenemos.*** *No copiar: reseñas inventadas con fotos y nombres ajenos (es ilegal y lo prohíben también nuestras reglas).*
+
+# Marc Verdú, tiendas 21 (4 videos: tda021)
+**Dominio (T1GO9zP4kCY).** Preferir .com; los .shop o .store baratos renuevan carísimo (ejemplo suyo: 74 euros), así que quitar la renovación automática; marcarlo como dominio principal. ***Para Nitorelo: al comprar el dominio, mirar el precio de renovación.***
+**Pasarelas (O34yk8e03Ao).** Cambia según el país; PayPal puede retener dinero. *Su información de Latinoamérica puede estar desactualizada: verificar en la documentación oficial.*
+**Precio por país (Y2oMBq8XvXc).** Mirar el costo con envío e impuestos de cada país antes de activarlo; envío gratis sumado al precio; no activar países que no dejan margen.
+**AliExpress (-hxY6OjsRmg).** Producto 4,5 o más; tienda 93-97 % positiva y con 1-2 años; entrega de 20 días o menos; ver el precio real (sin descuento de bienvenida) entre varios vendedores; pedir una unidad; anular solo antes del envío. ***Para Nitorelo: usar estos filtros al confirmar proveedor.***

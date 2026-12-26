@@ -615,10 +615,10 @@
 - [x] nMPyvLnhla8 · 28 min · 84000 visitas · How to Structure a Shopify Dropshipping Store in 2026
 - [ ] CeOXj1txWfY · 16 min · 21000 visitas · How to Find €50K/Month Products for Dropshipping in 25 Minutes (Step by Step)
 - [ ] b7Qm-wnqNkM · 20 min · 4300 visitas · Be Careful How You Talk to Yourself | #16 Hablando Mal y Pronto The Podcast
-- [ ] T1GO9zP4kCY · 17 min · 66000 visitas · How to Connect a Domain to My Shopify Store?
+- [x] T1GO9zP4kCY · 17 min · 66000 visitas · How to Connect a Domain to My Shopify Store?
 - [ ] OlmAR8iBe8Y · 12 min · 12000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS FOR APRIL
 - [ ] BnHlqTGlGIw · 20 min · 5200 visitas · Stop Being a F*cking Victim | #15 Speaking Badly and Soon The Podcast
-- [ ] O34yk8e03Ao · 10 min · 101000 visitas · Use These Payment Gateways for Your Shopify Store
+- [x] O34yk8e03Ao · 10 min · 101000 visitas · Use These Payment Gateways for Your Shopify Store
 - [x] 4E_4Gb2swhA · 8 min · 8800 visitas · The Importance of Organic Marketing in E-Commerce
 - [ ] 0BBInwghDyc · 15 min · 4000 visitas · Forcing it won't make it happen any faster | #14 Speaking frankly and simply The Podcast
 - [x] KgXgarFgLPw · 8 min · 4900 visitas · 🚨TikTok Banned in the US? This Is How Dropshipping Will Be Affected in 2025
@@ -630,11 +630,11 @@
 - [ ] ByyNUqFVlDw · 19 min · 9600 visitas · The Reality of Dropshipping that Few Gurus Tell You...
 - [ ] -SvlOuAY_uE · 19 min · 3800 visitas · Making Money Is Not the Key to Happiness I #11 Speaking Badly and Quickly The Podcast
 - [ ] 3EElgCCYK7M · 10 min · 13000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS MARCH
-- [ ] Y2oMBq8XvXc · 12 min · 22000 visitas · At what price should I sell the products in my dropshipping store?
+- [x] Y2oMBq8XvXc · 12 min · 22000 visitas · At what price should I sell the products in my dropshipping store?
 - [ ] 7L473Gv6Qog · 18 min · 4300 visitas · Having a Partner and Entrepreneurship are Compatible I #10 Speaking Badly and Soon The Podcast
 - [x] pTU2gtsj4BQ · 40 min · 32000 visitas · $48,000 in 4 Months with Organic Dropshipping at 19 Years Old
 - [ ] 7l11A-2WV8U · 18 min · 4300 visitas · The Problem with Being a Book Reader I #9 Speaking Badly and Soon the Podcast
-- [ ] -hxY6OjsRmg · 24 min · 49000 visitas · How to Use AliExpress for Dropshipping in 2025 with Shopify
+- [x] -hxY6OjsRmg · 24 min · 49000 visitas · How to Use AliExpress for Dropshipping in 2025 with Shopify
 - [ ] 1vSYf3uanMY · 38 min · 23000 visitas · Entrevista a mi Asesor Fiscal para Hablar sobre Impuestos de Dropshipping
 - [ ] ej3axazJDbI · 17 min · 5800 visitas · To Be Productive You Don't Need a Schedule | #8 Speaking Badly and Soon the Podcast
 - [ ] Rz2vl_ZIefU · 20 min · 142000 visitas · The Ultimate Guide to Starting Dropshipping in 2026
