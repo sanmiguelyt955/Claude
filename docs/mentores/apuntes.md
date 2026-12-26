@@ -815,3 +815,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 80 (1 video: resto080)
 **Proceso con anuncios, 1,7 M en 4 meses según él (p9f-h_fiqgA).** El problema no se satura, se saturan producto y contenido; probar 8-10 ángulos antes de descartar; margen mínimo de 20 en la moneda que sea; lo que se ve sin bajar (foto, precio, oferta, botón) es lo más importante de la tienda; descripción al dolor y beneficio; variar un solo elemento del anuncio ganador (gancho, visuales, voz, guion o llamada); subir 20-25 % el presupuesto y apagar lo que pierde.
 ***Nitorelo: revisar la primera pantalla en celular y listar 8-10 ángulos. No copiar: reseñas sacadas de Amazon, cuenta atrás para forzar la compra, clips ajenos, cuentas publicitarias compradas.***
+
+# Marc Verdú, resto 81 (1 video: resto081)
+**Proveedor: AliExpress vs Zendrop (b2JHJYl7vLo), con afiliación.** AliExpress: gratis y con más catálogo, pero puede llegar con letras chinas, llamar o mandar SMS al cliente, bloquear tarjetas al despachar mucho y no dar facturas en bloque. Zendrop: de pago (~80 $/mes según el video). Si aún no vende, empezar con AliExpress.
+***Nitorelo: empezar sin pagar proveedor; en el pedido poner el teléfono del cliente solo si se acepta que puedan contactarle, y preguntar al vendedor por empaque sin marcas.***
