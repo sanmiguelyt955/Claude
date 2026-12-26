@@ -1219,3 +1219,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Entrevista con su asesor fiscal (1vSYf3uanMY).** Para España: alta de autónomo cuando los ingresos son recurrentes (según el asesor, sin esperar al salario mínimo); IRPF trimestral; IVA según el país de venta (ventanilla única en la UE); ventas fuera de la UE también pueden deber impuesto; los bancos digitales y una LLC no esconden nada; pagar 0 % viviendo en España es fraude. Su asesor vende su despacho.
 **Sin horario (ej3axazJDbI).** Lista del día anterior y terminarla.
 ***Nitorelo: sustituye a la nota de «no preocuparse hasta ganar»: en cuanto haya ventas repetidas, asesor local (según el país donde vive quien vende) y guardar facturas y cobros desde el primer pedido.***
+
+# Marc Verdú, resto 155 (3 videos: resto155)
+**Guía para empezar (Rz2vl_ZIefU).** Producto, proveedor (tienda 93-94 % o más, producto 4,5 o más, envío de 20 días o menos), una unidad de muestra, grabar videos propios, calentar la cuenta 2 días (TikTok) y 3 (Instagram), 3 videos al día separados 3-4 h, cuenta nueva por producto. Fases por visitas: 300-2.000 falla antes del segundo 2; 2.000-5.000 entre 2 y 4; 5.000-8.000 entre 4 y 6; más, el final. Recomienda corregir por vistas y no por el porcentaje de retención (contradice lo que usan otros: mirar ambos).
+**AliExpress Choice (RAgohMfu-Qo).** Se puede comprar; mirar fotos de reseñas para ver el color de la bolsa; en los «Choice Day» ha visto que sale con bolsa amarilla de AliExpress. Él mismo dice que no es dato oficial.
+**Obsesión por el dinero (d5JBY9062mA).** Motivación.
+***Nitorelo: mirar fotos de compradores para saber en qué bolsa llega y no pedir los primeros días de cada mes (Choice Day).***

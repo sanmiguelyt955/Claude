@@ -637,9 +637,9 @@
 - [x] -hxY6OjsRmg · 24 min · 49000 visitas · How to Use AliExpress for Dropshipping in 2025 with Shopify
 - [x] 1vSYf3uanMY · 38 min · 23000 visitas · Entrevista a mi Asesor Fiscal para Hablar sobre Impuestos de Dropshipping
 - [x] ej3axazJDbI · 17 min · 5800 visitas · To Be Productive You Don't Need a Schedule | #8 Speaking Badly and Soon the Podcast
-- [ ] Rz2vl_ZIefU · 20 min · 142000 visitas · The Ultimate Guide to Starting Dropshipping in 2026
-- [ ] RAgohMfu-Qo · 13 min · 17000 visitas · Can I Dropship with AliExpress Choice?
-- [ ] d5JBY9062mA · 25 min · 7500 visitas · You Don't Make Money Because You're Obsessed With It | #7 Hablando Mal y Pronto The Podcast
+- [x] Rz2vl_ZIefU · 20 min · 142000 visitas · The Ultimate Guide to Starting Dropshipping in 2026
+- [x] RAgohMfu-Qo · 13 min · 17000 visitas · Can I Dropship with AliExpress Choice?
+- [x] d5JBY9062mA · 25 min · 7500 visitas · You Don't Make Money Because You're Obsessed With It | #7 Hablando Mal y Pronto The Podcast
 - [ ] ZEiCCJnsio0 · 12 min · 13000 visitas · TOP 5 WINNING PRODUCTS FROM FEBRUARY'S DROPSHIPPING
 - [ ] StBmSLxISQQ · 15 min · 10000 visitas · How to Do Dropshipping with the Lowest Possible Investment
 - [ ] G7qOx0oP1q4 · 42 min · 8100 visitas · If your family doesn't support you, it's your problem | #6 Speaking frankly and simply, the podcast
