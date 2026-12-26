@@ -273,8 +273,8 @@
 - [x] PJNrMxnhuTk · 39 min · 12000 visitas · He Started with Borrowed Money and Now Makes $15,000 with Dropshipping
 - [x] qaSbs79HXQo · 57 min · 17000 visitas · A Week in the Life of a Millionaire Dropshipper in Cancun
 - [x] Js8ibEs9xec · 43 min · 16000 visitas · My Wife Talks About Our Real Life for the First Time
-- [ ] V8xxH7bWglA · 35 min · 10000 visitas · I Spent a Day with a 24-Year-Old Making €17,500 with Dropshipping
-- [ ] MC6WGaC7BGo · 13 min · 12000 visitas · Claude can make you a millionaire... but also stupid
+- [x] V8xxH7bWglA · 35 min · 10000 visitas · I Spent a Day with a 24-Year-Old Making €17,500 with Dropshipping
+- [x] MC6WGaC7BGo · 13 min · 12000 visitas · Claude can make you a millionaire... but also stupid
 - [ ] 4zxJIq3QjeY · 25 min · 21000 visitas · You're putting off the decision that will change your life.
 - [ ] kgo_CalVM3k · 25 min · 11000 visitas · I Spent a Day with a Mexican Who Makes $31,000 USD with Dropshipping
 - [x] SQFnF0cgRwk · 13 min · 109000 visitas · Probé el Dropshipping Orgánico con IA Durante 1 Semana (Resultados Reales)

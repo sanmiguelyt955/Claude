@@ -640,3 +640,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 37 (1 video: resto037)
 **Entrevista a su pareja (Js8ibEs9xec).** Vida personal y defensa de su formación; nada útil.
+
+# Marc Verdú, resto 38 (2 videos: resto038)
+**Entrevista a Marc, 24 años (V8xxH7bWglA).** 17.500 € según él; su sexto producto fue el primero que vendió; soporte de cuello de unos 20 € para grabar en primera persona; luego probó anuncios y perdió. Cifras sin comprobar.
+**Claude y falsa productividad (MC6WGaC7BGo).** No dar vueltas con la IA: pedir solo lo que se va a aplicar. ***Vale para nosotros: cada investigación debe terminar en un video publicado.***
