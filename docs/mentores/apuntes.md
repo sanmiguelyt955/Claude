@@ -594,3 +594,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 24 (2 videos: resto024)
 **Entrevista a Manuel (-W3sTSTonRI).** 75.000 $ orgánico según Marc, margen 45 %, un año sin ventas antes; lo que cambió fue grabar todos los días pasara lo que pasara. Ventas 40 % EE. UU. y 40 % México. Cifras sin comprobar.
 **TrendTrack con IA (8OqvpohPMvo).** Herramienta de pago (47-119 $/mes, con comisión para Marc) para ver anuncios activos, ángulos, ofertas y países; referencia: marcas con más de 70 anuncios activos. Orgánico: hablar de la emoción y del regalo, empezar por la persona, una cuenta por ángulo. ***No pagarla antes de tener ventas; la biblioteca de anuncios gratuita sirve para mirar.***
+
+# Marc Verdú, resto 25 (1 video: resto025)
+**Entrevista a Valeria (4TGqev7GHq4).** Unos 3.000 $, Cali; vende por WhatsApp un accesorio que fabrica; la web sirve de respaldo de confianza aunque la venta se cierre por chat; el primer video del producto se hizo viral tras dudar si subirlo. Cifras sin comprobar. Poco para Nitorelo.
