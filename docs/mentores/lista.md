@@ -402,7 +402,7 @@
 - [x] SzLJb_hNqus · 39 min · 11000 visitas · From Trying 7 Times and Quitting to $61,000 in 2 Months with Organic Dropshipping
 - [ ] sjbgz-fSu20 · 18 min · 24000 visitas · This Is How I Look For Products To Make $30,000/Day With Dropshipping
 - [ ] OejOKMbSu08 · 13 min · 19000 visitas · 7 Ways to Use ChatGPT That Will Save You Hours of Dropshipping
-- [ ] 1BVMLpjBUJY · 54 min · 10000 visitas · Has Billed $100,000 From Costa Rica with Organic Dropshipping
+- [x] 1BVMLpjBUJY · 54 min · 10000 visitas · Has Billed $100,000 From Costa Rica with Organic Dropshipping
 - [ ] ToxxOQ14bi8 · 18 min · 25000 visitas · I Made $517,000 with Dropshipping in 31 Days (Without Recording a Video)
 - [ ] rZ2XkBvdzQ4 · 26 min · 12000 visitas · I filtered a call from my training that needed to come to light
 - [ ] TrKnqzTIkVg · 55 min · 10000 visitas · Has Billed $170,000 with Dropshipping Without Investing in Advertising
@@ -412,7 +412,7 @@
 - [ ] GcTlNs-ladI · 50 min · 32000 visitas · The Only Video You Need to Start Shopify Dropshipping in 2026
 - [ ] YdodaC0o5q0 · 18 min · 13000 visitas · The Real Reason You're NOT Getting Ahead (Even If You Work All Day)
 - [ ] FASLm7N_PMw · 34 min · 12000 visitas · Went from 2 Orders in 5 Months to $70,000 in 4 Months with Dropshipping
-- [ ] tqAnxF_c5No · 16 min · 25000 visitas · How to Organically Dropship with Instagram Reels (Step-by-Step Guide)
+- [x] tqAnxF_c5No · 16 min · 25000 visitas · How to Organically Dropship with Instagram Reels (Step-by-Step Guide)
 - [ ] aH1e50BIjU8 · 46 min · 17000 visitas · I'm really sorry, but someone had to say it...
 - [ ] nyH9RzO2Ess · 70 min · 11000 visitas · He Made €200,000 Doing Organic Dropshipping
 - [ ] zQjsQ2M9LIM · 41 min · 63000 visitas · I set up this Shopify Dropshipping Store in 40 Minutes

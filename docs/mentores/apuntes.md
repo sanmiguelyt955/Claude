@@ -234,3 +234,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, orgánico 12 (2 videos: org012)
 **Brandon, Francia (H3lX9ALseQs).** Vendió fuerte tras varios productos; el mismo producto rindió mucho más al cambiar de nicho; contracargos de clientes que no esperan, ganados porque la tienda decía los plazos. *Útil: plazos de envío escritos claro en la tienda (ya hay política).*
 **Alejandro y Mariana (SzLJb_hNqus).** 62.000 facturados con solo 20% de ganancia; 9 contracargos por demora; video de problema → solución. ***Útil: calcular la ganancia real de Nitorelo antes de escalar (falta el costo con envío del proveedor).*** *Cifras sin comprobar.*
+
+# Marc Verdú, orgánico 13 (2 videos: org013)
+**Katy, Costa Rica (1BVMLpjBUJY).** Varios productos; vende mejor los que entiende por experiencia propia; descartó los que no se podían dirigir a un público; grabar mucho de una vez. *Cifras sin comprobar.*
+**Instagram (tqAnxF_c5No).** Un producto por cuenta; nombre de marca sin números; no poner el enlace hasta que los videos empiecen a verse; el mismo video a TikTok, Instagram y Shorts, sin marca de agua; si tras 3-4 días no pasa de 150 visitas, cuenta nueva; si unos tipos de video suben y otros no, repetir los que suben. ***Útil: esa última regla para decidir los pilares.*** *Lo del enlace es su opinión. «Reseñas aunque sean de mentira»: no se hace.*
