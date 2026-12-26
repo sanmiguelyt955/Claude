@@ -899,3 +899,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Alumno Domingo, carnicero de 45 años, 17.500 € (L-ShIKSS8eg).** Tercer producto, de mascotas (tiene perros). Dejó el primero porque dependía de su mujer e hija para grabar. Ventas a cuentagotas hasta ajustar precio por mercado: unos 600 pedidos, ~45-50 % de margen según él, menos de 10 incidencias. Tráfico final: ~50 % EE. UU., 30 % Europa, 20 % España. Es claro en su web: 10 días de envío y devolución sin peleas. Segundo celular para una cuenta en inglés.
 **Top 5 de junio (TCE3s_KgYrw).** Batidora, colgante con foto proyectada, toalla magnética, juego de ritmo, láminas para rascar. Variante nueva de algo que ya vendió; para mostrar un proceso, comprar varias unidades en distintas fases.
 ***Nitorelo: precio adaptado por país si la tienda lo permite (sin comprobar); decir el plazo real de envío con claridad.***
+
+# Marc Verdú, resto 98 (3 videos: resto098)
+**Evento con alumnos (0qudhNZT33w).** Motivación. Aviso útil: muchos se relajan después de la primera racha de ventas y dejan de vender.
+**10 países baratos para anuncios (aL9TIR-9a8Y).** Pago anticipado: Hungría, Polonia, Rumanía, Eslovaquia-Croacia-Eslovenia, Grecia. Contra entrega: Paraguay, Argentina, Ecuador, Perú, Panamá (con proveedor local). Mostrar mil veces un anuncio cuesta mucho menos que en EE. UU., pero se vende menos. Cifras de 2025, sin comprobar. Exige tienda y videos en el idioma local.
+**Negocio con 50 € (Vj2ldoxJ24E).** Su historia y mentalidad: terminar de aprender antes de actuar, centrarse en una sola cosa.
+***Nitorelo: no aplica por ahora (orgánico y en español). Si algún día hay contra entrega, primero stock local.***
