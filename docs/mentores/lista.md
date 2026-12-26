@@ -315,7 +315,7 @@
 - [x] R121hqARolE · 44 min · 5100 visitas · The Story Behind the Owner of the World's Top 5 Hookah Empire
 - [x] fphodfOslkY · 35 min · 12000 visitas · I spent a day with two brothers who make $130,000 with dropshipping
 - [x] jkw0SCg3xYE · 43 min · 8900 visitas · This is how a multi-million dollar hookah business works from the inside
-- [ ] nvEAa81sm20 · 49 min · NA visitas · The truth about taxes in dropshipping (with my tax advisor)
+- [x] nvEAa81sm20 · 49 min · NA visitas · The truth about taxes in dropshipping (with my tax advisor)
 - [ ] RK09jZlYlP4 · 22 min · NA visitas · This 18-Year-Old Shares the Strategy That Makes Him $117,000/Month
 - [ ] VynhRaKQ878 · 33 min · 38000 visitas · If I had €0 today, this is how I would do dropshipping to earn $1000/month
 - [ ] iedxPCHEdAw · 20 min · 14000 visitas · This 25-Year-Old Guy Makes $23,000/Month with Artificial Intelligence

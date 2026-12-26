@@ -701,3 +701,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 51 (1 video: resto051)
 **Dos hermanos en Valencia (fphodfOslkY).** ~100.000 € en orgánico (beneficio ~50 %) y ~30.000 € con anuncios (10-20 %), según ellos; el mismo video orgánico se usa como anuncio y luego se hacen variaciones; un mercado por cuenta. Grabaron gente dormida sin permiso: ***no.***
+
+# Marc Verdú, resto 52 (1 video: resto052)
+**Impuestos en España con su asesor (nvEAa81sm20).** El asesor: el alta en Hacienda corresponde desde que empieza la actividad; la de autónomo, cuando hay ingreso habitual (criterio discutido, sin comprobar); presentar tarde tiene recargo. Meter impuestos en el margen antes de vender (una alumna creyó ganar ~20.000 € y le quedaron ~3.000). Solo aplica a residentes en España; ***para vender a España desde fuera, preguntar a un gestor por el IVA.***
