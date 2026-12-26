@@ -277,3 +277,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Óscar y Sebastián, México (HXkOKs418lg).** 22.000 (dólares o pesos no queda claro) en 4 meses, cerca del 50%; subían desde México y compraban sobre todo latinos de EE. UU.; primer viral al adaptar un viral al mercado mexicano. *Cifras sin comprobar.*
 **Reto en México (iBEH93zb1CU).** Vlog: varios videos, ventas con conversión muy baja por precio alto. *Nada nuevo.*
 **Instagram frente a TikTok (8GlRNw00dxo).** Subir el mismo video a las tres; en Instagram el público es mayor y conviene un ritmo más calmado; cuenta nueva con 150-300 vistas se mantiene, con 0-15 tras 2-3 días se cambia. ***Útil: nuestro comprador (hijos de 30-55) está más en Instagram y Facebook: ritmo sin brusquedad.***
+
+# Marc Verdú, orgánico 25 (2 videos: org025)
+**Luis, mexicano en Canadá (HI_3R1ZXWvY).** 34.000 $ en mes y medio con un producto barato y simple, 50-60% de ganancia; viralizó tras cambiar lo que le corrigieron del fondo y la toma; envíos de un mes por el Año Nuevo chino. ***Útil: antes de fines de enero o febrero, preguntar al proveedor por el Año Nuevo chino y avisar plazos.*** *Cifras sin comprobar.*
+**Viralizar mal (xsH4zA5aGM0).** Experimento suyo: más de 20 millones de vistas y solo 27 pedidos por videos polémicos y por llamar "llavero" a lo que era una cámara. ***Útil: nada de morbo ni polémica; llamar al producto por lo que vale ("bastón que se vuelve asiento") y no por lo que parece.***
