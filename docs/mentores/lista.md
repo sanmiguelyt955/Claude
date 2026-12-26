@@ -191,8 +191,8 @@
 - [x] -11Kf2CT9wI · 18 min · 8800 visitas · Cómo Filtrar y Encontrar Productos Ganadores para Dropshipping con Meta Ads
 
 ## Marc Verdú: 583
-- [ ] 4fHTr5H9vcc · 19 min · 15000 visitas · How to Get Dropshipping Products That NOBODY Else Has
-- [ ] HIfkzXoKq-Q · 34 min · 9200 visitas · He Wanted More Out of Life and Now He Sells with Dropshipping and AI
+- [x] 4fHTr5H9vcc · 19 min · 15000 visitas · How to Get Dropshipping Products That NOBODY Else Has
+- [x] HIfkzXoKq-Q · 34 min · 9200 visitas · He Wanted More Out of Life and Now He Sells with Dropshipping and AI
 - [x] rjk7PPpYR2I · 25 min · NA visitas · How to Create a Dropshipping Store in 15 Min with Claude in 2027
 - [x] uBoBcAwlClI · 23 min · 27000 visitas · How to Make Viral Videos That SELL in Organic Dropshipping
 - [ ] 0ZuT3LQ-Kk4 · 39 min · 11000 visitas · I Used to Quit Everything Halfway Through, and Now I’ve Made Over $21,000 with Dropshipping

@@ -497,3 +497,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Productos (o3d_B8wwAHI).** Mira puntuación del producto, del vendedor y ventas. Sin nada para Nitorelo.
 **Revisión de tiendas (cU4QfOtb9CE).** Un solo color tenue; fotos del mismo tamaño y en español; descripción título-texto-foto corta; sin "también te puede gustar"; quitar "Tecnología de Shopify"; pantalla de pago con logo sin fondo y botón del color de la tienda; teléfono obligatorio; fijarse en las dudas de los comentarios para la descripción. ***Para Nitorelo: repasar la pantalla de pago y usar las preguntas reales de los comentarios.***
 *No copiar: reseñas copiadas de Amazon o con cifras "que gustan", "vídeo reseña" inventado, fingir caja propia.*
+
+# Marc Verdú, resto 1 (2 videos: resto001)
+**Productos inventados (4fHTr5H9vcc).** Advierte que vender algo que aún no existe es estafa; antes de anunciar, confirmar con el proveedor que existe y en cuánto llega. Con un producto ya conocido, se compite con mejor ángulo, persona, fondo y estructura.
+**Entrevista (HIfkzXoKq-Q).** Empezar replicando videos; la IA sirve mal cuando la gente quiere ver el objeto real (reloj, ropa). ***Para Nitorelo: es un producto que hay que ver funcionar; una unidad real para grabar daría confianza.*** *Cifras del alumno sin comprobar; es promoción de formación.*
