@@ -621,10 +621,10 @@
 - [ ] O34yk8e03Ao · 10 min · 101000 visitas · Use These Payment Gateways for Your Shopify Store
 - [x] 4E_4Gb2swhA · 8 min · 8800 visitas · The Importance of Organic Marketing in E-Commerce
 - [ ] 0BBInwghDyc · 15 min · 4000 visitas · Forcing it won't make it happen any faster | #14 Speaking frankly and simply The Podcast
-- [ ] KgXgarFgLPw · 8 min · 4900 visitas · 🚨TikTok Banned in the US? This Is How Dropshipping Will Be Affected in 2025
+- [x] KgXgarFgLPw · 8 min · 4900 visitas · 🚨TikTok Banned in the US? This Is How Dropshipping Will Be Affected in 2025
 - [ ] 2tCrIamUUUo · 21 min · 4200 visitas · The Importance of Knowing What You Don't Want | #13 Speaking Badly and Soon The Podcast
-- [ ] Am28kdyzadU · 10 min · 63000 visitas · How to Add a Link to Your Store on TikTok Without 1000 Followers
-- [ ] Fo-_d9rm_6o · 13 min · 210000 visitas · Are you only getting 200-300 views on TikTok? Try this now!
+- [x] Am28kdyzadU · 10 min · 63000 visitas · How to Add a Link to Your Store on TikTok Without 1000 Followers
+- [x] Fo-_d9rm_6o · 13 min · 210000 visitas · Are you only getting 200-300 views on TikTok? Try this now!
 - [ ] A-T65kbSDyk · 22 min · 5700 visitas · Mi Mayor Desafío a la Hora de Emprender I #12 Hablando Mal y Pronto El Podcast
 - [ ] oWgqHUDUKHE · 21 min · 32000 visitas · How to Find Winning Products 2024 My Strategy
 - [ ] ByyNUqFVlDw · 19 min · 9600 visitas · The Reality of Dropshipping that Few Gurus Tell You...

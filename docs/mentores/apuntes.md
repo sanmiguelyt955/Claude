@@ -333,3 +333,8 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Rianel Santana (dnMxBkkOtec).** 44.000 $ con una consola cara (compra 68, vende 132), 1-3 videos al día de buena calidad; 380 pedidos; mejor un video bueno que cuatro malos; más de un mes sin resultados antes del primero. ***Útil: un producto caro deja margen con menos pedidos.*** *Cifras sin comprobar.*
 **Buscar productos en TikTok (GhuXXRSFGCo).** Mirar si la cuenta sigue subiendo (si dejó de subir, ya no vende); margen de al menos el doble en lo barato; descartar videos virales por polémica. *Para futuros productos.*
 **Marketing orgánico y marca (4E_4Gb2swhA).** Redes con presencia de marca dan confianza, no solo videos de producto. ***Útil: más adelante, algún video de la historia o de la gente, para que Nitorelo parezca marca.***
+
+# Marc Verdú, orgánico 38 (3 videos: org038)
+**Prohibición de TikTok (KgXgarFgLPw).** *Video viejo; no depender de una sola red.*
+**Enlace sin 1.000 seguidores (Am28kdyzadU).** En TikTok, cuenta personal (la de empresa frena videos, según él): escribir en la bio el dominio corto, sin la ruta del producto; donde se puede pulsar (Instagram, o con 1.000 seguidores), enlace directo a la página del producto. ***Útil: poner el dominio corto en la bio de TikTok y el enlace directo del producto en Instagram; la portada de la tienda debe mostrar bien el producto en el celular.***
+**300 visitas (Fo-_d9rm_6o).** Mala luz o lente, gancho visual y de texto flojos, la red no sabe de qué va (palabras clave) o la gente no entiende en los primeros segundos de qué trata. ***Útil: en el segundo 0-2 se debe entender que es un bastón que sirve de asiento o para quién es.***
