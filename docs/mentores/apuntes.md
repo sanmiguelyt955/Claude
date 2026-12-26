@@ -154,3 +154,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Javi Ecom, tanda 10 (2 videos: j028-j029)
 **Envíos y contracargos (89yrY-OwpEw).** Si el cliente no sabe dónde está su paquete, reclama el pago a su banco; muchos contracargos pueden congelar o cerrar la cuenta (él habla de un 1 %). Usa la app Parcel Panel: página de seguimiento propia y correos en cada paso. Recomienda no prometer fecha exacta y revisar pedidos atascados. *Útil antes de la primera venta: activar seguimiento y correos, comprobando antes precio y condiciones. Ocultar que sale de China o mostrar un mapa que no es la ubicación real no se hace.*
 **Trendtrack completo (VGlsrGPX7jM).** Filtros por tienda y anuncio, seguimiento de marcas, anuncios y correos de la competencia. Cuesta de pago mensual. Señales: anuncio activo 14 días o más; visitas que suben. *No la necesitamos mientras sea orgánico.*
+
+# Javi Ecom, tanda 11 (4 videos: j030-j031)
+**Cuánto dinero (0WWH38pK3mI).** Sin ingresos fijos: orgánico. Con anuncios: unos 2.000 aparte y máximo 200 por producto (10 productos). *Su garantía de que vendes en 10 productos no es creíble.*
+**Alumno Paul, día en Chipre, productos de julio (Ruz9of9DeZc, gf4JKMm1l-A, TMfoMCXaSYE).** Empezar en orgánico para aprender sin pagar publicidad; horas eficientes; planear el día anterior. No copiar los anuncios más antiguos de una marca: suelen ser de recompra y no sirven para público nuevo. *Útil esto último. Productos: nada para el bastón.*
