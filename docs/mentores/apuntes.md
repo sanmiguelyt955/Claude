@@ -779,3 +779,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 71 (2 videos: resto071)
 **La gallina de los huevos de oro (Vr4ZUMoe3Jw).** Opinión: "branded" o "IA dropshipping" no son modelos nuevos, es lo mismo con otro nombre; la IA ahorra tiempo, no hace el trabajo.
 **Alumno Gonzalo, +240.000 € (JhIxYqIeOnQ).** ~70.000 con orgánico (40-50 % de margen según él) buscando buen fondo y buena luz; retomó un producto que dejó pronto; con anuncios, 3-4 productos sin ganancia antes del bueno; envíos 7-15 días; ~1 % de reclamos según él; recomienda empezar por orgánico.
+
+# Marc Verdú, resto 72 (2 videos: resto072)
+**Alumno Álvaro, ~30.000 (8KE7f-WwH1g).** ~10 productos hasta las primeras ventas; la mitad de lo facturado en el último mes; 40-50 % de margen según él; se relajó al ganar y bajó; centrarse en aprender y en lo que se hace a diario.
+**Productos para anuncios (LewDw-VXx5k).** Filtros: que solucione un problema todo el año, varios ángulos, validar con marcas que tengan >50 anuncios activos (GetHookd, afiliado), poder hacer los creativos, margen ~3 veces el costo, no competir solo por precio. *Nitorelo: 60 USD exige costo total cerca de 20 antes de pagar anuncios.* No copiar: descargar y usar anuncios ajenos.
