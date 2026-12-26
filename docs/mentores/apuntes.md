@@ -987,3 +987,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 113 (1 video: resto113)
 **Alumno Genaro, profesor chileno de 40 años, ~22.000 USD (vc0YN_ROMYg).** Un producto caro y sin utilidad clara tuvo 3 millones de vistas en Chile y cero ventas; otro que faltaba en el país hizo unos 800 pedidos. El dueño de la marca le obligó a borrar los videos. *Siguió vendiéndolo con anuncios limitados a Chile: no copiar.* Llamaba a los clientes preocupados: unas 10 incidencias. Con anuncios, sus videos caseros bajaron el costo frente a los del proveedor. El público de Facebook e Instagram gasta más que el de TikTok (opinión suya).
 ***Nitorelo: segundo apoyo a dar prioridad a Facebook e Instagram. El precio alto se acepta si resuelve un problema: el video debe enseñar el uso, no solo el objeto.***
+
+# Marc Verdú, resto 115 (2 videos: resto115)
+**Primera venta (DPA2yllPJWI).** Centrarse en tres cosas: producto, videos y tienda. Nada de caja personalizada, iconos ni adornos hasta vender. Si lo que uno cree no da resultado, cambiar la idea. Cambiar de producto cada 1,5-2 semanas sin ventas. *Para la primera venta acepta videos de pura polémica; no encaja con Nitorelo. También ofertas que «acaban hoy» sin ser cierto: no.*
+***Nitorelo: la caja y la tarjeta con marca pueden esperar; primero, la muestra y ventas.***
+**Ocho errores (tx9ditOeBgs).** Pensar de más, dar por buena una toma mala, dejarlo para mañana, ir con prisa, no seguir el método completo, casarse con un producto, distraerse y culpar a TikTok. Con 800 vistas falló el gancho: verlo otra vez y buscar qué falla.
+***Nitorelo: poner desde ya una fecha para decidir si se sigue, contada desde que haya tres videos al día del estilo nuevo.***
