@@ -310,3 +310,9 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Víctor, Cádiz (qFnulapM8wI).** Unos 77.000 $ (40-45%); proveedor sin existencias le anuló 30 pedidos y luego la calidad cayó al multiplicarse los fabricantes; cerró la tienda. ***Útil: no fiarse de un solo proveedor y pedir muestras de vez en cuando.*** *Cifras sin comprobar.*
 **Qué no vender (IkOQdWXCmRU).** Nada de marca ajena, nada que toque piel o salud, nada prohibido ni promesas de salud; que quien compre no se sienta tonto (tiene que ser útil); que se vea en el video para qué sirve; saber quién lo compraría antes; no productos de catálogo común en países con muchas tiendas. ***Útil: el bastón pasa: es útil, se ve su función y no prometemos salud. Riesgo: que se encuentre fácil en Amazon (sin comprobar).***
 **Consejos de alumnos (Q4iJUqxpF9I).** Constancia; grabar bien. *Nada nuevo.*
+
+# Marc Verdú, orgánico 33 (4 videos: org033)
+**Peluche que respira (rkATIXa7edc).** Pasó de 4.000 a 70.000 en el 3.er intento: pensar quién compra (madres, abuelas, tías, mujeres), para qué y dónde lo usa; fondo y colores que transmitan la emoción (manta y cojines blancos, calma); movimientos y cortes suaves para un producto de calma; música que acompañe los cortes. ***Útil: fondo que contraste con el bastón plateado; ritmo tranquilo sin ser lento; comprador = quien regala.***
+**Palabras clave en TikTok (NM4wDsNQd54).** Viral no es lo mismo que vender: texto, descripción y hashtags con las palabras del comprador; posicionarse en la búsqueda dio ventas meses sin subir. ***Útil: usar "regalo para papá", "bastón", "asiento plegable", "adulto mayor" en texto y descripción.***
+**Mejor hora (BUTO3MRLRjE).** Desayuno, comida y cena del país objetivo, según la rutina de tu público; importa menos que el video. ***Útil: anotar hora en el registro, ya lo hacemos.***
+**Ganar dinero en 2024 (LrnHdIZ5Bjc).** *Promoción; nada nuevo.*
