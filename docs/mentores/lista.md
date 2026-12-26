@@ -564,7 +564,7 @@
 - [x] NM4wDsNQd54 · 9 min · 9000 visitas · Use this TikTok SEO Strategy to Sell More on Your Shopify Store
 - [x] SADanJ_LiV0 · 6 min · 79000 visitas · How to Cancel Shopify Subscription | Close Shopify Store in 2026
 - [x] i2IPe86nsfY · 42 min · 8100 visitas · Vacaciones en Colombia | Voy a Acabar con los Malos Cursos de Dropshipping
-- [ ] lpCzzA5O5Lk · 75 min · 7500 visitas · POV: Viajas al Mayor Evento de Dropshipping de Latino América
+- [x] lpCzzA5O5Lk · 75 min · 7500 visitas · POV: Viajas al Mayor Evento de Dropshipping de Latino América
 - [ ] b0gyuUO3Zzs · 11 min · 7700 visitas · Are You Struggling to Find Winning Dropshipping Products? Here's Why!
 - [x] BUTO3MRLRjE · 9 min · 15000 visitas · What's the best time to upload a TikTok? (It's so easy)
 - [ ] qLyFoHRNB90 · 14 min · 12000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING AGOSTO

@@ -1123,3 +1123,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Productos de septiembre (6w5XsR6BYJ8).** Lista vieja, varios de marca (*pide esconder las marcas a Shopify: no hacerlo*). Idea: un producto caro quita competencia, pero exige manual, empaque y garantía bien hechos.
 **Vacaciones en Colombia (i2IPe86nsfY).** Video personal; sin enseñanzas aplicables. Anuncia una comunidad de 20 al mes.
 ***Nitorelo: a 60 USD conviene tener instrucciones de uso claras en español y la garantía explicada en la tarjeta del paquete (cuando haya ventas).***
+
+# Marc Verdú, resto 137 (1 video: resto137)
+**Feria de comercio electrónico en Medellín (lpCzzA5O5Lk).** *Video largo de viaje, promociona Dropi.* Cada país pide su forma de vender: Colombia contra entrega, México también por WhatsApp. Sus propias tiendas convierten 0,62-0,76 % cuando entra tráfico de otros países.
+***Nitorelo: una conversión cercana a 0,7 % no es rara con tráfico mezclado; antes de cambiar la tienda, mirar de qué país son las visitas.***
