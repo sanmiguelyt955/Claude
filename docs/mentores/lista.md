@@ -451,7 +451,7 @@
 - [ ] U-O3uTLbJO8 · 42 min · 71000 visitas · How to Start Dropshipping with Facebook Ads (Without Losing Money)
 - [ ] l9obTlqCDQI · 19 min · 11000 visitas · Your Mind Is at War and That's Why You Don't Get Results
 - [x] vcczynJif_A · 55 min · 9100 visitas · In just 3 months he made €19,000 with Organic Dropshipping
-- [ ] vX5TwZxtgiU · 23 min · 16000 visitas · How to Create a Shopify Dropshipping Brand
+- [x] vX5TwZxtgiU · 23 min · 16000 visitas · How to Create a Shopify Dropshipping Brand
 - [ ] ns6VpSf9iuM · 21 min · 12000 visitas · Facebook Ads Has Disabled Your Ad Account? Don't Do This...
 - [ ] UfSu9Cseifs · 16 min · 24000 visitas · How to Manage a DROPSHIPPING Order?
 - [ ] DhUaCooXmh8 · 33 min · 7600 visitas · De Pensar que YO era Vendehumos a Hacer 5.000€ de Beneficio en 1 mes
@@ -487,14 +487,14 @@
 - [ ] o0JJRRkR4q0 · 79 min · 147000 visitas · How to Start Dropshipping in 2026 With NO Money (Free Course)
 - [ ] x3XB6Sd4fiU · 33 min · 10000 visitas · De 0€ a 25.263€ en Sólo 3 Meses con Dropshipping Orgánico
 - [x] xsH4zA5aGM0 · 9 min · 20000 visitas · You Are Doing Organic Dropshipping WRONG and I'll Prove It to You
-- [ ] cpdfKgnAP3M · 8 min · 244000 visitas · What is Shopify and How Does It Work?
+- [x] cpdfKgnAP3M · 8 min · 244000 visitas · What is Shopify and How Does It Work?
 - [x] -7ZirasefPg · 42 min · 12000 visitas · Revealing the Product That Earns €23,160 with Organic Dropshipping
 - [ ] 7SoZYR7vnOQ · 36 min · 23000 visitas · Viajé a Dubai para Celebrar mi Primer Millón
 - [ ] krge1TDht9o · 10 min · 15000 visitas · The SECRET to SELLING MORE without Changing DROPSHIPPING Products
 - [ ] Ls_ifUEU01M · 47 min · 10000 visitas · Made $31,000 with my free YouTube content in 6 months
 - [ ] -qDfu5pUH6Q · 13 min · 65000 visitas · I'll Show You How I Made $85,000 with Dropshipping in 1 Month
 - [ ] zJyTAFgTT1U · 14 min · 27000 visitas · The New Strategy with Payment Gateways in Latin America
-- [ ] aMkcQz3Lnl4 · 21 min · 17000 visitas · Cómo Optimizar la Descripción de tus Productos en tu Tienda de Shopify
+- [x] aMkcQz3Lnl4 · 21 min · 17000 visitas · Cómo Optimizar la Descripción de tus Productos en tu Tienda de Shopify
 - [ ] UQMHjXSg0dk · 40 min · 10000 visitas · From 0 to $15,000 at 17 Years Old from Mexico Doing Dropshipping
 - [ ] 72tXkhaVLYU · 12 min · 20000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING FEBRERO 2025
 - [ ] f4-OhQw7J4Q · 13 min · 9900 visitas · Top 5 Productos Dropshipping Latam para Febrero

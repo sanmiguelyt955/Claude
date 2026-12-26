@@ -437,3 +437,8 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, tiendas 13 (2 videos: tda013)
 **Tienda con IA en 5 minutos (ljr36G7SLKw).** Promoción de Zendrop y su tema. *No copiar: su demostración de reseñas inventadas y de videos ajenos como reseñas.*
 **Tienda con 13 dólares (1lYkDwph_tU).** Grabar con lo que haya (una silla de apoyo), cortar todo relleno, centrar al producto, texto arriba. En TikTok el enlace del perfil pide 1.000 seguidores (mientras, escribir el dominio en la biografía); en Instagram se pone desde el primer día. Las pasarelas tardan 2-3 días en pagar (en México más). ***Para Nitorelo: revisar que en TikTok el dominio esté escrito en la biografía, y contar con esos días de retraso para pagar al proveedor.*** Datos del vendedor, sin comprobar.
+
+# Marc Verdú, tiendas 14 (3 videos: tda014)
+**Marca y brandshipping (vX5TwZxtgiU).** Primero vender, después caja y tarjeta con el mismo proveedor, y stock solo con volumen; el stock se deja en China para enviar a todos los países. *Para Nitorelo: la caja y la tarjeta esperan a las primeras ventas.*
+**Qué es Shopify (cpdfKgnAP3M).** Sin novedad.
+**Descripciones (aMkcQz3Lnl4).** La página rompe dudas, no lista características: infografía o GIF, título que habla del beneficio para quien compra, texto de 2-3 frases; misma letra y alineación; envío y garantía a la vista. ***Para Nitorelo: un GIF de 3 s abriendo el bastón (con el producto real, cuando llegue) y revisar que cada infografía responda una duda.*** *No copiar: "quedan 20 unidades" si no es verdad.*
