@@ -524,3 +524,6 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, resto 7 (2 videos: resto007)
 **Videos con IA baratos (igju-ogRUXk).** Toma un video viral, se lo pasa a un modelo como referencia y pide cambiar persona, fondo o producto (dice 0,65 dólares por 12 s); no dice el modelo en el video. *Usar videos ajenos como base puede traer reclamos de derechos.*
 **Entrevista (N5fS3PlRvKY).** Vende desde Latinoamérica con pago por adelantado; preguntarse qué NO hay que hacer (retocar la web sin tener ventas). Cifras sin comprobar.
+
+# Marc Verdú, resto 8 (1 video: resto008)
+**Llamada sobre bloqueos (WJNHInGEoig).** Motivación: publicar aunque dé miedo y aprender del error; sin datos de producto ni de video. Promoción de formación.
