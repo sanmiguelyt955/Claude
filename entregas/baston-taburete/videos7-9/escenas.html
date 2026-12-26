@@ -67,11 +67,22 @@ const sentar=(h,cam,o={})=>{E.add(h.root);const SENT=o.dur||1.7,T0=.2;h.setPose(
 const cam=(f,p,l)=>()=>{C.fov=f;C.position.set(...p);C.lookAt(...l)};
 /* VIDEO 8 «La caja»: papa solo. La escena 81 es otro dia: otra camisa */
 const papa=w=>persona('Papa',{hair:{id:'short',color:'#8d8a86'},wardrobe:[w,{id:'chinos',color:'#5b5348'},{id:'derby',color:'#3a2a20'}]});
-if(CL==81){const h=papa({id:'camp_shirt',color:'#6f8f86'}),c=Caja();E.add(h.root);h.setPose({surfaceY:0});const D=1.7,SI=S.planSitToStand({skeleton:h.skeleton,seatHeight:.42,duration:D,direction:'sit',lean:33});const zc=SI.seat.z-.17;
- anim=t=>{/* baja, la caja se va hacia atras a los .55 s, se frena a tiempo y sube */const s=t<.7?agua(.70,1.27,ram(t,-.25,.7)):agua(1.27,.0,ram(t,.95,2.5));h.setPose({surfaceY:0,morphs:{}});S.evaluateSitToStandPose(h.skeleton,SI,s);
-  const u=Math.max(0,t-.55),des=-.26*(1-Math.exp(-u*3.4)),gi=u<=0?0:u<.42?-.42*Math.sin(Math.PI*Math.min(1,u/.42)*.5):u<.75?-.42*(1-((u-.42)/.33)**2):0;c.position.set(0,0,zc+des);c.rotation.x=gi;
-  const su=ram(t,.62,.95)*(1-ram(t,1.3,2.2));const sale=l=>{const q=l=='left'?1:-1;mano(h,l,{position:h.donde(l=='left'?'thigh_l':'thigh_r').lerp(v3(q*(.30+.16*su),.70+.14*su,.30+.06*su),.60+.40*su).lerp(v3(q*.27,.80,.08),ram(t,1.7,2.6)),palmNormal:v3(0,-1,.1).normalize(),fingerDir:v3(q*.15,-.35-.6*ram(t,1.7,2.6),.9*(1-ram(t,1.7,2.6))+.1).normalize()},{spine:false})};sale('left');sale('right');
-  const mi=ram(t,1.9,2.7);h.gira('head',1,0,0,.10+.34*mi);h.gira('spine_01',0,1,0,.30*mi);h.gira('spine_03',0,1,0,.42*mi);h.gira('neck_01',0,1,0,.55*mi);h.gira('head',0,1,0,.62*mi);h.ay();C.fov=55;C.position.set(2.40,1.26,1.58);C.lookAt(0,.98,-.05)}}
+if(CL==81){const h=papa({id:'camp_shirt',color:'#6f8f86'}),c=Caja();E.add(h.root);const TR=await (await fetch('/tray81.json')).json(),bo=n=>h.skeleton.bones.find(b=>b.name==n);
+ /* todo sale de la simulacion (fisica81): aqui solo se dibuja. x adelante -> z, z arriba -> y, y izquierda -> x */
+ const sm=(a,b,u)=>a+(b-a)*u;let desf=null;
+ const hacia=(n,hijo,dir)=>{const b=bo(n),q=bo(hijo);b.updateWorldMatrix(true,true);const a=b.getWorldPosition(v3()),d=q.getWorldPosition(v3()).sub(a).normalize(),r=new T.Quaternion().setFromUnitVectors(d,dir.clone().normalize()),pq=b.parent.getWorldQuaternion(new T.Quaternion());b.quaternion.premultiply(pq.clone().invert().multiply(r).multiply(pq));b.updateWorldMatrix(false,true)};
+ const fr=t=>{const x=Math.min(TR.f.length-1.001,Math.max(0,t*TR.fps)),i=Math.floor(x),u=x-i,a=TR.f[i],b=TR.f[i+1],q={};for(const k in a.q)q[k]=sm(a.q[k],b.q[k],u);const cq=new T.Quaternion(a.c[4],a.c[5],a.c[6],a.c[3]).slerp(new T.Quaternion(b.c[4],b.c[5],b.c[6],b.c[3]),u);return{q,cp:[0,1,2].map(k=>sm(a.c[k],b.c[k],u)),cq}};
+ anim=t=>{const {q,cp,cq}=fr(t);h.setPose({surfaceY:0,morphs:{}});const P=q.rp,mi=ram(t,2.3,3.4);
+  /* tronco: pelvis + lumbar repartido */h.gira('pelvis',1,0,0,P);for(const n of ['spine_01','spine_02','spine_03'])h.gira(n,1,0,0,q.lum/3);h.gira('neck_01',1,0,0,q.cue*.5-(P+q.lum)*.35*(1-mi));h.gira('head',1,0,0,q.cue*.5-(P+q.lum)*.15*(1-mi)+.34*mi);
+  const D=(a)=>v3(0,-Math.cos(a),Math.sin(a));
+  for(const [l,s] of [['l','i'],['r','d']]){const cad=q['cad_'+s]-P,rod=cad-q['rod_'+s];hacia('thigh_'+l,'calf_'+l,D(cad));hacia('calf_'+l,'foot_'+l,D(rod));}
+  /* pies planos: se copian de la pose de pie */h.root.updateMatrixWorld(true);for(const l of ['l','r']){const f=bo('foot_'+l),w=PIE[l].clone(),pq=f.parent.getWorldQuaternion(new T.Quaternion());f.quaternion.copy(pq.invert().multiply(w));f.updateWorldMatrix(false,true)}
+  const pie=bo('foot_l').getWorldPosition(v3());h.root.position.y+=PY-pie.y;h.root.position.z+=TR.pie-pie.z;h.root.updateMatrixWorld(true);
+  for(const [l,s,g] of [['l','i',1],['r','d',-1]]){const br=q['hom_'+s]-P-q.lum,an=br+q['cod_'+s],ab=.13+.05*Math.abs(Math.sin(br));const e=v3(g*Math.sin(ab),-Math.cos(br)*Math.cos(ab),Math.sin(br)*Math.cos(ab)),f=v3(g*.02,-Math.cos(an),Math.sin(an));hacia('upperarm_'+l,'lowerarm_'+l,e);hacia('lowerarm_'+l,'hand_'+l,f)}
+  h.gira('spine_01',0,1,0,.10*mi);h.gira('spine_03',0,1,0,.16*mi);h.gira('neck_01',0,1,0,.55*mi);h.gira('head',0,1,0,.62*mi);h.ay();
+  c.position.set(0,0,0);c.quaternion.set(cq.y,cq.z,cq.x,cq.w);const o=v3(0,0,-.15).applyQuaternion(c.quaternion);c.position.set(cp[1]+o.x,cp[2]+o.y,cp[0]+o.z);
+  C.fov=55;C.position.set(2.40,1.26,1.58);C.lookAt(0,.90,-.05)};
+ h.setPose({surfaceY:0});h.root.updateMatrixWorld(true);var PIE={l:bo('foot_l').getWorldQuaternion(new T.Quaternion()),r:bo('foot_r').getWorldQuaternion(new T.Quaternion())},PY=bo('foot_l').getWorldPosition(v3()).y;const r0=h.root.position.clone();const a0=anim;anim=t=>{h.root.position.copy(r0);a0(t)}}
 if(CL==82){anim=abrir(papa({id:'pique_polo',color:'#7a3f38'}),Baston(),cam(54,[1.72,1.22,2.0],[-.10,.90,.12]),{al:.06,mira:-.1})}
 if(CL==83){anim=sentar(papa({id:'pique_polo',color:'#7a3f38'}),cam(55,[1.92,1.32,1.42],[0,.88,-.10]),{giro:-14,sube:6})}
 /* VIDEO 9 «La silla» */
