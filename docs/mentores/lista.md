@@ -197,7 +197,7 @@
 - [x] uBoBcAwlClI · 23 min · 27000 visitas · How to Make Viral Videos That SELL in Organic Dropshipping
 - [ ] 0ZuT3LQ-Kk4 · 39 min · 11000 visitas · I Used to Quit Everything Halfway Through, and Now I’ve Made Over $21,000 with Dropshipping
 - [x] E5AJDDw8LPg · 18 min · 14000 visitas · 22% of my Dropshipping sales come from here (and almost no one uses it)
-- [ ] UjQFJ3JzLkM · 28 min · NA visitas · Esta IA Corrige mi Tienda de Dropshipping por WhatsApp
+- [x] UjQFJ3JzLkM · 28 min · NA visitas · Esta IA Corrige mi Tienda de Dropshipping por WhatsApp
 - [ ] CmPFFj6LvZw · 39 min · 16000 visitas · He Didn't Know How to Use a Computer and Made $83,000 in 1 Month Dropshipping
 - [ ] 1bt3YI27xyw · 25 min · 22000 visitas · The Strategy to Find $1M+/Month Winning Products in Dropshipping
 - [ ] 4hZg4YbJFgo · 20 min · 29000 visitas · If I Were Starting from Scratch, This Is How I'd Do Dropshipping with Little Money
@@ -251,7 +251,7 @@
 - [ ] qcmQ4VRNfuU · 23 min · 20000 visitas · Use These 8 Apps If You Want to Make Money With Your Dropshipping Store
 - [ ] -W3sTSTonRI · 27 min · 9400 visitas · I Worked 15 Hours a Day at an Oil Company and Now I Make a Living From Dropshipping
 - [ ] 8OqvpohPMvo · 33 min · 28000 visitas · This is the AI I Use to Find Winning Dropshipping Products
-- [ ] ZB2fSfh9rZA · 18 min · 16000 visitas · I reviewed a follower's dropshipping store and this happened...
+- [x] ZB2fSfh9rZA · 18 min · 16000 visitas · I reviewed a follower's dropshipping store and this happened...
 - [ ] 4TGqev7GHq4 · 49 min · 12000 visitas · Meet the girl who made her first $3,000 selling on WhatsApp
 - [ ] ASlDvksAD14 · 58 min · NA visitas · Free Dropshipping Course with Native Ads and ChatGPT for META ADS
 - [ ] gcDEzTnsaD4 · 40 min · 63000 visitas · The Easiest Guide to Starting Dropshipping as a Beginner
@@ -289,7 +289,7 @@
 - [ ] pRdPN1sbMZw · 12 min · 21000 visitas · How I Create Shopify Product Photos with AI in 1 Minute (Free)
 - [ ] ef3PiICsSEM · 14 min · 18000 visitas · How to Go From $0 to $1,000/Month With Social Media (Quick Guide)
 - [ ] rwBbHLAuvr4 · 45 min · 16000 visitas · 52 Years Old, No Experience and €28,000 in 60 Days with Dropshipping: Interview with Pilar
-- [ ] hkVPQYlIz_0 · 18 min · 11000 visitas · The mistakes that 90% of dropshipping stores that don't sell make
+- [x] hkVPQYlIz_0 · 18 min · 11000 visitas · The mistakes that 90% of dropshipping stores that don't sell make
 - [ ] I8KGOAnP0kk · 13 min · 25000 visitas · Dropshipping has never been easier than it is now.
 - [ ] f2li0W6eVcU · 33 min · NA visitas · From Taxi Driver in Peru to $304,000 with Dropshipping in 1 year
 - [x] YOgCnLtNgHE · 21 min · 27000 visitas · How to Easily Make Your Organic Dropshipping Videos Go Viral
