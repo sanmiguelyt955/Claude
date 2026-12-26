@@ -360,9 +360,9 @@
 - [x] 8KE7f-WwH1g · 21 min · 6800 visitas · From Being "Scammed" to Making €30,000 with Dropshipping at 21 Years Old
 - [x] rFa_w8eD-mA · 18 min · 34000 visitas · Use These Payment Gateways for Your Shopify Store in 2026 (Updated)
 - [x] LewDw-VXx5k · 39 min · 12000 visitas · This is how I find my winning dropshipping products for ads
-- [ ] vR2SDDiiY_U · 39 min · 9300 visitas · He's 48 years old, from Bolivia… and has made $10,000 with dropshipping
-- [ ] BzYF43-Oj7s · 29 min · 37000 visitas · How to Get Started in Dropshipping If You're a Beginner (Updated Guide 2026)
-- [ ] OkbPcaNhfHA · 4 min · 93000 visitas · How Does Dropshipping Work? Explained in Just 4 Minutes
+- [x] vR2SDDiiY_U · 39 min · 9300 visitas · He's 48 years old, from Bolivia… and has made $10,000 with dropshipping
+- [x] BzYF43-Oj7s · 29 min · 37000 visitas · How to Get Started in Dropshipping If You're a Beginner (Updated Guide 2026)
+- [x] OkbPcaNhfHA · 4 min · 93000 visitas · How Does Dropshipping Work? Explained in Just 4 Minutes
 - [ ] ApcXiLg_qTM · 32 min · 12000 visitas · The Dropshipping Strategy That Made Them $130,000 From Scratch
 - [x] reMj96hUHj4 · 33 min · 20000 visitas · Deconstructing an 8-Figure Dropshipping Store (Complete Strategy)
 - [ ] U7Z6lbyOiQo · 29 min · 63000 visitas · Is 2026 a good time to start dropshipping?

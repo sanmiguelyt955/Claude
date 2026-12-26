@@ -783,3 +783,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 72 (2 videos: resto072)
 **Alumno Álvaro, ~30.000 (8KE7f-WwH1g).** ~10 productos hasta las primeras ventas; la mitad de lo facturado en el último mes; 40-50 % de margen según él; se relajó al ganar y bajó; centrarse en aprender y en lo que se hace a diario.
 **Productos para anuncios (LewDw-VXx5k).** Filtros: que solucione un problema todo el año, varios ángulos, validar con marcas que tengan >50 anuncios activos (GetHookd, afiliado), poder hacer los creativos, margen ~3 veces el costo, no competir solo por precio. *Nitorelo: 60 USD exige costo total cerca de 20 antes de pagar anuncios.* No copiar: descargar y usar anuncios ajenos.
+
+# Marc Verdú, resto 73 (3 videos: resto073)
+**Alumna de Bolivia, 48 años, ~10.000 $ (vR2SDDiiY_U).** Grabar contenido propio fue la clave; enlace y tienda específicos por país (la gente en Latinoamérica no encontraba el enlace); 35-42 % de margen según ella; el proveedor le subió el precio y se quedó sin stock.
+**Guía para principiantes (BzYF43-Oj7s).** Tienda limpia y rápida (el código de más la vuelve lenta), prueba social, oferta; las ganas de comprar nacen en el video; orgánico antes que anuncios. *Nitorelo: revisar velocidad de la tienda en celular.* No copiar: oferta con cuenta atrás falsa, vender marcas, dejar impuestos para después.
+**Qué es dropshipping (OkbPcaNhfHA).** Sin novedad.
