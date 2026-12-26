@@ -619,3 +619,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 31 (2 videos: resto031)
 **Entrevista a Samuel (azsVEWYkWcY).** Unos 10.000 $ en Colombia, contra entrega; según Marc un millón de visitas rinde muy distinto en EE. UU. (3.000-4.000 $), España (800) y Latinoamérica (300-1.000), cifras sin comprobar. ***Refuerza priorizar España y EE. UU. hispano.***
 **Empezar con menos de 10 $ (6FrIdyH5E8c).** Una unidad para grabar, dominio .store barato el primer año (mirar la renovación). Nada nuevo para Nitorelo.
+
+# Marc Verdú, resto 32 (2 videos: resto032)
+**Entrevista a Iván (9e589xQ86iA).** Dos primeras ventas en un mes; su error fue subir solo a TikTok un video ajeno sin trabajarlo; vendió más caro que AliExpress. Cifras sin comprobar.
+**TrendTrack otra vez (0gOn8a_xFA8).** Misma herramienta de pago; que el avatar tenga la edad del comprador real (mayor de 45 si es para ellos) y ofertas en paquete. ***Nada nuevo que pagar.***
