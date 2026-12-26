@@ -800,3 +800,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 76 (2 videos: resto076)
 **Alumna Paola, 46 años, ~20.000 en un mes (30xRkkMC4QA).** Un año hasta la primera venta, 5-6 productos sin vender; producto muy visual visto en otra tienda (90 millones de vistas); 30-35 % de margen; necesitó préstamo porque Shopify tarda ~6-7 días en depositar al principio; la mentalidad y apuntar. *Nitorelo: tener caja para pagar los primeros pedidos.*
 **Vlog de evento en Miami (V22RJse9TzM).** Sin nada aplicable.
+
+# Marc Verdú, resto 77 (1 video: resto077)
+**Guía completa (PKeSbPHqwX8).** Repite lo anterior: orgánico antes que anuncios, 3 videos al día durante 2 semanas y corregir por fases; descripción con dolor y beneficio; proveedor sin bolsas de AliExpress/Temu; devolución legal de 15-30 días según país; con anuncios, 5 creativos distintos y saber el punto de equilibrio. Promociona Zendrop.

@@ -371,7 +371,7 @@
 - [x] PyH3cTrb3ik · 19 min · 28000 visitas · How to Know if a Dropshipping Product Will Make Money
 - [x] 30xRkkMC4QA · 57 min · 11000 visitas · He's 46 Years Old... and Made $20,000 in One Month with Dropshipping
 - [x] V22RJse9TzM · 26 min · 15000 visitas · This Was My Weekend Surrounded by People Who Make Over $10M
-- [ ] PKeSbPHqwX8 · 39 min · 255000 visitas · How to Start Dropshipping from Scratch (Complete Guide)
+- [x] PKeSbPHqwX8 · 39 min · 255000 visitas · How to Start Dropshipping from Scratch (Complete Guide)
 - [ ] OAu9cStSht4 · 37 min · 7500 visitas · He owns a restaurant, is 36 years old, and has made €62,500 with dropshipping.
 - [ ] _atPs9zzNGY · 7 min · 17000 visitas · The Most Expensive Lesson of My Life ($3M Lost)
 - [x] wQqqmKn8RMg · 27 min · 72000 visitas · It's Not Luck: This Is How I Make My Dropshipping Videos Go Viral
