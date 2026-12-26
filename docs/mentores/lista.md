@@ -503,9 +503,9 @@
 - [x] fPmL0R_ykSY · 36 min · 36000 visitas · Shopify Dropshipping Guide for Beginners 2026
 - [x] yUnP0AwRGHs · 26 min · 182000 visitas · How to Start Dropshipping in Chile 2026 (Very Easy)
 - [x] vRRaGfz2Y7o · 14 min · 16000 visitas · How to Find Niches for Dropshipping Without Complicating Your Life
-- [ ] e3U9SmKTtEI · 35 min · 11000 visitas · De 1 Año sin Resultados a +10.000€ en 2 Meses | La Cruda Realidad del Dropshipping
+- [x] e3U9SmKTtEI · 35 min · 11000 visitas · De 1 Año sin Resultados a +10.000€ en 2 Meses | La Cruda Realidad del Dropshipping
 - [x] 2ogLclyyUPc · 7 min · 8300 visitas · TikTok Has Been Banned in the United States. Is This the End of Dropshipping?
-- [ ] egZ1bHuJL9o · 17 min · 28000 visitas · Cómo Ganar Dinero Trabajando en Casa en LatinoAmérica sin Dinero
+- [x] egZ1bHuJL9o · 17 min · 28000 visitas · Cómo Ganar Dinero Trabajando en Casa en LatinoAmérica sin Dinero
 - [ ] HykBFLAzqjg · 19 min · 21000 visitas · Dropshipping in 2025 Is No Longer for Dummies...
 - [ ] e2yqDIRRLhY · 23 min · 10000 visitas · From 0 to €15,000 with Dropshipping Only with My Free Content on YouTube
 - [ ] UGSYFQ2WeX0 · 16 min · 8400 visitas · The Danger of Wanting Everything | Constant Anxiety and Frustration

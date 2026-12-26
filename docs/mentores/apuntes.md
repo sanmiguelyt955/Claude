@@ -1030,3 +1030,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: confirmar con el proveedor si pide el RFC al enviar a México. Si lo pide, añadirlo como dato en la compra o pedirlo en el correo de confirmación, explicando que es para la aduana.***
 **Elegir nicho (vRRaGfz2Y7o).** Lo que importa es entender a quien compra. Su mejor ejemplo: la pulsera para una persona autista no se le vende a ella, sino a la familia que quiere estar tranquila.
 ***Nitorelo: es exactamente nuestro caso. El usuario es papá; el comprador es el hijo que quiere estar tranquilo y volver a salir con él. El alivio debe verse en la cara del hijo.***
+
+# Marc Verdú, resto 121 (2 videos: resto121)
+**Alumno Juan, 20 años, un año sin vender y luego 12.400 (e3U9SmKTtEI).** Probó unos 10-15 productos. Vendía llaveros a 12,95: 864 pedidos para unos 5.000-6.000 de beneficio. El cambio fue dejar de subir videos que le parecían «más o menos»: si veía un fallo, lo repetía. También volver a ver las lecciones en vez de creer que ya las sabía. Casi todas las ventas, por Instagram.
+***Nitorelo: tercer apoyo a Instagram. Con 60 USD, unos 170 pedidos dan la misma venta que sus 864. Regla de calidad: si al revisar pienso «más o menos», no se entrega.***
+**Trabajos desde casa (egZ1bHuJL9o).** Grabar videos para otros, buscar productos, atender correos, correo comercial, infografías. *Uno de sus trucos es hacer pedidos falsos para conseguir el contacto de una tienda: no copiar.*
+***Plan B para Sanmi: ya sabe hacer videos con IA; podría ofrecerlos a otras tiendas si necesita capital. Solo como idea, sin distraerse ahora.***
