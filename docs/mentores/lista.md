@@ -714,15 +714,15 @@
 - [x] rknl1uSIvvY · 12 min · 7500 visitas · El DROPSHIPPING Puede Ser una ESTAFA y te Explico el Porqué
 - [x] r0D51-sd-tQ · 10 min · 9500 visitas · He Earned $18,000 in One Month Knowing Almost Nothing About Dropshipping
 - [x] bCx6tyMpAzM · 8 min · 5300 visitas · How Much Investment Do I Need to Start Dropshipping 2024
-- [ ] l4VyWUZyEz0 · 13 min · 99000 visitas · How to Find Winning Products (My Strategies)
+- [x] l4VyWUZyEz0 · 13 min · 99000 visitas · How to Find Winning Products (My Strategies)
 - [x] df4yUCDZBqw · 12 min · 8800 visitas · Discover the MILLONARIA DROPSHIPPING Store with Shipping times over 1 month.
-- [ ] aSflL2QhJsM · 13 min · 44000 visitas · How to Use CJDROPSHIPPING to Do Dropshipping in 2024
-- [ ] 2YGIAbgDeGA · 6 min · 17000 visitas · What is cash on delivery dropshipping and how does it work?
+- [x] aSflL2QhJsM · 13 min · 44000 visitas · How to Use CJDROPSHIPPING to Do Dropshipping in 2024
+- [x] 2YGIAbgDeGA · 6 min · 17000 visitas · What is cash on delivery dropshipping and how does it work?
 - [x] In69CWoj0NI · 8 min · 26000 visitas · You'll Go to Jail If You Don't Put These Policies in Your Shopify Store
-- [ ] FCLhkldSxBc · 11 min · 4800 visitas · How to Dropship and Earn €37,000 Without Investment in 2024
-- [ ] EUUeHqYeVek · 3 min · 524000 visitas · What is Dropshipping? Explained in Just 3 Minutes
-- [ ] sQjHoQQjmp4 · 10 min · 5100 visitas · ⭐️ TOP 5 WINNING Products June 2023
-- [ ] 9oPwkN-wiqo · 16 min · 3900 visitas · ¿Recuperaré el Dinero Si Compro tu Curso de Dropshipping? | Preguntas y Respuestas
+- [x] FCLhkldSxBc · 11 min · 4800 visitas · How to Dropship and Earn €37,000 Without Investment in 2024
+- [x] EUUeHqYeVek · 3 min · 524000 visitas · What is Dropshipping? Explained in Just 3 Minutes
+- [x] sQjHoQQjmp4 · 10 min · 5100 visitas · ⭐️ TOP 5 WINNING Products June 2023
+- [x] 9oPwkN-wiqo · 16 min · 3900 visitas · ¿Recuperaré el Dinero Si Compro tu Curso de Dropshipping? | Preguntas y Respuestas
 - [x] 5pDWqlheBe0 · 14 min · 37000 visitas · Descubre Las Mejores Apps Indispensables Dropshipping para Shopify
 - [x] zuEMVRmFfJU · 13 min · 4100 visitas · DROPSHIPPING With CHATGPT | Find the Perfect Name for Your Store
 - [ ] HKnPUAZ7TkI · 48 min · 345000 visitas · How to do dropshipping with no money from scratch by 2026

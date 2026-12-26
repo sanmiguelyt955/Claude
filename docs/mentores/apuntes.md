@@ -1290,3 +1290,11 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Devoluciones (5ckmMYHi-ow).** Si llega roto, pedir video y reembolsar; si es error propio, reenviar sin cobrar. Reembolso desde Shopify > Pedidos; llega en 3-5 días hábiles.
 **¿Estafa? y cuánto invertir (rknl1uSIvvY, bCx6tyMpAzM).** Gasto en orgánico: producto para grabar, Shopify, dominio .com (~12 al año) y app de reseñas cuando ya entre gente.
 ***Nitorelo: un dominio .com propio es el siguiente gasto recomendado cuando haya visitas; decidirlo Sanmi.***
+
+# Marc Verdú, resto 168 (7 videos: resto168)
+**Estrategias de productos (l4VyWUZyEz0).** Bibliotecas de anuncios de TikTok y Facebook: un anuncio activo hace una semana o más suele ganar dinero; AliExpress en ventana privada.
+**CJ Dropshipping (aSflL2QhJsM).** Elegir el país y el envío rápido; los pedidos se importan solos pero hay que pagarlos.
+**Contra reembolso (2YGIAbgDeGA).** No existe desde China; con proveedores locales el catálogo está saturado.
+**Pistola de agua (FCLhkldSxBc).** Mismo video: cuenta en español, 60 millones de vistas y 2 ventas; en EE. UU., 819 pedidos (datos de un rastreador, sin comprobar).
+**Qué es, productos y preguntas (EUUeHqYeVek, sQjHoQQjmp4, 9oPwkN-wiqo).** No darse "me gusta" entre cuentas propias; empezar en el propio país.
+***Nitorelo: las vistas en español pueden no dar ventas; medir por país de las visitas y probar también a hispanos de EE. UU.***
