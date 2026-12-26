@@ -300,3 +300,8 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, orgánico 30 (2 videos: org030)
 **TikTok Shop (ZOx6BFLkIyw).** Compra dentro del video; exige existencias en el país y entrega de 5 días o menos; creadores afiliados. *Condiciones dichas por él y sin comprobar; video antiguo.*
 **25.000 $ sin grabar él (VFHrWEYkPHQ).** Creadores graban a cambio de porcentaje; variante nueva de algo ya probado; dejó el producto porque 10-12% de compradores reclamaban; probarlo antes de vender; en mercado correcto la venta fue mejor. ***Útil: probar un bastón real antes de vender mucho y parar si las quejas suben; ya estaba pendiente pedirlo.***
+
+# Marc Verdú, orgánico 31 (3 videos: org031)
+**Las fases, explicación completa (JWC4tpffrdw).** Su método según visitas de TikTok: 0-80 contenido repetido o mala imagen; 80-250 la red no sabe a quién mostrarlo (poner palabras clave en texto, descripción y hashtags); 250-2.000 falla el segundo 0-2; 2.000-5.000 falla el segundo 2-5; 5.000-10.000 el cierre; de 10.000 en adelante falta interacción (regrabar igual con una pregunta o un clip más al final). Comparar varios videos frenados en el mismo punto y cambiar una sola cosa. Subir 3 al día; no reutilizar clips. ***Útil: aplicarlo en CORRECCION; coincide con nuestra regla de un cambio por pilar.*** *Es su regla; no está comprobada.*
+**Hermanos Makoly (KqE0Cskz_xc).** 520.000 € en 9 meses con un solo producto difícil de grabar (10 → 20); 80% de ventas en EE. UU.; mejoraron tienda y caja; 2-3% de reembolsos. ***Útil: un video que cuesta más de hacer deja menos competencia.*** *Cifras sin comprobar.*
+**Mercado de Yiwu (Fn5qCw5njT4).** *Recorrido; nada aplicable.*
