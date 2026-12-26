@@ -920,3 +920,10 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Alumno Juan Manuel, colombiano en España, ~14.000 € (yhqYNz6MInQ).** Lo dejó un año; al volver en serio, seis productos sin apenas vender y el séptimo sí. **Un video de más de 20 M de vistas no vendió nada porque la tienda no tenía tarifa de envío para Estados Unidos**; con un video posterior de 2 M hizo 2.500 €. Otro producto se agotó en China con 80 pedidos sin enviar. Vendió el PDF de un libro ajeno y la editorial se lo hizo cerrar: no copiar. Sus videos en español vendían sobre todo a hispanos de EE. UU.
 *Cambió el producto agotado por otro llamándolo «premium»: a nosotros nos toca avisar y ofrecer devolución.*
 ***Nitorelo, URGENTE: confirmar en Shopify tarifa de envío para México, España y EE. UU. con una compra de prueba hasta la pantalla de pago.***
+
+# Marc Verdú, resto 102 (2 videos: resto102)
+**Publicidad sin perder dinero (U-O3uTLbJO8).** El primer objetivo es no perder. Preguntar quién compra y para qué de verdad: el juguete del perro se compra para que el dueño no se sienta culpable al irse. Leer los números en orden: costo por mil vistas alto = video flojo; si ese está bien, mirar clics; si hay clics, mirar compras. No siempre falla la tienda: hay videos que entretienen y no crean ganas de comprar. Empezar con AliExpress, sin pagar proveedor ni extras. Países con menos anunciantes salen más baratos (sus cifras, sin comprobar).
+*Recomienda montar anuncios con videos ajenos y decir que se regala lo que ya viene incluido: no.*
+***Nitorelo: el hijo compra para no sentirse mal cuando su papá se queda en casa o aguanta de pie. Ese alivio es del que paga y debe verse en su cara.***
+**Mente saturada (l9obTlqCDQI).** Acumular tareas pendientes agota; hacer pocas y cerrarlas. *No es un diagnóstico: usa ChatGPT como psicólogo.*
+***Para Sanmi: una lista diaria corta (publicar, mirar números, preparar los de mañana).***
