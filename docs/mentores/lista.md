@@ -607,8 +607,8 @@
 - [ ] hzGH9ZgyPHw · 13 min · 81000 visitas · How to Sell to Any Country in the World with Shopify Step-by-Step
 - [ ] 7vmzYVei33c · 9 min · 11000 visitas · TOP 5 WINNING PRODUCTS FROM MAY'S DROPSHIPPING
 - [ ] XDrywJEMpjY · 22 min · 5600 visitas · Stop Overthinking and Wake Up I #19 Speaking Badly and Quickly The Podcast
-- [ ] dnMxBkkOtec · 32 min · 23000 visitas · $44,000 Selling a Handheld Console with Organic Dropshipping
-- [ ] GhuXXRSFGCo · 29 min · 27000 visitas · I'm looking for dropshipping products on TikTok and this happens... (Very easy)
+- [x] dnMxBkkOtec · 32 min · 23000 visitas · $44,000 Selling a Handheld Console with Organic Dropshipping
+- [x] GhuXXRSFGCo · 29 min · 27000 visitas · I'm looking for dropshipping products on TikTok and this happens... (Very easy)
 - [ ] u7OVgHthSlU · 17 min · 4200 visitas · What the Fuck Are You Doing Comparing Yourself? #18 Speaking Badly and Soon The Podcast
 - [ ] ft5sIkXpwn8 · 11 min · 13000 visitas · Cuánto Tardaré en Ganar Dinero con Dropshipping?
 - [ ] HDPUgKoLqFM · 18 min · 4500 visitas · To Be Successful, You Must Be a Problem Solver | #17 Hablando Mal y Pronto The Podcast
@@ -619,7 +619,7 @@
 - [ ] OlmAR8iBe8Y · 12 min · 12000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS FOR APRIL
 - [ ] BnHlqTGlGIw · 20 min · 5200 visitas · Stop Being a F*cking Victim | #15 Speaking Badly and Soon The Podcast
 - [ ] O34yk8e03Ao · 10 min · 101000 visitas · Use These Payment Gateways for Your Shopify Store
-- [ ] 4E_4Gb2swhA · 8 min · 8800 visitas · The Importance of Organic Marketing in E-Commerce
+- [x] 4E_4Gb2swhA · 8 min · 8800 visitas · The Importance of Organic Marketing in E-Commerce
 - [ ] 0BBInwghDyc · 15 min · 4000 visitas · Forcing it won't make it happen any faster | #14 Speaking frankly and simply The Podcast
 - [ ] KgXgarFgLPw · 8 min · 4900 visitas · 🚨TikTok Banned in the US? This Is How Dropshipping Will Be Affected in 2025
 - [ ] 2tCrIamUUUo · 21 min · 4200 visitas · The Importance of Knowing What You Don't Want | #13 Speaking Badly and Soon The Podcast

@@ -328,3 +328,8 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, orgánico 36 (2 videos: org036)
 **Guía de videos virales (efNoHA8604w).** Luz buena y cámara estable y limpia; producto en la zona central de la pantalla (la red y la gente miran ahí); fondo que la compradora quisiera tener y con sentido para el producto; quitar todo segundo sin información (de 55 s a 7 s); texto que complete la imagen y diga quién regala a quién ("le voy a regalar a…"); sin famosos ni polémica; canción que diga lo mismo que el video; sin transiciones ni efectos. ***Útil: cámara fija (ya), bastón en el centro, texto que ponga al hijo como quien regala ("a mi papá…"), cortar el tiempo muerto.***
 **Cinco razones del dropshipping (mulZr0D5LaA).** *Promoción; nada nuevo.*
+
+# Marc Verdú, orgánico 37 (3 videos: org037)
+**Rianel Santana (dnMxBkkOtec).** 44.000 $ con una consola cara (compra 68, vende 132), 1-3 videos al día de buena calidad; 380 pedidos; mejor un video bueno que cuatro malos; más de un mes sin resultados antes del primero. ***Útil: un producto caro deja margen con menos pedidos.*** *Cifras sin comprobar.*
+**Buscar productos en TikTok (GhuXXRSFGCo).** Mirar si la cuenta sigue subiendo (si dejó de subir, ya no vende); margen de al menos el doble en lo barato; descartar videos virales por polémica. *Para futuros productos.*
+**Marketing orgánico y marca (4E_4Gb2swhA).** Redes con presencia de marca dan confianza, no solo videos de producto. ***Útil: más adelante, algún video de la historia o de la gente, para que Nitorelo parezca marca.***
