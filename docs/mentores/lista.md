@@ -467,8 +467,8 @@
 - [x] mVmhhnoUiNw · 19 min · 19000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS APRIL
 - [x] AKRykjkH7rE · 21 min · 6100 visitas · The BEST Dropshipping Tips I Shared at an Event in Mexico
 - [x] HXkOKs418lg · 26 min · 9200 visitas · They earned $22,000 in Mexico with their first organic dropshipping product.
-- [ ] wFFi97kQT3Y · 29 min · 60000 visitas · How to Find Winning Dropshipping Products (Very Easy)
-- [ ] KE8laZipSYE · 25 min · 20000 visitas · How Much Money Did I Make in Mexico? | Dropshipping Around the World
+- [x] wFFi97kQT3Y · 29 min · 60000 visitas · How to Find Winning Dropshipping Products (Very Easy)
+- [x] KE8laZipSYE · 25 min · 20000 visitas · How Much Money Did I Make in Mexico? | Dropshipping Around the World
 - [x] iBEH93zb1CU · 13 min · 14000 visitas · I'm Back to Going Viral and Selling! I'm Dropshipping Around the World
 - [ ] LFeAosCpJrc · 24 min · 13000 visitas · No Tengas Miedo de Hacer el Ridículo | Dropshipping por el Mundo
 - [ ] 7pZ3WGIX2aw · 23 min · 19000 visitas · The Day Has Arrived... I Got It! | Dropshipping Around the World

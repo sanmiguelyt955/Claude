@@ -963,3 +963,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: con 60 USD, la imagen tiene que hacer que parezca valer más: acero, cierre y asiento de cerca, con buena luz.***
 **Evento en México (AKRykjkH7rE).** El producto no se satura, sí el contenido y el ángulo. La gente entra a pasar el rato: enseñar el producto como lo haría quien lo usa, no como anuncio. Empezar con 6-15 s; importa el porcentaje visto. Pago anticipado = tienda de un solo producto que dé confianza. Sin sitio para grabar: productos de calle.
 ***Nitorelo: es justamente un producto de calle; con la muestra se puede grabar en un parque sin gastar en decorado.***
+
+# Marc Verdú, resto 109 (2 videos: resto109)
+**Encontrar productos (wFFi97kQT3Y).** Una cuenta aparte que solo vea contenido de tu nicho: enseña cómo graban, qué ganchos y qué música usan. En AliExpress, «artículos similares» para hallar variantes y «nuevo» en tiendas con muchas ventas. No hacen falta herramientas de pago. *Promociona Zendrop.*
+***Nitorelo: Sanmi puede tener una cuenta que solo vea productos para mayores y para cuidar a los padres; en 10 minutos al día salen ganchos.***
+**Cierre del reto en México (KE8laZipSYE).** 5.300 visitas, 9 pedidos, conversión 0,17 %, ~600 € de venta y ~320 € de beneficio en seis días de publicar. Compraron en México y, bastante, en EE. UU. Si un video no tiene vistas, no gustó: lo decide la gente.
+***Nitorelo: sirve de vara de medir. Cerca de 600.000 vistas pueden dejar 9 ventas; con pocas miles de vistas, cero ventas es lo normal.***
