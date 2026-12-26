@@ -485,12 +485,12 @@
 - [x] HI_3R1ZXWvY · 31 min · 12000 visitas · With $6 he made $35,000 with organic dropshipping
 - [x] tx9ditOeBgs · 28 min · 22000 visitas · If You Do This You Will NEVER Make Money With DROPSHIPPING
 - [x] o0JJRRkR4q0 · 79 min · 147000 visitas · How to Start Dropshipping in 2026 With NO Money (Free Course)
-- [ ] x3XB6Sd4fiU · 33 min · 10000 visitas · De 0€ a 25.263€ en Sólo 3 Meses con Dropshipping Orgánico
+- [x] x3XB6Sd4fiU · 33 min · 10000 visitas · De 0€ a 25.263€ en Sólo 3 Meses con Dropshipping Orgánico
 - [x] xsH4zA5aGM0 · 9 min · 20000 visitas · You Are Doing Organic Dropshipping WRONG and I'll Prove It to You
 - [x] cpdfKgnAP3M · 8 min · 244000 visitas · What is Shopify and How Does It Work?
 - [x] -7ZirasefPg · 42 min · 12000 visitas · Revealing the Product That Earns €23,160 with Organic Dropshipping
-- [ ] 7SoZYR7vnOQ · 36 min · 23000 visitas · Viajé a Dubai para Celebrar mi Primer Millón
-- [ ] krge1TDht9o · 10 min · 15000 visitas · The SECRET to SELLING MORE without Changing DROPSHIPPING Products
+- [x] 7SoZYR7vnOQ · 36 min · 23000 visitas · Viajé a Dubai para Celebrar mi Primer Millón
+- [x] krge1TDht9o · 10 min · 15000 visitas · The SECRET to SELLING MORE without Changing DROPSHIPPING Products
 - [ ] Ls_ifUEU01M · 47 min · 10000 visitas · Made $31,000 with my free YouTube content in 6 months
 - [ ] -qDfu5pUH6Q · 13 min · 65000 visitas · I'll Show You How I Made $85,000 with Dropshipping in 1 Month
 - [ ] zJyTAFgTT1U · 14 min · 27000 visitas · The New Strategy with Payment Gateways in Latin America

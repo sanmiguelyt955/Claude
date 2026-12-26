@@ -1003,3 +1003,10 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 - TikTok pide 1.000 seguidores para el enlace; Instagram no. En YouTube, comentario fijado con la cuenta verificada.
 - Correos contestados el mismo día. Producto roto: dinero o reenvío inmediato. *Habla de 15 días para devolver; en España son 14 naturales.*
 ***Nitorelo: cerrar algún video con una frase que invite a etiquetar a un hermano («¿Con quién sacarías a papá?»). Encaja con la compra entre hermanos y empuja lo que más pesa.***
+
+# Marc Verdú, resto 117 (3 videos: resto117)
+**Alumno Franco, 19 años, 25.263 € (x3XB6Sd4fiU).** Producto de 30-40 € vendido a 65 y luego a 79: ~150 pedidos según él y 40 % de beneficio. Con solo 700.000 vistas hizo 11.000 €. Primera venta en una semana, sin viral. Con precio alto hacen falta menos ventas. Los plazos cortos (6-8 días por AliExpress) dieron solo dos devoluciones, por Navidad.
+***Nitorelo: caso muy parecido en precio (60 USD). Unas 700.000 vistas buenas pueden bastar. Para regalos con fecha, decir claro si llega a tiempo o no.***
+**Viaje a Dubái (7SoZYR7vnOQ).** Sin método. Advierte de que los anuncios con coche alquilado para vender cursos no prueban nada.
+**Cambiar el enfoque sin cambiar de producto (krge1TDht9o).** El mismo producto dirigido a otra persona llega a un público nuevo. La misma plancha: para ella, o como regalo de él. El repetidor de wifi se vendió a jugadores.
+***Nitorelo, enfoques por probar, uno por video: hijo que regala · quien viaja y hace filas · abuelo en el partido del nieto · paseo o mercado. Mismo bastón, otro texto y otro lugar.***
