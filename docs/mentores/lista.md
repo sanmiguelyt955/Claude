@@ -577,7 +577,7 @@
 - [ ] D7dJ5ErkASU · 14 min · 7200 visitas · It's Over I #30 Speaking Badly and Soon the Podcast
 - [ ] WB71RtMgKQU · 22 min · 9700 visitas · Are you hesitating about starting dropshipping? Watch this video.
 - [ ] Bu96hk2WLx0 · 22 min · 5400 visitas · Your Fears Prevent You From Achieving Success I #29 Speaking Badly and Quickly The Podcast
-- [ ] R26fQcWlJlA · 33 min · 61000 visitas · How to Create Winning Creatives for Facebook and TikTok Ads
+- [x] R26fQcWlJlA · 33 min · 61000 visitas · How to Create Winning Creatives for Facebook and TikTok Ads
 - [ ] pSmlb3I04RM · 12 min · 13000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING JULIO
 - [ ] kHI9iThMLXk · 21 min · 4700 visitas · Learn to Deal with Problems and Stress I #28 Speaking Badly and Quickly
 - [ ] -krVZlUCm9I · 13 min · 9200 visitas · Cómo Saber si un Producto de Dropshipping está Saturado?
