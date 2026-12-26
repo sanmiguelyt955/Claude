@@ -1096,3 +1096,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: en cada video decidir primero quién paga (el hijo o la hija) y armar fondo y música para esa persona.***
 **AliExpress (i0VLCCAzCXk).** *Recomienda Zendrop en colaboración pagada.* Avisos reales: a veces AliExpress manda SMS o WhatsApp al cliente con la foto y enlace del producto, las bolsas dicen «Choice» y el repartidor dice que viene de AliExpress.
 ***Nitorelo: pedir la muestra al mismo proveedor y mirar la bolsa, la etiqueta y si llega un SMS; evitar «Choice».***
+
+# Marc Verdú, resto 132 (2 videos: resto132)
+**María, seguidora (DLzrmhc2IKw).** Solo con el canal gratis. Unos 4.000, 40.000 (hucha) y 5.000 de facturación; beneficio cerca del 50 %; venta en España y Europa. Siguió un solo método sin mezclar. Cuando bajan las ventas, bajan las ganas y se graba peor: probar otro producto, no parar.
+**Filtros de producto ganador (o6R8FNd-Hms).** 1) algo que sorprenda; 2) que el precio parezca justo a quien lo ve; 3) buena ganancia por pedido; 4) que se pueda grabar con lo que se tiene (personas y lugar); 5) que no se rompa en el envío; 6) que resuelva un problema o dé ganas de tenerlo; 7) que no tarde horas en grabarse.
+***Nitorelo: pasa 3, 5 y 6. Riesgos: el 1 (un bastón solo no sorprende; el «se abre en asiento» es lo que hay que enseñar) y el 4 (hace falta una persona mayor creíble y calle o fila).***
