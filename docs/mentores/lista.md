@@ -374,7 +374,7 @@
 - [ ] PKeSbPHqwX8 · 39 min · 255000 visitas · How to Start Dropshipping from Scratch (Complete Guide)
 - [ ] OAu9cStSht4 · 37 min · 7500 visitas · He owns a restaurant, is 36 years old, and has made €62,500 with dropshipping.
 - [ ] _atPs9zzNGY · 7 min · 17000 visitas · The Most Expensive Lesson of My Life ($3M Lost)
-- [ ] wQqqmKn8RMg · 27 min · 72000 visitas · It's Not Luck: This Is How I Make My Dropshipping Videos Go Viral
+- [x] wQqqmKn8RMg · 27 min · 72000 visitas · It's Not Luck: This Is How I Make My Dropshipping Videos Go Viral
 - [ ] 4MgYmbiCcHY · 47 min · 10000 visitas · How He Made $50,000 with $100 Dropshipping
 - [ ] Zu38DR2J4_Q · 32 min · 41000 visitas · How I Turn Any Shopify Store Into a Selling Machine
 - [ ] 3BqDioRxT9U · 19 min · 29000 visitas · It's Boring, But This Is How I Go Viral and Sell Everything with Dropshipping
