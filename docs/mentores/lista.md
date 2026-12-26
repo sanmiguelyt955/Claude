@@ -462,8 +462,8 @@
 - [x] 5uLpjb5kpDs · 46 min · 84000 visitas · I Make $900,000 in 1 Month with Dropshipping and I Teach You EVERYTHING
 - [x] qpz3RS2_qw0 · 37 min · 9200 visitas · With $50 investment he made $30,000 with dropshipping in Canada
 - [x] WhFhwk-Gk4s · 16 min · 32000 visitas · La Guía Definitiva para Empezar Dropshipping Digital 2026
-- [ ] kkzb8U3yNrE · 30 min · 22000 visitas · A VERY REAL Day in the Life of a Dropshipper
-- [ ] 4lajJS9J1Y4 · 42 min · 9400 visitas · They've Made €14,882 with Dropshipping After Trying It Since 2022
+- [x] kkzb8U3yNrE · 30 min · 22000 visitas · A VERY REAL Day in the Life of a Dropshipper
+- [x] 4lajJS9J1Y4 · 42 min · 9400 visitas · They've Made €14,882 with Dropshipping After Trying It Since 2022
 - [ ] mVmhhnoUiNw · 19 min · 19000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS APRIL
 - [ ] AKRykjkH7rE · 21 min · 6100 visitas · The BEST Dropshipping Tips I Shared at an Event in Mexico
 - [x] HXkOKs418lg · 26 min · 9200 visitas · They earned $22,000 in Mexico with their first organic dropshipping product.

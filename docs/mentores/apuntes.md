@@ -951,3 +951,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: tener ya elegido el producto 2 como respaldo, sin gastar todavía. Si hay retraso, avisar antes de que pregunten.***
 **Productos digitales (WhFhwk-Gk4s).** Mostrar el resultado, no la guía. *Aconseja poner reseñas inventadas y negar devoluciones: no.*
 ***Nitorelo: una guía corta en PDF («salir con papá: qué llevar, cómo planear descansos») podría ser un regalo verdadero con la compra, sin consejos médicos. Idea para después de vender.***
+
+# Marc Verdú, resto 107 (2 videos: resto107)
+**Un día de trabajo (kkzb8U3yNrE).** Tareas fáciles primero, pedidos una o dos veces al día. TikTok limita videos que repiten fondo, objetos y canción: cambiar el escenario de verdad. No borrar videos. Dominio y tienda sirven para el producto siguiente.
+***Nitorelo: nuestra regla de cambiar lugar, ropa y familia en cada video también ayuda con esto.***
+**Alumnas Isabela y Daniela, 14.882 € desde 2022 (4lajJS9J1Y4).** Un video polémico de 13 millones dio unas 30 ventas; otro de 600.000, centrado en el producto, dio lo mismo. Pasaron de grabar mucho sin pensar a decidir antes a quién le hablan y cómo. Con el humidificador: 273 pedidos, 10.800 €, ~4.000 € de beneficio, siete incidencias. Autocrítica: «si fue mal, es porque está mal».
+***Nitorelo: 600.000 vistas de la gente correcta valen lo mismo que 13 millones de curiosos. El gancho tiene que ser del problema del papá, no un susto cualquiera.***
