@@ -657,3 +657,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Cuánto se gana (FSy2VOJQWNA).** Lo normal es no ganar los primeros meses. Cifras de alumnos sin comprobar.
 **Entrevista a Philip, 20 años (GypyQwLVnfs).** ~156.000 $ según él, casi todo con un robot; vende sobre todo en México; un video viral en Facebook convirtió bien; vender sin proveedor lo obligó a reembolsar todo (~7.000 $). ***Confirmar proveedor y plazo antes de publicar.***
 **Productos ganadores (8LligxNYoa0).** Entender el producto y saber grabarlo; no esperar al «perfecto»: probar; un producto ya visto aún vende a gente nueva si el contenido es distinto.
+
+# Marc Verdú, resto 42 (1 video: resto042)
+**«El 80-90 % fracasa» (SHqd2RF2TvI).** Admite la cifra sin verificarla; dice que se fracasa por rendirse pronto. Argumento de venta de su curso: que no rendirse garantice el éxito **no está demostrado**. ***Poner de antemano un límite de tiempo y de dinero.***
