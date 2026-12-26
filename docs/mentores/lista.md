@@ -351,8 +351,8 @@
 - [x] g-y48V4QF1s · 30 min · 11000 visitas · He is 18 years old, a beginner, and has made $47,000 in 8 days with dropshipping.
 - [x] H8wvRJtZiWs · 26 min · 11000 visitas · Will TikTok Shop kill dropshipping? My honest opinion
 - [x] pyFgWZBbpPg · 16 min · 30000 visitas · The Only Apps You Need to Do Dropshipping in 2026
-- [ ] ipNOipRbcVs · 42 min · 7100 visitas · Cash on Delivery for $130,000 with your first dropshipping product
-- [ ] FhOlnlfIm58 · 25 min · 37000 visitas · How to Find Winning Dropshipping Products for FREE
+- [x] ipNOipRbcVs · 42 min · 7100 visitas · Cash on Delivery for $130,000 with your first dropshipping product
+- [x] FhOlnlfIm58 · 25 min · 37000 visitas · How to Find Winning Dropshipping Products for FREE
 - [ ] Vr4ZUMoe3Jw · 19 min · 8200 visitas · Stop Looking for the Goose That Lays the Golden Eggs (Important Notice)
 - [ ] JhIxYqIeOnQ · 39 min · 9900 visitas · It started with my videos… and has generated over €240,000 in revenue with dropshipping.
 - [x] Dh__yIvnEUM · 87 min · 388000 visitas · How to Build a Shopify Dropshipping Store From Scratch

@@ -771,3 +771,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 69 (2 videos: resto069)
 **Jorge, 18 años, ~47.000 $ en 8 días (g-y48V4QF1s).** Meses casi sin vender; el salto llegó al probar varios productos y corregir videos y web con mentor; un video pasó primero por público de India y luego a EE. UU./Reino Unido; ~45.000 en inglés y ~2.500 en español; ~50 % de margen según él; rompió stock.
 **Apps (pyFgWZBbpPg).** Shopify, app de paquetes (Rapy Bundles), reseñas Loox, seguimiento (Parcel Panel / Track123) ocultando datos de China, correos con Klaviyo si se vende >5-10.000 al mes, ezgif para GIF, remove.bg. *Nitorelo: reseñas solo reales; app de seguimiento cuando haya ventas.*
+
+# Marc Verdú, resto 70 (2 videos: resto070)
+**Alumno Marc, ~130.000 con anuncios (ipNOipRbcVs).** Venía de contra reembolso; producto de salud que hay que explicar; 15-20 % de beneficio después de impuestos según él; la clave son los anuncios, no la web; hablar con las palabras del cliente; centrarse en lo que se controla.
+**Productos ganadores gratis (FhOlnlfIm58).** Sin novedad: Temu/AliExpress por relacionados, tienda del proveedor (lo nuevo), cuentas de afiliados de Amazon, cuenta "calentada"; no adivinar, probar; con anuncios, que solucione un problema.
