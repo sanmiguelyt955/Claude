@@ -102,22 +102,22 @@
 - [x] yUqHBBh5ZVE · 10 min · 9100 visitas · How to Start Dropshipping from Peru (Complete Guide 2026)
 
 ## JaviEcom: 87
-- [ ] L7WSPKT_R4s · 21 min · 1800 visitas · What nobody tells you when starting DROPSHIPPING | Q&A in Dubai
-- [ ] mkZ_aeef9zg · 17 min · 1400 visitas · ¿CUÁNTO DINERO DEJO GASTAR A UN ANUNCIO ANTES DE APAGARLO? | DROPSHIPPING
-- [ ] 8jmkZOVa5Qo · 21 min · 1300 visitas · HOW MUCH DOES IT COST TO START DROPSHIPPING IN 2027
-- [ ] aUA2BBBwCg4 · 19 min · 1700 visitas · THIS is how they scam you with DROPSHIPPING (12 reasons you can't refute)
-- [ ] 3_135NLJEfY · 16 min · 3400 visitas · The CHEAPEST AI for making DROPSHIPPING ads
-- [ ] bfnFvNnerdg · 22 min · 5600 visitas · This is how I make a living from dropshipping in Bali at 24 years old (with a date included)
+- [x] L7WSPKT_R4s · 21 min · 1800 visitas · What nobody tells you when starting DROPSHIPPING | Q&A in Dubai
+- [x] mkZ_aeef9zg · 17 min · 1400 visitas · ¿CUÁNTO DINERO DEJO GASTAR A UN ANUNCIO ANTES DE APAGARLO? | DROPSHIPPING
+- [x] 8jmkZOVa5Qo · 21 min · 1300 visitas · HOW MUCH DOES IT COST TO START DROPSHIPPING IN 2027
+- [x] aUA2BBBwCg4 · 19 min · 1700 visitas · THIS is how they scam you with DROPSHIPPING (12 reasons you can't refute)
+- [x] 3_135NLJEfY · 16 min · 3400 visitas · The CHEAPEST AI for making DROPSHIPPING ads
+- [x] bfnFvNnerdg · 22 min · 5600 visitas · This is how I make a living from dropshipping in Bali at 24 years old (with a date included)
 - [x] C5eP60CZfhg · 25 min · 6300 visitas · The Best Way to CREATE Winning ADS for DROPSHIPPING
-- [ ] t5Tbge_qoxg · 20 min · 4400 visitas · THIS is how I make FREE money with DROPSHIPPING
-- [ ] GGMzfi10yGk · 24 min · 7000 visitas · Top Winning Dropshipping Products for December
-- [ ] HLGIsQc3aYw · 45 min · 4300 visitas · THIS is what life is like for a 24-year-old making a living from DROPSHIPPING in Dubai
-- [ ] P5K6bQZMDqM · 21 min · 5500 visitas · BALI vs. DUBAI: Where is it better to live with a DROPSHIPPING business
-- [ ] 5IKkVhYM4p0 · 24 min · 14000 visitas · I'll show you my $80,000+ DROPSHIPPING store (product, ads, and numbers)
-- [ ] zgcDH_nVgHc · 29 min · 5100 visitas · DROPSHIPPING Has Changed in 2026: How I Would Start Today
-- [ ] xZTPerq5j_8 · 13 min · 3700 visitas · 24 Hours in Dubai in the Life of a Dropshipper (Realistic)
-- [ ] rtwuS1sREQo · 39 min · 17000 visitas · THIS is how I replicate winning DROPSHIPPING ads with AI (for $1)
-- [ ] IT0ZbjeG1e0 · 50 min · 6300 visitas · From Reselling on Wallapop to +$650k with Dropshipping
+- [x] t5Tbge_qoxg · 20 min · 4400 visitas · THIS is how I make FREE money with DROPSHIPPING
+- [x] GGMzfi10yGk · 24 min · 7000 visitas · Top Winning Dropshipping Products for December
+- [x] HLGIsQc3aYw · 45 min · 4300 visitas · THIS is what life is like for a 24-year-old making a living from DROPSHIPPING in Dubai
+- [x] P5K6bQZMDqM · 21 min · 5500 visitas · BALI vs. DUBAI: Where is it better to live with a DROPSHIPPING business
+- [x] 5IKkVhYM4p0 · 24 min · 14000 visitas · I'll show you my $80,000+ DROPSHIPPING store (product, ads, and numbers)
+- [x] zgcDH_nVgHc · 29 min · 5100 visitas · DROPSHIPPING Has Changed in 2026: How I Would Start Today
+- [x] xZTPerq5j_8 · 13 min · 3700 visitas · 24 Hours in Dubai in the Life of a Dropshipper (Realistic)
+- [x] rtwuS1sREQo · 39 min · 17000 visitas · THIS is how I replicate winning DROPSHIPPING ads with AI (for $1)
+- [x] IT0ZbjeG1e0 · 50 min · 6300 visitas · From Reselling on Wallapop to +$650k with Dropshipping
 - [x] 9ya-Y0YZnko · 20 min · 9800 visitas · What NO ONE tells you about selling any product with dropshipping
 - [ ] fU258g12TYE · 18 min · 9500 visitas · TOP Q4 dropshipping winning products
 - [ ] YTlNNfgozZU · 34 min · 9800 visitas · A week in the life of a 24-year-old dropshipper in Dubai (realistic)
