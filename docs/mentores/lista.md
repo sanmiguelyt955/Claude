@@ -493,10 +493,10 @@
 - [x] krge1TDht9o · 10 min · 15000 visitas · The SECRET to SELLING MORE without Changing DROPSHIPPING Products
 - [x] Ls_ifUEU01M · 47 min · 10000 visitas · Made $31,000 with my free YouTube content in 6 months
 - [x] -qDfu5pUH6Q · 13 min · 65000 visitas · I'll Show You How I Made $85,000 with Dropshipping in 1 Month
-- [ ] zJyTAFgTT1U · 14 min · 27000 visitas · The New Strategy with Payment Gateways in Latin America
+- [x] zJyTAFgTT1U · 14 min · 27000 visitas · The New Strategy with Payment Gateways in Latin America
 - [x] aMkcQz3Lnl4 · 21 min · 17000 visitas · Cómo Optimizar la Descripción de tus Productos en tu Tienda de Shopify
-- [ ] UQMHjXSg0dk · 40 min · 10000 visitas · From 0 to $15,000 at 17 Years Old from Mexico Doing Dropshipping
-- [ ] 72tXkhaVLYU · 12 min · 20000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING FEBRERO 2025
+- [x] UQMHjXSg0dk · 40 min · 10000 visitas · From 0 to $15,000 at 17 Years Old from Mexico Doing Dropshipping
+- [x] 72tXkhaVLYU · 12 min · 20000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING FEBRERO 2025
 - [ ] f4-OhQw7J4Q · 13 min · 9900 visitas · Top 5 Productos Dropshipping Latam para Febrero
 - [ ] OkUYdEgcQ1s · 26 min · 52000 visitas · The Ultimate Strategy for Going Viral on TikToks in 2026
 - [x] xbzRQZx4G48 · 36 min · 10000 visitas · He Made €30,000 with a Clothing Brand Doing Organic Dropshipping
