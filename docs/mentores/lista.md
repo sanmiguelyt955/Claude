@@ -742,13 +742,13 @@
 - [x] RAr4S5O7oEE · 14 min · 3700 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS IN SPANISH
 - [x] auaCsc4xb7w · 34 min · 4000 visitas · Qué Tipo de E-COMMERCE es Mejor Para EMPEZAR en 2023?
 - [x] N5RkoooUp6A · 13 min · 8600 visitas · Sell ​​with Dropshipping Using My Neuromarketing Strategy
-- [ ] AyrFb7cFFiQ · 13 min · 3900 visitas · WINNING PRODUCTS to Get Started with DROPSHIPPING in Spanish
-- [ ] 9wWCAk6iLto · 13 min · 7000 visitas · Cuánto DINERO puedes GANAR al Mes con DROPSHIPPING? I Preguntas y Respuestas
+- [x] AyrFb7cFFiQ · 13 min · 3900 visitas · WINNING PRODUCTS to Get Started with DROPSHIPPING in Spanish
+- [x] 9wWCAk6iLto · 13 min · 7000 visitas · Cuánto DINERO puedes GANAR al Mes con DROPSHIPPING? I Preguntas y Respuestas
 - [x] 5dcKo9CTQOU · 19 min · 30000 visitas · My Secrets to Growing a TikTok Account and Selling with Dropshipping
-- [ ] FQVZTA1Oaxw · 12 min · 3100 visitas · TOP 5 DROPSHIPPING PRODUCTS FOR APRIL #2
-- [ ] 68aVrt7y7m8 · 16 min · 6200 visitas · The TRUTH about DROPSHIPPING... (I'VE HAD ENOUGH)
+- [x] FQVZTA1Oaxw · 12 min · 3100 visitas · TOP 5 DROPSHIPPING PRODUCTS FOR APRIL #2
+- [x] 68aVrt7y7m8 · 16 min · 6200 visitas · The TRUTH about DROPSHIPPING... (I'VE HAD ENOUGH)
 - [x] cU4QfOtb9CE · 16 min · 7300 visitas · Transforming Dropshipping Stores into Profitable Businesses
-- [ ] -9p5yRsGq_s · 10 min · 2700 visitas · ⭐TOP 5 DROPSHIPPING Products in Spanish for April
+- [x] -9p5yRsGq_s · 10 min · 2700 visitas · ⭐TOP 5 DROPSHIPPING Products in Spanish for April
 - [x] D2sJqKlsbYo · 18 min · 15000 visitas · ERRORES por los que NO GANAS DINERO con DROPSHIPPING
 - [x] PybFPCeJud0 · 16 min · 10000 visitas · Tips for making TikToks go viral and making money with dropshipping
 - [ ] NSPrA4q0tp0 · 12 min · 3300 visitas · WINNING Products to Achieve SUCCESS with DROPSHIPPING

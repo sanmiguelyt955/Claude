@@ -1316,3 +1316,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **5 productos (RAr4S5O7oEE).** Lista vieja.
 **Tipos de comercio (auaCsc4xb7w).** Dropshipping orgánico para empezar sin capital; en contra: plazos de 2-3 semanas bajan la conversión y la calidad la controla el proveedor. Contra reembolso: más confianza, pero se paga ida y vuelta si no recogen.
 ***Nitorelo: con envío largo, decir el plazo claro y probar la unidad antes de vender.***
+
+# Marc Verdú, resto 172 (5 videos: resto172)
+**Preguntas (9wWCAk6iLto).** Producto viable si da para interacción; unos 50 EUR para empezar; no vender con el primer producto es normal; a él le duró un producto unos 15-20 millones de vistas; dice que un alumno tarda 4-5 meses de media en ganar dinero en serio. Menores: permiso de los padres y gestor al ganar.
+**La verdad del dropshipping (68aVrt7y7m8).** Vender lo que no esté en Amazon; su tienda: 1.362 pedidos y 900 EUR en devoluciones en un trimestre (cifra suya, sin comprobar).
+**Listas de productos (AyrFb7cFFiQ, FQVZTA1Oaxw, -9p5yRsGq_s).** Viejas. Sirve el criterio: con producto sin reseñas, decide la puntuación del proveedor, y hay que pagar por el envío más rápido.
+***Nitorelo: mirar si el mismo bastón-taburete está en Amazon España, México y EE. UU. y a qué precio, antes de fijar el nuestro.***
