@@ -501,3 +501,6 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, resto 1 (2 videos: resto001)
 **Productos inventados (4fHTr5H9vcc).** Advierte que vender algo que aún no existe es estafa; antes de anunciar, confirmar con el proveedor que existe y en cuánto llega. Con un producto ya conocido, se compite con mejor ángulo, persona, fondo y estructura.
 **Entrevista (HIfkzXoKq-Q).** Empezar replicando videos; la IA sirve mal cuando la gente quiere ver el objeto real (reloj, ropa). ***Para Nitorelo: es un producto que hay que ver funcionar; una unidad real para grabar daría confianza.*** *Cifras del alumno sin comprobar; es promoción de formación.*
+
+# Marc Verdú, resto 2 (1 video: resto002)
+**Entrevista (0ZuT3LQ-Kk4).** Tener la tienda lista ANTES de publicar (su video subió sin tienda); anotar vistas y segundo donde se van, y cambiar eso en el siguiente. Cifras sin comprobar; es promoción.
