@@ -456,9 +456,9 @@
 - [ ] UfSu9Cseifs · 16 min · 24000 visitas · How to Manage a DROPSHIPPING Order?
 - [ ] DhUaCooXmh8 · 33 min · 7600 visitas · De Pensar que YO era Vendehumos a Hacer 5.000€ de Beneficio en 1 mes
 - [ ] g8m3t3targ8 · 12 min · 18000 visitas · TOP 5 WINNING PRODUCTS FROM MAY'S DROPSHIPPING
-- [ ] AJtpQepI5co · 21 min · 15000 visitas · TikTok Not Showing Your Videos, and They're Good? (Here's the Problem)
+- [x] AJtpQepI5co · 21 min · 15000 visitas · TikTok Not Showing Your Videos, and They're Good? (Here's the Problem)
 - [ ] 26rgK0qY13U · 23 min · 16000 visitas · Ganó $8,000 en Perú con Dropshipping Orgánico
-- [ ] MmZLS-rPOKA · 19 min · 16000 visitas · TikTok Shop, Amazon, Tariffs... Is Dropshipping Over?
+- [x] MmZLS-rPOKA · 19 min · 16000 visitas · TikTok Shop, Amazon, Tariffs... Is Dropshipping Over?
 - [ ] 5uLpjb5kpDs · 46 min · 84000 visitas · I Make $900,000 in 1 Month with Dropshipping and I Teach You EVERYTHING
 - [ ] qpz3RS2_qw0 · 37 min · 9200 visitas · With $50 investment he made $30,000 with dropshipping in Canada
 - [ ] WhFhwk-Gk4s · 16 min · 32000 visitas · La Guía Definitiva para Empezar Dropshipping Digital 2026

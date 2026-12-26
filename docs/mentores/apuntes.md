@@ -268,3 +268,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, orgánico 22 (1 video: org022)
 **Juan, argentino en Barcelona (vcczynJif_A).** Unos 19.000 € en dos meses con dos productos, cerca del 50% de ganancia (menos en el segundo); primero viralizó sin vender (precio alto); con tres productos a la vez no vendió ninguno; otros 20 grababan el mismo peluche y aun así vendió. ***Útil: un solo producto bien hecho; si hay vistas sin ventas, mirar primero el precio. Nitorelo a 60 USD es caro para compra por impulso: hay que justificarlo en el video y en la tienda.*** *Cifras sin comprobar.*
+
+# Marc Verdú, orgánico 23 (2 videos: org023)
+**Videos buenos sin visitas (AJtpQepI5co).** Si el video se queda en 300-500 vistas, a la gente no le gustó aunque se vea bien; no culpar a la plataforma; un video muy profesional puede conectar menos que uno casero. Preguntar: ¿por qué el otro sí gustó? ***Útil: coincide con nuestro estilo celular; en CORRECCION, comparar cada video nuestro flojo con uno viral del nicho.***
+**TikTok Shop, Amazon, aranceles (MmZLS-rPOKA).** El dropshipping sigue si el producto no es el que todos venden. *Nada nuevo para hacer videos; vende su curso.*
