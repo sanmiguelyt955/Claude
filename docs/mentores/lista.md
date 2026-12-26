@@ -652,11 +652,11 @@
 - [x] d2Zgo9h7gug · 14 min · 25000 visitas · Get Viral TikTok Videos to Make Money with Dropshipping
 - [x] Sb66Mlb6L9I · 20 min · 7700 visitas · Luck Is the Hope of the Failures | #3 Speaking Plainly The Podcast
 - [x] 26p-3HyWUiY · 17 min · 81000 visitas · How to Add Customer Reviews to Your Shopify Store (Step by Step)
-- [ ] r8LqxhjMSMM · 15 min · 19000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING ENERO
-- [ ] Flx3SykMI3c · 32 min · 12000 visitas · Todo Te Sale Mal y es Por Tu Culpa I #2 Hablando Mal y Pronto El Podcast
-- [ ] NwFJCjWFN1E · 13 min · 5400 visitas · What Are My Qualifications? Mindset vs. Business Knowledge | Q&A
+- [x] r8LqxhjMSMM · 15 min · 19000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING ENERO
+- [x] Flx3SykMI3c · 32 min · 12000 visitas · Todo Te Sale Mal y es Por Tu Culpa I #2 Hablando Mal y Pronto El Podcast
+- [x] NwFJCjWFN1E · 13 min · 5400 visitas · What Are My Qualifications? Mindset vs. Business Knowledge | Q&A
 - [x] 3x19vPfAdMA · 14 min · 18000 visitas · This is how I manage returns in my dropshipping store
-- [ ] kB6CCKPLp_0 · 22 min · 19000 visitas · Motivation is the Fuel of the Poor | #1 Speaking Badly and Quickly The Podcast
+- [x] kB6CCKPLp_0 · 22 min · 19000 visitas · Motivation is the Fuel of the Poor | #1 Speaking Badly and Quickly The Podcast
 - [x] JQloponvrns · 11 min · 17000 visitas · I Earned $31,300 in 25 Days with Organic Dropshipping in the US (Update)
 - [ ] 57i2uLBodYg · 14 min · 80000 visitas · Dropshipping is a scam... Now I understand why they say that.
 - [x] FSJsfjR_7BQ · 7 min · 15000 visitas · Free Hack for Your Customers to Track Their Orders in Your Shopify Store

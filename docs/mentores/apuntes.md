@@ -1234,3 +1234,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 157 (3 videos: resto157)
 **Progreso invisible, hablar sin saber, la suerte (0G7VeedEJOI, ra-mYjdD7U0, Sb66Mlb6L9I).** Motivación: pasar meses sin resultados es normal; hablar con datos.
+
+# Marc Verdú, resto 158 (2 videos: resto158)
+**Productos de enero (r8LqxhjMSMM).** Lista vieja. Consejo: no escoger productos que solo se venden un día (Navidad, San Valentín): no se sabe cuándo llegará la viralidad.
+**La motivación (kB6CCKPLp_0).** Motivación: lista del día y cumplirla.
+***Nitorelo: no depende de una fecha; las fechas de regalo solo como un video más, no como argumento principal.***
