@@ -1283,3 +1283,10 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Empieza ya (Ej-cVlWocwQ).** Envíos de 10-20 días se venden si se avisan. Sobre impuestos, mismo consejo sin comprobar.
 **Orgánico sin publicidad (mY74TW6M2DI).** Probó un producto y lo dejó en unos días: con 45.000-50.000 visitas tuvo 20 seguidores y dice que debía tener 150-200.
 ***Nitorelo: anotar seguidores ganados por cada video en la hoja; es su señal de que el producto interesa (cifra suya, sin comprobar).***
+
+# Marc Verdú, resto 167 (7 videos: resto167)
+**Crear marca antes de vender (cjwD3nuvSIs).** No comprar stock ni empaque propio hasta 3-4 meses de ventas rentables.
+**Julio y tiendas analizadas (jQRF_PaO4O8, t-aU8vZBjjg, r0D51-sd-tQ).** Cifras de rastreadores, sin comprobar; aplicaciones de reseñas y páginas legales dan confianza; revisar el logo y color de la pantalla de pago.
+**Devoluciones (5ckmMYHi-ow).** Si llega roto, pedir video y reembolsar; si es error propio, reenviar sin cobrar. Reembolso desde Shopify > Pedidos; llega en 3-5 días hábiles.
+**¿Estafa? y cuánto invertir (rknl1uSIvvY, bCx6tyMpAzM).** Gasto en orgánico: producto para grabar, Shopify, dominio .com (~12 al año) y app de reseñas cuando ya entre gente.
+***Nitorelo: un dominio .com propio es el siguiente gasto recomendado cuando haya visitas; decidirlo Sanmi.***
