@@ -293,7 +293,7 @@
 - [ ] I8KGOAnP0kk · 13 min · 25000 visitas · Dropshipping has never been easier than it is now.
 - [ ] f2li0W6eVcU · 33 min · NA visitas · From Taxi Driver in Peru to $304,000 with Dropshipping in 1 year
 - [x] YOgCnLtNgHE · 21 min · 27000 visitas · How to Easily Make Your Organic Dropshipping Videos Go Viral
-- [ ] douZbdxsSVM · 40 min · 12000 visitas · How They Went from 0 to €25,000 with Organic Dropshipping
+- [x] douZbdxsSVM · 40 min · 12000 visitas · How They Went from 0 to €25,000 with Organic Dropshipping
 - [ ] zqz-WUh86hs · 27 min · 47000 visitas · People Make Starting Dropshipping Way Too Complicated
 - [ ] arWeVfd-v0c · 14 min · 16000 visitas · If you're ambitious but lazy, please watch this video.
 - [ ] jkZDJTY5S-0 · 20 min · 25000 visitas · This is how you can quit your job thanks to dropshipping with 1 hour/day
@@ -308,7 +308,7 @@
 - [ ] ARBTKT5aIr0 · 19 min · 51000 visitas · The Easiest Method to Make Money with Dropshipping in 1 Day
 - [ ] PLiwTMSbhPI · 7 min · 18000 visitas · If you send packages like that… forget about making money with dropshipping
 - [ ] XcZcd-ACcFs · 33 min · 14000 visitas · I spent a day with a guy who earns $50,000 with dropshipping
-- [ ] mhmdgy9mKmo · 14 min · 90000 visitas · I tried organic dropshipping with AI videos… and this happened
+- [x] mhmdgy9mKmo · 14 min · 90000 visitas · I tried organic dropshipping with AI videos… and this happened
 - [ ] McpVGmtiKvU · 11 min · 115000 visitas · I made $18,000 in 30 days with dropshipping using only photos and ChatGPT
 - [ ] dpKr4AiVMKs · 19 min · 10000 visitas · I interviewed 2 friends who have made $100,000 with dropshipping
 - [ ] 00OxOSz1GU4 · 18 min · 15000 visitas · I used Alex Hormozi's formula to make money with dropshipping

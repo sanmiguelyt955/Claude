@@ -197,3 +197,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, orgánico 2 (2 videos: org002)
 **Cómo viralizar (YOgCnLtNgHE).** Antes de grabar, mirar los videos con más me gusta del nicho (no solo del mismo producto) y anotar: frases que usan («si tu papá…»), emoción que transmite cada movimiento (copiar la emoción, no el gesto), duración típica, cada cuánto cambia el plano y en qué lugar se graban. Regla suya de fases: unas 1.000 visitas = falla el segundo 1; 2.000 = el 2; hasta 5.000 = el 5. Orientativa, sin comprobar. ***Útil ya para Nitorelo: hacer esa ficha del nicho antes del próximo guion.***
 **Su historia (wMtgJ8Rcqfs).** *Sin técnica; promoción.*
+
+# Marc Verdú, orgánico 3 (2 videos: org003)
+**De 0 a 25.000 (douZbdxsSVM).** Alumnos: dos personas graban el mismo producto y suben a cuentas distintas que llevan a la misma tienda; tardan 30-45 min en los videos del día; no cambiar de decisión cada dos días. *Útil: constancia con un solo producto.*
+**Reto con videos de IA (mhmdgy9mKmo).** Sin mostrar caras; un video de 100.000 y luego casi el mismo resubido con ajustes dio 314.000; el tráfico de países que no compran casi no vende (41 visitas de EE. UU., 1 venta; en 11 días, 1 sola venta). *Muchas vistas no son ventas; revisar en Shopify de qué país llegan las visitas. «La gente mayor no nota que es IA» no es motivo para ocultarlo.*
