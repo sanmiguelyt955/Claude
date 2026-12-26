@@ -905,3 +905,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **10 países baratos para anuncios (aL9TIR-9a8Y).** Pago anticipado: Hungría, Polonia, Rumanía, Eslovaquia-Croacia-Eslovenia, Grecia. Contra entrega: Paraguay, Argentina, Ecuador, Perú, Panamá (con proveedor local). Mostrar mil veces un anuncio cuesta mucho menos que en EE. UU., pero se vende menos. Cifras de 2025, sin comprobar. Exige tienda y videos en el idioma local.
 **Negocio con 50 € (Vj2ldoxJ24E).** Su historia y mentalidad: terminar de aprender antes de actuar, centrarse en una sola cosa.
 ***Nitorelo: no aplica por ahora (orgánico y en español). Si algún día hay contra entrega, primero stock local.***
+
+# Marc Verdú, resto 99 (2 videos: resto099)
+**Alumno Manuel, 3.ª entrevista, casi 3 M$ con una marca orgánica (pkaEwjNFrys).** Era su segundo producto; empezó con menos de 40 €. Sigue con AliExpress y proveedor directo (tarjeta con marca en el paquete, ~3 % de reembolsos por calidad). La gente compra 2-3 unidades y vuelve; Navidad y correo electrónico ayudaron. Se quedó sin poder enviar a EE. UU. por los aranceles y preparó un relanzamiento avisando por correo. Los afiliados graban peor que él: sigue haciendo los videos y apunta todo. Primero producto que vende, después marca.
+**Encontrar productos con GetHookd (mvbu1kfh4fs).** Promoción con enlace de descuento. Lo útil sirve también en la biblioteca gratuita de anuncios de Facebook: anuncios activos más de 20 días sugieren que rinden; mirar si la marca usa video o imagen y qué primeras frases repite. *Propone descargar videos ajenos y avatares de IA que fingen ser clientas: no hacerlo.*
+***Nitorelo: tarjeta con la marca y cómo abrirlo dentro del paquete; lista de clientes por correo (con su permiso).***

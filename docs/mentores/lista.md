@@ -442,8 +442,8 @@
 - [x] 0qudhNZT33w · 15 min · 7000 visitas · My Students Generated +€5.7M with Dropshipping | In-Person Event
 - [x] aL9TIR-9a8Y · 19 min · 12000 visitas · TOP 10 países BARATOS para Ganar Dinero con Dropshipping 2026
 - [x] Vj2ldoxJ24E · 16 min · 15000 visitas · How I Started an Online Business from Home with Only €50 (No Experience)
-- [ ] pkaEwjNFrys · 37 min · 24000 visitas · With $40 he has invoiced $3,000,000 with his Dropshipping Brand
-- [ ] mvbu1kfh4fs · 30 min · 25000 visitas · How to Find $1,000/Day Dropshipping Products in 10 Minutes
+- [x] pkaEwjNFrys · 37 min · 24000 visitas · With $40 he has invoiced $3,000,000 with his Dropshipping Brand
+- [x] mvbu1kfh4fs · 30 min · 25000 visitas · How to Find $1,000/Day Dropshipping Products in 10 Minutes
 - [ ] WZeHvcvBwxI · 21 min · 9000 visitas · You're doing Facebook ads but NOT selling... this is the problem
 - [x] 1lYkDwph_tU · 47 min · 194000 visitas · I set up a dropshipping store with $13 and recorded EVERYTHING
 - [ ] yhqYNz6MInQ · 57 min · 15000 visitas · From Giving Up to Billing €14,000: Your Second Chance at Dropshipping
