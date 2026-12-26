@@ -238,3 +238,6 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, orgánico 13 (2 videos: org013)
 **Katy, Costa Rica (1BVMLpjBUJY).** Varios productos; vende mejor los que entiende por experiencia propia; descartó los que no se podían dirigir a un público; grabar mucho de una vez. *Cifras sin comprobar.*
 **Instagram (tqAnxF_c5No).** Un producto por cuenta; nombre de marca sin números; no poner el enlace hasta que los videos empiecen a verse; el mismo video a TikTok, Instagram y Shorts, sin marca de agua; si tras 3-4 días no pasa de 150 visitas, cuenta nueva; si unos tipos de video suben y otros no, repetir los que suben. ***Útil: esa última regla para decidir los pilares.*** *Lo del enlace es su opinión. «Reseñas aunque sean de mentira»: no se hace.*
+
+# Marc Verdú, orgánico 14 (1 video: org014)
+**Miguel, Málaga (nyH9RzO2Ess).** Unos 200.000 € en algo más de un año, con 30-40% de ganancia; primero con creadores a comisión y luego grabando él. Su segundo video propio, de 12 segundos en una toma, llegó a 120.000 vistas. Problemas al crecer: pedidos atrasados con el proveedor, correos sin contestar y reclamos en PayPal (cuenta bloqueada hasta 180 días). ***Útil: contestar al cliente el mismo día; ante un reclamo, reembolsar; no crecer sin tener ordenados los pedidos.*** *Cifras sin comprobar; video promocional.*

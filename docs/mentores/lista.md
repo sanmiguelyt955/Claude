@@ -414,7 +414,7 @@
 - [ ] FASLm7N_PMw · 34 min · 12000 visitas · Went from 2 Orders in 5 Months to $70,000 in 4 Months with Dropshipping
 - [x] tqAnxF_c5No · 16 min · 25000 visitas · How to Organically Dropship with Instagram Reels (Step-by-Step Guide)
 - [ ] aH1e50BIjU8 · 46 min · 17000 visitas · I'm really sorry, but someone had to say it...
-- [ ] nyH9RzO2Ess · 70 min · 11000 visitas · He Made €200,000 Doing Organic Dropshipping
+- [x] nyH9RzO2Ess · 70 min · 11000 visitas · He Made €200,000 Doing Organic Dropshipping
 - [ ] zQjsQ2M9LIM · 41 min · 63000 visitas · I set up this Shopify Dropshipping Store in 40 Minutes
 - [ ] Zp7YaV9pPZQ · 18 min · 33000 visitas · Cómo Saber si un Producto de Dropshipping es Ganador (Paso a Paso)
 - [ ] IQG3dYD0TlM · 59 min · 10000 visitas · From Selling on Wallapop to €43,300 in 3 Months with Organic Dropshipping
