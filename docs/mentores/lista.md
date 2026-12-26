@@ -198,8 +198,8 @@
 - [x] 0ZuT3LQ-Kk4 · 39 min · 11000 visitas · I Used to Quit Everything Halfway Through, and Now I’ve Made Over $21,000 with Dropshipping
 - [x] E5AJDDw8LPg · 18 min · 14000 visitas · 22% of my Dropshipping sales come from here (and almost no one uses it)
 - [x] UjQFJ3JzLkM · 28 min · NA visitas · Esta IA Corrige mi Tienda de Dropshipping por WhatsApp
-- [ ] CmPFFj6LvZw · 39 min · 16000 visitas · He Didn't Know How to Use a Computer and Made $83,000 in 1 Month Dropshipping
-- [ ] 1bt3YI27xyw · 25 min · 22000 visitas · The Strategy to Find $1M+/Month Winning Products in Dropshipping
+- [x] CmPFFj6LvZw · 39 min · 16000 visitas · He Didn't Know How to Use a Computer and Made $83,000 in 1 Month Dropshipping
+- [x] 1bt3YI27xyw · 25 min · 22000 visitas · The Strategy to Find $1M+/Month Winning Products in Dropshipping
 - [ ] 4hZg4YbJFgo · 20 min · 29000 visitas · If I Were Starting from Scratch, This Is How I'd Do Dropshipping with Little Money
 - [ ] qVBllBvpWBw · 32 min · 15000 visitas · They Were Afraid to Sell in the US and Their First Product Made Them +$400,000 with Dropshipping
 - [ ] gqUmu4DsHrA · 17 min · 24000 visitas · TOP 10 WINNING DROPSHIPPING PRODUCTS DECEMBER

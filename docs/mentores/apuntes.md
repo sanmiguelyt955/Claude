@@ -504,3 +504,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, resto 2 (1 video: resto002)
 **Entrevista (0ZuT3LQ-Kk4).** Tener la tienda lista ANTES de publicar (su video subió sin tienda); anotar vistas y segundo donde se van, y cambiar eso en el siguiente. Cifras sin comprobar; es promoción.
+
+# Marc Verdú, resto 3 (2 videos: resto003)
+**Entrevista (CmPFFj6LvZw).** Nunca menos de 3 videos al día. Cifras sin comprobar.
+**Ángulos (1bt3YI27xyw).** El mismo producto vende distinto según a quién le habla y qué dolor toca; buscar tiendas que ya venden la solución a ese dolor. Él cobra comisión por la herramienta (TrendTrack, de pago): *no hace falta para empezar, lo dice él mismo.* ***Para Nitorelo: probar ángulos distintos con el mismo producto (filas, caminatas, desfiles, museo, mercado).***
