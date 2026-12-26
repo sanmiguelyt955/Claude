@@ -523,8 +523,8 @@
 - [x] gCBmX-u-dW0 · 18 min · 39000 visitas · If I Had to Start Dropshipping Today This I Would Look for Products
 - [x] SIduPiM_7BI · 21 min · 16000 visitas · How to Find Winning Dropshipping Products for Latin America
 - [x] svITIHRkmNY · 22 min · 21000 visitas · The Only Apps You Need to Do Shopify Dropshipping in 2026
-- [ ] UFSUPS7Ug98 · 25 min · 8100 visitas · From Working on a Construction Site to Making $20,000 in 1 Year with Dropshipping
-- [ ] Tw1fOaolKp0 · 44 min · 13000 visitas · How to Start Dropshipping with $50 as a Beginner (Real Cases)
+- [x] UFSUPS7Ug98 · 25 min · 8100 visitas · From Working on a Construction Site to Making $20,000 in 1 Year with Dropshipping
+- [x] Tw1fOaolKp0 · 44 min · 13000 visitas · How to Start Dropshipping with $50 as a Beginner (Real Cases)
 - [ ] MwWi51QsjcA · 27 min · 185000 visitas · How to Start Dropshipping in Colombia in 2026 (Without Paying for Advertising)
 - [x] ZOx6BFLkIyw · 24 min · 30000 visitas · What is TikTok Shop and what do you need to get started in 2026?
 - [x] FvOq5hT_3aY · 17 min · 12000 visitas · He made €140,000 in just 4 days with Shopify Dropshipping on Black Friday.

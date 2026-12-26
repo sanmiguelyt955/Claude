@@ -1063,3 +1063,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: comprobar que hay 3-4 proveedores del mismo bastón, por si el elegido falla.***
 **Productos para Latinoamérica (SIduPiM_7BI).** Precio recomendado: máximo 20-25 USD, salvo que resuelva un problema claro (una alumna vendía a 150 en Chile y México). Mejor pequeño y sin líquidos por la aduana.
 ***Nitorelo: aviso serio. 60 USD está muy por encima de ese rango y el bastón mide 86 cm cerrado: más riesgo en aduana. Refuerza empezar por España y hispanos de EE. UU., y dejar Latinoamérica como extra.***
+
+# Marc Verdú, resto 126 (2 videos: resto126)
+**Efrén, alumno de la obra (UFSUPS7Ug98).** Un año, 20-30 productos probados y solo 2-3 vendieron. Unos 20.000 $ facturados, cerca de la mitad de beneficio. Se atascaba un mes con cada producto; mejoró al probar varios. Su paraguas humidificador: 5,8 M de vistas y 250 pedidos (conversión 0,70 %), porque más de la mitad del tráfico fue de Filipinas, Malasia e Indonesia. Lo compraba a 20 y lo vendía a 44. Dos reembolsos en 250 pedidos.
+***Nitorelo: mirar de qué país son las vistas antes de juzgar un video. El idioma español ya filtra parte de ese problema.***
+**Empezar con 50 $ (Tw1fOaolKp0).** Cuatro casos pequeños: 900 €, 240 €, unos 837 $ (México, con Mercado Pago) y 800 $ (Colombia, ventas casi todas de México). *Son facturación, no beneficio, y casos elegidos por él. Recomienda copiar reseñas de Amazon: no hacerlo.*
+***Nitorelo: Mercado Pago funcionó a un vendedor de México; PayPal no tanto. Comprobar qué medios de pago admite la tienda de Sanmi.***
