@@ -915,3 +915,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Anuncios que no venden (WZeHvcvBwxI).** La gente no compra lo que hace el producto, sino cómo se sentirá. Una lista por ángulo: quién, qué le duele, por qué quiere arreglarlo. Personas, fondo, video y tienda con el mismo ángulo. El video de otra marca funciona por su historial de público: copiarlo no trae sus ventas. Llevar a la página del producto. Orden de la primera pantalla: oferta, logo, foto, precio, reseñas, botón, envío y garantía. Lista de comprobación antes de pagar.
 *Aconseja inventar reseñas y urgencia si no existen: no.*
 ***Nitorelo: el hijo no compra un bastón con asiento; compra volver a salir con su papá sin tener que cortar el paseo.***
+
+# Marc Verdú, resto 101 (1 video: resto101)
+**Alumno Juan Manuel, colombiano en España, ~14.000 € (yhqYNz6MInQ).** Lo dejó un año; al volver en serio, seis productos sin apenas vender y el séptimo sí. **Un video de más de 20 M de vistas no vendió nada porque la tienda no tenía tarifa de envío para Estados Unidos**; con un video posterior de 2 M hizo 2.500 €. Otro producto se agotó en China con 80 pedidos sin enviar. Vendió el PDF de un libro ajeno y la editorial se lo hizo cerrar: no copiar. Sus videos en español vendían sobre todo a hispanos de EE. UU.
+*Cambió el producto agotado por otro llamándolo «premium»: a nosotros nos toca avisar y ofrecer devolución.*
+***Nitorelo, URGENTE: confirmar en Shopify tarifa de envío para México, España y EE. UU. con una compra de prueba hasta la pantalla de pago.***
