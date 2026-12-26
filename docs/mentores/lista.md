@@ -553,8 +553,8 @@
 - [x] zGHvNE6TEqc · 11 min · 13000 visitas · €27,120 in Just 3 Months of Dropshipping | Interview with Aleix
 - [x] Q4iJUqxpF9I · 20 min · 13000 visitas · Consejos de 6 Alumnos que Facturan €1.2M para Empezar Dropshipping Orgánico
 - [x] ts_sK7-zyts · 12 min · 17000 visitas · TOP 5 WINNING PRODUCTS DROPSHIPPING OCTOBER
-- [ ] KKFMCaYSsUg · 23 min · 58000 visitas · The Ultimate Guide to Starting Dropshipping in 2026
-- [ ] Xs0hwLWLaTI · 29 min · 24000 visitas · Cómo Hacer Dropshipping y Pasar de 0$ a 1000$ al Mes
+- [x] KKFMCaYSsUg · 23 min · 58000 visitas · The Ultimate Guide to Starting Dropshipping in 2026
+- [x] Xs0hwLWLaTI · 29 min · 24000 visitas · Cómo Hacer Dropshipping y Pasar de 0$ a 1000$ al Mes
 - [ ] zFwH1iNS-Yg · 23 min · 9700 visitas · Answering Frequently Asked Questions About Dropshipping 2024
 - [x] rkATIXa7edc · 16 min · 46000 visitas · The Strategy to Make ALL Your Dropshipping Products Go Viral on TikTok
 - [ ] Y1DmxT1KKJs · 18 min · 7900 visitas · Encuentro al Mejor Proveedor con Envíos Rápidos y 4 Millones de € en Stock

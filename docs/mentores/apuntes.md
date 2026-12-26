@@ -1107,3 +1107,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Aleix, alumno (zGHvNE6TEqc).** Segundo producto, 25.000 € en 3 meses (50-55 % de beneficio según él), peluche que respira a 24,95 con costo 11; TikTok/Instagram desde España y 40 % de las ventas en EE. UU.; 1.080 pedidos y 20-30 con problemas; 3-4 horas al día.
 **Productos de octubre (ts_sK7-zyts).** Lista vieja. Idea: una variante nueva de algo que ya vendió tiene más probabilidad.
 ***Nitorelo: contar 3-4 horas diarias cuando haya pedidos (videos y correos) y preparar respuestas guardadas para plazo, devolución y medidas.***
+
+# Marc Verdú, resto 134 (2 videos: resto134)
+**Guía para empezar (KKFMCaYSsUg).** *Incluye colaboración pagada con Zendrop.* Orden: producto, proveedor, muestra, cuentas calentadas (2 días TikTok y YouTube, 5 Instagram), web, 3 videos al día copiando la estructura de virales. Corregir por tramos de vistas; no fiarse de la retención de TikTok (*es su opinión, sin comprobar*).
+**De 0 a 1.000 al mes (Xs0hwLWLaTI).** La habilidad clave es grabar. Pensar en quién ve el video además de en quién compra; mirar las palabras y etiquetas de los virales del mismo producto; en la web hablar del cliente, no del producto. Según él, por cada millón de vistas: Latinoamérica unos 200 de beneficio, España 500-700, EE. UU. mucho más. *Cifras suyas y aproximadas.*
+***Nitorelo: con esos números, 1.000 al mes pediría 2 millones de vistas en España o 5 millones en Latinoamérica. Sirve para no esperar dinero de un video de 5.000.***
