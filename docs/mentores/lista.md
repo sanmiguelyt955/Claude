@@ -662,11 +662,11 @@
 - [x] FSJsfjR_7BQ · 7 min · 15000 visitas · Free Hack for Your Customers to Track Their Orders in Your Shopify Store
 - [x] JFRQO2Sakq0 · 16 min · 13000 visitas · Resolving Questions About How I Made $21,000 with My Dropshipping Store in the US
 - [x] RImTObF8EPI · 54 min · 105000 visitas · He Hecho en 1 Semana 21.000$ con Dropshipping en Estados Unidos
-- [ ] vfi4rSSwDQA · 19 min · 21000 visitas · I also had these doubts when I decided to start with dropshipping.
-- [ ] B9RhEGMnT-o · 15 min · 12000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS DECEMBER
-- [ ] qBQjnm106W4 · 18 min · 5300 visitas · The Truth About Entrepreneurship That No One Tells You: Is It Worth It?
+- [x] vfi4rSSwDQA · 19 min · 21000 visitas · I also had these doubts when I decided to start with dropshipping.
+- [x] B9RhEGMnT-o · 15 min · 12000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS DECEMBER
+- [x] qBQjnm106W4 · 18 min · 5300 visitas · The Truth About Entrepreneurship That No One Tells You: Is It Worth It?
 - [x] rd1IsyUskYM · 9 min · 8700 visitas · $66,200 Selling a Calendar with Organic Dropshipping
-- [ ] xm8FyurvI6U · 16 min · 11000 visitas · Cómo Buscar PRODUCTOS GANADORES por CJ Dropshipping 2024
+- [x] xm8FyurvI6U · 16 min · 11000 visitas · Cómo Buscar PRODUCTOS GANADORES por CJ Dropshipping 2024
 - [x] iUs4TbXXagU · 14 min · 52000 visitas · How to Create Viral Videos on TikTok to Sell with Organic Dropshipping
 - [x] gBAiniC7Jzs · 12 min · 7500 visitas · TikTok Shop va a Acabar con el Dropshipping | Preguntas y Respuestas
 - [ ] I6AwFVP-PxE · 15 min · 29000 visitas · How to Find WINNING PRODUCTS on AliExpress 2024

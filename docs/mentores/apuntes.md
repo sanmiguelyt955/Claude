@@ -1244,3 +1244,10 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Por qué llaman estafa al dropshipping (57i2uLBodYg).** Crítica a canales que viven de códigos de afiliado; dice que una prueba gratis de AutoDS cobró 250 a espectadores (sin comprobar).
 **Reto de 21.000 en 1 semana, EE. UU. (RImTObF8EPI).** Consola retro en fin de semana de Black Friday: 30.000 visitas a la web, 443 pedidos, un video de 2,2 millones; dice 9.700 de beneficio antes de impuestos (cifras suyas). TikTok dejó de enseñar y borró videos casi iguales; abrió cuenta nueva y regrabó, sin resubir. Un video viral llega a otros países (Filipinas): revisar tráfico y envíos. PayPal dio problemas con dropshipping en volumen. Web simple, infografías, sin ventanas emergentes.
 ***Nitorelo: no hacer videos casi idénticos (cambiar lugar, ropa y orden); con ventas, vigilar retenciones de PayPal. No copiar su gancho de «te damos un regalo si...» porque él mismo dice que no daba nada.***
+
+# Marc Verdú, resto 160 (4 videos: resto160)
+**Dudas antes de empezar (vfi4rSSwDQA).** Envíos de 15-20 días desde China se venden si la tienda parece marca; pedir una unidad antes; atender bien evita bloqueos de la pasarela; PayPal retiene con dropshipping. Dice que no preocuparse por impuestos hasta ganar (sin comprobar; no seguirlo, consultar a un asesor).
+**Productos de diciembre (B9RhEGMnT-o).** Lista vieja. Mismo método: proveedor 93-94 % o más, revisar la fecha real de envío (no solo la negrita), máximo 4 variantes.
+**Emprender (qBQjnm106W4).** Motivación: tarda meses o años.
+**CJ Dropshipping (xm8FyurvI6U).** Más de 4.000-5.000 tiendas que ya lo listan = posible saturación; los plazos de CJ son días hábiles (7-15) más 1-3 de preparación.
+***Nitorelo: publicar el plazo en días hábiles y contando la preparación.***
