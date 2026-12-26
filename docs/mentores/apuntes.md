@@ -457,3 +457,9 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, tiendas 18 (1 video: tda018)
 **Tienda paso a paso (wp1_QeJgTEY).** Título que dice el beneficio; infografías y título que hablan de quien compra; texto centrado y corto; fondo blanco y color de marca solo en barra, botones y pie; carrito lateral; logo y color también en la pantalla de pago; contacto solo por correo y teléfono de envío obligatorio; activar mercados y tarifas y probar la compra con dirección de cada país; banner de cookies; quitar "impuestos incluidos" y "tecnología de Shopify" (decidir según la ley de cada país). ***Para Nitorelo: coincide con la lista pendiente; la prueba de compra por país es lo más urgente.*** *No copiar: fotos ajenas, ocultar plazos con trucos, camión para disimular el origen.*
+
+# Marc Verdú, tiendas 19 (4 videos: tda019)
+**Por qué fracasan las tiendas (7VpfIZ0LJaE).** Mala elección de producto (incluye vender en orgánico algo para gente mayor), contenido poco cuidado, web descuidada, sin prueba social y falta de autocrítica. ***Para Nitorelo: repite el riesgo de público mayor en orgánico; medir por red antes de concluir.***
+**Cerrar tienda (SADanJ_LiV0).** Quitar dominio y apps de pago antes; entregar lo pendiente.
+**Legal (sTYqfMuyFO0).** Contacto visible, privacidad, términos, reembolsos y aviso de cookies. *Cuidado: dice que el aviso legal no es obligatorio; en España la ley de comercio electrónico (LSSI) sí pide identificar al vendedor. Dejarlo puesto.*
+**Por qué compran en la tienda y no en AliExpress (eYLA5CkVW9c).** Página que responde dudas sin hacer pensar; convierte entre 1 y 5 de cada 100 visitas (cifra del vendedor). ***Para Nitorelo: esperar del orden de 1-3 compras por cada 100 visitas y no juzgar antes de tener visitas suficientes.***
