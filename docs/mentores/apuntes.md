@@ -539,3 +539,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, resto 11 (2 videos: resto011)
 **Entrevista a hermanos (ywD_808Bi4o).** Anuncios pagados, de contrarreembolso a pago por adelantado; con producto de catálogo público suben coste y devoluciones; lo que les diferenció fue grabar creativos propios. Cifras sin comprobar.
 **Carritos abandonados (hP8iGHn9dVg).** Recomienda una app de correo (suena a "Mailify/MailPie", nombre sin comprobar) que recupera carritos y deja borradores de atención al cliente; secuencia de 3 correos con descuento creciente (10, 15, 20 %). *Para Nitorelo: basta probar primero el correo de carrito abandonado de Shopify (sin comprobar) y solo a quien aceptó recibir correos; nada de "se están acabando" si no es verdad.*
+
+# Marc Verdú, resto 12 (2 videos: resto012)
+**Entrevista a Joel (WEPjmGkt_Fs).** Trabaja de 8 a 5 y hace orgánico con videos de IA; atribuye el salto a la constancia y a validar más rápido sin pedir el producto. Cifras sin comprobar.
+**Agente que busca productos (tIApr3ooLEs).** Conectar un agente de IA a Instagram y WhatsApp (usando VPN porque solo está disponible en EE. UU.) para recibir productos virales; regalo atado a registrarse en Shopify por su enlace. *No copiar: saltarse la restricción de país y dar acceso a la cuenta pone en riesgo la cuenta de Nitorelo.*
