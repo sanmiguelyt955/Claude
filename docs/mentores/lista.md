@@ -593,12 +593,12 @@
 - [x] TONAmd-NLIQ · 11 min · 11000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING JUNIO
 - [x] XHt07xcMqh4 · 18 min · 4000 visitas · The Law of Attraction is a Sham #24 Speaking Badly and Quickly The Podcast
 - [x] 3UApFtw1XoE · 10 min · 7900 visitas · Beware of the New Scam | How to Manage High-Risk Orders in Shopify Dropshipping
-- [ ] K5PJlXveiCY · 17 min · 10000 visitas · El DROPSHIPPING Está Muerto
-- [ ] RGt9SZewlm0 · 16 min · 4400 visitas · Stop Over-Informing Yourself, It's Killing You I #23 Speaking Badly and Soon The Podcast
+- [x] K5PJlXveiCY · 17 min · 10000 visitas · El DROPSHIPPING Está Muerto
+- [x] RGt9SZewlm0 · 16 min · 4400 visitas · Stop Over-Informing Yourself, It's Killing You I #23 Speaking Badly and Soon The Podcast
 - [x] OdvHWrI2Jk8 · 16 min · 21000 visitas · How to Get More Views on Your Organic Dropshipping Videos (Very Easy)
 - [x] efNoHA8604w · 34 min · 61000 visitas · The Ultimate Guide to Creating Viral Videos with Organic Dropshipping
-- [ ] EkBJjplPuRw · 17 min · 4400 visitas · Your Expectations Have You Very Confused | #22 Hablando Mal y Pronto The Podcast
-- [ ] m3PvX0vrStE · 11 min · 12000 visitas · Don't Do Dropshipping With AliExpress Without Knowing This
+- [x] EkBJjplPuRw · 17 min · 4400 visitas · Your Expectations Have You Very Confused | #22 Hablando Mal y Pronto The Podcast
+- [x] m3PvX0vrStE · 11 min · 12000 visitas · Don't Do Dropshipping With AliExpress Without Knowing This
 - [ ] sxf2HW2Wtmw · 19 min · 17000 visitas · I Dropship for 2 Weeks and It Goes Wrong
 - [ ] AyF84bCVweU · 27 min · 6700 visitas · You're Going to Fail Because You're an Idiot I #21 Speaking Badly and Soon The Podcast
 - [ ] DH0AIWLDM6E · 28 min · 21000 visitas · The Essential Apps to Succeed with Dropshipping

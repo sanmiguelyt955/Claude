@@ -1171,3 +1171,10 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Productos de junio (TONAmd-NLIQ).** Lista vieja; incluye artículos de fumar: *no*.
 **Ley de atracción (XHt07xcMqh4).** Motivación; sin datos aplicables.
 ***Nitorelo: la tienda ya está suficiente; el tiempo va ahora a los videos y a mirar sus números.***
+
+# Marc Verdú, resto 146 (4 videos: resto146)
+**El dropshipping no está muerto (K5PJlXveiCY).** Muestra tiendas que venden con envíos de 10-25 días avisados en la política; cómo comprobar: leer la política de envío y mirar anuncios. Cifras suyas, con fines de venta.
+**Sobreinformación (RGt9SZewlm0).** Elegir un solo modelo, aprenderlo y aplicar 3-4 meses.
+**Expectativas (EkBJjplPuRw, en inglés).** Pedir varios productos para no depender de uno; copiar videos virales en CapCut y analizar el patrón.
+**AliExpress (m3PvX0vrStE, en inglés).** «Choice» ya envía en bolsa gris (dice que sí se puede comprar); el tope de una unidad es solo del descuento de bienvenida; proveedor 93-98 % y producto 4,5 o más; leer las reseñas malas.
+***Nitorelo: en la nota de «evitar Choice», su versión nueva es que ya sirve (bolsa sin marca de AliExpress): confirmarlo con la muestra. Leer las reseñas de 1-3 estrellas del bastón.***
