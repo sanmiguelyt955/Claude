@@ -533,9 +533,9 @@
 - [x] yyHlSV0t3Ks · 31 min · 23000 visitas · How to Add Order Tracking to Your Shopify Dropshipping Store | Step by Step
 - [ ] C_u1zjbTlKE · 62 min · 14000 visitas · Everything You Need to Know About Dropshipping Taxes | A Talk with Tax Advisors
 - [ ] 0xh3NHp9N8Y · 33 min · 48000 visitas · How to Do Dropshipping with Zendrop (Complete Guide)
-- [ ] i7rt2MeGYSk · 22 min · 9300 visitas · Sell More Using Pricing Psychology for Your Dropshipping Store
+- [x] i7rt2MeGYSk · 22 min · 9300 visitas · Sell More Using Pricing Psychology for Your Dropshipping Store
 - [x] JWC4tpffrdw · 19 min · 65000 visitas · Cómo Analizar y Viralizar Vídeos en TikTok con mi Estrategia de las Fases
-- [ ] _Y4c2atQ4I0 · 21 min · 14000 visitas · How to Make More Money with Shopify Using Affiliate Marketing
+- [x] _Y4c2atQ4I0 · 21 min · 14000 visitas · How to Make More Money with Shopify Using Affiliate Marketing
 - [x] KqE0Cskz_xc · 17 min · 21000 visitas · €709,000 Selling 1 Single Product with Organic Dropshipping | Interview with the Makoly Brothers
 - [x] Fn5qCw5njT4 · 23 min · 11000 visitas · Visito El Origen de los Productos de AliExpress y el Dropshipping | Ep.3 Yiwu
 - [ ] b31f7bMzCSs · 14 min · 20000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS NOVEMBER
