@@ -752,16 +752,16 @@
 - [ ] D2sJqKlsbYo · 18 min · 15000 visitas · ERRORES por los que NO GANAS DINERO con DROPSHIPPING
 - [x] PybFPCeJud0 · 16 min · 10000 visitas · Tips for making TikToks go viral and making money with dropshipping
 - [ ] NSPrA4q0tp0 · 12 min · 3300 visitas · WINNING Products to Achieve SUCCESS with DROPSHIPPING
-- [ ] 8jZNmwzfW8I · 24 min · 11000 visitas · 6 VERY EASY Ways to Make Money with TIKTOK (Dropshipping, Amazon, Affiliates)
+- [x] 8jZNmwzfW8I · 24 min · 11000 visitas · 6 VERY EASY Ways to Make Money with TIKTOK (Dropshipping, Amazon, Affiliates)
 - [ ] Wn9WGueB7_Y · 21 min · 10000 visitas · A Day in My Life I Earned €547 in 24 Hours with Dropshipping
 - [ ] ZzE851PUKiE · 13 min · 2800 visitas · 5 Products to Earn a Lot of Money with Dropshipping
-- [ ] RC6TEIV6S9s · 19 min · 7200 visitas · Get Rich with Dropshipping by Taking Advantage of TikTok's Algorithm
+- [x] RC6TEIV6S9s · 19 min · 7200 visitas · Get Rich with Dropshipping by Taking Advantage of TikTok's Algorithm
 - [ ] pekeNtQg_2I · 11 min · 4300 visitas · How to Become a Millionaire with Dropshipping? | Q&A
 - [ ] E5IBNCJWLwQ · 14 min · 2700 visitas · ⭐Top 5 Productos Dropshipping 2023 para Marzo #2
 - [ ] vxmZ2lFeKaM · 27 min · 18000 visitas · Analizando Tiendas de Dropshipping en Español
 - [ ] UTbYt7RaeH0 · 16 min · 103000 visitas · How to Use Aliexpress for Dropshipping in 2025
 - [ ] qN_xwsaYV_o · 13 min · 3000 visitas · ⭐TOP 5 DROPSHIPPING PRODUCTS FOR MARCH 2023
-- [ ] 41rKTyATURE · 22 min · 14000 visitas · Ayudando a Seguidores a Viralizar y Vender con Dropshipping #1
+- [x] 41rKTyATURE · 22 min · 14000 visitas · Ayudando a Seguidores a Viralizar y Vender con Dropshipping #1
 - [ ] xndsMiCyylQ · 31 min · 175000 visitas · The EASIEST Way to Start DROPSHIPPING in 2026 (Step-by-Step)
 - [ ] oZwv3Mv8saI · 10 min · 4400 visitas · ⭐TOP 5 DROPSHIPPING PRODUCTS FOR FEBRUARY 2023
 - [ ] EhlcYSM2KiY · 20 min · 58000 visitas · Pruebo si el DROPSHIPPING con 0€ es POSIBLE...
