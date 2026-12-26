@@ -1189,3 +1189,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Críticas (5p4u_16dEWU).** Motivación; sin datos aplicables.
 **Productos de mayo (7vmzYVei33c).** Lista vieja. Un mismo producto cambia según el enfoque.
 ***Nitorelo: antes del primer pedido, página de seguimiento y moneda local; oferta de segundo bastón (mamá y papá) solo cuando ya haya ventas. Precios de apps sin comprobar.***
+
+# Marc Verdú, resto 149 (3 videos: resto149)
+**Sobrepensar (XDrywJEMpjY)** y **compararse (u7OVgHthSlU).** Motivación: 2-3 días para decidir, pesar peor, medio y mejor caso; compararse solo con uno mismo.
+**Cuánto tardarás en vender (ft5sIkXpwn8).** Visitas virales por motivo equivocado no venden; página con oferta creíble, beneficios antes que características, infografías y reseñas; configurar mercados, moneda y envíos para los países de donde llega el tráfico (mirarlo en Informes de Shopify).
+***Nitorelo: revisar en Shopify de qué país son las visitas y que haya envío activado para todos ellos. Coincide con la tarea urgente de las tarifas. Las reseñas solo reales, de compradores.***

@@ -606,11 +606,11 @@
 - [x] 5p4u_16dEWU · 18 min · 3800 visitas · How to Stop Criticism from Affecting You? #20 Speaking Badly and Quickly: The Podcast
 - [x] hzGH9ZgyPHw · 13 min · 81000 visitas · How to Sell to Any Country in the World with Shopify Step-by-Step
 - [x] 7vmzYVei33c · 9 min · 11000 visitas · TOP 5 WINNING PRODUCTS FROM MAY'S DROPSHIPPING
-- [ ] XDrywJEMpjY · 22 min · 5600 visitas · Stop Overthinking and Wake Up I #19 Speaking Badly and Quickly The Podcast
+- [x] XDrywJEMpjY · 22 min · 5600 visitas · Stop Overthinking and Wake Up I #19 Speaking Badly and Quickly The Podcast
 - [x] dnMxBkkOtec · 32 min · 23000 visitas · $44,000 Selling a Handheld Console with Organic Dropshipping
 - [x] GhuXXRSFGCo · 29 min · 27000 visitas · I'm looking for dropshipping products on TikTok and this happens... (Very easy)
-- [ ] u7OVgHthSlU · 17 min · 4200 visitas · What the Fuck Are You Doing Comparing Yourself? #18 Speaking Badly and Soon The Podcast
-- [ ] ft5sIkXpwn8 · 11 min · 13000 visitas · Cuánto Tardaré en Ganar Dinero con Dropshipping?
+- [x] u7OVgHthSlU · 17 min · 4200 visitas · What the Fuck Are You Doing Comparing Yourself? #18 Speaking Badly and Soon The Podcast
+- [x] ft5sIkXpwn8 · 11 min · 13000 visitas · Cuánto Tardaré en Ganar Dinero con Dropshipping?
 - [ ] HDPUgKoLqFM · 18 min · 4500 visitas · To Be Successful, You Must Be a Problem Solver | #17 Hablando Mal y Pronto The Podcast
 - [x] nMPyvLnhla8 · 28 min · 84000 visitas · How to Structure a Shopify Dropshipping Store in 2026
 - [ ] CeOXj1txWfY · 16 min · 21000 visitas · How to Find €50K/Month Products for Dropshipping in 25 Minutes (Step by Step)
