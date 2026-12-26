@@ -148,11 +148,11 @@
 - [x] -_uccVgC564 · 29 min · 69000 visitas · HOW I create AI videos for DROPSHIPPING for under $1 (no HIGGSFIELD)
 - [x] eEiifc2p6U8 · 47 min · 4000 visitas · How this guy went from zero organic sales to over $250k in dropshipping with ADS
 - [x] TRCqYuYmLU4 · 17 min · 2000 visitas · Your ENVIRONMENT decides whether you SUCCEED in DROPSHIPPING
-- [ ] u4algYfDl-Q · 21 min · 6500 visitas · How I find WINNING CREATIVES for my DROPSHIPPING stores
-- [ ] gjNFoxKNzK4 · 17 min · 5400 visitas · TOP 5 Winning Dropshipping Products for August
-- [ ] UjBlRCyJVqw · 18 min · 2300 visitas · It’s not SPENDING, it’s INVESTING (Mindset for DROPSHIPPING) #2
-- [ ] Xd6u7m_E3g8 · 25 min · 6400 visitas · How to Make Money with AI Dropshipping in 2026 (FREE Course)
-- [ ] CYEvTn_ctJ8 · 30 min · 2600 visitas · Meet the GUY making $100,000 with a 9-to-5 JOB
+- [x] u4algYfDl-Q · 21 min · 6500 visitas · How I find WINNING CREATIVES for my DROPSHIPPING stores
+- [x] gjNFoxKNzK4 · 17 min · 5400 visitas · TOP 5 Winning Dropshipping Products for August
+- [x] UjBlRCyJVqw · 18 min · 2300 visitas · It’s not SPENDING, it’s INVESTING (Mindset for DROPSHIPPING) #2
+- [x] Xd6u7m_E3g8 · 25 min · 6400 visitas · How to Make Money with AI Dropshipping in 2026 (FREE Course)
+- [x] CYEvTn_ctJ8 · 30 min · 2600 visitas · Meet the GUY making $100,000 with a 9-to-5 JOB
 - [ ] fFeplVFRpLk · 21 min · 4400 visitas · Without THIS MINDSET you will never make it in DROPSHIPPING (even if you work hard) #1
 - [ ] GXaaLdBC-9k · 66 min · 11000 visitas · I Tried Dropshipping for 48 Hours and This Happened...
 - [ ] 89yrY-OwpEw · 25 min · 3000 visitas · If you do DROPSHIPPING, do THIS with your shipments or they will shut down your account
