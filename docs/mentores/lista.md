@@ -193,7 +193,7 @@
 ## Marc Verdú: 583
 - [ ] 4fHTr5H9vcc · 19 min · 15000 visitas · How to Get Dropshipping Products That NOBODY Else Has
 - [ ] HIfkzXoKq-Q · 34 min · 9200 visitas · He Wanted More Out of Life and Now He Sells with Dropshipping and AI
-- [ ] rjk7PPpYR2I · 25 min · NA visitas · How to Create a Dropshipping Store in 15 Min with Claude in 2027
+- [x] rjk7PPpYR2I · 25 min · NA visitas · How to Create a Dropshipping Store in 15 Min with Claude in 2027
 - [x] uBoBcAwlClI · 23 min · 27000 visitas · How to Make Viral Videos That SELL in Organic Dropshipping
 - [ ] 0ZuT3LQ-Kk4 · 39 min · 11000 visitas · I Used to Quit Everything Halfway Through, and Now I’ve Made Over $21,000 with Dropshipping
 - [x] E5AJDDw8LPg · 18 min · 14000 visitas · 22% of my Dropshipping sales come from here (and almost no one uses it)
@@ -206,7 +206,7 @@
 - [ ] lTx5FhALZP4 · 25 min · 43000 visitas · How I Would Build My Dropshipping Business With AI Today If I Were a Beginner
 - [x] U80YcfQCXF4 · 35 min · 23000 visitas · He Made $124,000 in 6 Days With Organic AI Dropshipping
 - [x] wtnfnbBKCwA · 22 min · 28000 visitas · The strategy for posting organic dropshipping videos has changed...
-- [ ] 40S8BLxvXlQ · 23 min · 21000 visitas · Why single-product Shopify stores sell more in dropshipping
+- [x] 40S8BLxvXlQ · 23 min · 21000 visitas · Why single-product Shopify stores sell more in dropshipping
 - [ ] 23958dGMpyo · 36 min · 21000 visitas · He Made $85,000 in 1 Month Recording Nothing, All with AI Dropshipping
 - [ ] ROHrgG_qKJM · 33 min · 201000 visitas · Picking Up My New Lamborghini Huracán STO (My Reaction)
 - [ ] igju-ogRUXk · 16 min · 55000 visitas · How to Make AI Videos on a Budget for Dropshipping

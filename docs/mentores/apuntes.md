@@ -389,3 +389,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, correcciones de tienda 4 (1 video: fix004)
 **Tiendas en español (vxmZ2lFeKaM).** Lo nuevo: quitar "Tecnología de Shopify" del pie (editar idiomas); en el pago, teléfono obligatorio (el proveedor lo pide) y correo como contacto; envío incluido en el precio en vez de cobrarlo aparte; no repetir avisos de envío ni de oferta. ***Útil y pendiente de comprobar en Nitorelo: teléfono obligatorio en el pago y el pie sin "Tecnología de Shopify".***
 *Con esto quedan vistos los videos de correcciones de tienda de Marc.*
+
+# Marc Verdú, tiendas 1 (2 videos: tda001)
+**Tienda con Claude (rjk7PPpYR2I, con Javi).** Claude conectado a Shopify y APIMART arma la tienda desde el enlace del proveedor; dan la plantilla y la skill a cambio de registrarse con su enlace. En el video dicen un código de 10 % en recargas de APIMART: MarkVerdu1112. ***Ya trabajamos así. El código está sin comprobar: probarlo en la próxima recarga, sin poner más dinero solo por el descuento.***
+**Una tienda, un producto (40S8BLxvXlQ).** Cita estudios (dilución de beneficios, el especialista parece mejor, demasiadas opciones frenan); máximo 3 ofertas, pocos colores y variantes; productos extra solo del mismo problema y después de vender. ***Útil: en el texto de Nitorelo, pocos beneficios fuertes (asiento que se lleva encima) en vez de una lista larga.*** *No comprobé los estudios.*
