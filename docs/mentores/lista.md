@@ -459,7 +459,7 @@
 - [x] AJtpQepI5co · 21 min · 15000 visitas · TikTok Not Showing Your Videos, and They're Good? (Here's the Problem)
 - [x] 26rgK0qY13U · 23 min · 16000 visitas · Ganó $8,000 en Perú con Dropshipping Orgánico
 - [x] MmZLS-rPOKA · 19 min · 16000 visitas · TikTok Shop, Amazon, Tariffs... Is Dropshipping Over?
-- [ ] 5uLpjb5kpDs · 46 min · 84000 visitas · I Make $900,000 in 1 Month with Dropshipping and I Teach You EVERYTHING
+- [x] 5uLpjb5kpDs · 46 min · 84000 visitas · I Make $900,000 in 1 Month with Dropshipping and I Teach You EVERYTHING
 - [ ] qpz3RS2_qw0 · 37 min · 9200 visitas · With $50 investment he made $30,000 with dropshipping in Canada
 - [ ] WhFhwk-Gk4s · 16 min · 32000 visitas · La Guía Definitiva para Empezar Dropshipping Digital 2026
 - [ ] kkzb8U3yNrE · 30 min · 22000 visitas · A VERY REAL Day in the Life of a Dropshipper

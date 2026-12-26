@@ -940,3 +940,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Cinco productos de mayo (g8m3t3targ8).** Sin nada para nosotros. *Usa marcas de coches ajenas.*
 **Alumno Luis Samir, desde Perú, ~8.000 USD (26rgK0qY13U).** Videos en español publicados en Latinoamérica; cerca de la mitad de las ventas fueron de latinos en EE. UU. Mercado Pago y PayPal. Contesta los correos el mismo día o al siguiente: una sola devolución. Más de 10 productos probados.
 ***Nitorelo: tercer alumno que vende a hispanos de EE. UU. con videos en español; refuerza ese país como prioridad.***
+
+# Marc Verdú, resto 105 (1 video: resto105)
+**~900.000 USD en un mes con publicidad (5uLpjb5kpDs).** Gastó 462.000 en anuncios; beneficio declarado 22-23 %. Lo atribuye a los videos: estilo orgánico, grabados por ellos, con llamada a la acción al final. Método: 20 videos → 4 funcionan → repetir esos 4 con mejoras. Un solo video dio medio millón cambiándole solo el final. 2,8 % de devoluciones. Sin experiencia ni caja, publicidad con pago anticipado = perder dinero: primero orgánico. Tuvo que dejarlo al caducar la licencia del producto.
+*No copiar: vender «1.000 o 30.000 juegos» cuando todos traen lo mismo, regalos que ya venían incluidos, contador falso, cobrar una protección de envío que no existe.*
+***Nitorelo: mismo camino que ya llevamos (videos que parecen familiares). Cuando uno funcione, versiones que cambien solo el cierre. Publicidad, más adelante y con dinero ganado.***
