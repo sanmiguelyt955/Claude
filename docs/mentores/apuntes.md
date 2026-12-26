@@ -1036,3 +1036,11 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: tercer apoyo a Instagram. Con 60 USD, unos 170 pedidos dan la misma venta que sus 864. Regla de calidad: si al revisar pienso «más o menos», no se entrega.***
 **Trabajos desde casa (egZ1bHuJL9o).** Grabar videos para otros, buscar productos, atender correos, correo comercial, infografías. *Uno de sus trucos es hacer pedidos falsos para conseguir el contacto de una tienda: no copiar.*
 ***Plan B para Sanmi: ya sabe hacer videos con IA; podría ofrecerlos a otras tiendas si necesita capital. Solo como idea, sin distraerse ahora.***
+
+# Marc Verdú, resto 122 (3 videos: resto122)
+**El dropshipping ya no es fácil (HykBFLAzqjg).** Sus videos malos de hace tres años ganaban porque no había competencia; hoy no pasarían de 80 vistas. Ahora hacen falta fondos cuidados, salir a la calle, contenido casero de verdad y marca de un solo producto. Mejor 6 productos en tres meses que uno.
+***Nitorelo: nuestros lugares variados (parada, fila, paseo) van en esa línea.***
+**Alumno David, 19 años, 38.000 en total (e2yqDIRRLhY).** Perdió dinero con anuncios y ganó en orgánico al quinto producto. Vio el producto triunfar en inglés, con comentarios de «lo quiero», y lo grabó en español. Una tienda se cerró por vender una marca. ~600 pedidos, unas 10 devoluciones. Consejo: pensar el video antes de grabarlo.
+***Nitorelo: buscar en inglés videos virales de bastón-asiento y leer si preguntan dónde se compra; copiar la estructura en español.***
+**Ansiedad y éxito (UGSYFQ2WeX0).** El éxito de hoy es el siguiente paso: la primera venta, no los 10.000 al mes. No compararse.
+***Para Sanmi: meta actual, la primera venta de Nitorelo. Nada más.***
