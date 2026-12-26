@@ -652,3 +652,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 40 (2 videos: resto040)
 **Entrevista a Paula (QbOCLdRuW5o).** Producto digital; subir de 9,99 a 25 € mejoró; el video vende más que el carrusel. Cifras sin comprobar.
 **Guía para principiantes 2026 (-5U7E20GXL8).** Primero videos, tienda al llegar a 5.000-7.000 visitas; 1 a 3 al día en cuenta nueva solo del producto; escoger productos que se entiendan (cita «cuidar personas mayores»); dominio fácil; muestra para grabar; margen que dice: orgánico 50-60 % frente a ~20 % con anuncios. Sugiere copiar reseñas del proveedor o de Amazon: ***no, es engañar al comprador.***
+
+# Marc Verdú, resto 41 (3 videos: resto041)
+**Cuánto se gana (FSy2VOJQWNA).** Lo normal es no ganar los primeros meses. Cifras de alumnos sin comprobar.
+**Entrevista a Philip, 20 años (GypyQwLVnfs).** ~156.000 $ según él, casi todo con un robot; vende sobre todo en México; un video viral en Facebook convirtió bien; vender sin proveedor lo obligó a reembolsar todo (~7.000 $). ***Confirmar proveedor y plazo antes de publicar.***
+**Productos ganadores (8LligxNYoa0).** Entender el producto y saber grabarlo; no esperar al «perfecto»: probar; un producto ya visto aún vende a gente nueva si el contenido es distinto.
