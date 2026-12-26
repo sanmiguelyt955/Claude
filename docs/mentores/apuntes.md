@@ -1276,3 +1276,10 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **3 pilares para no fracasar (DcBEpTRA_Y0).** Prioridad: producto, luego videos, luego web; la portada de la tienda casi no se visita; sin prisas.
 **Productos de septiembre y análisis (TcFWJTeVWzQ, Jys0TomaKP4).** Video de problema y solución de 6 s; la descripción ataca el dolor; una tienda de un producto puede crecer con otro del mismo nicho.
 **Su historia (ytPgNc9HCSo).** Motivación; meses sin resultados.
+
+# Marc Verdú, resto 166 (5 videos: resto166)
+**24 horas y agosto (vXG1qwXa99s, H31jDj4KISo).** Grabar en la calle da mejor luz e interacción. Si hay muchas visitas y casi nadie sigue la cuenta, viralizó el texto y no el producto. Sube el mismo video (sin marca de agua) a Instagram.
+**Piscina de hielo (FDf4Aa_cV4k).** Producto corriente, personas distintas en cada video; publicidad solo después de validar en orgánico.
+**Empieza ya (Ej-cVlWocwQ).** Envíos de 10-20 días se venden si se avisan. Sobre impuestos, mismo consejo sin comprobar.
+**Orgánico sin publicidad (mY74TW6M2DI).** Probó un producto y lo dejó en unos días: con 45.000-50.000 visitas tuvo 20 seguidores y dice que debía tener 150-200.
+***Nitorelo: anotar seguidores ganados por cada video en la hoja; es su señal de que el producto interesa (cifra suya, sin comprobar).***
