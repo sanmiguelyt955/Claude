@@ -545,7 +545,7 @@
 - [ ] xKItdvG6oDo · 14 min · 18000 visitas · $136,000 Selling with Dropshipping at 19 Years Old | Interview with Mactar
 - [ ] i0VLCCAzCXk · 17 min · 16000 visitas · Don't Dropship with Aliexpress without Knowing This
 - [ ] DLzrmhc2IKw · 21 min · 17000 visitas · Follower Makes €45,000 with My Free YouTube Content | Interview with María
-- [ ] wp1_QeJgTEY · 98 min · 505000 visitas · How to Create a Shopify Dropshipping Store Step by Step
+- [x] wp1_QeJgTEY · 98 min · 505000 visitas · How to Create a Shopify Dropshipping Store Step by Step
 - [ ] o6R8FNd-Hms · 23 min · 17000 visitas · How to Select a Winning Dropshipping Product in 2024
 - [x] qFnulapM8wI · 20 min · 13000 visitas · $77,000 Selling with Organic Dropshipping | Interview with Victor
 - [x] IkOQdWXCmRU · 21 min · 24000 visitas · ⛔ NEVER sell these niches or products with organic dropshipping.
