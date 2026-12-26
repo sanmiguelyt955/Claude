@@ -579,3 +579,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 20 (2 videos: resto020)
 **5 productos de temporada (01rYgelVNz0).** Precio orientativo cerca del doble del costo y presentar "te cansa hacer X" en vez de "mira qué bien"; empezar en septiembre para llegar a octubre-diciembre. Nada del bastón.
 **Entrevista a Anthony y su pareja (8lzoWVqgvhI).** Unos 20.000 $ en año y medio; abandonar cada producto tras 3-4 videos por mirar solo el resultado fue su error; el cambio fue subir 3 al día y medir lo aprendido. Cifras sin comprobar.
+
+# Marc Verdú, resto 21 (1 video: resto021)
+**Guía completa (tGPFM_UN2N0).** Anotar ángulos, mirar 5 minutos los videos con muchos "me gusta" y replicar plano por plano (visual y texto); descripción en 3 bloques problema-agitación-solución con una foto cada uno; preguntas frecuentes en la tienda; tema Shrine o el de Sendrop (con su cobro aparte si no se desinstala).
