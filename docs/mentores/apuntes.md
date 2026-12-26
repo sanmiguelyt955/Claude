@@ -401,3 +401,8 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, tiendas 3 (2 videos: tda003)
 **Entrevista en México (lqt9TLhk20g).** El alumno vende sobre todo por WhatsApp (dice 55.000 USD en un año, sin comprobar) y sigue vendiendo sin videos virales; insiste en conocer al comprador de su país hasta en la canción. ***Útil: en México el botón de WhatsApp puede ayudar a gente que duda al pagar en línea; choca con el otro consejo de Marc de no poner chat. Probarlo solo si hay visitas sin compras.***
 **8 apps (qcmQ4VRNfuU).** Reseñas (Loox) solo cuando haya visitas, seguimiento de pedidos, editor Edits de Instagram (gratis según él). Lleva enlaces de afiliado. ***Útil: poner una página de seguimiento del pedido con el plan gratis antes de la primera venta grande, sin ocultar de dónde sale el envío si preguntan.***
+
+# Marc Verdú, tiendas 4 (3 videos: tda004)
+**Estructura de la tienda (OZQGBv-TaXw).** Orden: barra de anuncio, logo de letras, foto principal, infografías, estrellas, título que diga qué es, beneficios con emoji, oferta, botón grande fijo, reseñas, filas desplegables (envío, garantía, qué incluye), descripción dolor → cambio, garantía y prueba social. ***Útil: comparar la página de Nitorelo en celular con este orden; el título debe decir "bastón que se abre en asiento".*** *No copiar la cuenta atrás que él mismo llama mentira.*
+**Fotos con IA (pRdPN1sbMZw).** Foto del producto con el celular y la IA la deja profesional. *Ya lo hacemos con APIMART.*
+**Cambiar de producto (HeBL3GBUPbI).** Viejo a borrador, color, logo también en la pantalla de pago, correo, nombre de la tienda, tarifa de envío del producto nuevo. ***Útil y pendiente de comprobar: que el nombre y el correo de la tienda digan Nitorelo.***
