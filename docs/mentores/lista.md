@@ -385,8 +385,8 @@
 - [x] b2JHJYl7vLo · 24 min · 40000 visitas · Which Supplier is Best for Dropshipping?
 - [x] hpH7ZTHnWCk · 64 min · 246000 visitas · Así Empecé Dropshipping con $7 y lo Grabé todo
 - [x] MLUDs4tc49g · 23 min · 10000 visitas · Made $80,000 From Peru with Organic Dropshipping
-- [ ] 8gkoSG7hGOY · 20 min · 27000 visitas · How to Find Dropshipping Products on Aliexpress
-- [ ] l2a_JBvQig8 · 19 min · 23000 visitas · Si Te Rindes, Seguirás Siendo Pobre
+- [x] 8gkoSG7hGOY · 20 min · 27000 visitas · How to Find Dropshipping Products on Aliexpress
+- [x] l2a_JBvQig8 · 19 min · 23000 visitas · Si Te Rindes, Seguirás Siendo Pobre
 - [x] 3hRQmQGcJvI · 49 min · 8100 visitas · They have invoiced +40,000€ from Spain with Organic Dropshipping
 - [ ] h4ZahGGp_LI · 27 min · 60000 visitas · How to Dropship in Latin America with Dropi
 - [x] J1Z00MaPFMk · 13 min · 25000 visitas · This is what my Shopify Dropshipping training looks like inside | Organic Ecom Explained
