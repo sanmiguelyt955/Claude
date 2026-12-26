@@ -335,7 +335,7 @@
 - [ ] HeBL3GBUPbI · 19 min · 19000 visitas · How to Change Products Without Creating Another Shopify Dropshipping Store
 - [ ] I0NLqzvbJnk · 39 min · 13000 visitas · He is 22 years old and in 3 months he has made €41,000 with Dropshipping
 - [ ] SbNOz__Ybv4 · 24 min · 34000 visitas · I found a product, recorded it, and set up a store in 24 minutes.
-- [ ] Mm9rk9eHPDg · 26 min · 23000 visitas · Why Are Many Dropshipping Stores Not Selling? Let me explain.
+- [x] Mm9rk9eHPDg · 26 min · 23000 visitas · Why Are Many Dropshipping Stores Not Selling? Let me explain.
 - [ ] mhlxrSPYFbo · 34 min · 11000 visitas · Share the strategy that allowed him to earn €31,000 with dropshipping
 - [ ] jhuALqnSAzQ · 14 min · 32000 visitas · The REAL Way to Find Winning Products in Dropshipping (Without Guessing)
 - [x] Od6ykaEGW-A · 28 min · 21000 visitas · Hasta que no Entiendas esto no Ganarás Dinero con Dropshipping Orgánico
@@ -473,7 +473,7 @@
 - [ ] LFeAosCpJrc · 24 min · 13000 visitas · No Tengas Miedo de Hacer el Ridículo | Dropshipping por el Mundo
 - [ ] 7pZ3WGIX2aw · 23 min · 19000 visitas · The Day Has Arrived... I Got It! | Dropshipping Around the World
 - [ ] unFU9BcEu3o · 24 min · 14000 visitas · I've Had to Take Drastic Measures | Dropshipping Around the World
-- [ ] vuZFJRD4zOk · 19 min · 16000 visitas · I Made a Mistake That Could Ruin Everything | Dropshipping Around the World
+- [x] vuZFJRD4zOk · 19 min · 16000 visitas · I Made a Mistake That Could Ruin Everything | Dropshipping Around the World
 - [ ] 8tHlOSwNPH0 · 19 min · 18000 visitas · Llegamos a México con estos 3 Productos | Dropshipping por el Mundo
 - [ ] 3fLFMI_Lbb0 · 2 min · 7800 visitas · Dropshipping Around the World | Mexico Trailer
 - [ ] xjCpNUiG3p8 · 26 min · 18000 visitas · Ha Ganado 80.000€ haciendo Dropshipping DIGITAL con 16 Años
