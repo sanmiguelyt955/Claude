@@ -57,3 +57,26 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **UGC con un prompt (9N-g_EFITmA).** Video patrocinado. Persona, producto, video de uso, estilo de edición y guion. *Sus personajes hablan como clientes («lo he probado todo»): testimonio falso, no copiar.*
 **Pagar por uso (Dwkd8-0_8-A).** API en vez de suscripción. *Ya lo hacemos con APIMART. Dice «permitir todo» y ejecutar un repositorio sin leerlo: no copiar.*
 **Infoproductos (lbCiIb3olHI).** Otro negocio. Dar valor antes de vender. No aplica ahora.
+
+# Amir Espinoza, tanda 1 (18 videos)
+*Casi todos son promociones de una plataforma con enlace y descuento. Lo que dicen de calidad y precio de un modelo es publicidad.*
+**Editar con Claude (QbiSCvecG3I).** Quitar los microsegundos muertos; cambio de texto junto con el corte; producto en su momento fuerte de la canción; texto final con el último corte; zoom suave al final. Un texto que empieza con «No le enseñes esto a…» llama la atención. *Casi todo ya es nuestra manera. Nuevo para probar: «No le enseñes esto a tu mamá…».*
+**Créditos (KkMdEY2m5iE, qHAgMIIEyIo, kRTuBR3hTAA, ewRaDtrC1ek).** Probar en 480 y subir la calidad solo de lo que sale bien; en español publica en 720; demasiada nitidez delata la IA. Al principio se prueban conceptos distintos y con el ganador se hacen pilares.
+**Error que cuenta (qHAgMIIEyIo).** Prompt de 18 s en un clip de 11: todo salió acelerado. *Comprobar siempre que los tiempos del prompt suman la duración pedida.*
+**Buscar productos (jORyMZzndvQ).** Cuenta con 2 o más videos de 300 mil visitas en 15 días, tienda activa, costo aproximadamente la mitad del precio y comentarios que piden comprar, no burlas de «es IA». Mirar si la cuenta cambió de producto. Se copia el ángulo, no solo el producto.
+**Productos (szhehaB-zd0).** Presenta una silla plegable para llevar puesta, vendida a 100-120 USD, con ángulos de pesca y de trabajo de pie. *Señal de que «asiento que se lleva» interesa; no prueba ventas.* Avisa: exagerar con IA trae reclamos.
+**Infografías (EKiom-tSUig, hRiuwttnziA).** Cada una con un dato útil: qué pasa sin él, primeras semanas, qué no cambia, para quién sirve. *Para Nitorelo: «qué no cambia: sigue siendo su bastón».*
+**Entrevista (u9hM93hdkwQ).** Pareja: de noviembre a mayo sin un viral; luego unos 60.000 USD de facturación, dicho por ellos y sin costos. Buena atención cuando el envío tarda.
+**Infoproductos (a6Ybbkg1JuU).** Tres ganchos distintos sobre el mismo cuerpo. *Misma idea que nuestro pilar de gancho.*
+**Otros vistos sin novedad:** g2zJw__oghI, nxJX2UP8bkQ, wncHSGUd6PY, xflgjKqp2fI, T5Vb8sooAQ8, JPby3CdfQeQ, qj_lkEZhzrA.
+*No copiar: reseña en video hecha con IA y puesta como prueba social en la tienda (EKiom-tSUig).*
+
+# Amir Espinoza, tanda 2 (14 videos)
+**Entrevistas (Z4cgRx8lUWg, wBE6p6j7ZeQ).** Dos hermanos: más de 30 productos antes del bueno; ellos dicen 55-60 % de ganancia (*sin contar todo; no comprobado y las cifras del video no cuadran entre sí*). El otro: abandonó el producto, volvió a ver la formación, lo retomó y a los 3 días vendió: «si no vendo es culpa mía». *El trabajo sobre el mismo producto pesa más que buscar otro.*
+**Su producto real (5Gym7Lup830).** Secador para perros: 137 pedidos y 5.333 USD en una semana, costo 7-8, precio 29,95. Un concepto que funciona se repite cambiando fondo y personaje. Muestra sección de reseñas y clientes; *no sabemos si son reales.*
+**Cambiar de cliente ideal (jQVmVkFaBFE).** Cepillo de espalda pasó de hombres a mujeres y se vendió como nuevo; producto de gatos llevado a perros. *Para Nitorelo: hoy hablamos a la hija; se puede probar pareja, nieto o quien cuida.*
+**Ángulo parecido al nuestro (SfW4S5Z5owE).** Reloj de alarma para abuelos: caída, abuela en el suelo, nieto que ayuda. *Confirma que se explota el miedo del hijo; nosotros no usamos caídas ni prometemos seguridad.*
+**Comparación de modelos (zoBcaPHetBc).** Una sola prueba, video de una marca que paga: sirve de pista, no de prueba. No compara Muse.
+**Editar (nh4iRDEUpQQ, XuAa6fZuAjA).** Correcciones clip por clip, cada clip empieza ya en movimiento, zoom leve en clips estáticos, texto al 12-15 % de altura. *Coincide con nuestro 9-17 %.*
+**Anuncios de imagen (tpnzoOtfbCw).** Formatos: antes y después, objeciones, características, carta de disculpa. *Para más adelante, si hay publicidad pagada.*
+**Productos (1y53yICdWt4)** y sin novedad: TMNE6hTp5u4, 8l8OdVt6YvY (influencer de IA), GVBxZdziAQU, 8x0wiY1IBEc, tW5wXkkp0GI.

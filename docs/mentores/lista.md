@@ -17,40 +17,40 @@
 ## Amir Espinoza: 85
 - [x] awD8uLlxZ1I · 11 min · 2800 visitas · I gave Claude Opus 5.6 an idea and it made a REAL video with Muse Video 2
 - [x] EAKJCF4pUTk · 10 min · 4300 visitas · Meta released Muse Video 2 and its realism is on another LEVEL
-- [ ] QbiSCvecG3I · 20 min · 3800 visitas · Stop wasting hours EDITING: Claude does it for you with this skill
-- [ ] g2zJw__oghI · 10 min · 2700 visitas · If your dropshipping videos aren't turning out as expected, try Seedance 2.6
-- [ ] nxJX2UP8bkQ · 11 min · 5800 visitas · This New AI Creates DROPSHIPPING Videos Without Burning Credits Kling 4.5
-- [ ] wncHSGUd6PY · 12 min · 6100 visitas · I tried HappyWan and now my DROPSHIPPING videos look REAL
-- [ ] szhehaB-zd0 · 19 min · 8100 visitas · TOP 10 WINNING DROPSHIPPING PRODUCTS FOR DECEMBER
-- [ ] u9hM93hdkwQ · 36 min · 2600 visitas · If you work at something you don't like, see how they made $62,000 with dropshipping
-- [ ] kRTuBR3hTAA · 10 min · 3600 visitas · You're wasting credits on your DROPSHIPPING videos (do this)
-- [ ] ewRaDtrC1ek · 11 min · 5700 visitas · SAY GOODBYE to expensive AI videos? This AI changes your DROPSHIPPING
-- [ ] xflgjKqp2fI · 11 min · 3600 visitas · Stop losing money on DROPSHIPPING: AI has already changed everything
-- [ ] EKiom-tSUig · 11 min · 3000 visitas · How to Create Product Infographics with AI Using Claude Fable 5.2
-- [ ] T5Vb8sooAQ8 · 11 min · 3200 visitas · If your DROPSHIPPING videos don't look like this, use this new AI model
-- [ ] jORyMZzndvQ · 21 min · 5600 visitas · The MISTAKE that makes you test SATURATED products (and how to avoid it)
-- [ ] qHAgMIIEyIo · 9 min · 3600 visitas · How I create 4K DROPSHIPPING videos that look REAL
-- [ ] a6Ybbkg1JuU · 13 min · 4900 visitas · The EASIEST way to make AI videos to sell info products
-- [ ] JPby3CdfQeQ · 10 min · 2200 visitas · I tried ChatGPT Astra 6.2 for DROPSHIPPING and I didn't expect THIS
-- [ ] KkMdEY2m5iE · 17 min · 6600 visitas · My strategy for making TWICE as many AI videos while spending the same amount
-- [ ] qj_lkEZhzrA · 11 min · 4500 visitas · If you've never made an AI video, watch this before you START
-- [ ] hRiuwttnziA · 14 min · 6900 visitas · Así creo TODO mi contenido de dropshipping con IA para viralizar y vender
-- [ ] Z4cgRx8lUWg · 30 min · 3600 visitas · Your country is NOT the problem: they made +$52,000 from Colombia
-- [ ] jQVmVkFaBFE · 13 min · 7100 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS FOR NOVEMBER
-- [ ] GVBxZdziAQU · 10 min · 6700 visitas · If your DROPSHIPPING videos don't look REAL, use this new AI model
+- [x] QbiSCvecG3I · 20 min · 3800 visitas · Stop wasting hours EDITING: Claude does it for you with this skill
+- [x] g2zJw__oghI · 10 min · 2700 visitas · If your dropshipping videos aren't turning out as expected, try Seedance 2.6
+- [x] nxJX2UP8bkQ · 11 min · 5800 visitas · This New AI Creates DROPSHIPPING Videos Without Burning Credits Kling 4.5
+- [x] wncHSGUd6PY · 12 min · 6100 visitas · I tried HappyWan and now my DROPSHIPPING videos look REAL
+- [x] szhehaB-zd0 · 19 min · 8100 visitas · TOP 10 WINNING DROPSHIPPING PRODUCTS FOR DECEMBER
+- [x] u9hM93hdkwQ · 36 min · 2600 visitas · If you work at something you don't like, see how they made $62,000 with dropshipping
+- [x] kRTuBR3hTAA · 10 min · 3600 visitas · You're wasting credits on your DROPSHIPPING videos (do this)
+- [x] ewRaDtrC1ek · 11 min · 5700 visitas · SAY GOODBYE to expensive AI videos? This AI changes your DROPSHIPPING
+- [x] xflgjKqp2fI · 11 min · 3600 visitas · Stop losing money on DROPSHIPPING: AI has already changed everything
+- [x] EKiom-tSUig · 11 min · 3000 visitas · How to Create Product Infographics with AI Using Claude Fable 5.2
+- [x] T5Vb8sooAQ8 · 11 min · 3200 visitas · If your DROPSHIPPING videos don't look like this, use this new AI model
+- [x] jORyMZzndvQ · 21 min · 5600 visitas · The MISTAKE that makes you test SATURATED products (and how to avoid it)
+- [x] qHAgMIIEyIo · 9 min · 3600 visitas · How I create 4K DROPSHIPPING videos that look REAL
+- [x] a6Ybbkg1JuU · 13 min · 4900 visitas · The EASIEST way to make AI videos to sell info products
+- [x] JPby3CdfQeQ · 10 min · 2200 visitas · I tried ChatGPT Astra 6.2 for DROPSHIPPING and I didn't expect THIS
+- [x] KkMdEY2m5iE · 17 min · 6600 visitas · My strategy for making TWICE as many AI videos while spending the same amount
+- [x] qj_lkEZhzrA · 11 min · 4500 visitas · If you've never made an AI video, watch this before you START
+- [x] hRiuwttnziA · 14 min · 6900 visitas · Así creo TODO mi contenido de dropshipping con IA para viralizar y vender
+- [x] Z4cgRx8lUWg · 30 min · 3600 visitas · Your country is NOT the problem: they made +$52,000 from Colombia
+- [x] jQVmVkFaBFE · 13 min · 7100 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS FOR NOVEMBER
+- [x] GVBxZdziAQU · 10 min · 6700 visitas · If your DROPSHIPPING videos don't look REAL, use this new AI model
 - [x] x_xnXMWwWJw · 26 min · 13000 visitas · I Made +$22,700 with Dropshipping and AI Videos (I'll Teach You How)
-- [ ] zoBcaPHetBc · 11 min · 8300 visitas · You're using the WRONG AI to make DROPSHIPPING videos
-- [ ] nh4iRDEUpQQ · 13 min · 9200 visitas · The NEW way to create and edit viral videos with AI in 2026
-- [ ] SfW4S5Z5owE · 20 min · 7400 visitas · Claude vs. ChatGPT for DROPSHIPPING... Don't Choose Without Watching This
-- [ ] TMNE6hTp5u4 · 8 min · 6000 visitas · If you don't create an AI INFLUENCER in 2026, you're losing money
-- [ ] tpnzoOtfbCw · 14 min · 10000 visitas · How I create over 50 ADS in minutes without filming anything
-- [ ] 8l8OdVt6YvY · 10 min · 5800 visitas · How I Created My AI Influencer to Sell an Infoproduct
-- [ ] 1y53yICdWt4 · 15 min · 7500 visitas · TOP 5 WINNING AI DROPSHIPPING PRODUCTS OCTOBER
-- [ ] wBE6p6j7ZeQ · 25 min · 3900 visitas · Migrated from Colombia to the USA and Made $40K with AI Dropshipping
-- [ ] 5Gym7Lup830 · 39 min · 15000 visitas · How I Made $5,333 in 1 Week with AI Dropshipping
-- [ ] 8x0wiY1IBEc · 12 min · 9400 visitas · I Let Claude Opus 5.5 Create My AI Videos for Dropshipping
-- [ ] tW5wXkkp0GI · 11 min · 10000 visitas · GOODBYE to AI Subscriptions — Higgsfield API Changes Everything
-- [ ] XuAa6fZuAjA · 16 min · 7700 visitas · Edit your Dropshipping videos with AI in minutes with zero experience
+- [x] zoBcaPHetBc · 11 min · 8300 visitas · You're using the WRONG AI to make DROPSHIPPING videos
+- [x] nh4iRDEUpQQ · 13 min · 9200 visitas · The NEW way to create and edit viral videos with AI in 2026
+- [x] SfW4S5Z5owE · 20 min · 7400 visitas · Claude vs. ChatGPT for DROPSHIPPING... Don't Choose Without Watching This
+- [x] TMNE6hTp5u4 · 8 min · 6000 visitas · If you don't create an AI INFLUENCER in 2026, you're losing money
+- [x] tpnzoOtfbCw · 14 min · 10000 visitas · How I create over 50 ADS in minutes without filming anything
+- [x] 8l8OdVt6YvY · 10 min · 5800 visitas · How I Created My AI Influencer to Sell an Infoproduct
+- [x] 1y53yICdWt4 · 15 min · 7500 visitas · TOP 5 WINNING AI DROPSHIPPING PRODUCTS OCTOBER
+- [x] wBE6p6j7ZeQ · 25 min · 3900 visitas · Migrated from Colombia to the USA and Made $40K with AI Dropshipping
+- [x] 5Gym7Lup830 · 39 min · 15000 visitas · How I Made $5,333 in 1 Week with AI Dropshipping
+- [x] 8x0wiY1IBEc · 12 min · 9400 visitas · I Let Claude Opus 5.5 Create My AI Videos for Dropshipping
+- [x] tW5wXkkp0GI · 11 min · 10000 visitas · GOODBYE to AI Subscriptions — Higgsfield API Changes Everything
+- [x] XuAa6fZuAjA · 16 min · 7700 visitas · Edit your Dropshipping videos with AI in minutes with zero experience
 - [ ] yMcwwbX50f4 · 25 min · 5900 visitas · Facturó $16,300 con Dropshipping con IA — esto es lo que nadie te cuenta
 - [ ] hH5nFjpwf_I · 11 min · 6400 visitas · Why ChatGPT with Higgsfield Changes Dropshipping Forever
 - [ ] Skxl1bTxUxQ · 16 min · 15000 visitas · The AI Method No One Is Using to Replicate Viral Videos in Dropshipping
