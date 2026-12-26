@@ -1089,3 +1089,10 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Guía de Zendrop (0xh3NHp9N8Y).** *Es una colaboración pagada: él mismo lo dice.* Plan gratis: vincular el producto y procesar pedidos. De pago: buscan el producto si no está, tarjeta de agradecimiento con tu logo, bolsa sin letras. El envío a Latinoamérica sale caro. Agente privado desde 5-10 pedidos al día.
 ***Nitorelo: no pagar plan antes de vender. Se puede mirar con el plan gratis si tienen el bastón y cuánto cuesta el envío a España y EE. UU. Atención: el bastón cerrado mide 86 cm, pedir el envío por escrito.***
 **5 productos de noviembre (b31f7bMzCSs).** Lista vieja, tres de marca. *Aconseja esconder a Shopify que son de marca: no hacerlo.* Útil: lo que ves muchas veces está vendiendo; una variante con otro aspecto puede volver a funcionar.
+
+# Marc Verdú, resto 131 (4 videos: resto131)
+**Ferias de China (x9axeMM7KsU, 1azCiFazeP4).** Recorrido de viaje; nada aplicable a un bastón.
+**Mactar, 19 años (xKItdvG6oDo).** Unos 9-10 meses, varios productos (60.000, 6.000, 4.500, 3.000 y 53.000 en curso; facturación, no beneficio). Margen cercano al 50 %; envíos de 5-12 días con AliExpress; devoluciones 1-1,5 %. Su consejo: ponerse en el lugar de quien compra al preparar fondo, música y contexto. Vender en español tiene menos competencia. Producto caro (80) con poco uso aparente costó más.
+***Nitorelo: en cada video decidir primero quién paga (el hijo o la hija) y armar fondo y música para esa persona.***
+**AliExpress (i0VLCCAzCXk).** *Recomienda Zendrop en colaboración pagada.* Avisos reales: a veces AliExpress manda SMS o WhatsApp al cliente con la foto y enlace del producto, las bolsas dicen «Choice» y el repartidor dice que viene de AliExpress.
+***Nitorelo: pedir la muestra al mismo proveedor y mirar la bolsa, la etiqueta y si llega un SMS; evitar «Choice».***

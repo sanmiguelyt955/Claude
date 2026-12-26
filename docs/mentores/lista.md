@@ -540,10 +540,10 @@
 - [x] Fn5qCw5njT4 · 23 min · 11000 visitas · Visito El Origen de los Productos de AliExpress y el Dropshipping | Ep.3 Yiwu
 - [x] b31f7bMzCSs · 14 min · 20000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS NOVEMBER
 - [ ] ujIFcMBWkJ4 · 30 min · 14000 visitas · €450,000 in revenue in Spain and Latin America with dropshipping | Interview with Marc and Nika
-- [ ] x9axeMM7KsU · 17 min · 8200 visitas · Voy a China Para Encontrar Nuevos Productos Ganadores de Dropshipping | Ep. 2 Shenzhen
-- [ ] 1azCiFazeP4 · 13 min · 18000 visitas · Viajo a China a La Feria de Productos Más Grande del Mundo | Ep.1 Feria de Cantón
-- [ ] xKItdvG6oDo · 14 min · 18000 visitas · $136,000 Selling with Dropshipping at 19 Years Old | Interview with Mactar
-- [ ] i0VLCCAzCXk · 17 min · 16000 visitas · Don't Dropship with Aliexpress without Knowing This
+- [x] x9axeMM7KsU · 17 min · 8200 visitas · Voy a China Para Encontrar Nuevos Productos Ganadores de Dropshipping | Ep. 2 Shenzhen
+- [x] 1azCiFazeP4 · 13 min · 18000 visitas · Viajo a China a La Feria de Productos Más Grande del Mundo | Ep.1 Feria de Cantón
+- [x] xKItdvG6oDo · 14 min · 18000 visitas · $136,000 Selling with Dropshipping at 19 Years Old | Interview with Mactar
+- [x] i0VLCCAzCXk · 17 min · 16000 visitas · Don't Dropship with Aliexpress without Knowing This
 - [ ] DLzrmhc2IKw · 21 min · 17000 visitas · Follower Makes €45,000 with My Free YouTube Content | Interview with María
 - [x] wp1_QeJgTEY · 98 min · 505000 visitas · How to Create a Shopify Dropshipping Store Step by Step
 - [ ] o6R8FNd-Hms · 23 min · 17000 visitas · How to Select a Winning Dropshipping Product in 2024
