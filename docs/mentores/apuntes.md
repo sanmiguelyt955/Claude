@@ -1183,3 +1183,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Un producto que salió mal (sxf2HW2Wtmw).** Probó 2 semanas: visitas 4.000-5.000, 50 seguidores, 2 pedidos, 83,90 cobrados, 4,90 de ganancia. Cambió enfoque (religión, peluche), fondos y gancho; lo que genera controversia trae comentarios y no ventas. Regla suya: 2 semanas sin señal de mejora, otro producto. Su web: foto sin fondo, 20 % por llevar dos, descripción título-texto-foto.
 **Vas a fracasar (AyF84bCVweU).** Motivación; decidir con datos y no con opiniones.
 ***Nitorelo: fijar ya la regla de parada: a las 2 semanas de publicar a diario, mirar mejor video, comentarios de compra, visitas a la web y pedidos antes de decidir.***
+
+# Marc Verdú, resto 148 (3 videos: resto148)
+**Apps (DH0AIWLDM6E, en inglés).** DSers (pedidos, gratis); packs por cantidad (de pago, solo cuando ya haya ventas); reseñas; Shopify Markets muestra la moneda local con Shopify Payments; seguimiento de pedido (17Track o Track123, gratis hasta cierto volumen); banner de cookies nativo de Shopify; GIF propios, no ajenos; oferta después del pago (ReConvert). Tiene enlaces de afiliado y códigos propios.
+**Críticas (5p4u_16dEWU).** Motivación; sin datos aplicables.
+**Productos de mayo (7vmzYVei33c).** Lista vieja. Un mismo producto cambia según el enfoque.
+***Nitorelo: antes del primer pedido, página de seguimiento y moneda local; oferta de segundo bastón (mamá y papá) solo cuando ya haya ventas. Precios de apps sin comprobar.***

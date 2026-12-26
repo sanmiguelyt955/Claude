@@ -601,11 +601,11 @@
 - [x] m3PvX0vrStE · 11 min · 12000 visitas · Don't Do Dropshipping With AliExpress Without Knowing This
 - [x] sxf2HW2Wtmw · 19 min · 17000 visitas · I Dropship for 2 Weeks and It Goes Wrong
 - [x] AyF84bCVweU · 27 min · 6700 visitas · You're Going to Fail Because You're an Idiot I #21 Speaking Badly and Soon The Podcast
-- [ ] DH0AIWLDM6E · 28 min · 21000 visitas · The Essential Apps to Succeed with Dropshipping
+- [x] DH0AIWLDM6E · 28 min · 21000 visitas · The Essential Apps to Succeed with Dropshipping
 - [x] mulZr0D5LaA · 14 min · 10000 visitas · Organic Dropshipping is the Best Business Model in 2024 for these 5 Reasons
-- [ ] 5p4u_16dEWU · 18 min · 3800 visitas · How to Stop Criticism from Affecting You? #20 Speaking Badly and Quickly: The Podcast
+- [x] 5p4u_16dEWU · 18 min · 3800 visitas · How to Stop Criticism from Affecting You? #20 Speaking Badly and Quickly: The Podcast
 - [x] hzGH9ZgyPHw · 13 min · 81000 visitas · How to Sell to Any Country in the World with Shopify Step-by-Step
-- [ ] 7vmzYVei33c · 9 min · 11000 visitas · TOP 5 WINNING PRODUCTS FROM MAY'S DROPSHIPPING
+- [x] 7vmzYVei33c · 9 min · 11000 visitas · TOP 5 WINNING PRODUCTS FROM MAY'S DROPSHIPPING
 - [ ] XDrywJEMpjY · 22 min · 5600 visitas · Stop Overthinking and Wake Up I #19 Speaking Badly and Quickly The Podcast
 - [x] dnMxBkkOtec · 32 min · 23000 visitas · $44,000 Selling a Handheld Console with Organic Dropshipping
 - [x] GhuXXRSFGCo · 29 min · 27000 visitas · I'm looking for dropshipping products on TikTok and this happens... (Very easy)
