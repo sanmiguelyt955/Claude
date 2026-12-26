@@ -214,8 +214,8 @@
 - [x] WJNHInGEoig · 79 min · 22000 visitas · You're addicted to watching dropshipping videos but get stuck when it's time to take action
 - [x] Jw2iENPPE-I · 15 min · 24000 visitas · I'm Giving You 5 Winning Dropshipping Products So You Can Make Money
 - [x] gNticX19mMg · 27 min · 15000 visitas · He Was Scammed by Another Course, and Now He’s Making Over $40,000 with Me Through Dropshipping
-- [ ] hMDJLkqlbWo · 29 min · 33000 visitas · Nobody teaches you how to find winning dropshipping products like this
-- [ ] KBsLZg7tANw · 26 min · 32000 visitas · Stop Overthinking and Start Dropshipping with This Step-by-Step Guide
+- [x] hMDJLkqlbWo · 29 min · 33000 visitas · Nobody teaches you how to find winning dropshipping products like this
+- [x] KBsLZg7tANw · 26 min · 32000 visitas · Stop Overthinking and Start Dropshipping with This Step-by-Step Guide
 - [ ] ywD_808Bi4o · 41 min · 20000 visitas · They Started Out Losing Money and Now Make Over $700,000 with Dropshipping
 - [ ] hP8iGHn9dVg · 15 min · 24000 visitas · The Dropshipping Hack That Makes Me $10,000+ a Month
 - [x] MpBmX_bBgg8 · 15 min · 35000 visitas · How to Boost Sales with Shopify Dropshipping in Q4

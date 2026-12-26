@@ -531,3 +531,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, resto 9 (2 videos: resto009)
 **5 productos (Jw2iENPPE-I).** Lista de temporada para atraer registros; nada para Nitorelo.
 **Entrevista (gNticX19mMg).** Anuncios pagados con contrarreembolso en Colombia (margen 20-25 %); el anuncio importa más que el producto. No aplica a lo orgánico. Cifras sin comprobar.
+
+# Marc Verdú, resto 10 (2 videos: resto010)
+**Espiar marcas (hMDJLkqlbWo).** Promoción pagada de TrendTrack (desde 49 dólares al mes); copiar tiendas y anuncios a otros países. *No hace falta; copiar anuncios ajenos es riesgo de derechos.*
+**Guía sin sobrepensar (KBsLZg7tANw).** Orden: producto, videos con IA replicando virales, tienda, y proveedor solo al vender; anotar las objeciones propias y probar igual; en Latinoamérica (salvo México) contrarreembolso, en México y Europa pago por adelantado; no retocar la tienda hasta tener ventas.
