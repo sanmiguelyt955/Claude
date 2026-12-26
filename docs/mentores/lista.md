@@ -249,8 +249,8 @@
 - [x] zIFgz_U-gPc · 30 min · 11000 visitas · Meet the Strategy That Generates Over $35,000 for Her Brand
 - [x] jOPshd7DUhw · 34 min · 10000 visitas · Excuses and Fear Are Stopping You From Making Money in Dropshipping
 - [x] qcmQ4VRNfuU · 23 min · 20000 visitas · Use These 8 Apps If You Want to Make Money With Your Dropshipping Store
-- [ ] -W3sTSTonRI · 27 min · 9400 visitas · I Worked 15 Hours a Day at an Oil Company and Now I Make a Living From Dropshipping
-- [ ] 8OqvpohPMvo · 33 min · 28000 visitas · This is the AI I Use to Find Winning Dropshipping Products
+- [x] -W3sTSTonRI · 27 min · 9400 visitas · I Worked 15 Hours a Day at an Oil Company and Now I Make a Living From Dropshipping
+- [x] 8OqvpohPMvo · 33 min · 28000 visitas · This is the AI I Use to Find Winning Dropshipping Products
 - [x] ZB2fSfh9rZA · 18 min · 16000 visitas · I reviewed a follower's dropshipping store and this happened...
 - [ ] 4TGqev7GHq4 · 49 min · 12000 visitas · Meet the girl who made her first $3,000 selling on WhatsApp
 - [ ] ASlDvksAD14 · 58 min · NA visitas · Free Dropshipping Course with Native Ads and ChatGPT for META ADS
