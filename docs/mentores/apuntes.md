@@ -623,3 +623,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 32 (2 videos: resto032)
 **Entrevista a Iván (9e589xQ86iA).** Dos primeras ventas en un mes; su error fue subir solo a TikTok un video ajeno sin trabajarlo; vendió más caro que AliExpress. Cifras sin comprobar.
 **TrendTrack otra vez (0gOn8a_xFA8).** Misma herramienta de pago; que el avatar tenga la edad del comprador real (mayor de 45 si es para ellos) y ofertas en paquete. ***Nada nuevo que pagar.***
+
+# Marc Verdú, resto 33 (2 videos: resto033)
+**«Dicen que no funciona» (X37h7j_JBcg).** Discurso contra otros vendedores de cursos; nada práctico.
+**Entrevista a Stephanie (9LEmEsap9q0).** 31.000 $ en México según ella; una cosa a la vez; un video viral que no se centraba en el producto vendió poco; en México añadir pago en efectivo (OXXO con Mercado Pago); el proveedor le duplicó el precio al llegar el volumen. Cifras sin comprobar. ***Pedir al proveedor precio por escrito para cuando suban los pedidos.***
