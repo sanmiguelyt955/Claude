@@ -1023,3 +1023,10 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Alumno Eduardo, 17 años, México, ~15.000 USD (UQMHjXSg0dk).** Un año y medio y 10-12 productos sin vender, casi todos con más de 1 millón de vistas: producto muy común en Amazon, sin utilidad, caro para México (1.000 pesos), o pagos sin configurar. Luego un producto viejo con otro enfoque funcionó. En la pantalla de pago muestra el plazo real de cada país. Devoluciones del 12-13 %, casi todas por retrasos en regalos.
 ***Nitorelo: 60 USD son más de 1.000 pesos; es caro para México, así que España y EE. UU. deberían convertir mejor. Poner el plazo de cada país en el nombre de la tarifa de envío.***
 **Productos de febrero 2025 (72tXkhaVLYU).** Lista vieja. Recomienda quitar el nombre de la marca y vender igual: *no copiar.*
+
+# Marc Verdú, resto 120 (3 videos: resto120)
+**Productos para Latinoamérica (f4-OhQw7J4Q).** Lista vieja, todos baratos (9-30 USD). Sin novedad de método.
+**Vender en Chile (yUnP0AwRGHs).** AliExpress pide un número fiscal del cliente (RUT en Chile, RUC en Perú, RFC en México). Hay que pedirlo por correo y, si no contesta, por WhatsApp. Mercado Pago y PayPal como medios de pago. *Explica cómo inventar un RUT falso y cómo ocultar que viene de China: no copiar, puede ser delito y rompe la confianza.*
+***Nitorelo: confirmar con el proveedor si pide el RFC al enviar a México. Si lo pide, añadirlo como dato en la compra o pedirlo en el correo de confirmación, explicando que es para la aduana.***
+**Elegir nicho (vRRaGfz2Y7o).** Lo que importa es entender a quien compra. Su mejor ejemplo: la pulsera para una persona autista no se le vende a ella, sino a la familia que quiere estar tranquila.
+***Nitorelo: es exactamente nuestro caso. El usuario es papá; el comprador es el hijo que quiere estar tranquilo y volver a salir con él. El alivio debe verse en la cara del hijo.***

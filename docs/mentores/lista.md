@@ -497,12 +497,12 @@
 - [x] aMkcQz3Lnl4 · 21 min · 17000 visitas · Cómo Optimizar la Descripción de tus Productos en tu Tienda de Shopify
 - [x] UQMHjXSg0dk · 40 min · 10000 visitas · From 0 to $15,000 at 17 Years Old from Mexico Doing Dropshipping
 - [x] 72tXkhaVLYU · 12 min · 20000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING FEBRERO 2025
-- [ ] f4-OhQw7J4Q · 13 min · 9900 visitas · Top 5 Productos Dropshipping Latam para Febrero
+- [x] f4-OhQw7J4Q · 13 min · 9900 visitas · Top 5 Productos Dropshipping Latam para Febrero
 - [ ] OkUYdEgcQ1s · 26 min · 52000 visitas · The Ultimate Strategy for Going Viral on TikToks in 2026
 - [x] xbzRQZx4G48 · 36 min · 10000 visitas · He Made €30,000 with a Clothing Brand Doing Organic Dropshipping
 - [x] fPmL0R_ykSY · 36 min · 36000 visitas · Shopify Dropshipping Guide for Beginners 2026
-- [ ] yUnP0AwRGHs · 26 min · 182000 visitas · How to Start Dropshipping in Chile 2026 (Very Easy)
-- [ ] vRRaGfz2Y7o · 14 min · 16000 visitas · How to Find Niches for Dropshipping Without Complicating Your Life
+- [x] yUnP0AwRGHs · 26 min · 182000 visitas · How to Start Dropshipping in Chile 2026 (Very Easy)
+- [x] vRRaGfz2Y7o · 14 min · 16000 visitas · How to Find Niches for Dropshipping Without Complicating Your Life
 - [ ] e3U9SmKTtEI · 35 min · 11000 visitas · De 1 Año sin Resultados a +10.000€ en 2 Meses | La Cruda Realidad del Dropshipping
 - [x] 2ogLclyyUPc · 7 min · 8300 visitas · TikTok Has Been Banned in the United States. Is This the End of Dropshipping?
 - [ ] egZ1bHuJL9o · 17 min · 28000 visitas · Cómo Ganar Dinero Trabajando en Casa en LatinoAmérica sin Dinero
