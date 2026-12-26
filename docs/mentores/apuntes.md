@@ -631,3 +631,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 34 (2 videos: resto034)
 **Guía 2026 (oposIsO1i90).** Elegir un producto de un nicho que se entienda; fases por visitas (cambiar el segundo que falla; con más de 5.000, una sola cosa por video); crear la tienda al llegar a unas 2.000-3.000 visitas; orden de la ficha: barra, logo, foto, infografías, reseñas, beneficios, oferta, botón, dudas, garantía. ***Ya es lo nuestro.***
 **Claude para la tienda (MBkq-a32MjU).** Sacar de la tienda competidora cliente, dolor y deseo; con Shopify conectado, **revisar mercados y tarifas de envío por país**; mirar reclamos del producto complementario antes de venderlo. Sugiere Gemini para ver videos: ***no, usamos nuestra herramienta.*** Los videos propios ya se ven con video-claude.
+
+# Marc Verdú, resto 35 (1 video: resto035)
+**Entrevista a Joseph (PJNrMxnhuTk).** Colombia, vende a México y EE. UU. hispano con PayPal; 14.000-15.000 $ según él (unos 45 % de beneficio); el cambio fue ver la formación entera y tomar acción. Nada práctico nuevo. Cifras sin comprobar; video de promoción.
