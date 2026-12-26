@@ -447,7 +447,7 @@
 - [ ] WZeHvcvBwxI · 21 min · 9000 visitas · You're doing Facebook ads but NOT selling... this is the problem
 - [ ] 1lYkDwph_tU · 47 min · 194000 visitas · I set up a dropshipping store with $13 and recorded EVERYTHING
 - [ ] yhqYNz6MInQ · 57 min · 15000 visitas · From Giving Up to Billing €14,000: Your Second Chance at Dropshipping
-- [ ] f2fqHOj3874 · 33 min · 83000 visitas · How to Create Viral Videos to Sell Products on TikTok and Instagram Reels
+- [x] f2fqHOj3874 · 33 min · 83000 visitas · How to Create Viral Videos to Sell Products on TikTok and Instagram Reels
 - [ ] U-O3uTLbJO8 · 42 min · 71000 visitas · How to Start Dropshipping with Facebook Ads (Without Losing Money)
 - [ ] l9obTlqCDQI · 19 min · 11000 visitas · Your Mind Is at War and That's Why You Don't Get Results
 - [ ] vcczynJif_A · 55 min · 9100 visitas · In just 3 months he made €19,000 with Organic Dropshipping
