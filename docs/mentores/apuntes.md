@@ -720,3 +720,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 55 (2 videos: resto055)
 **Orden de prioridades (-A_ot7kUBgs).** Sin ventas: primero los videos, luego la oferta; la tienda bien hecha y simple; no gastar tiempo en marca, correo, apps ni automatizar. Con 1.000-10.000 $: videos y oferta, ya importa la tienda. Aconseja no declarar con poco ingreso: ***no seguirlo, preguntar a un gestor.***
 **Carnicero de 45 años (k-RU3yDREHI).** ~80.000 € en un año según él, 44-45 % de margen; su producto era una correa para sus propios perros; dos animales «protagonistas» y luz de frente al sol.
+
+# Marc Verdú, resto 56 (2 videos: resto056)
+**«La estafa es la gente» (C8EN-oERhNY).** Decir plazos reales, devolver cuando toca, atender correos, no anunciar funciones que no existen ni cambiar variantes sin avisar. ***Coincide con nuestras reglas.***
+**Gestión de pedidos y devoluciones (61xg28H52o8).** En AliExpress se paga cada pedido con dinero propio antes de recibir el cobro (la pasarela tarda 3-7 días); copiar la dirección y revisarla dos veces; pedir muestra para ver en qué bolsa llega; para reclamar, foto o video del daño; si el cliente solo se arrepiente, el costo suele quedar en el vendedor. ***Para Nitorelo: tener dinero para surtir los primeros pedidos.***

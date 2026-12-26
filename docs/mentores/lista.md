@@ -322,8 +322,8 @@
 - [x] EzrcaDtx_xk · 25 min · 19000 visitas · I make $3.5M with dropshipping and this is what I fix when there are no sales
 - [x] -A_ot7kUBgs · 31 min · 16000 visitas · 80% of the things you do with dropshipping are garbage.
 - [x] k-RU3yDREHI · 31 min · 21000 visitas · Meet the 45-Year-Old Butcher Who Earns €80,000 with Dropshipping
-- [ ] C8EN-oERhNY · 23 min · 9400 visitas · The real scam isn't dropshipping... it's the people.
-- [ ] 61xg28H52o8 · 30 min · 20000 visitas · Free Dropshipping Order and Returns Management Course
+- [x] C8EN-oERhNY · 23 min · 9400 visitas · The real scam isn't dropshipping... it's the people.
+- [x] 61xg28H52o8 · 30 min · 20000 visitas · Free Dropshipping Order and Returns Management Course
 - [ ] Cp4GF4Z8Now · 23 min · 14000 visitas · How He Went From Working at McDonald's to Making $200,000 with Dropshipping
 - [ ] FgAhmDvgtzk · 31 min · 46000 visitas · Everything You Need to Know Before Starting Dropshipping
 - [ ] NQhISBodoC0 · 50 min · 41000 visitas · Free Course on Finding Winning Products for Dropshipping
