@@ -628,12 +628,12 @@
 - [x] A-T65kbSDyk · 22 min · 5700 visitas · Mi Mayor Desafío a la Hora de Emprender I #12 Hablando Mal y Pronto El Podcast
 - [x] oWgqHUDUKHE · 21 min · 32000 visitas · How to Find Winning Products 2024 My Strategy
 - [x] ByyNUqFVlDw · 19 min · 9600 visitas · The Reality of Dropshipping that Few Gurus Tell You...
-- [ ] -SvlOuAY_uE · 19 min · 3800 visitas · Making Money Is Not the Key to Happiness I #11 Speaking Badly and Quickly The Podcast
-- [ ] 3EElgCCYK7M · 10 min · 13000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS MARCH
+- [x] -SvlOuAY_uE · 19 min · 3800 visitas · Making Money Is Not the Key to Happiness I #11 Speaking Badly and Quickly The Podcast
+- [x] 3EElgCCYK7M · 10 min · 13000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS MARCH
 - [x] Y2oMBq8XvXc · 12 min · 22000 visitas · At what price should I sell the products in my dropshipping store?
-- [ ] 7L473Gv6Qog · 18 min · 4300 visitas · Having a Partner and Entrepreneurship are Compatible I #10 Speaking Badly and Soon The Podcast
+- [x] 7L473Gv6Qog · 18 min · 4300 visitas · Having a Partner and Entrepreneurship are Compatible I #10 Speaking Badly and Soon The Podcast
 - [x] pTU2gtsj4BQ · 40 min · 32000 visitas · $48,000 in 4 Months with Organic Dropshipping at 19 Years Old
-- [ ] 7l11A-2WV8U · 18 min · 4300 visitas · The Problem with Being a Book Reader I #9 Speaking Badly and Soon the Podcast
+- [x] 7l11A-2WV8U · 18 min · 4300 visitas · The Problem with Being a Book Reader I #9 Speaking Badly and Soon the Podcast
 - [x] -hxY6OjsRmg · 24 min · 49000 visitas · How to Use AliExpress for Dropshipping in 2025 with Shopify
 - [ ] 1vSYf3uanMY · 38 min · 23000 visitas · Entrevista a mi Asesor Fiscal para Hablar sobre Impuestos de Dropshipping
 - [ ] ej3axazJDbI · 17 min · 5800 visitas · To Be Productive You Don't Need a Schedule | #8 Speaking Badly and Soon the Podcast

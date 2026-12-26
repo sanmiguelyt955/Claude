@@ -1209,3 +1209,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Encontrar productos (oWgqHUDUKHE).** Búsquedas en TikTok e Instagram, cuenta solo para productos, «artículos similares» y tienda del proveedor en AliExpress, CJ, Creative Center de TikTok, Biblioteca de anuncios de Meta, rastreadores de ventas.
 **La realidad del dropshipping (ByyNUqFVlDw).** Según él, solo cerca del 10 % de sus productos funcionan; millones de visitas pueden dar 3 ventas; web ligera y sin ventanas emergentes, imágenes de calidad, texto fácil, beneficios antes que características, reseñas creíbles y reales, botón de compra siempre a mano; no hace falta agente privado al empezar.
 ***Nitorelo: revisar que la web cargue rápido en celular y que el botón de compra se vea siempre. Contar con que este producto puede no funcionar (es el primero).***
+
+# Marc Verdú, resto 153 (5 videos: resto153)
+**Dinero y felicidad, pareja, solo leer libros (-SvlOuAY_uE, 7L473Gv6Qog, 7l11A-2WV8U).** Motivación; lo único práctico: aprender haciendo.
+**Productos de marzo (3EElgCCYK7M).** Lista vieja. Dato útil: un proveedor de AliExpress Choice metía en la caja un folleto de AliExpress; lo quita si se le escribe que se hace dropshipping.
+***Nitorelo: escribir al proveedor pidiendo sin folletos, facturas ni etiquetas de AliExpress, y comprobarlo con la muestra.***
