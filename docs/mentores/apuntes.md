@@ -644,3 +644,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 38 (2 videos: resto038)
 **Entrevista a Marc, 24 años (V8xxH7bWglA).** 17.500 € según él; su sexto producto fue el primero que vendió; soporte de cuello de unos 20 € para grabar en primera persona; luego probó anuncios y perdió. Cifras sin comprobar.
 **Claude y falsa productividad (MC6WGaC7BGo).** No dar vueltas con la IA: pedir solo lo que se va a aplicar. ***Vale para nosotros: cada investigación debe terminar en un video publicado.***
+
+# Marc Verdú, resto 39 (2 videos: resto039)
+**«El coste de no actuar» (4zxJIq3QjeY).** Motivación con insultos; nada práctico.
+**Entrevista a Gilberto, México (kgo_CalVM3k).** Primero videos y después tienda (él la crea con ~100.000 visitas, Marc con ~10.000: color, logo, foto, oferta, descripción corta); al bajar el ritmo de videos bajan las ventas; margen que dice 45-50 %. Cifras sin comprobar.

@@ -275,8 +275,8 @@
 - [x] Js8ibEs9xec · 43 min · 16000 visitas · My Wife Talks About Our Real Life for the First Time
 - [x] V8xxH7bWglA · 35 min · 10000 visitas · I Spent a Day with a 24-Year-Old Making €17,500 with Dropshipping
 - [x] MC6WGaC7BGo · 13 min · 12000 visitas · Claude can make you a millionaire... but also stupid
-- [ ] 4zxJIq3QjeY · 25 min · 21000 visitas · You're putting off the decision that will change your life.
-- [ ] kgo_CalVM3k · 25 min · 11000 visitas · I Spent a Day with a Mexican Who Makes $31,000 USD with Dropshipping
+- [x] 4zxJIq3QjeY · 25 min · 21000 visitas · You're putting off the decision that will change your life.
+- [x] kgo_CalVM3k · 25 min · 11000 visitas · I Spent a Day with a Mexican Who Makes $31,000 USD with Dropshipping
 - [x] SQFnF0cgRwk · 13 min · 109000 visitas · Probé el Dropshipping Orgánico con IA Durante 1 Semana (Resultados Reales)
 - [x] wMtgJ8Rcqfs · 21 min · 12000 visitas · I Lived in a Garage Until Organic Dropshipping Changed Everything (My Story)
 - [ ] QbOCLdRuW5o · 34 min · 16000 visitas · How This Girl Lives Off Dropshipping Without Selling a Physical Product
