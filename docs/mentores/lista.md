@@ -173,10 +173,10 @@
 - [x] EJfbWeChMds · 16 min · 4900 visitas · If I had to start from scratch in dropshipping in 2026, I would do this
 - [x] rbm6QO9eXV8 · 20 min · 4800 visitas · I left ChatGPT for this AI and my dropshipping business changed
 - [x] PYZ_J4Kd-04 · 17 min · 3000 visitas · 10 habits no one tells you about to make money with dropshipping
-- [ ] lQdPbhlMmaI · 14 min · 4500 visitas · Top 5 Winning Dropshipping Products for May
-- [ ] 1JNXG0gYiFM · 17 min · 5200 visitas · How to launch your first dropshipping campaign on Facebook Ads (2026)
-- [ ] 0GpRvLxFS3k · 19 min · 6800 visitas · This just came out and it's going to revolutionize dropshipping
-- [ ] fzteXwEPPmI · 11 min · 2700 visitas · You're throwing money away doing dropshipping with Facebook and you don't know why.
+- [x] lQdPbhlMmaI · 14 min · 4500 visitas · Top 5 Winning Dropshipping Products for May
+- [x] 1JNXG0gYiFM · 17 min · 5200 visitas · How to launch your first dropshipping campaign on Facebook Ads (2026)
+- [x] 0GpRvLxFS3k · 19 min · 6800 visitas · This just came out and it's going to revolutionize dropshipping
+- [x] fzteXwEPPmI · 11 min · 2700 visitas · You're throwing money away doing dropshipping with Facebook and you don't know why.
 - [ ] ACyppaHZL3Y · 12 min · 2900 visitas · If you're not making money with dropshipping, it's because of your excuses, accept it.
 - [ ] 1ISlZLnDuCk · 18 min · 5400 visitas · This is how I find unique dropshipping products with zero competition
 - [ ] 0BZOH5ekCGI · 14 min · 7200 visitas · This is how I make over $100,000/month with dropshipping photos (copy me)

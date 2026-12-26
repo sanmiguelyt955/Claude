@@ -169,3 +169,8 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Empezar de cero (EJfbWeChMds).** Sin capital: orgánico. No empezar por Estados Unidos; México, España o Chile tienen menos competencia. *Coincide con nuestros países.* Replicar al competidor «casi igual»: *nosotros copiamos el mecanismo, no sus clips.*
 **Claude en el negocio (rbm6QO9eXV8).** Proyecto por producto, análisis de métricas y de anuncios. *Ya lo hacemos con el repo y la hoja de registro.*
 **10 hábitos (PYZ_J4Kd-04).** Constancia, autocrítica comparando tu video con los ganadores, rutina. *Útil la comparación lado a lado con un video que sí vendió.*
+
+# Javi Ecom, tanda 14 (4 videos: j035)
+**Primera campaña en Meta (1JNXG0gYiFM).** Objetivo ventas, una campaña, un conjunto, 5 videos, unos 10 por video al día, público amplio; lo que decide es el video. *Cuando paguemos publicidad; antes, tope de pérdida.*
+**Leer los datos (fzteXwEPPmI).** Hook rate (ven los 3 primeros segundos) aceptable desde 40 %; CTR por debajo de 2 % es malo; si retiene y no dan clic, entretiene pero no vende. Cifras suyas, sin comprobar. *Útil en orgánico también: mirar retención a 3 s y en qué segundo se van.*
+**UGC con Seedance (0GpRvLxFS3k) y productos de mayo (lQdPbhlMmaI).** *Nada para copiar: la persona de IA dice que el producto le llegó, o sea, testimonio falso.*
