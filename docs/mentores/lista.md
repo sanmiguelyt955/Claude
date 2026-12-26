@@ -384,10 +384,10 @@
 - [x] ci7OCobx4js · 35 min · 11000 visitas · From Losing Money to €65,000 with Organic Dropshipping and $15,000 with Advertising
 - [ ] b2JHJYl7vLo · 24 min · 40000 visitas · Which Supplier is Best for Dropshipping?
 - [ ] hpH7ZTHnWCk · 64 min · 246000 visitas · Así Empecé Dropshipping con $7 y lo Grabé todo
-- [ ] MLUDs4tc49g · 23 min · 10000 visitas · Made $80,000 From Peru with Organic Dropshipping
+- [x] MLUDs4tc49g · 23 min · 10000 visitas · Made $80,000 From Peru with Organic Dropshipping
 - [ ] 8gkoSG7hGOY · 20 min · 27000 visitas · How to Find Dropshipping Products on Aliexpress
 - [ ] l2a_JBvQig8 · 19 min · 23000 visitas · Si Te Rindes, Seguirás Siendo Pobre
-- [ ] 3hRQmQGcJvI · 49 min · 8100 visitas · They have invoiced +40,000€ from Spain with Organic Dropshipping
+- [x] 3hRQmQGcJvI · 49 min · 8100 visitas · They have invoiced +40,000€ from Spain with Organic Dropshipping
 - [ ] h4ZahGGp_LI · 27 min · 60000 visitas · How to Dropship in Latin America with Dropi
 - [ ] J1Z00MaPFMk · 13 min · 25000 visitas · This is what my Shopify Dropshipping training looks like inside | Organic Ecom Explained
 - [ ] XAavFlSkVb8 · 32 min · 8600 visitas · He's 45 years old, a butcher... and he's already earned over €42,000 with Dropshipping.

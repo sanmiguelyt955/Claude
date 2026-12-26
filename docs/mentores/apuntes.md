@@ -221,3 +221,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, orgánico 9 (1 video: org009; aRdGcATeVSg no trajo voz)
 **Entrevista a Javier (ci7OCobx4js).** Empezó con publicidad y perdió; con orgánico, un producto le dio ventas más de un año; vendió en otros países; envíos de 7-14 días dichos en la tienda. Con publicidad: 15.000 facturados y unos 1.000 de ganancia. *Facturar no es ganar; nada nuevo que aplicar. Cifras sin comprobar.*
+
+# Marc Verdú, orgánico 10 (2 videos: org010)
+**Luis, desde Perú (MLUDs4tc49g).** Un solo producto personalizado dio casi todo; una cuenta de un mismo nicho permite meter después otros productos parecidos; negociar precio con agente al subir pedidos.
+**Raquel y Marta (3hRQmQGcJvI).** Vendieron al centrarse en un producto, replicar el video que funcionó y usar dos cuentas hacia la misma tienda; dejaron de vender cuando se relajaron; viralizaban sin vender por fallos de la web y por videos informativos en vez de problema → solución; vendieron en español a España y EE. UU. ***Útil: cada video es problema → solución, no información.*** *Cifras sin comprobar; video de promoción de su curso.*
