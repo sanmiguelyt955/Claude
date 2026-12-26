@@ -548,3 +548,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **30 minutos al día (pNfRiPZky_w).** Con poco tiempo: cuenta aparte para anotar productos, buscar variantes, probar con videos de IA y tienda hecha con plantilla; promoción con regalo atado a Shopify.
 **Entrevista a Pedro (gyRGTS-a-WY).** Orgánico en México; tardó 6-7 meses en la primera venta; volumen de pruebas y luego adaptar creativos a otros países. Cifras sin comprobar.
 **5 productos (60bXbijGM6U).** Lista de temporada (incluye una pulsera SOS para mayores); nada para Nitorelo.
+
+# Marc Verdú, resto 14 (2 videos: resto014)
+**Entrevista a Rubén (gX07B9Ktmdc).** Más de un año casi sin ventas; el cambio llegó al pasar a videos de IA (probar 2-3 productos por semana) y revisar la formación; vende con videos en inglés; dice haber gastado 3.600 € en IA para 70.000 € facturados. Cifras sin comprobar.
+**Empezar con 2 dólares (eXSoz78o6a4).** Tienda desde plantilla + dominio + videos de IA; el video de prueba con perro tuvo vistas y ninguna venta porque no había tienda. Método de "IA gratis" por un vacío legal que no explica. *No usar.*

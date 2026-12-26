@@ -225,8 +225,8 @@
 - [x] gyRGTS-a-WY · 23 min · 17000 visitas · He Considers Himself Lazy and Has Made +$220,000 with Dropshipping
 - [x] F54i0iDWIxU · 23 min · 28000 visitas · How to get people visiting your Dropshipping store to buy
 - [x] 60bXbijGM6U · 15 min · 36000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS OCTOBER
-- [ ] gX07B9Ktmdc · 43 min · 18000 visitas · He Wasn't Good at Recording, and Now He Makes +€70,000 with AI Dropshipping
-- [ ] eXSoz78o6a4 · 21 min · 54000 visitas · I Tried Dropshipping with Only $2 and AI Videos... and This Happened
+- [x] gX07B9Ktmdc · 43 min · 18000 visitas · He Wasn't Good at Recording, and Now He Makes +€70,000 with AI Dropshipping
+- [x] eXSoz78o6a4 · 21 min · 54000 visitas · I Tried Dropshipping with Only $2 and AI Videos... and This Happened
 - [ ] I6G_EUdDvu0 · 104 min · 113000 visitas · Free AI Dropshipping Course: From 0 to Your First Orders in 7 Days
 - [ ] BZRn0PX40Cg · 27 min · 24000 visitas · No One Would Hire Him and Now He Makes $340,000 with Dropshipping with ADS
 - [ ] ugSNaw6gb98 · 30 min · 38000 visitas · Leaking the Dropshipping Strategy That Made Us $60,494 in 53 Days
