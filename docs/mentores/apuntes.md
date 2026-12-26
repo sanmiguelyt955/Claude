@@ -708,3 +708,11 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 53 (2 videos: resto053)
 **Jorge, 18 años (RK09jZlYlP4).** 33 productos antes de acertar; >100.000 $ de facturación en ~40 días con uno, margen >30 %, según él. Adapta el fondo al cliente ideal. ***Para Nitorelo: fondo que reconozca un hijo (casa de los abuelos, plaza, fila).***
 **Guía desde cero (VynhRaKQ878).** Nicho que se entienda; pedir el producto para ver calidad; replicar virales y buscar el patrón; enlace clicable en TikTok desde 1.000 seguidores. Ya apuntado.
+
+# Marc Verdú, resto 54 (2 videos: resto054)
+**Infoproducto con IA (iedxPCHEdAw).** ~23.700 $ en un mes según él, con un producto digital nacido de un problema de su padre. Nada para producto físico.
+**Qué corregir si no hay ventas (EzrcaDtx_xk) — el más útil hasta ahora para después de publicar.**
+- «Viral» para él es >100.000 visitas; con 5.000-20.000 aún no se esperan ventas.
+- Hay visitas y nadie entra a la web: solo curiosidad (producto tarde), polémica, video bonito que no vende o demasiada emoción sin producto. Arreglo: mismo video, más contexto y producto en el segundo 2.
+- Entran y no compran, en orden: país del tráfico y su forma de pago; envíos y mercados activados por país; prueba de compra como visitante; reseñas; oferta clara; primera pantalla; que no haya contradicciones (p. ej. garantía de 30 días en un sitio y 90 en otro); infografías con medidas; descripción que toca el dolor.
+- ***Para Nitorelo: lista de revisión cuando haya visitas; las reseñas y la urgencia solo si son reales.***

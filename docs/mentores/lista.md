@@ -318,8 +318,8 @@
 - [x] nvEAa81sm20 · 49 min · NA visitas · The truth about taxes in dropshipping (with my tax advisor)
 - [x] RK09jZlYlP4 · 22 min · NA visitas · This 18-Year-Old Shares the Strategy That Makes Him $117,000/Month
 - [x] VynhRaKQ878 · 33 min · 38000 visitas · If I had €0 today, this is how I would do dropshipping to earn $1000/month
-- [ ] iedxPCHEdAw · 20 min · 14000 visitas · This 25-Year-Old Guy Makes $23,000/Month with Artificial Intelligence
-- [ ] EzrcaDtx_xk · 25 min · 19000 visitas · I make $3.5M with dropshipping and this is what I fix when there are no sales
+- [x] iedxPCHEdAw · 20 min · 14000 visitas · This 25-Year-Old Guy Makes $23,000/Month with Artificial Intelligence
+- [x] EzrcaDtx_xk · 25 min · 19000 visitas · I make $3.5M with dropshipping and this is what I fix when there are no sales
 - [ ] -A_ot7kUBgs · 31 min · 16000 visitas · 80% of the things you do with dropshipping are garbage.
 - [ ] k-RU3yDREHI · 31 min · 21000 visitas · Meet the 45-Year-Old Butcher Who Earns €80,000 with Dropshipping
 - [ ] C8EN-oERhNY · 23 min · 9400 visitas · The real scam isn't dropshipping... it's the people.
