@@ -162,3 +162,7 @@ Reglas: no inventar fallas; no decir «ya lo revise» si no se hizo; si no se sa
 - **Orden con cada video** (Sanmi, 23 dic 2026): 1) al entregarle un video para publicar, recordarle que mire la hora al subirlo; 2) Sanmi avisa «ya lo subí»; 3) pedirle hora, red y enlace (vale una captura); 4) entonces Claude lo sube a Drive, en la carpeta con la fecha real, y llena la hoja. Nunca poner en Drive un video que aún no se ha publicado, ni inventar la hora.
 - El conector de Drive solo sube archivos de hasta unos 7 MB: a Drive va una copia ligera como archivo (Sanmi pidió que lo suba Claude). A las redes, siempre el original.
 - Nitorelo: carpeta `1V8-X4-LXyIX-CAZUZjTKj-Yj8t1e_bCG`, hoja `1TSerz34P71Z9m6dAx0xZ_lLfAyfTKoxoZjVqI0xyZZM`.
+
+## Videos: enfoque actual (Sanmi, 26 dic 2026)
+
+- Por ahora, enfocarse en el **guion** y en las **fases** de `/workflowoe` (tabla de visitas a 24 h).
