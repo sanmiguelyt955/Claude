@@ -233,9 +233,9 @@
 - [x] 26rRZSy8zI4 · 21 min · 32000 visitas · I Bought 3 Dropshipping Products in China to Find Out if They’re Selling Junk...
 - [x] cA3k4oB2L3A · 32 min · 18000 visitas · He searched "How to make money from home" on YouTube and now makes a living from dropshipping.
 - [x] MwbtxthKR_I · 13 min · 90000 visitas · How to create free AI-powered videos for dropshipping (without Higgsfield)
-- [ ] vxGYFSixHeo · 27 min · 64000 visitas · How to Do Dropshipping in Colombia Without Paying for Advertising
-- [ ] 5pl7H8Pw6BI · 23 min · 29000 visitas · I Thought I'd Make Money in 1 Month with Dropshipping and Ended Up Making $15,000
-- [ ] TCekVpwFx-Q · 12 min · 31000 visitas · This type of people DISGUSTS me... Dropshipping is NOT THIS
+- [x] vxGYFSixHeo · 27 min · 64000 visitas · How to Do Dropshipping in Colombia Without Paying for Advertising
+- [x] 5pl7H8Pw6BI · 23 min · 29000 visitas · I Thought I'd Make Money in 1 Month with Dropshipping and Ended Up Making $15,000
+- [x] TCekVpwFx-Q · 12 min · 31000 visitas · This type of people DISGUSTS me... Dropshipping is NOT THIS
 - [x] 9UGrhUq2IBc · 20 min · 158000 visitas · How to Build a Dropshipping Store in 5 Minutes with Claude
 - [ ] NN95_wMvmSc · 30 min · 23000 visitas · They Couldn't Afford Rent and Now They Make $100,000 with Dropshipping
 - [ ] 8eo_7E1fiSA · 31 min · 32000 visitas · The Secret to Making $10,000/Month With Dropshipping That No One Uses

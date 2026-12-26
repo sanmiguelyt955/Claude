@@ -566,3 +566,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Calidad (26rRZSy8zI4).** Mismo peluche a tres precios: el más barato venía mal hecho. No elegir el proveedor más barato, pedir muestra y un video real y reciente; reclamos por encima de ~1 % pueden frenar cobros. ***Para el bastón (sostiene el peso de una persona) la muestra es obligatoria antes de vender: patas, seguro, asiento y regatones.***
 **Entrevista a Eduardo (cA3k4oB2L3A).** Orgánico en México; dice 60.000 $ en un año; muchas ventas entraron por WhatsApp Business. Cifras sin comprobar.
 **Video con IA "gratis" (MwbtxthKR_I).** Gancho para registrarse en Shopify por su enlace. Nada nuevo.
+
+# Marc Verdú, resto 18 (3 videos: resto018)
+**Colombia (vxGYFSixHeo).** Contrarreembolso, WhatsApp y pago por Nequi; con pocos seguidores se vende mejor por chat (más confianza).
+**Entrevista a Steven (5pl7H8Pw6BI).** Un solo producto que entiende; manda al cliente a WhatsApp antes de cobrar; dice 15.000 $. Cifras sin comprobar.
+**Engaños (TCekVpwFx-Q).** Rechaza videos de IA que dan lástima (enfermedad, soldado herido, abuela al asilo, perro que van a sacrificar) y tiendas que no envían. ***Confirma nuestro límite: nada de abuelos en desgracia inventada para vender el bastón.***
