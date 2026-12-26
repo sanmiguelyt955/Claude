@@ -582,9 +582,9 @@
 - [x] kHI9iThMLXk · 21 min · 4700 visitas · Learn to Deal with Problems and Stress I #28 Speaking Badly and Quickly
 - [x] -krVZlUCm9I · 13 min · 9200 visitas · Cómo Saber si un Producto de Dropshipping está Saturado?
 - [x] dsjHwiRRT90 · 16 min · 10000 visitas · I've been dropshipping for 3 years and this is what I've learned...
-- [ ] YH4zXC6-nTI · 23 min · 7300 visitas · Procrastination Is Keeping You From Succeeding I #27 Speaking Badly and Quickly The Podcast
-- [ ] Ry-wfM1HZuk · 34 min · 43000 visitas · Cómo Hacer Dropshipping con $11 en 2026 Siendo Principiante
-- [ ] rKygPh_J3Zo · 8 min · 8400 visitas · How to Dropship Without Paying in Advance in Just 8 Minutes
+- [x] YH4zXC6-nTI · 23 min · 7300 visitas · Procrastination Is Keeping You From Succeeding I #27 Speaking Badly and Quickly The Podcast
+- [x] Ry-wfM1HZuk · 34 min · 43000 visitas · Cómo Hacer Dropshipping con $11 en 2026 Siendo Principiante
+- [x] rKygPh_J3Zo · 8 min · 8400 visitas · How to Dropship Without Paying in Advance in Just 8 Minutes
 - [ ] ylqnrZdJBxw · 17 min · 4000 visitas · Learn How to Learn If You Want to Succeed | #26 Hablando Mal y Pronto the Podcast
 - [x] vhR27qC5tBo · 35 min · 21000 visitas · €95,500 Billed on Instagram with Organic Dropshipping
 - [x] B2tTYDH2qM4 · 14 min · 90000 visitas · Do you have 0 views on TikTok? Stop doing this!
