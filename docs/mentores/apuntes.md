@@ -1127,3 +1127,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 137 (1 video: resto137)
 **Feria de comercio electrónico en Medellín (lpCzzA5O5Lk).** *Video largo de viaje, promociona Dropi.* Cada país pide su forma de vender: Colombia contra entrega, México también por WhatsApp. Sus propias tiendas convierten 0,62-0,76 % cuando entra tráfico de otros países.
 ***Nitorelo: una conversión cercana a 0,7 % no es rara con tráfico mezclado; antes de cambiar la tienda, mirar de qué país son las visitas.***
+
+# Marc Verdú, resto 138 (3 videos: resto138)
+**No encuentro productos (b0gyuUO3Zzs).** No buscar un producto que nadie haya visto: empezar con uno que ya se vende y hacerlo igual o mejor. Probar dos semanas; si no viraliza, cambiar.
+**Productos de agosto (qLyFoHRNB90).** Lista vieja. Para él, el precio se juzga por el valor percibido; en productos caros no hace falta doblar el costo.
+**Un día de dropshipper (aQT6FxvzPlI).** Graba los tres videos del día seguidos y los publica repartidos, a las horas de EE. UU. *Video personal.*
+***Nitorelo: grabar o generar los 3 videos del día de una vez y publicarlos repartidos; dar dos semanas antes de juzgar el producto.***

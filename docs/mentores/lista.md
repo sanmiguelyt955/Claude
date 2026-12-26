@@ -565,10 +565,10 @@
 - [x] SADanJ_LiV0 · 6 min · 79000 visitas · How to Cancel Shopify Subscription | Close Shopify Store in 2026
 - [x] i2IPe86nsfY · 42 min · 8100 visitas · Vacaciones en Colombia | Voy a Acabar con los Malos Cursos de Dropshipping
 - [x] lpCzzA5O5Lk · 75 min · 7500 visitas · POV: Viajas al Mayor Evento de Dropshipping de Latino América
-- [ ] b0gyuUO3Zzs · 11 min · 7700 visitas · Are You Struggling to Find Winning Dropshipping Products? Here's Why!
+- [x] b0gyuUO3Zzs · 11 min · 7700 visitas · Are You Struggling to Find Winning Dropshipping Products? Here's Why!
 - [x] BUTO3MRLRjE · 9 min · 15000 visitas · What's the best time to upload a TikTok? (It's so easy)
-- [ ] qLyFoHRNB90 · 14 min · 12000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING AGOSTO
-- [ ] aQT6FxvzPlI · 48 min · 22000 visitas · A Real Day in the Life of a Dropshipper
+- [x] qLyFoHRNB90 · 14 min · 12000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING AGOSTO
+- [x] aQT6FxvzPlI · 48 min · 22000 visitas · A Real Day in the Life of a Dropshipper
 - [ ] MYelNVd3PNg · 20 min · 68000 visitas · How to Easily Get Your First Sale with Dropshipping
 - [x] LrnHdIZ5Bjc · 10 min · 22000 visitas · How to Make Money with TikTok and Instagram in 2024
 - [ ] Dtb1DkuhIuQ · 63 min · 28000 visitas · Compilation of 68 Winning Dropshipping Products to Make Money Today
