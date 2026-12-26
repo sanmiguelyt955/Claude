@@ -1334,3 +1334,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Desde cero 2026 (xndsMiCyylQ).** Tarjeta tarda 3-4 días hábiles; quitar PayPal si el envío pasa de 15-20 días; devoluciones: reembolsar pronto si llega roto, con foto o video. Poner trabas si ya abrieron el paquete: no hacerlo.
 **Listas de productos (qN_xwsaYV_o, oZwv3Mv8saI).** Viejas.
 ***Nitorelo: con envío largo, PayPal puede retener dinero; revisarlo antes de activarlo.***
+
+# Marc Verdú, final 1 (5 videos: fin1)
+**Reto con 0 EUR (EhlcYSM2KiY).** Caja para bloquear el móvil, comprada en Amazon; 2,7 y 1 millón de vistas, mil seguidores en unos 5 días, 9 pedidos (cifras suyas, España). Cambió a videos centrados en el producto para que compraran. Propone devolver el producto tras grabarlo: no hacerlo.
+**ChatGPT (sb9GQhDiPQc).** Ideas de nombre, descripción y colores. Propone reseñas escritas por IA: no hacerlo.
+**Su historia (qrGEihAhuJw), preguntas (qC5jqtpkNiU) y productos (sceZmxmo-go).** Unos 50 EUR para empezar; desde 400.000-500.000 vistas el video pasa de España a Latinoamérica.
+***Nitorelo: los videos de polémica traen vistas; los centrados en el producto venden más (lo dice él, sin medirlo aparte).***
