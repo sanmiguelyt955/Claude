@@ -327,9 +327,9 @@
 - [x] Cp4GF4Z8Now · 23 min · 14000 visitas · How He Went From Working at McDonald's to Making $200,000 with Dropshipping
 - [x] FgAhmDvgtzk · 31 min · 46000 visitas · Everything You Need to Know Before Starting Dropshipping
 - [x] NQhISBodoC0 · 50 min · 41000 visitas · Free Course on Finding Winning Products for Dropshipping
-- [ ] efAVpvzz_64 · 29 min · 25000 visitas · I spent a day with an 18-year-old boy who makes €20,000 with dropshipping
+- [x] efAVpvzz_64 · 29 min · 25000 visitas · I spent a day with an 18-year-old boy who makes €20,000 with dropshipping
 - [x] esAvmMyqmqo · 26 min · 18000 visitas · When to Change or Leave a Product in Organic Dropshipping?
-- [ ] ZMwTDqpz5FU · 22 min · 33000 visitas · Complete Zendrop Tutorial for Dropshipping Beginners
+- [x] ZMwTDqpz5FU · 22 min · 33000 visitas · Complete Zendrop Tutorial for Dropshipping Beginners
 - [ ] KoBsiHTt-1I · 29 min · 21000 visitas · I Spent a Day with a 23-Year-Old Guy Who Makes a Living from an Online Business
 - [x] Fnx10kt0vNA · 29 min · NA visitas · Guía Definitiva de Grabación de Producto para Vender con Dropshipping Orgánico
 - [x] HeBL3GBUPbI · 19 min · 19000 visitas · How to Change Products Without Creating Another Shopify Dropshipping Store

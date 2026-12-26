@@ -732,3 +732,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 58 (1 video: resto058)
 **Curso de búsqueda de productos (NQhISBodoC0).** El producto lo hace el enfoque: un peluche que respira no vendía por ansiedad infantil y sí por la ansiedad por separación del perro (~30.000 € según él). Antes de probar: ¿sé conectar, puedo grabarlo, tengo 4-5 virales que replicar, sé quién es el cliente? Filtros: 4,5+ con fotos de compradores y pedirlo antes.
 ***Para Nitorelo: si un ángulo no arranca, cambiar de situación o de comprador antes de dejar el producto.***
+
+# Marc Verdú, resto 59 (2 videos: resto059)
+**Alumno de 18 años (efAVpvzz_64).** ~20.000 € en 6 meses, probó varios productos y vendió poco con casi todos hasta uno fuerte; fondo y decorado distintos según el producto; empezó con ~30 €.
+**Tutorial de Zendrop (ZMwTDqpz5FU).** Promoción pagada (él lo declara). Plan para despachar desde ~39-80 $ al mes; tarjeta de marca en el paquete; evitar bolsas con logo de Temu o Amazon. ***No contratarlo antes de vender.***
