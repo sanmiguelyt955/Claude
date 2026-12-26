@@ -767,3 +767,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 68 (2 videos: resto068)
 **Alumno Caín, ~165.000 $ (E5JZxMEXkG4).** Pasó de un producto a 8 del mismo nicho en una tienda; ~50 % de margen según él; reutiliza clips propios con conceptos nuevos; Instagram y YouTube le rinden más que TikTok; graba por tandas; no hace email marketing; ~1 % de reclamos. Elige el producto por lo que deja por millón de visitas, no solo porque sea vistoso.
 **No dejar trabajo ni estudios (gb9v-xMFCbM).** Si no hay resultados con 1-2 horas al día, no los habrá con 8; lo que falla es cómo se usa el tiempo: autocrítica, apuntar, probar y corregir según datos.
+
+# Marc Verdú, resto 69 (2 videos: resto069)
+**Jorge, 18 años, ~47.000 $ en 8 días (g-y48V4QF1s).** Meses casi sin vender; el salto llegó al probar varios productos y corregir videos y web con mentor; un video pasó primero por público de India y luego a EE. UU./Reino Unido; ~45.000 en inglés y ~2.500 en español; ~50 % de margen según él; rompió stock.
+**Apps (pyFgWZBbpPg).** Shopify, app de paquetes (Rapy Bundles), reseñas Loox, seguimiento (Parcel Panel / Track123) ocultando datos de China, correos con Klaviyo si se vende >5-10.000 al mes, ezgif para GIF, remove.bg. *Nitorelo: reseñas solo reales; app de seguimiento cuando haya ventas.*
