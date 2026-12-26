@@ -1164,3 +1164,10 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Dropshipping con 11 (Ry-wfM1HZuk).** Elegir: video viral de una cuenta de un solo producto, comentarios de compra, poder grabarlo igual de bien y tener una idea propia. Corrección por visitas: 200-2.000 se van antes del segundo 2; 2.000-5.000 entre 2 y 5; 5.000-10.000 falla el final; 10.000+ falta emoción e interacción. Dominio propio barato. Reseñas con app (*solo reales*). Descuento con cuentas nuevas de AliExpress (*no crear cuentas repetidas*).
 **Sin adelantar pedidos (rKygPh_J3Zo).** Shopify Payments tarda 3-4 días hábiles; sumar esos días al plazo de preparación y escribirlo en la política de envío; mirar en Pagos que no queden «pendientes». No prometer un plazo que no se cumple.
 ***Nitorelo: con poco capital, comprobar cuándo cae el primer cobro y que el plazo publicado lo cubra; si se cobra por Shopify o PayPal, verificar antes del primer viral.***
+
+# Marc Verdú, resto 145 (4 videos: resto145)
+**Aprender a aprender (ylqnrZdJBxw, en inglés).** Orden: producto, luego contenido, luego tienda; aprender lo que toca ahora y no pulir detalles de la web sin visitas. Tienda mínima y lanzar videos.
+**FOMO (ZPT7duLKESM).** No comprar por miedo a quedarse fuera. Él no usa plazas limitadas.
+**Productos de junio (TONAmd-NLIQ).** Lista vieja; incluye artículos de fumar: *no*.
+**Ley de atracción (XHt07xcMqh4).** Motivación; sin datos aplicables.
+***Nitorelo: la tienda ya está suficiente; el tiempo va ahora a los videos y a mirar sus números.***
