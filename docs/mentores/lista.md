@@ -216,8 +216,8 @@
 - [x] gNticX19mMg · 27 min · 15000 visitas · He Was Scammed by Another Course, and Now He’s Making Over $40,000 with Me Through Dropshipping
 - [x] hMDJLkqlbWo · 29 min · 33000 visitas · Nobody teaches you how to find winning dropshipping products like this
 - [x] KBsLZg7tANw · 26 min · 32000 visitas · Stop Overthinking and Start Dropshipping with This Step-by-Step Guide
-- [ ] ywD_808Bi4o · 41 min · 20000 visitas · They Started Out Losing Money and Now Make Over $700,000 with Dropshipping
-- [ ] hP8iGHn9dVg · 15 min · 24000 visitas · The Dropshipping Hack That Makes Me $10,000+ a Month
+- [x] ywD_808Bi4o · 41 min · 20000 visitas · They Started Out Losing Money and Now Make Over $700,000 with Dropshipping
+- [x] hP8iGHn9dVg · 15 min · 24000 visitas · The Dropshipping Hack That Makes Me $10,000+ a Month
 - [x] MpBmX_bBgg8 · 15 min · 35000 visitas · How to Boost Sales with Shopify Dropshipping in Q4
 - [ ] WEPjmGkt_Fs · 29 min · 16000 visitas · He works from 8 to 5 and has made over €90,000 in dropshipping with AI
 - [ ] tIApr3ooLEs · 24 min · NA visitas · This Changes How You Find Dropshipping Products Forever

@@ -535,3 +535,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 # Marc Verdú, resto 10 (2 videos: resto010)
 **Espiar marcas (hMDJLkqlbWo).** Promoción pagada de TrendTrack (desde 49 dólares al mes); copiar tiendas y anuncios a otros países. *No hace falta; copiar anuncios ajenos es riesgo de derechos.*
 **Guía sin sobrepensar (KBsLZg7tANw).** Orden: producto, videos con IA replicando virales, tienda, y proveedor solo al vender; anotar las objeciones propias y probar igual; en Latinoamérica (salvo México) contrarreembolso, en México y Europa pago por adelantado; no retocar la tienda hasta tener ventas.
+
+# Marc Verdú, resto 11 (2 videos: resto011)
+**Entrevista a hermanos (ywD_808Bi4o).** Anuncios pagados, de contrarreembolso a pago por adelantado; con producto de catálogo público suben coste y devoluciones; lo que les diferenció fue grabar creativos propios. Cifras sin comprobar.
+**Carritos abandonados (hP8iGHn9dVg).** Recomienda una app de correo (suena a "Mailify/MailPie", nombre sin comprobar) que recupera carritos y deja borradores de atención al cliente; secuencia de 3 correos con descuento creciente (10, 15, 20 %). *Para Nitorelo: basta probar primero el correo de carrito abandonado de Shopify (sin comprobar) y solo a quien aceptó recibir correos; nada de "se están acabando" si no es verdad.*
