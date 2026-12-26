@@ -125,14 +125,14 @@
 - [x] zoWZXlz9nO4 · 40 min · 14000 visitas · 24 HOURS testing DROPSHIPPING (real results)
 - [x] T1oiVjhxaPw · 36 min · 5800 visitas · En 4 meses pasó de cero a vivir del DROPSHIPPING
 - [x] e9Le0JFI0uw · 19 min · 7200 visitas · This is why you're not making money in dropshipping (and it's not the product)
-- [ ] eQKUG19tM1g · 22 min · 14000 visitas · THIS is how I find the best Q4 products with AI (the ones no one is selling)
-- [ ] SGQyn_QGevQ · 22 min · 13000 visitas · TOP winning dropshipping products Q4
-- [ ] 2oh9ECVMt2I · 28 min · 5000 visitas · This GIRL makes over 350K in DROPSHIPPING
-- [ ] X9TKykTPGzA · 22 min · 7800 visitas · Así es un finde en mi vida viviendo del dropshipping
-- [ ] 8T4U0SqtVH0 · 34 min · 8400 visitas · This 16-year-old KID makes over 250K in DROPSHIPPING
-- [ ] bDfs7KPTVRM · 28 min · 9300 visitas · This is how I replicate my competitors' winning ads using GPT-6 and CANVA
-- [ ] f50DrCu9Cv4 · 25 min · 9200 visitas · Why NOW is the BEST time to start DROPSHIPPING
-- [ ] nVQe49V89TI · 27 min · 9700 visitas · MI ESTRATEGIA para el Q4 en DROPSHIPPING (2026)
+- [x] eQKUG19tM1g · 22 min · 14000 visitas · THIS is how I find the best Q4 products with AI (the ones no one is selling)
+- [x] SGQyn_QGevQ · 22 min · 13000 visitas · TOP winning dropshipping products Q4
+- [x] 2oh9ECVMt2I · 28 min · 5000 visitas · This GIRL makes over 350K in DROPSHIPPING
+- [x] X9TKykTPGzA · 22 min · 7800 visitas · Así es un finde en mi vida viviendo del dropshipping
+- [x] 8T4U0SqtVH0 · 34 min · 8400 visitas · This 16-year-old KID makes over 250K in DROPSHIPPING
+- [x] bDfs7KPTVRM · 28 min · 9300 visitas · This is how I replicate my competitors' winning ads using GPT-6 and CANVA
+- [x] f50DrCu9Cv4 · 25 min · 9200 visitas · Why NOW is the BEST time to start DROPSHIPPING
+- [x] nVQe49V89TI · 27 min · 9700 visitas · MI ESTRATEGIA para el Q4 en DROPSHIPPING (2026)
 - [ ] anMyLISULTk · 21 min · 7400 visitas · Lo que aprendí en 3 AÑOS de DROPSHIPPING (ojalá lo supiera antes)
 - [ ] d-HO1pQbBCM · 46 min · 15000 visitas · How I Create My Dropshipping Shopify Stores (I’m Giving Away My Template)
 - [ ] POSu6QIc4dk · 28 min · 10000 visitas · Cómo crear TRABAJADORES en CLAUDE para DROPSHIPPING (gratis)
