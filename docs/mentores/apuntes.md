@@ -747,3 +747,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 62 (2 videos: resto062)
 **28 años, ~30.600 € (mhlxrSPYFbo).** Abandonó tras 5 productos y volvió; trabajando en el campo con dos hijos; 55-60 % de margen según él; acertó con el tercer producto de la segunda etapa.
 **Productos ganadores sin adivinar (jhuALqnSAzQ).** Elegir por lo que enseña, probar varios y corregir; no casarse con uno dos meses. ***Para Nitorelo: fijar antes cuánto se prueba y qué se aprende.***
+
+# Marc Verdú, resto 63 (1 video: resto063)
+**Taxista, ~55.000 € (VI2hS853hKA).** Turnos de 12 h; montaba videos en huecos de 5-10 minutos; vendió con el primer producto; margen 55-70 % según él; antes pagó ~2.750 € por un curso desactualizado.

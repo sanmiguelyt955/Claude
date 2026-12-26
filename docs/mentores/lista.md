@@ -339,7 +339,7 @@
 - [x] mhlxrSPYFbo · 34 min · 11000 visitas · Share the strategy that allowed him to earn €31,000 with dropshipping
 - [x] jhuALqnSAzQ · 14 min · 32000 visitas · The REAL Way to Find Winning Products in Dropshipping (Without Guessing)
 - [x] Od6ykaEGW-A · 28 min · 21000 visitas · Hasta que no Entiendas esto no Ganarás Dinero con Dropshipping Orgánico
-- [ ] VI2hS853hKA · 48 min · 10000 visitas · He's a taxi driver, works 12 hours a day, and has made €55,000 with dropshipping.
+- [x] VI2hS853hKA · 48 min · 10000 visitas · He's a taxi driver, works 12 hours a day, and has made €55,000 with dropshipping.
 - [ ] JU3s3RgTrB0 · 27 min · 51000 visitas · Dropshipping in 2026 is going to change | See this before it's too late
 - [ ] NzzEwfQhuaU · 89 min · 29000 visitas · I Leaked a VERY HARSH Call with My Students (This Isn't for Everyone)
 - [ ] wTeAwkSbsNA · 49 min · 7100 visitas · He started, quit, and came back stronger than ever, making $49,000
