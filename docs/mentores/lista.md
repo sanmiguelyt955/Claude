@@ -333,7 +333,7 @@
 - [x] KoBsiHTt-1I · 29 min · 21000 visitas · I Spent a Day with a 23-Year-Old Guy Who Makes a Living from an Online Business
 - [x] Fnx10kt0vNA · 29 min · NA visitas · Guía Definitiva de Grabación de Producto para Vender con Dropshipping Orgánico
 - [x] HeBL3GBUPbI · 19 min · 19000 visitas · How to Change Products Without Creating Another Shopify Dropshipping Store
-- [ ] I0NLqzvbJnk · 39 min · 13000 visitas · He is 22 years old and in 3 months he has made €41,000 with Dropshipping
+- [x] I0NLqzvbJnk · 39 min · 13000 visitas · He is 22 years old and in 3 months he has made €41,000 with Dropshipping
 - [x] SbNOz__Ybv4 · 24 min · 34000 visitas · I found a product, recorded it, and set up a store in 24 minutes.
 - [x] Mm9rk9eHPDg · 26 min · 23000 visitas · Why Are Many Dropshipping Stores Not Selling? Let me explain.
 - [ ] mhlxrSPYFbo · 34 min · 11000 visitas · Share the strategy that allowed him to earn €31,000 with dropshipping

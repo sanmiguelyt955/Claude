@@ -739,3 +739,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 60 (1 video: resto060)
 **Alumno de 23 años (KoBsiHTt-1I).** ~10.000 € en orgánico y luego un servicio propio (homologar piezas de coche). Probó 37 productos en un año y vendió con 6 o 7, según él. ***Para Nitorelo: poner límite de tiempo y dinero a la prueba.***
+
+# Marc Verdú, resto 61 (1 video: resto061)
+**22 años, ~41.000 € (I0NLqzvbJnk).** 4 meses sin vender; viralizó al comprar un foco de ~25 €; en EE. UU. no arrancó y en España sí, con un masajeador; ~45 % de margen; 10-15 devoluciones en ~400 pedidos, según él.
+***Para Nitorelo: cuidar la luz; si un país no responde, probar otro.***
