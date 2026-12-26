@@ -442,3 +442,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Marca y brandshipping (vX5TwZxtgiU).** Primero vender, después caja y tarjeta con el mismo proveedor, y stock solo con volumen; el stock se deja en China para enviar a todos los países. *Para Nitorelo: la caja y la tarjeta esperan a las primeras ventas.*
 **Qué es Shopify (cpdfKgnAP3M).** Sin novedad.
 **Descripciones (aMkcQz3Lnl4).** La página rompe dudas, no lista características: infografía o GIF, título que habla del beneficio para quien compra, texto de 2-3 frases; misma letra y alineación; envío y garantía a la vista. ***Para Nitorelo: un GIF de 3 s abriendo el bastón (con el producto real, cuando llegue) y revisar que cada infografía responda una duda.*** *No copiar: "quedan 20 unidades" si no es verdad.*
+
+# Marc Verdú, tiendas 15 (2 videos: tda015)
+**Guía para principiantes (fPmL0R_ykSY).** Orden: producto, videos, tienda; una cuenta por producto; 2-3 videos al día separados 3-4 h; nunca menos de 6 s; sin repetir información. En Latinoamérica también se vende por WhatsApp. ***Cuidado: dice que no hace falta darse de alta ni mirar impuestos hasta tener ingresos fijos; no seguirlo sin preguntar a un gestor (en España y México las obligaciones pueden empezar con la primera venta).***
+**Apps (svITIHRkmNY).** Reseñas (Loox), traducción, seguimiento de pedido (ParcelPanel tiene plan gratis), paquetes, correo, venta adicional; para empezar no hace falta ninguna. ***Para Nitorelo: página de seguimiento gratis cuando haya pedidos.***
