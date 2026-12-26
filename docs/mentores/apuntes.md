@@ -420,3 +420,6 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, tiendas 8 (1 video: tda008)
 **Su historia (0z9nEvSDZ4s).** Perdió dinero haciendo marca y publicidad antes de saber vender; empezó a ganar con videos orgánicos; recomienda crear marca solo cuando ya se vende; subir su costo de stock antes de validar lo hundió. Sus cifras son suyas y sin comprobar. ***Útil: no comprar inventario de Nitorelo hasta tener ventas.***
+
+# Marc Verdú, tiendas 9 (1 video: tda009)
+**Vender más en la tienda (Zu38DR2J4_Q).** Texto que ataque el dolor, foto que muestre tamaño y uso, packs de 2 con envío o regalo, oferta después de la compra solo con ventas, correo de carrito abandonado sencillo; correos masivos solo a partir de 30.000 al mes. ***Útil: probar pack de 2 ("uno para papá y otro para mamá") cuando haya ventas y costo del proveedor confirmado; activar el correo gratis de carrito abandonado de Shopify.*** *No copiar: reloj de oferta, "nos hicimos virales, quedan pocas" sin ser cierto.*

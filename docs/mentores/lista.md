@@ -376,7 +376,7 @@
 - [ ] _atPs9zzNGY · 7 min · 17000 visitas · The Most Expensive Lesson of My Life ($3M Lost)
 - [x] wQqqmKn8RMg · 27 min · 72000 visitas · It's Not Luck: This Is How I Make My Dropshipping Videos Go Viral
 - [ ] 4MgYmbiCcHY · 47 min · 10000 visitas · How He Made $50,000 with $100 Dropshipping
-- [ ] Zu38DR2J4_Q · 32 min · 41000 visitas · How I Turn Any Shopify Store Into a Selling Machine
+- [x] Zu38DR2J4_Q · 32 min · 41000 visitas · How I Turn Any Shopify Store Into a Selling Machine
 - [ ] 3BqDioRxT9U · 19 min · 29000 visitas · It's Boring, But This Is How I Go Viral and Sell Everything with Dropshipping
 - [ ] aRdGcATeVSg · 44 min · 8900 visitas · He Quit His Job and Earned $32,000 with Organic Dropshipping
 - [ ] p9f-h_fiqgA · 42 min · 28000 visitas · From $0 to $1.7 Million in 4 Months (My Complete Process Explained)
