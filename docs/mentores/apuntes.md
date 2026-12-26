@@ -945,3 +945,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **~900.000 USD en un mes con publicidad (5uLpjb5kpDs).** Gastó 462.000 en anuncios; beneficio declarado 22-23 %. Lo atribuye a los videos: estilo orgánico, grabados por ellos, con llamada a la acción al final. Método: 20 videos → 4 funcionan → repetir esos 4 con mejoras. Un solo video dio medio millón cambiándole solo el final. 2,8 % de devoluciones. Sin experiencia ni caja, publicidad con pago anticipado = perder dinero: primero orgánico. Tuvo que dejarlo al caducar la licencia del producto.
 *No copiar: vender «1.000 o 30.000 juegos» cuando todos traen lo mismo, regalos que ya venían incluidos, contador falso, cobrar una protección de envío que no existe.*
 ***Nitorelo: mismo camino que ya llevamos (videos que parecen familiares). Cuando uno funcione, versiones que cambien solo el cierre. Publicidad, más adelante y con dinero ganado.***
+
+# Marc Verdú, resto 106 (2 videos: resto106)
+**Alumno Flavio, peruano en Canadá, ~30.000 CAD (qpz3RS2_qw0).** Lo hizo con contenido gratis y sin dejar su trabajo. Su primer producto se hizo viral en países que no compran: 3 ventas. Con dos o tres cambios en la web, la conversión pasó de 0,7 a ~1,5 %. Una huelga de correos retrasó pedidos; avisar con honestidad evitó casi todos los reembolsos. Su error: esperar a que un producto muriera para pedir el siguiente.
+***Nitorelo: tener ya elegido el producto 2 como respaldo, sin gastar todavía. Si hay retraso, avisar antes de que pregunten.***
+**Productos digitales (WhFhwk-Gk4s).** Mostrar el resultado, no la guía. *Aconseja poner reseñas inventadas y negar devoluciones: no.*
+***Nitorelo: una guía corta en PDF («salir con papá: qué llevar, cómo planear descansos») podría ser un regalo verdadero con la compra, sin consejos médicos. Idea para después de vender.***
