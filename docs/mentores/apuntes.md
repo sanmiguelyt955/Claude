@@ -1055,3 +1055,11 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: usar ese mismo criterio en el informe final: dar más peso a lo que coinciden Javi, Amir, Juanma y Marc que a la opinión de uno solo.***
 **¿Funciona en Latinoamérica? (RJxn39tzp_E).** Sí, con el medio de pago de cada país y la moneda local. Un video en español también llega a hispanos de EE. UU., con más poder de compra. No vender donde el envío tarda meses (Argentina, Uruguay). *Cuenta que prestó su cuenta de cobro a un alumno: no hacerlo nunca.*
 ***Nitorelo: limitar la venta a países con plazo razonable y decirlo claro en la tienda.***
+
+# Marc Verdú, resto 125 (3 videos: resto125)
+**Dudas habituales (jlaz6MvGU2A).** De 100 visitantes compran 1-3; es normal que muchos busquen el producto en otro lado. Se paga más por la presentación, la atención en su idioma y la devolución fácil. *Dice que mucha gente no lee el plazo: no apoyarse en eso, ponerlo bien visible.*
+***Nitorelo: justificar los 60 USD con cosas ciertas: garantía de 90 días, atención en español, medidas y uso explicados.***
+**Cómo busca productos (gCBmX-u-dW0).** 15-20 minutos pasando rápido y guardando; después filtra lo guardado: ¿puedo grabarlo?, ¿preguntan dónde se compra?, ¿hay 3-4 proveedores?, ¿vale más de 7-8 €? Pedir 3-4 a la vez.
+***Nitorelo: comprobar que hay 3-4 proveedores del mismo bastón, por si el elegido falla.***
+**Productos para Latinoamérica (SIduPiM_7BI).** Precio recomendado: máximo 20-25 USD, salvo que resuelva un problema claro (una alumna vendía a 150 en Chile y México). Mejor pequeño y sin líquidos por la aduana.
+***Nitorelo: aviso serio. 60 USD está muy por encima de ese rango y el bastón mide 86 cm cerrado: más riesgo en aduana. Refuerza empezar por España y hispanos de EE. UU., y dejar Latinoamérica como extra.***

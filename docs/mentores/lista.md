@@ -518,10 +518,10 @@
 - [x] Kc8Vh_WC0XM · 22 min · 9000 visitas · Made $81,000 with Organic Dropshipping, Overcoming Many Challenges | Christian Case Study
 - [x] RiEPNfgLcgc · 53 min · 20000 visitas · MY UNTOLD STORY | 100,000 SUBSCRIBERS SPECIAL
 - [x] RJxn39tzp_E · 12 min · 13000 visitas · Is it possible to do dropshipping in Latin America in 2026 and make money?
-- [ ] jlaz6MvGU2A · 20 min · 8800 visitas · If You Have Questions About Dropshipping, This Video Is What You Need
+- [x] jlaz6MvGU2A · 20 min · 8800 visitas · If You Have Questions About Dropshipping, This Video Is What You Need
 - [x] DhKBFzFLB8g · 31 min · 13000 visitas · $220,000 in Less than 2 Months with Organic Dropshipping
-- [ ] gCBmX-u-dW0 · 18 min · 39000 visitas · If I Had to Start Dropshipping Today This I Would Look for Products
-- [ ] SIduPiM_7BI · 21 min · 16000 visitas · How to Find Winning Dropshipping Products for Latin America
+- [x] gCBmX-u-dW0 · 18 min · 39000 visitas · If I Had to Start Dropshipping Today This I Would Look for Products
+- [x] SIduPiM_7BI · 21 min · 16000 visitas · How to Find Winning Dropshipping Products for Latin America
 - [x] svITIHRkmNY · 22 min · 21000 visitas · The Only Apps You Need to Do Shopify Dropshipping in 2026
 - [ ] UFSUPS7Ug98 · 25 min · 8100 visitas · From Working on a Construction Site to Making $20,000 in 1 Year with Dropshipping
 - [ ] Tw1fOaolKp0 · 44 min · 13000 visitas · How to Start Dropshipping with $50 as a Beginner (Real Cases)
