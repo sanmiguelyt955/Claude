@@ -404,7 +404,7 @@
 - [x] OejOKMbSu08 · 13 min · 19000 visitas · 7 Ways to Use ChatGPT That Will Save You Hours of Dropshipping
 - [x] 1BVMLpjBUJY · 54 min · 10000 visitas · Has Billed $100,000 From Costa Rica with Organic Dropshipping
 - [x] ToxxOQ14bi8 · 18 min · 25000 visitas · I Made $517,000 with Dropshipping in 31 Days (Without Recording a Video)
-- [ ] rZ2XkBvdzQ4 · 26 min · 12000 visitas · I filtered a call from my training that needed to come to light
+- [x] rZ2XkBvdzQ4 · 26 min · 12000 visitas · I filtered a call from my training that needed to come to light
 - [ ] TrKnqzTIkVg · 55 min · 10000 visitas · Has Billed $170,000 with Dropshipping Without Investing in Advertising
 - [ ] HtrlD4w0-lQ · 17 min · 49000 visitas · How to Make Money with Dropshipping in Just 2 Hours a Day
 - [ ] _lByHz3wltI · 14 min · 17000 visitas · I Tried Hundreds of Dropshipping Products, But These 8 Taught Me Everything

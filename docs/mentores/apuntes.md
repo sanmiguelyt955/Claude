@@ -849,3 +849,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **7 usos de ChatGPT (OejOKMbSu08).** Nombre, cliente ideal, colores, descripción al beneficio, título a partir de la infografía, respuestas de atención al cliente y secciones de código (pocas: vuelven lenta la tienda).
 **517.000 $ en 31 días (ToxxOQ14bi8).** Anuncios, 30 % de margen, conversión 2,5 %. Casi todo es venta del curso.
 ***Nitorelo: la muestra también sirve para ver si se rompe con el uso. Preparar respuestas tipo para "¿dónde está mi pedido?".***
+
+# Marc Verdú, resto 88 (1 video: resto088)
+**Llamada filtrada de la formación (rZ2XkBvdzQ4).** Solo mentalidad: constancia, no juzgarse por el punto de partida, hechos antes que palabras. Sin nada nuevo para Nitorelo.
