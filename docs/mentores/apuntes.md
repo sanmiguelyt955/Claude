@@ -969,3 +969,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: Sanmi puede tener una cuenta que solo vea productos para mayores y para cuidar a los padres; en 10 minutos al día salen ganchos.***
 **Cierre del reto en México (KE8laZipSYE).** 5.300 visitas, 9 pedidos, conversión 0,17 %, ~600 € de venta y ~320 € de beneficio en seis días de publicar. Compraron en México y, bastante, en EE. UU. Si un video no tiene vistas, no gustó: lo decide la gente.
 ***Nitorelo: sirve de vara de medir. Cerca de 600.000 vistas pueden dejar 9 ventas; con pocas miles de vistas, cero ventas es lo normal.***
+
+# Marc Verdú, resto 110 (3 videos: resto110)
+**Reto en México, días 3 a 5 (LFeAosCpJrc, 7pZ3WGIX2aw, unFU9BcEu3o).** Dos días sin despegar con videos que a él le parecían buenos: el público decide. Buscó virales de ese producto en Latinoamérica, repitió su estructura, y el que pasó de 11.000 vistas lo repitió: 335.000 y cinco ventas en un día. Sin enlace, el que busca la tienda compra más (2,7 %, con muy pocas visitas); con enlace llegan curiosos: 700 visitas y cero ventas. Un video con pocos comentarios se frena. Lleva tres productos y al funcionar uno deja los otros. Pedir a conocidos que miren y comenten estropea los números. No medir el avance solo en dinero.
+***Nitorelo: si varios videos no pasan de unas cientos de vistas, no insistir con nuestra idea: tomar un viral que ya funcionó en Latinoamérica y copiar solo la estructura. Que la familia de Sanmi no infle las visitas.***
