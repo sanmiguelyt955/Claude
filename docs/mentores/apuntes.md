@@ -355,3 +355,10 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **De querer rendirse a vender (5tYRb4YjYRs).** Video de 21 millones "gustoso de ver" que casi no vendió: unas 6.800 visitas a la web y 81 pedidos. ***Útil: que la gente mire por el producto, no por el espectáculo.***
 **Cuenta de uno o varios productos (6jS4LG1S6Es).** Una cuenta por producto, con aspecto de marca. ***Útil: las cuentas de Nitorelo, solo Nitorelo.***
 **TikTok Shop (gBAiniC7Jzs), varita (PtCYSN6aOtg), llavero (MCt7rk1qfHM).** *Promoción y productos ajenos; nada nuevo.*
+
+# Marc Verdú, orgánico 42 (7 videos: org042)
+**Horas (9VLmBfxYV6U).** No hay hora mágica: subir cuando tu comprador está libre (desayuno, comida, 1-2 h antes de cenar) y probar. ***Útil: para hijos de 30-55: antes del trabajo, a la comida y por la noche antes de cenar, en la hora de México, España y EE. UU.***
+**Virales que no venden (hPmfWXi_q3Q).** Si lo que llama la atención no es el producto (asco, curiosidad ajena, iniciales, ruido gustoso), no hay ventas ni seguidores; leer los comentarios: si nadie habla del producto, mal. ***Útil, criterio para cada video: quitando el bastón, ¿seguiría igual de llamativo? Si sí, no sirve.***
+**Controversia y compartir (xdeCk3EMZXU).** Comentario de queja que el video desmiente, y contenido que den ganas de mandar a alguien. ***Útil: texto tipo "mándaselo a tu hermano, para el cumpleaños de papá". No inventar quejas ni conversaciones.***
+**Fases (eevfitpRIkk) y web del cerdo (6-iyQ2o3DUk).** Se rehace el mejor video con sus mejores trozos grabados de nuevo; la web con el mismo tono que el video. ***Ya recogido.***
+**Máquina de coser (HI1m9fs_XR8) y Amazon con TikTok (8iOjVIobI1s).** *Productos ajenos; sin cambios. Los videos también pueden empujar ventas en Amazon: ojo si quien ve Nitorelo lo busca allí.*
