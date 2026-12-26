@@ -1084,3 +1084,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 - Menor de 18 años: las pasarelas de pago piden un mayor de edad como titular.
 - Pagos a proveedor por DDP: guardar factura y prueba de que el IVA se pagó de verdad.
 ***Nitorelo: guardar desde el primer pedido una hoja con ventas, comisiones, costo, país y factura del proveedor. Cuando haya ventas repetidas, hablar con un contador local antes de crecer.***
+
+# Marc Verdú, resto 129 (2 videos: resto129)
+**Guía de Zendrop (0xh3NHp9N8Y).** *Es una colaboración pagada: él mismo lo dice.* Plan gratis: vincular el producto y procesar pedidos. De pago: buscan el producto si no está, tarjeta de agradecimiento con tu logo, bolsa sin letras. El envío a Latinoamérica sale caro. Agente privado desde 5-10 pedidos al día.
+***Nitorelo: no pagar plan antes de vender. Se puede mirar con el plan gratis si tienen el bastón y cuánto cuesta el envío a España y EE. UU. Atención: el bastón cerrado mide 86 cm, pedir el envío por escrito.***
+**5 productos de noviembre (b31f7bMzCSs).** Lista vieja, tres de marca. *Aconseja esconder a Shopify que son de marca: no hacerlo.* Útil: lo que ves muchas veces está vendiendo; una variante con otro aspecto puede volver a funcionar.
