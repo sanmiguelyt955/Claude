@@ -754,3 +754,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 64 (1 video: resto064)
 **Dropshipping en 2026 (JU3s3RgTrB0).** Imágenes y videos con IA mal hechos generan rechazo («vago»); si no quedan perfectos, mejor reales. Tienda de un solo producto que parezca marca. Importa más el ángulo y cómo se graba que el producto.
 ***Para Nitorelo (importante): videos y fotos de IA con fallos visibles restan ventas; con la muestra, grabar algo real ayudaría.***
+
+# Marc Verdú, resto 65 (1 video: resto065)
+**Llamada de mentalidad con alumnos (NzzEwfQhuaU).** La transcripción llegó en árabe. No quejarse, hacer lo que uno mismo se propuso y no atar la acción al resultado. Sin datos de producto ni de video.
