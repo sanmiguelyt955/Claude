@@ -452,8 +452,8 @@
 - [x] l9obTlqCDQI · 19 min · 11000 visitas · Your Mind Is at War and That's Why You Don't Get Results
 - [x] vcczynJif_A · 55 min · 9100 visitas · In just 3 months he made €19,000 with Organic Dropshipping
 - [x] vX5TwZxtgiU · 23 min · 16000 visitas · How to Create a Shopify Dropshipping Brand
-- [ ] ns6VpSf9iuM · 21 min · 12000 visitas · Facebook Ads Has Disabled Your Ad Account? Don't Do This...
-- [ ] UfSu9Cseifs · 16 min · 24000 visitas · How to Manage a DROPSHIPPING Order?
+- [x] ns6VpSf9iuM · 21 min · 12000 visitas · Facebook Ads Has Disabled Your Ad Account? Don't Do This...
+- [x] UfSu9Cseifs · 16 min · 24000 visitas · How to Manage a DROPSHIPPING Order?
 - [ ] DhUaCooXmh8 · 33 min · 7600 visitas · De Pensar que YO era Vendehumos a Hacer 5.000€ de Beneficio en 1 mes
 - [ ] g8m3t3targ8 · 12 min · 18000 visitas · TOP 5 WINNING PRODUCTS FROM MAY'S DROPSHIPPING
 - [x] AJtpQepI5co · 21 min · 15000 visitas · TikTok Not Showing Your Videos, and They're Good? (Here's the Problem)

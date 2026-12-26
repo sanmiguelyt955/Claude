@@ -927,3 +927,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: el hijo compra para no sentirse mal cuando su papá se queda en casa o aguanta de pie. Ese alivio es del que paga y debe verse en su cara.***
 **Mente saturada (l9obTlqCDQI).** Acumular tareas pendientes agota; hacer pocas y cerrarlas. *No es un diagnóstico: usa ChatGPT como psicólogo.*
 ***Para Sanmi: una lista diaria corta (publicar, mirar números, preparar los de mañana).***
+
+# Marc Verdú, resto 103 (2 videos: resto103)
+**Bloqueos en Facebook Ads (ns6VpSf9iuM).** Cuenta propia y antigua, usarla con normalidad unos días antes de anunciar, empezar con poco y subir despacio, pagos al día, no volver a subir un anuncio rechazado. Evitar promesas, «garantizado» y antes/después. Facebook también revisa la página: políticas, contacto y envíos visibles. *Comprar cuentas o usar la de otra persona: no.*
+***Nitorelo: si algún día hay anuncios, nada de «evita caídas» ni «quita el dolor», tampoco en la tienda. Usar la página de Facebook desde ahora como una cuenta normal ayuda.***
+**Gestionar un pedido (UfSu9Cseifs).** Entra el pedido → comprobar que diga «Pagado» (si dice «Pago pendiente», no enviar) → comprarlo al proveedor con los datos del cliente → poner el número de seguimiento. Adelantar el dinero ahorra varios días de espera. El responsable ante el cliente es la tienda, no Shopify ni el proveedor. *Promociona Zendrop y aconseja ocultar el origen: no.*
+***Nitorelo: tener apartado el costo de los primeros pedidos y esta lista a mano para la primera venta.***
