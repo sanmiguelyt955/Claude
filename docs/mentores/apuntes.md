@@ -1112,3 +1112,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Guía para empezar (KKFMCaYSsUg).** *Incluye colaboración pagada con Zendrop.* Orden: producto, proveedor, muestra, cuentas calentadas (2 días TikTok y YouTube, 5 Instagram), web, 3 videos al día copiando la estructura de virales. Corregir por tramos de vistas; no fiarse de la retención de TikTok (*es su opinión, sin comprobar*).
 **De 0 a 1.000 al mes (Xs0hwLWLaTI).** La habilidad clave es grabar. Pensar en quién ve el video además de en quién compra; mirar las palabras y etiquetas de los virales del mismo producto; en la web hablar del cliente, no del producto. Según él, por cada millón de vistas: Latinoamérica unos 200 de beneficio, España 500-700, EE. UU. mucho más. *Cifras suyas y aproximadas.*
 ***Nitorelo: con esos números, 1.000 al mes pediría 2 millones de vistas en España o 5 millones en Latinoamérica. Sirve para no esperar dinero de un video de 5.000.***
+
+# Marc Verdú, resto 135 (3 videos: resto135)
+**Preguntas frecuentes (zFwH1iNS-Yg).** No dejar el trabajo ni gastar el paro para esto. Tienda limpia primero; reseñas cuando entre gente; packs y correos cuando ya venda. Vender un producto mientras dé dinero y no coma demasiado tiempo.
+**Proveedor en España (Y1DmxT1KKJs).** Dropi España y Portugal: existencias locales, envío rápido y contra entrega. *Dice que no le pagan.* 
+**Qué proveedor (K5IPVEBeRyc, en inglés).** AliExpress para empezar; CJ como último recurso; Zendrop tiene cuota; USAdrop mal. Dropi España: envío en 24 h con contra entrega.
+***Nitorelo: preguntar si Dropi España tiene un bastón-asiento igual. Con envío en España en 1-2 días y pago contra entrega, los 60 USD asustarían menos a un comprador mayor. Comprobar costo y calidad con una muestra.***
