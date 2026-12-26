@@ -1194,3 +1194,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Sobrepensar (XDrywJEMpjY)** y **compararse (u7OVgHthSlU).** Motivación: 2-3 días para decidir, pesar peor, medio y mejor caso; compararse solo con uno mismo.
 **Cuánto tardarás en vender (ft5sIkXpwn8).** Visitas virales por motivo equivocado no venden; página con oferta creíble, beneficios antes que características, infografías y reseñas; configurar mercados, moneda y envíos para los países de donde llega el tráfico (mirarlo en Informes de Shopify).
 ***Nitorelo: revisar en Shopify de qué país son las visitas y que haya envío activado para todos ellos. Coincide con la tarea urgente de las tarifas. Las reseñas solo reales, de compradores.***
+
+# Marc Verdú, resto 150 (4 videos: resto150)
+**Ser resolutivo (HDPUgKoLqFM)** y **hablarse bien (b7Qm-wnqNkM).** Motivación; sin datos aplicables.
+**Productos en 25 minutos (CeOXj1txWfY).** Cuenta nueva entrenada con productos; señal de venta en comentarios: «lo necesito», «dónde», «precio» (emojis y «wow» no bastan); mirar si la cuenta es de un solo producto y rastrear la tienda.
+**Productos de abril (OlmAR8iBe8Y).** Lista vieja: se graba igual un producto que ya vende, sin descargar su video; marcas pueden dar problemas con la pasarela de pago.
+***Nitorelo: en los comentarios de nuestros videos contar aparte las preguntas de precio y de dónde se compra; son la señal que vale.***

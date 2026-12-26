@@ -611,12 +611,12 @@
 - [x] GhuXXRSFGCo · 29 min · 27000 visitas · I'm looking for dropshipping products on TikTok and this happens... (Very easy)
 - [x] u7OVgHthSlU · 17 min · 4200 visitas · What the Fuck Are You Doing Comparing Yourself? #18 Speaking Badly and Soon The Podcast
 - [x] ft5sIkXpwn8 · 11 min · 13000 visitas · Cuánto Tardaré en Ganar Dinero con Dropshipping?
-- [ ] HDPUgKoLqFM · 18 min · 4500 visitas · To Be Successful, You Must Be a Problem Solver | #17 Hablando Mal y Pronto The Podcast
+- [x] HDPUgKoLqFM · 18 min · 4500 visitas · To Be Successful, You Must Be a Problem Solver | #17 Hablando Mal y Pronto The Podcast
 - [x] nMPyvLnhla8 · 28 min · 84000 visitas · How to Structure a Shopify Dropshipping Store in 2026
-- [ ] CeOXj1txWfY · 16 min · 21000 visitas · How to Find €50K/Month Products for Dropshipping in 25 Minutes (Step by Step)
-- [ ] b7Qm-wnqNkM · 20 min · 4300 visitas · Be Careful How You Talk to Yourself | #16 Hablando Mal y Pronto The Podcast
+- [x] CeOXj1txWfY · 16 min · 21000 visitas · How to Find €50K/Month Products for Dropshipping in 25 Minutes (Step by Step)
+- [x] b7Qm-wnqNkM · 20 min · 4300 visitas · Be Careful How You Talk to Yourself | #16 Hablando Mal y Pronto The Podcast
 - [x] T1GO9zP4kCY · 17 min · 66000 visitas · How to Connect a Domain to My Shopify Store?
-- [ ] OlmAR8iBe8Y · 12 min · 12000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS FOR APRIL
+- [x] OlmAR8iBe8Y · 12 min · 12000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS FOR APRIL
 - [ ] BnHlqTGlGIw · 20 min · 5200 visitas · Stop Being a F*cking Victim | #15 Speaking Badly and Soon The Podcast
 - [x] O34yk8e03Ao · 10 min · 101000 visitas · Use These Payment Gateways for Your Shopify Store
 - [x] 4E_4Gb2swhA · 8 min · 8800 visitas · The Importance of Organic Marketing in E-Commerce
