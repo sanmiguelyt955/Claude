@@ -716,3 +716,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 - Hay visitas y nadie entra a la web: solo curiosidad (producto tarde), polémica, video bonito que no vende o demasiada emoción sin producto. Arreglo: mismo video, más contexto y producto en el segundo 2.
 - Entran y no compran, en orden: país del tráfico y su forma de pago; envíos y mercados activados por país; prueba de compra como visitante; reseñas; oferta clara; primera pantalla; que no haya contradicciones (p. ej. garantía de 30 días en un sitio y 90 en otro); infografías con medidas; descripción que toca el dolor.
 - ***Para Nitorelo: lista de revisión cuando haya visitas; las reseñas y la urgencia solo si son reales.***
+
+# Marc Verdú, resto 55 (2 videos: resto055)
+**Orden de prioridades (-A_ot7kUBgs).** Sin ventas: primero los videos, luego la oferta; la tienda bien hecha y simple; no gastar tiempo en marca, correo, apps ni automatizar. Con 1.000-10.000 $: videos y oferta, ya importa la tienda. Aconseja no declarar con poco ingreso: ***no seguirlo, preguntar a un gestor.***
+**Carnicero de 45 años (k-RU3yDREHI).** ~80.000 € en un año según él, 44-45 % de margen; su producto era una correa para sus propios perros; dos animales «protagonistas» y luz de frente al sol.
