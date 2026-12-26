@@ -230,3 +230,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Su formación (J1Z00MaPFMk).** *Publicidad de su curso; nada que aplicar.*
 **Grabar sin equipo (6Svi_omSSn4).** Vaso con papel como trípode, luz de ventana sin contraluz, limpiar la lente antes de cada clip. *Útil el día que llegue el bastón real y se grabe.*
 **Marca con orgánico (tcXxLxYCsZ4).** Alumno que dice 4 millones; correo a clientes, dos o tres colaboradores buenos, delegar; no revela la marca para no crear competencia. *Cifras sin comprobar; para mucho más adelante.*
+
+# Marc Verdú, orgánico 12 (2 videos: org012)
+**Brandon, Francia (H3lX9ALseQs).** Vendió fuerte tras varios productos; el mismo producto rindió mucho más al cambiar de nicho; contracargos de clientes que no esperan, ganados porque la tienda decía los plazos. *Útil: plazos de envío escritos claro en la tienda (ya hay política).*
+**Alejandro y Mariana (SzLJb_hNqus).** 62.000 facturados con solo 20% de ganancia; 9 contracargos por demora; video de problema → solución. ***Útil: calcular la ganancia real de Nitorelo antes de escalar (falta el costo con envío del proveedor).*** *Cifras sin comprobar.*
