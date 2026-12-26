@@ -9,5 +9,11 @@ Tronco, cadera, piernas y cabeza salen de grabaciones de personas reales; las ma
 Orden: `baja.py` -> `hacer.py` (usa `conv.py`, `fk.py`) -> `grab.html` + `grab.js`. Medidas: `medir.py`, `seg.py`, `medidas.json`.
 Credito obligatorio (CC BY 4.0): Pogrzeba, L. y otros. *A Full-Body IMU-Based Motion Dataset of Daily Tasks by Older and Younger Adults*. Sci Data 12, 531 (2025). doi 10.6084/m9.figshare.26983645. Movimientos recortados y reajustados en el tiempo.
 
-## 26 dic, codo corregido
-`3d-81`, `3d-82` y `3d-72` redibujados: codo minimo 24-36 grados y nunca hacia delante en los 312 cuadros (`codos.py`). `3d-92` y `cuatro-3d-movimiento-real.mp4` son de antes de la correccion; el 92 ya no se usa. En `3d-72`, desde 2,3 s la mano izquierda queda algo separada del tubo: usar solo 0,3-2,1 s.
+## 26 dic, codo corregido: **RECHAZADO por Sanmi, no usar**
+`3d-81`, `3d-82`, `3d-72` y `tres-3d-codo-corregido.mp4` no sirven como referencia. Fallos comprobados:
+1. **La mano izquierda agarra aire en todo el clip (82 y 72).** El tubo mide 62 cm desde el piso y el codigo la deja buscar agarre hasta 86: agarraba a 67-85, o sea 5-23 cm mas alla de la punta. Se midio el codo, pero no si la mano tocaba algo.
+2. El baston se acerco al cuerpo: las patas bajan junto a los zapatos (5-6 cm del centro del pie) y las manos quedan pegadas al vientre, con las muñecas dobladas.
+3. Al terminar se quedan agachados ~0,7 s sin hacer nada y sueltan con las dos palmas abiertas al aire.
+4. La cabeza da un tiron al enderezarse (3,1 s en el 82).
+5. `81`: el señor queda en cuclillas casi quieto mas de 1 s antes de que la caja se vuelque; no reacciona cuando se va.
+Causa de fondo: el cuerpo es grabado, pero esa persona no abria un baston; las manos se pegaron encima con formulas. **Antes de entregar otro:** medir distancia mano-tubo (limite real 0,62) y mirar todos los cuadros en grande.
