@@ -512,7 +512,7 @@
 - [ ] lcZdeq4tt6A · 17 min · 44000 visitas · Guía Definitiva para Hacer Dropshipping en México 2026
 - [x] xvd1jbF24ag · 20 min · 131000 visitas · Cómo Crear TikToks Virales en 2026 Fácilmente
 - [x] VrWlPVmNd-U · 64 min · 15000 visitas · She Made $38,000 from Costa Rica and Escaped Bankruptcy with Organic Dropshipping
-- [ ] wFCZ7CSWHM4 · 26 min · 18000 visitas · The DEFINITIVE List of Mistakes That Prevent You from Selling with Dropshipping
+- [x] wFCZ7CSWHM4 · 26 min · 18000 visitas · The DEFINITIVE List of Mistakes That Prevent You from Selling with Dropshipping
 - [ ] mfU8UTSPPe0 · 12 min · 15000 visitas · Top 5 Best Products to Start Dropshipping in Latin America 2025
 - [ ] i8-coBWF_Ho · 12 min · 19000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS JANUARY 2025
 - [x] Kc8Vh_WC0XM · 22 min · 9000 visitas · Made $81,000 with Organic Dropshipping, Overcoming Many Challenges | Christian Case Study
@@ -708,7 +708,7 @@
 - [x] eevfitpRIkk · 11 min · 50000 visitas · Get viral TikTok videos to sell with organic dropshipping
 - [ ] ZEC40lVDQHg · 13 min · 7100 visitas · GANA Mucho Más DINERO con Tu TIENDA ONLINE Poniendo VALORACIONES Así ( MUY FÁCIL )
 - [ ] jQRF_PaO4O8 · 10 min · 4300 visitas · TOP 5 WINNING PRODUCTS DROPSHIPPING JULY
-- [ ] -cNmgvHeLKk · 10 min · 3300 visitas · Estos Errores Van a Hacer Que NUNCA Ganes Dinero con DROPSHIPPING ESPAÑA
+- [x] -cNmgvHeLKk · 10 min · 3300 visitas · Estos Errores Van a Hacer Que NUNCA Ganes Dinero con DROPSHIPPING ESPAÑA
 - [ ] t-aU8vZBjjg · 12 min · 5100 visitas · Así Ha Ganado 20 000$ con DROPSHIPPING Vendiendo un Cochecito de Juguete
 - [ ] 5ckmMYHi-ow · 8 min · 13000 visitas · DEVOLUCIÓN DROPSHIPPING | Evita MUCHOS PROBLEMAS Gestionándolas Así
 - [ ] rknl1uSIvvY · 12 min · 7500 visitas · El DROPSHIPPING Puede Ser una ESTAFA y te Explico el Porqué
@@ -731,7 +731,7 @@
 - [ ] VeiNPaMBRGU · 13 min · 27000 visitas · La CRUDA REALIDAD Sobre los PROVEEDORES de DROPSHIPPING
 - [ ] cpz6AdNQbzY · 12 min · 5400 visitas · ❌ DO NOT Use ALIEXPRESS To Do DROPSHIPPING Without Knowing This
 - [ ] FYc_8zPbJ2c · 11 min · 4100 visitas · 5 Productos TOP Para Hacer DINERO con DROPSHIPPING
-- [ ] lLr8GIV69UM · 13 min · 3700 visitas · ERRORES Imperdonables en tu TIENDA de DROPSHIPPING que te Hacen PERDER DINERO
+- [x] lLr8GIV69UM · 13 min · 3700 visitas · ERRORES Imperdonables en tu TIENDA de DROPSHIPPING que te Hacen PERDER DINERO
 - [ ] yo0ngxLQjW4 · 14 min · 3100 visitas · ¡Cuidado No Te Estafen! Preguntas y Respuestas Dropshipping en Español
 - [ ] fEjgd73W0fg · 12 min · 4800 visitas · TOP 5 WINNING PRODUCTS FROM MAY'S DROPSHIPPING
 - [x] gj-mYuX8rd4 · 14 min · 24000 visitas · SUCCEED on TIKTOK with Organic DROPSHIPPING! Learn from Others' MISTAKES
@@ -749,7 +749,7 @@
 - [ ] 68aVrt7y7m8 · 16 min · 6200 visitas · The TRUTH about DROPSHIPPING... (I'VE HAD ENOUGH)
 - [ ] cU4QfOtb9CE · 16 min · 7300 visitas · Transforming Dropshipping Stores into Profitable Businesses
 - [ ] -9p5yRsGq_s · 10 min · 2700 visitas · ⭐TOP 5 DROPSHIPPING Products in Spanish for April
-- [ ] D2sJqKlsbYo · 18 min · 15000 visitas · ERRORES por los que NO GANAS DINERO con DROPSHIPPING
+- [x] D2sJqKlsbYo · 18 min · 15000 visitas · ERRORES por los que NO GANAS DINERO con DROPSHIPPING
 - [x] PybFPCeJud0 · 16 min · 10000 visitas · Tips for making TikToks go viral and making money with dropshipping
 - [ ] NSPrA4q0tp0 · 12 min · 3300 visitas · WINNING Products to Achieve SUCCESS with DROPSHIPPING
 - [x] 8jZNmwzfW8I · 24 min · 11000 visitas · 6 VERY EASY Ways to Make Money with TIKTOK (Dropshipping, Amazon, Affiliates)
