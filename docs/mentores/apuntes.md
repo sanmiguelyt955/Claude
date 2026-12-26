@@ -575,3 +575,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 19 (2 videos: resto019)
 **Entrevista a Luis Manuel (NN95_wMvmSc).** Orgánico; la regla que se puso fue subir al menos un video diario pase lo que pase. Cifras sin comprobar.
 **Ángulos (8eo_7E1fiSA).** Lo que se satura es el enfoque, no el producto: el mismo objeto para otro público le llega como nuevo; vender la sensación y la situación (horas de pie, piernas cansadas), no el defecto; espía anuncios activos como señal (TrendTrack, promoción con código). ***Nitorelo: un ángulo por situación (fila, parada, desfile, museo, mercado) y por quién regala.***
+
+# Marc Verdú, resto 20 (2 videos: resto020)
+**5 productos de temporada (01rYgelVNz0).** Precio orientativo cerca del doble del costo y presentar "te cansa hacer X" en vez de "mira qué bien"; empezar en septiembre para llegar a octubre-diciembre. Nada del bastón.
+**Entrevista a Anthony y su pareja (8lzoWVqgvhI).** Unos 20.000 $ en año y medio; abandonar cada producto tras 3-4 videos por mirar solo el resultado fue su error; el cambio fue subir 3 al día y medir lo aprendido. Cifras sin comprobar.
