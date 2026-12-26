@@ -1137,3 +1137,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 139 (1 video: resto139)
 **Primera venta (MYelNVd3PNg).** Producto que ya se vende (mirar que pidan comprarlo en comentarios recientes), replicar el video ganador, no preocuparse por el proveedor antes de vender, tienda limpia con sensación de marca. En anuncios: sin segmentar y mirando cuánta gente pasa del segundo 2. Dice «copiar todo, hasta los anuncios»: *copiar la estructura sí; usar video o anuncio ajeno no.*
 ***Nitorelo: mirar en virales de bastón-asiento si hay comentarios recientes de compra; vigilar la retención en los primeros 2 segundos.***
+
+# Marc Verdú, resto 140 (1 video: resto140)
+**68 productos ganadores (Dtb1DkuhIuQ).** Catálogo viejo. Patrones que repite: un producto que resuelve algo se sigue vendiendo aunque esté visto; el caro y sin utilidad solo vende con grabación muy cuidada; cuando algo se ha visto mucho, cambiar la variante; la personalización y el regalo venden; los productos caros convierten mejor en EE. UU. que en España y Latinoamérica. *Aconseja crujidos falsos para una demostración y vender marcas sin vincular la pasarela: no hacerlo.*
+***Nitorelo: tiene utilidad clara (sentarse donde no hay silla), así que aguanta aunque esté visto; a 60 USD, el mercado más fácil según él sería EE. UU. hispano.***
