@@ -683,20 +683,20 @@
 - [x] SPCXEwqZ9Zs · 12 min · 12000 visitas · TOP 5 WINNING PRODUCTS DROPSHIPPING OCTOBER
 - [x] 6jS4LG1S6Es · 9 min · 13000 visitas · 1 or Multiple Product TikTok Accounts for Organic Dropshipping?
 - [x] Vzy7uE4nzSU · 21 min · 4800 visitas · Will Dropshipping Stop Working? | Questions and Answers
-- [ ] ApyZIydzyQM · 14 min · 31000 visitas · Which Supplier is Best to Start Dropshipping in 2025?
+- [x] ApyZIydzyQM · 14 min · 31000 visitas · Which Supplier is Best to Start Dropshipping in 2025?
 - [x] MCt7rk1qfHM · 10 min · 7000 visitas · Earned $126,000 with Organic Dropshipping Selling Ninja Keychains
 - [x] KupCv8WF5MY · 13 min · 204000 visitas · DSERS How to Import Products from Aliexpress with Shopify Dropshipping
 - [x] JHvmweqea1c · 17 min · 16000 visitas · Never Sell These Products with Organic Dropshipping
-- [ ] DcBEpTRA_Y0 · 14 min · 8900 visitas · Los 3 Pilares Fundamentales para NO FRACASAR con DROPSHIPPING
-- [ ] TcFWJTeVWzQ · 12 min · 8700 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS FOR SEPTEMBER
+- [x] DcBEpTRA_Y0 · 14 min · 8900 visitas · Los 3 Pilares Fundamentales para NO FRACASAR con DROPSHIPPING
+- [x] TcFWJTeVWzQ · 12 min · 8700 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS FOR SEPTEMBER
 - [x] 9VLmBfxYV6U · 9 min · 75000 visitas · What Time Should You Post on TikTok to Go Viral? (VERY EASY)
 - [x] A_u54V4AqEo · 20 min · 42000 visitas · How to Use AliExpress for Dropshipping in 2025 with Shopify
 - [x] 8iOjVIobI1s · 10 min · 10000 visitas · How to Sell on Amazon with TikTok Without Paying for Advertising
 - [x] HI1m9fs_XR8 · 9 min · 4500 visitas · She Earned $22,142 Selling a Sewing Machine on TikTok with Dropshipping
 - [x] hPmfWXi_q3Q · 10 min · 4600 visitas · Are you going viral on TikTok but can't sell with dropshipping?
 - [x] S6sykwM8dkQ · 10 min · 46000 visitas · Sell to Any Country in the World With Shopify Dropshipping
-- [ ] Jys0TomaKP4 · 7 min · 4700 visitas · Me Quedé Helado al Ver los $18.000 que Ganó con Este Producto de Dropshipping
-- [ ] ytPgNc9HCSo · 26 min · 20000 visitas · Mi Historia I De Ser un Perdedor a Tener Éxito Con Dropshipping
+- [x] Jys0TomaKP4 · 7 min · 4700 visitas · Me Quedé Helado al Ver los $18.000 que Ganó con Este Producto de Dropshipping
+- [x] ytPgNc9HCSo · 26 min · 20000 visitas · Mi Historia I De Ser un Perdedor a Tener Éxito Con Dropshipping
 - [ ] vXG1qwXa99s · 29 min · 12000 visitas · 24 Hours With Me | I Earn Over €20,000 a Month and This Is My Daily Life
 - [ ] H31jDj4KISo · 11 min · 7300 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS AUGUST
 - [ ] FDf4Aa_cV4k · 8 min · 3300 visitas · Han Facturado $80.000 Vendiendo Una Piscina de Hielos con Dropshipping

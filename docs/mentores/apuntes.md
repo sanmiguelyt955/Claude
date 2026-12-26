@@ -1270,3 +1270,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Octubre y preguntas (SPCXEwqZ9Zs, Vzy7uE4nzSU).** Envío gratis incluido en el precio; dos opciones de envío si la rápida cuesta poco más; empezar en el propio país antes que en EE. UU.
 **Mudanza a Portugal (1b651r44eLk, uUDgNG9vRn8).** Sin contenido aplicable.
 ***Nitorelo: el video debe entenderse sin texto (ya es regla nuestra: prueba muda).***
+
+# Marc Verdú, resto 165 (5 videos: resto165)
+**Qué proveedor elegir (ApyZIydzyQM).** Contando días hábiles y preparación, CJ y Zendrop tardan lo mismo que AliExpress; con pocos pedidos, AliExpress basta y protege el pago. Calificaciones de "como se describe" y envío 4,6 o más.
+**3 pilares para no fracasar (DcBEpTRA_Y0).** Prioridad: producto, luego videos, luego web; la portada de la tienda casi no se visita; sin prisas.
+**Productos de septiembre y análisis (TcFWJTeVWzQ, Jys0TomaKP4).** Video de problema y solución de 6 s; la descripción ataca el dolor; una tienda de un producto puede crecer con otro del mismo nicho.
+**Su historia (ytPgNc9HCSo).** Motivación; meses sin resultados.
