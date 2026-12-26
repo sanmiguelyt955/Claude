@@ -792,3 +792,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 74 (2 videos: resto074)
 **Dos socios, ~130.000 $ en 7 meses (ApcXiLg_qTM).** Ya vendían antes del curso; mejoraron conversión corrigiendo la web; ~50 % de margen según ellos; envíos 5-8 días; TikTok les tumbaba videos de un producto; mirar lo que se hace cada día, no el resultado.
 **¿Empezar en 2026? (U7Z6lbyOiQo).** Opinión: dropshipping es solo la forma de envío; lo que se aprende es marketing y tienda; aprender antes de crear marca; 1-2 % de devoluciones según él; pedir el producto para comprobar calidad.
+
+# Marc Verdú, resto 75 (2 videos: resto075)
+**Alumno Pablo, ~70.000 (bYPCX9_T2ak).** Un año sin ventas; cambió al planificar y pensar cada video; ~10.000 con orgánico y ~32.000 con anuncios al 12-13 %; marcarse metas de acciones, no de dinero.
+**Filtros de producto ganador (PyH3cTrb3ik).** Algo que sorprenda (vista, solución, curiosidad), problema grande y comprobado, que se pueda grabar con fondo donde el comprador se reconozca, sin depender de otros, calidad y no frágil, más ideas que los virales vistos. *Nitorelo: fondos de filas, paradas y mercados; probar varios formatos.*

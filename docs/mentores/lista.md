@@ -366,9 +366,9 @@
 - [x] ApcXiLg_qTM · 32 min · 12000 visitas · The Dropshipping Strategy That Made Them $130,000 From Scratch
 - [x] reMj96hUHj4 · 33 min · 20000 visitas · Deconstructing an 8-Figure Dropshipping Store (Complete Strategy)
 - [x] U7Z6lbyOiQo · 29 min · 63000 visitas · Is 2026 a good time to start dropshipping?
-- [ ] bYPCX9_T2ak · 36 min · 10000 visitas · From Knowing Nothing to €70,000 with Dropshipping
+- [x] bYPCX9_T2ak · 36 min · 10000 visitas · From Knowing Nothing to €70,000 with Dropshipping
 - [x] 0z9nEvSDZ4s · 52 min · 129000 visitas · How I Earned $6 Million by Age 30 (Just Copy It)
-- [ ] PyH3cTrb3ik · 19 min · 28000 visitas · How to Know if a Dropshipping Product Will Make Money
+- [x] PyH3cTrb3ik · 19 min · 28000 visitas · How to Know if a Dropshipping Product Will Make Money
 - [ ] 30xRkkMC4QA · 57 min · 11000 visitas · He's 46 Years Old... and Made $20,000 in One Month with Dropshipping
 - [ ] V22RJse9TzM · 26 min · 15000 visitas · This Was My Weekend Surrounded by People Who Make Over $10M
 - [ ] PKeSbPHqwX8 · 39 min · 255000 visitas · How to Start Dropshipping from Scratch (Complete Guide)
