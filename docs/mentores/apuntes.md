@@ -1322,3 +1322,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **La verdad del dropshipping (68aVrt7y7m8).** Vender lo que no esté en Amazon; su tienda: 1.362 pedidos y 900 EUR en devoluciones en un trimestre (cifra suya, sin comprobar).
 **Listas de productos (AyrFb7cFFiQ, FQVZTA1Oaxw, -9p5yRsGq_s).** Viejas. Sirve el criterio: con producto sin reseñas, decide la puntuación del proveedor, y hay que pagar por el envío más rápido.
 ***Nitorelo: mirar si el mismo bastón-taburete está en Amazon España, México y EE. UU. y a qué precio, antes de fijar el nuestro.***
+
+# Marc Verdú, resto 173 (5 videos: resto173)
+**Un día en su vida (Wn9WGueB7_Y).** Unas 400 visitas y cerca de 3 % de conversión con un video de casi 200.000 vistas (cifras suyas). Graba en casa los productos nuevos y en la calle las marcas consolidadas.
+**Preguntas (pekeNtQg_2I).** Calentar la cuenta 24-48 h, unas 3 h entre videos, nada reutilizado; en Facebook hay público mayor que en TikTok; si 200-300 visitas no compran, cambiar; otras 200-300 sin venta, dejar o cambiar más.
+**Listas de productos (NSPrA4q0tp0, ZzE851PUKiE, E5IBNCJWLwQ).** Viejas. Se pueden ofrecer dos envíos: gratis normal y rápido de pago.
+***Nitorelo: el mentor mismo dice que Facebook tiene público mayor: publicar ahí y medirlo aparte.***
