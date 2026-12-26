@@ -180,3 +180,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Productos poco vistos (1ISlZLnDuCk).** Buscar tiendas de 15 a 60 días, con 30 a 150 anuncios activos y que sigan subiendo. *Sirve para el próximo producto, no para este.*
 **Anuncios nativos (0BZOH5ekCGI).** Foto corriente y texto largo: gancho, autoridad, producto, qué lo diferencia, dudas, conclusión y llamada suave. *Sirve el orden (responder dudas antes de pedir). Su versión finge un experto o un cliente y usa reseñas falsas: no se hace.*
 **Productos de abril (6UOXSZr8l5g).** *Sus descuentos inventados («es mentira», dice él) no se copian.*
+
+# Javi Ecom, tanda 16 (4 videos: j037)
+**Estudiar al competidor antes del guion (rzwYYZRLdRQ).** Juntar los guiones de sus anuncios activos 14 días o más y sacar lo que repiten: cliente, problema, soluciones que ya le fallaron, emoción y gancho. *Vale la pena para Nitorelo: anotar en los virales qué solución fallida enseñan (buscar banco, silla plegable pesada, apoyarse de pie).*
+**Fotos para anuncios, 1.000 al día en una semana, productos de marzo (EypQF5GFRMU, 8wjQAJkUYVs, yPj-ela91mA).** Reparto suyo del peso: video 50 %, producto 20 %, estudio del cliente 20 %, tienda 10 %. *Su plazo de 48-72 horas es promesa sin respaldo; la garantía «o te devolvemos el dinero» solo se anuncia si se cumple.*
