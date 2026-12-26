@@ -1,18 +1,18 @@
 # Lista completa de videos (25 dic 2026) · [x] = leído entero
 
 ## Juan Ma Ecom: 12
-- [ ] 2PQQHFgbfx0 · 22 min · 3500 visitas · This AI Creates and Installs Offers on My Store (Dropshipping)
+- [x] 2PQQHFgbfx0 · 22 min · 3500 visitas · This AI Creates and Installs Offers on My Store (Dropshipping)
 - [x] LF0mWm79R3E · 27 min · 9900 visitas · This AI SPIES on My Organic Dropshipping Competitors
-- [ ] 9N-g_EFITmA · 22 min · 4600 visitas · How I Create Ads With AI Without Filming Or Editing (JUST ONE PROMPT)
-- [ ] -4PH-FyIKLY · 15 min · 7400 visitas · These AI Agents Work for You in Dropshipping
-- [ ] lbCiIb3olHI · 23 min · 8500 visitas · Create it ONCE and Sell it FOREVER (Digital Products with AI)
+- [x] 9N-g_EFITmA · 22 min · 4600 visitas · How I Create Ads With AI Without Filming Or Editing (JUST ONE PROMPT)
+- [x] -4PH-FyIKLY · 15 min · 7400 visitas · These AI Agents Work for You in Dropshipping
+- [x] lbCiIb3olHI · 23 min · 8500 visitas · Create it ONCE and Sell it FOREVER (Digital Products with AI)
 - [x] L_jJ3ivApwo · 25 min · 16000 visitas · How to SKYROCKET Dropshipping SALES with ANY Product (Using AI)
 - [x] T07077o00Eg · 24 min · 22000 visitas · Stop Making Dropshipping Videos That Look Like AI (It’s Not The Prompt)
 - [x] SsbsTnDJAVs · 22 min · 23000 visitas · El SISTEMA de Claude Que Uso Para Obtener Creativos Ganadores SIEMPRE (Dropshipping + IA)
 - [x] 92wvygCLK-k · 22 min · 17000 visitas · Cómo Usar La IA Para Vender CUALQUIER Producto Con Dropshipping
-- [ ] JIC452JVwDE · 23 min · 9800 visitas · Haz ESTO y Cualquier IA Te Dará Resultados 10X Mejores
-- [ ] Dwkd8-0_8-A · 21 min · 35000 visitas · El Truco Para Usar Higgsfield SIN PAGAR Una Suscripción
-- [ ] _SEO9HH4E7Y · 20 min · 23000 visitas · La Forma Óptima de Explotar en Ventas con Dropshipping e IA este Q4
+- [x] JIC452JVwDE · 23 min · 9800 visitas · Haz ESTO y Cualquier IA Te Dará Resultados 10X Mejores
+- [x] Dwkd8-0_8-A · 21 min · 35000 visitas · El Truco Para Usar Higgsfield SIN PAGAR Una Suscripción
+- [x] _SEO9HH4E7Y · 20 min · 23000 visitas · La Forma Óptima de Explotar en Ventas con Dropshipping e IA este Q4
 
 ## Amir Espinoza: 85
 - [x] awD8uLlxZ1I · 11 min · 2800 visitas · I gave Claude Opus 5.6 an idea and it made a REAL video with Muse Video 2

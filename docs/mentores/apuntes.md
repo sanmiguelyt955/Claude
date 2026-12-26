@@ -48,3 +48,12 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Javi, anuncios (C5eP60CZfhg).** Ver 30 anuncios ganadores al día; un anuncio activo 30-60 días suele ser rentable. Lo importante es el texto que vende, no el formato.
 **Marc, neuromarketing (N5RkoooUp6A).** Colores, música según la emoción, historias cortas y un elemento visual raro en los primeros segundos. *Video antiguo y sin estudios citados.*
 **Amir, mismo producto, otros nichos (7aFtamxLJzQ).** Una tienda = un nicho; mezclar varios confunde.
+
+# Canal de Juanma terminado (12 de 12)
+**Q4 con IA (_SEO9HH4E7Y).** Presentación. Probar varios productos a la vez, un video diario por producto, tabla de visitas por color y quitar los flojos al 4.º o 5.º día. Tener la tienda antes de viralizar. *Choca con Marc (2 semanas, 42 videos por producto) y con nuestro presupuesto: seguimos con Nitorelo.*
+**Mejores resultados con IA (JIC452JVwDE).** Dar límites, contexto y ejemplos buenos (few-shot). *Aplicable: guardar los prompts de nuestros clips que salieron bien como ejemplos para los siguientes.*
+**Ofertas (2PQQHFgbfx0).** Variantes, 2 unidades, regalo digital y oferta después de comprar; siempre con los costos claros. Los regalos digitales cuestan casi nada. *Idea para Nitorelo: pareja de bastones para los dos padres o guía en PDF; antes, calcular margen y envío de 2.*
+**Bots (-4PH-FyIKLY).** Avisos de cambios de la competencia, comentarios y video viral. Usa VPN para herramientas no disponibles en su país: *no copiar.*
+**UGC con un prompt (9N-g_EFITmA).** Video patrocinado. Persona, producto, video de uso, estilo de edición y guion. *Sus personajes hablan como clientes («lo he probado todo»): testimonio falso, no copiar.*
+**Pagar por uso (Dwkd8-0_8-A).** API en vez de suscripción. *Ya lo hacemos con APIMART. Dice «permitir todo» y ejecutar un repositorio sin leerlo: no copiar.*
+**Infoproductos (lbCiIb3olHI).** Otro negocio. Dar valor antes de vender. No aplica ahora.
