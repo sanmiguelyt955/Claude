@@ -796,3 +796,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 75 (2 videos: resto075)
 **Alumno Pablo, ~70.000 (bYPCX9_T2ak).** Un año sin ventas; cambió al planificar y pensar cada video; ~10.000 con orgánico y ~32.000 con anuncios al 12-13 %; marcarse metas de acciones, no de dinero.
 **Filtros de producto ganador (PyH3cTrb3ik).** Algo que sorprenda (vista, solución, curiosidad), problema grande y comprobado, que se pueda grabar con fondo donde el comprador se reconozca, sin depender de otros, calidad y no frágil, más ideas que los virales vistos. *Nitorelo: fondos de filas, paradas y mercados; probar varios formatos.*
+
+# Marc Verdú, resto 76 (2 videos: resto076)
+**Alumna Paola, 46 años, ~20.000 en un mes (30xRkkMC4QA).** Un año hasta la primera venta, 5-6 productos sin vender; producto muy visual visto en otra tienda (90 millones de vistas); 30-35 % de margen; necesitó préstamo porque Shopify tarda ~6-7 días en depositar al principio; la mentalidad y apuntar. *Nitorelo: tener caja para pagar los primeros pedidos.*
+**Vlog de evento en Miami (V22RJse9TzM).** Sin nada aplicable.
