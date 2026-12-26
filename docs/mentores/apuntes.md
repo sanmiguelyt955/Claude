@@ -561,3 +561,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 16 (2 videos: resto016)
 **Entrevista a Justin (BZRn0PX40Cg).** Anuncios pagados tras 6 meses de orgánico sin vender; dice 340.000 $ con 15 % de beneficio. Cifras sin comprobar.
 **Mismo video en tres modelos (ugSNaw6gb98).** El video ganador de TikTok se subió a Instagram, Facebook y Shorts cambiando solo la llamada final; anuncios solo con producto ya validado y los creativos se gastan; anuncios para quien tenga capital. *No copiar: elegir país para esquivar el IVA.*
+
+# Marc Verdú, resto 17 (3 videos: resto017)
+**Calidad (26rRZSy8zI4).** Mismo peluche a tres precios: el más barato venía mal hecho. No elegir el proveedor más barato, pedir muestra y un video real y reciente; reclamos por encima de ~1 % pueden frenar cobros. ***Para el bastón (sostiene el peso de una persona) la muestra es obligatoria antes de vender: patas, seguro, asiento y regatones.***
+**Entrevista a Eduardo (cA3k4oB2L3A).** Orgánico en México; dice 60.000 $ en un año; muchas ventas entraron por WhatsApp Business. Cifras sin comprobar.
+**Video con IA "gratis" (MwbtxthKR_I).** Gancho para registrarse en Shopify por su enlace. Nada nuevo.
