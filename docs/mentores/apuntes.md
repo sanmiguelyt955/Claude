@@ -423,3 +423,6 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, tiendas 9 (1 video: tda009)
 **Vender más en la tienda (Zu38DR2J4_Q).** Texto que ataque el dolor, foto que muestre tamaño y uso, packs de 2 con envío o regalo, oferta después de la compra solo con ventas, correo de carrito abandonado sencillo; correos masivos solo a partir de 30.000 al mes. ***Útil: probar pack de 2 ("uno para papá y otro para mamá") cuando haya ventas y costo del proveedor confirmado; activar el correo gratis de carrito abandonado de Shopify.*** *No copiar: reloj de oferta, "nos hicimos virales, quedan pocas" sin ser cierto.*
+
+# Marc Verdú, tiendas 10 (1 video: tda010)
+**Curso básico de Shopify (xFakhBfK5X0).** Productos, colecciones, descuentos (mejor automático que con código), mercados más tarifa de envío (sin tarifa no se puede comprar), políticas obligatorias y contacto visible, teléfono obligatorio, plan básico. *Ya lo tenemos casi todo; confirma los pendientes anteriores (tarifas, teléfono, descuento).*
