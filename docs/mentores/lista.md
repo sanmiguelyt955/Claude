@@ -228,8 +228,8 @@
 - [x] gX07B9Ktmdc · 43 min · 18000 visitas · He Wasn't Good at Recording, and Now He Makes +€70,000 with AI Dropshipping
 - [x] eXSoz78o6a4 · 21 min · 54000 visitas · I Tried Dropshipping with Only $2 and AI Videos... and This Happened
 - [x] I6G_EUdDvu0 · 104 min · 113000 visitas · Free AI Dropshipping Course: From 0 to Your First Orders in 7 Days
-- [ ] BZRn0PX40Cg · 27 min · 24000 visitas · No One Would Hire Him and Now He Makes $340,000 with Dropshipping with ADS
-- [ ] ugSNaw6gb98 · 30 min · 38000 visitas · Leaking the Dropshipping Strategy That Made Us $60,494 in 53 Days
+- [x] BZRn0PX40Cg · 27 min · 24000 visitas · No One Would Hire Him and Now He Makes $340,000 with Dropshipping with ADS
+- [x] ugSNaw6gb98 · 30 min · 38000 visitas · Leaking the Dropshipping Strategy That Made Us $60,494 in 53 Days
 - [ ] 26rRZSy8zI4 · 21 min · 32000 visitas · I Bought 3 Dropshipping Products in China to Find Out if They’re Selling Junk...
 - [ ] cA3k4oB2L3A · 32 min · 18000 visitas · He searched "How to make money from home" on YouTube and now makes a living from dropshipping.
 - [ ] MwbtxthKR_I · 13 min · 90000 visitas · How to create free AI-powered videos for dropshipping (without Higgsfield)

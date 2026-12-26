@@ -557,3 +557,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 **Curso de 7 días (I6G_EUdDvu0).** Producto que resuelve, asombra, es útil o emociona (los de puro asombro se gastan); 3-4 ángulos con avatar, dolor dicho con sus palabras y 8-10 ganchos cada uno; hablarle a alguien concreto. Tienda de un solo producto. Cuentas nuevas en las 4 redes, con uso normal antes de subir; bio corta con enlace directo a la página del producto. Proveedor de pago solo al vender.
 Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía): 0-1.000 falla el segundo 1; 1.000-2.000 el 2; 2.000-3.000 el 3; 3.000-4.000 el 4; 4.000-5.000 el 5; más de 5.000, mantener el inicio y cambiar una sola cosa por video. Videos de 6 a 20 s.
 *No copiar: reseña con foto y frase inventada; partir de la cara de una persona real para crear el avatar.*
+
+# Marc Verdú, resto 16 (2 videos: resto016)
+**Entrevista a Justin (BZRn0PX40Cg).** Anuncios pagados tras 6 meses de orgánico sin vender; dice 340.000 $ con 15 % de beneficio. Cifras sin comprobar.
+**Mismo video en tres modelos (ugSNaw6gb98).** El video ganador de TikTok se subió a Instagram, Facebook y Shorts cambiando solo la llamada final; anuncios solo con producto ya validado y los creativos se gastan; anuncios para quien tenga capital. *No copiar: elegir país para esquivar el IVA.*
