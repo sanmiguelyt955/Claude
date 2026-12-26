@@ -1303,3 +1303,10 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Curso desde cero 2026 (HKnPUAZ7TkI).** Precio máximo que sugiere: España 35, Latinoamérica bajo; web tras 150.000-200.000 vistas. Cuentas con correo, sin "tienda" en el nombre, calentadas 24-48 h; en TikTok sin enlace hasta 1.000 seguidores, usar el de Instagram. Aconseja poner trabas a quien quiere devolver: no hacerlo, es contra la ley en la UE.
 **5 productos (kepVZqtbcBg).** Lista vieja.
 **Proveedores (VeiNPaMBRGU).** AliExpress o CJ; CJ cobra un solo envío por dos unidades (permite oferta de dos).
+
+# Marc Verdú, resto 170 (6 videos: resto170)
+**AliExpress (cpz6AdNQbzY).** Proveedor 93-94 % o más y más de 1-2 años; mirar la puntuación de envío; cambiar el país para ver precio y plazo reales.
+**Cuándo dejar un producto (fLRpZnTP2lg).** 2-3 semanas a diario sin viralizar: cambiar. 1-2 millones de vistas sin llegar a 1.000 seguidores: se ve el video, no el producto. Virales sin visitas a la web: igual. Cada 100-200 visitas de España o EE. UU. sin venta: cambiar algo (logo y color, foto, descripción, precio); probar un precio casi al costo dice si falla el precio o la web. Aconseja escribir reseñas a mano: no hacerlo.
+**Claves del éxito (kMkHQW90Zt0) y preguntas (yo0ngxLQjW4).** Probar varios productos pronto, no analizar 20 días; nadie puede garantizar ganancias; en España llegó a tener millones de vistas casi sin ventas.
+**Listas de productos (FYc_8zPbJ2c, fEjgd73W0fg).** Viejas.
+***Nitorelo: regla de parada medible. Anotar visitas a la web por país y cambiar una cosa cada 100-200 visitas sin venta.***

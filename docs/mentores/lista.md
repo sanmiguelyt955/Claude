@@ -729,15 +729,15 @@
 - [x] zooquHfROI4 · 8 min · 53000 visitas · Stop Going CRAZY with SHOPIFY PAYMENTS I Dropshipping in English
 - [x] kepVZqtbcBg · 11 min · 2800 visitas · MAKE MONEY with These 5 DROPSHIPPING PRODUCTS
 - [x] VeiNPaMBRGU · 13 min · 27000 visitas · La CRUDA REALIDAD Sobre los PROVEEDORES de DROPSHIPPING
-- [ ] cpz6AdNQbzY · 12 min · 5400 visitas · ❌ DO NOT Use ALIEXPRESS To Do DROPSHIPPING Without Knowing This
-- [ ] FYc_8zPbJ2c · 11 min · 4100 visitas · 5 Productos TOP Para Hacer DINERO con DROPSHIPPING
+- [x] cpz6AdNQbzY · 12 min · 5400 visitas · ❌ DO NOT Use ALIEXPRESS To Do DROPSHIPPING Without Knowing This
+- [x] FYc_8zPbJ2c · 11 min · 4100 visitas · 5 Productos TOP Para Hacer DINERO con DROPSHIPPING
 - [x] lLr8GIV69UM · 13 min · 3700 visitas · ERRORES Imperdonables en tu TIENDA de DROPSHIPPING que te Hacen PERDER DINERO
-- [ ] yo0ngxLQjW4 · 14 min · 3100 visitas · ¡Cuidado No Te Estafen! Preguntas y Respuestas Dropshipping en Español
-- [ ] fEjgd73W0fg · 12 min · 4800 visitas · TOP 5 WINNING PRODUCTS FROM MAY'S DROPSHIPPING
+- [x] yo0ngxLQjW4 · 14 min · 3100 visitas · ¡Cuidado No Te Estafen! Preguntas y Respuestas Dropshipping en Español
+- [x] fEjgd73W0fg · 12 min · 4800 visitas · TOP 5 WINNING PRODUCTS FROM MAY'S DROPSHIPPING
 - [x] gj-mYuX8rd4 · 14 min · 24000 visitas · SUCCEED on TIKTOK with Organic DROPSHIPPING! Learn from Others' MISTAKES
-- [ ] fLRpZnTP2lg · 13 min · 3400 visitas · ¿TU PRODUCTO de DROPSHIPPING No Funciona? Aprende a Detectarlo a Tiempo
+- [x] fLRpZnTP2lg · 13 min · 3400 visitas · ¿TU PRODUCTO de DROPSHIPPING No Funciona? Aprende a Detectarlo a Tiempo
 - [x] o3d_B8wwAHI · 13 min · 3300 visitas · Start Your Dropshipping Store with These Winning Products
-- [ ] kMkHQW90Zt0 · 12 min · 10000 visitas · Las 3 Claves del ÉXITO para NO Fracasar con DROPSHIPPING
+- [x] kMkHQW90Zt0 · 12 min · 10000 visitas · Las 3 Claves del ÉXITO para NO Fracasar con DROPSHIPPING
 - [ ] 2VKu-TCzqp0 · 25 min · 6000 visitas · 10 Habits That Will Make You Rich
 - [ ] RAr4S5O7oEE · 14 min · 3700 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS IN SPANISH
 - [ ] auaCsc4xb7w · 34 min · 4000 visitas · Qué Tipo de E-COMMERCE es Mejor Para EMPEZAR en 2023?
