@@ -285,9 +285,9 @@
 - [x] GypyQwLVnfs · 27 min · 22000 visitas · I Spent a Day with a 20-Year-Old Who Makes $156,000 with Dropshipping
 - [x] 8LligxNYoa0 · 18 min · 37000 visitas · The EASY Method for Finding Winning Dropshipping Products
 - [x] SHqd2RF2TvI · 34 min · 17000 visitas · I've generated over $9 million with dropshipping, and I'm worried about this
-- [ ] sVPmMHTrejo · 38 min · 13000 visitas · He made €50,000 in 8 months, starting from scratch with dropshipping.
+- [x] sVPmMHTrejo · 38 min · 13000 visitas · He made €50,000 in 8 months, starting from scratch with dropshipping.
 - [x] pRdPN1sbMZw · 12 min · 21000 visitas · How I Create Shopify Product Photos with AI in 1 Minute (Free)
-- [ ] ef3PiICsSEM · 14 min · 18000 visitas · How to Go From $0 to $1,000/Month With Social Media (Quick Guide)
+- [x] ef3PiICsSEM · 14 min · 18000 visitas · How to Go From $0 to $1,000/Month With Social Media (Quick Guide)
 - [ ] rwBbHLAuvr4 · 45 min · 16000 visitas · 52 Years Old, No Experience and €28,000 in 60 Days with Dropshipping: Interview with Pilar
 - [x] hkVPQYlIz_0 · 18 min · 11000 visitas · The mistakes that 90% of dropshipping stores that don't sell make
 - [ ] I8KGOAnP0kk · 13 min · 25000 visitas · Dropshipping has never been easier than it is now.

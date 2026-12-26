@@ -660,3 +660,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 42 (1 video: resto042)
 **«El 80-90 % fracasa» (SHqd2RF2TvI).** Admite la cifra sin verificarla; dice que se fracasa por rendirse pronto. Argumento de venta de su curso: que no rendirse garantice el éxito **no está demostrado**. ***Poner de antemano un límite de tiempo y de dinero.***
+
+# Marc Verdú, resto 43 (2 videos: resto043)
+**Entrevista a Alexis (sVPmMHTrejo).** ~50.000 $ en 8 meses según él; un producto que dejó de grabar siguió vendiendo algo; con productos que no entendía, pocas ventas; empezó con poco (trípode, dos luces). Cifras sin comprobar.
+**0 a 1.000 $/mes (ef3PiICsSEM).** Panorama: tienda TikTok (España y México con 1.500 seguidores), dropshipping orgánico, IA, «clipping» (promoción de su empresa asociada). Nada que cambie nuestro plan.
