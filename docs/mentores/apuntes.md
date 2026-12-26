@@ -610,3 +610,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 29 (2 videos: resto029)
 **Reto de 29 días (CG_VgkR3FKc).** 5.169 $ en México con anuncios nativos; ganancia dicha de unos 1.100. Validación: resuelve un problema, pequeño y ligero, margen ≥3 veces el costo, sin marca registrada, todo el año; tienda con los mismos puntos de dolor del anuncio. Cifras sin comprobar; publicidad de pago.
 **Arancel europeo (ehmxjQ4njUI).** Según Marc, desde el 1 de julio de 2026 los envíos de China a la UE de hasta 150 € pagan 3 € por tipo de producto; conviene que el proveedor lo pague por adelantado para que al cliente no le cobren al recibir. ***Importante para España: confirmar en fuente oficial, preguntar al proveedor si va pagado y sumarlo al costo.***
+
+# Marc Verdú, resto 30 (3 videos: resto030)
+**Entrevista a Rodrigo (PKRcRgKc4kg).** Unos 30.000 $ orgánico según él, con empleo y bebé; llevaba meses repitiendo lo mismo y las ventas llegaron al cambiar el gancho. Cifras sin comprobar.
+**Emoción antes que producto (_Gn95sdhsIw).** Abrir con la situación que provoca el sentimiento (también para quien no la ha vivido), luego el producto; vender «el agujero, no el taladro»: lo que siente quien compra; los datos van en la tienda. ***Nitorelo: empezar por el papá que no tiene dónde sentarse y lo que siente el hijo; medidas y peso en la tienda.***
+**Cobros en Latinoamérica (aLXk52yZRuk, Amir).** Moneda local hasta el pago; México puede usar Shopify Payments y sumar OXXO; en otros países PayPal o Mercado Pago. Consejo pensado para vendedores de Latinoamérica; comprobar en la documentación oficial qué vale para la cuenta de Sanmi.
