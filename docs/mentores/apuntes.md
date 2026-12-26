@@ -933,3 +933,10 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: si algún día hay anuncios, nada de «evita caídas» ni «quita el dolor», tampoco en la tienda. Usar la página de Facebook desde ahora como una cuenta normal ayuda.***
 **Gestionar un pedido (UfSu9Cseifs).** Entra el pedido → comprobar que diga «Pagado» (si dice «Pago pendiente», no enviar) → comprarlo al proveedor con los datos del cliente → poner el número de seguimiento. Adelantar el dinero ahorra varios días de espera. El responsable ante el cliente es la tienda, no Shopify ni el proveedor. *Promociona Zendrop y aconseja ocultar el origen: no.*
 ***Nitorelo: tener apartado el costo de los primeros pedidos y esta lista a mano para la primera venta.***
+
+# Marc Verdú, resto 104 (3 videos: resto104)
+**Alumno Julián, 5.º producto, ~8.500 € en un mes (DhUaCooXmh8).** 5 millones de vistas en TikTok, casi todas de Brasil, dieron muy pocas ventas; 600.000 en Instagram, en EE. UU. y Europa, dieron casi todas. Al subir de golpe a 1.000 €/día, Shopify le retuvo los pagos y pidió documentos; se quedó sin dinero para surtir y tuvo que dejar de publicar. Entre 15 y 20 de unos 330 pedidos llegaron rotos o fallaron.
+***Nitorelo: importa de qué país son las vistas, no solo cuántas (mirarlo en `CORRECCION`). Tener los documentos de identidad listos y verificar la pasarela antes del primer viral.***
+**Cinco productos de mayo (g8m3t3targ8).** Sin nada para nosotros. *Usa marcas de coches ajenas.*
+**Alumno Luis Samir, desde Perú, ~8.000 USD (26rgK0qY13U).** Videos en español publicados en Latinoamérica; cerca de la mitad de las ventas fueron de latinos en EE. UU. Mercado Pago y PayPal. Contesta los correos el mismo día o al siguiente: una sola devolución. Más de 10 productos probados.
+***Nitorelo: tercer alumno que vende a hispanos de EE. UU. con videos en español; refuerza ese país como prioridad.***
