@@ -1145,3 +1145,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 141 (1 video, en inglés: resto141)
 **Curso de AliExpress (JeOIXCs_nrg).** Proveedor: más de 1 año vendiendo (mejor 2), 93-98 % de reseñas positivas. Producto: 4,5 o más, mirar fotos de compradores (caja, tamaño). Precio real: mirar en la pantalla de pago con dirección del país, sin el descuento de bienvenida; no en todos los países el envío es igual. Comprar la muestra. Pedidos a mano al principio. **Exigir teléfono en el pago** (Shopify > Configuración > Pago: contacto por correo y teléfono obligatorio). Chile pide RUT y Perú RUC. Proveedor sin existencias suficientes (pocas unidades) es mala señal. Vender marcas cierra la pasarela. No avisar al proveedor de que se es vendedor.
 ***Nitorelo: falta comprobar que el pago pida teléfono obligatorio, y el envío real del bastón a España, México y EE. UU. desde la pantalla de pago de AliExpress. Para Chile y Perú, pedir RUT/RUC o no vender allí.***
+
+# Marc Verdú, resto 142 (3 videos: resto142)
+**Fin del podcast (D7dJ5ErkASU).** Personal; sin enseñanzas.
+**¿Empezar con dropshipping? (WB71RtMgKQU).** Pedir la muestra evita devoluciones. Proveedor: AliExpress al empezar; agente privado solo con 20-50 pedidos diarios. Adaptar el cobro al país. Tiendas convierten 1-5 % según él. Dice «no preocuparse por los impuestos hasta ganar»: *consultar a un asesor o la fuente oficial antes de cobrar; no dar esto por cierto.*
+**Miedos (Bu96hk2WLx0).** Motivación: hacer lo que da miedo y mejorar repitiendo.
+***Nitorelo: preguntar a un asesor el alta y los impuestos antes de la primera venta.***

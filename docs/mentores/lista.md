@@ -574,9 +574,9 @@
 - [x] Dtb1DkuhIuQ · 63 min · 28000 visitas · Compilation of 68 Winning Dropshipping Products to Make Money Today
 - [x] JeOIXCs_nrg · 55 min · 57000 visitas · Free Dropshipping Course with AliExpress in 2024
 - [x] sTYqfMuyFO0 · 17 min · 98000 visitas · How to Keep Your Shopify Store Legal | Quick Guide to Policies and Cookies
-- [ ] D7dJ5ErkASU · 14 min · 7200 visitas · It's Over I #30 Speaking Badly and Soon the Podcast
-- [ ] WB71RtMgKQU · 22 min · 9700 visitas · Are you hesitating about starting dropshipping? Watch this video.
-- [ ] Bu96hk2WLx0 · 22 min · 5400 visitas · Your Fears Prevent You From Achieving Success I #29 Speaking Badly and Quickly The Podcast
+- [x] D7dJ5ErkASU · 14 min · 7200 visitas · It's Over I #30 Speaking Badly and Soon the Podcast
+- [x] WB71RtMgKQU · 22 min · 9700 visitas · Are you hesitating about starting dropshipping? Watch this video.
+- [x] Bu96hk2WLx0 · 22 min · 5400 visitas · Your Fears Prevent You From Achieving Success I #29 Speaking Badly and Quickly The Podcast
 - [x] R26fQcWlJlA · 33 min · 61000 visitas · How to Create Winning Creatives for Facebook and TikTok Ads
 - [ ] pSmlb3I04RM · 12 min · 13000 visitas · TOP 5 PRODUCTOS GANADORES DROPSHIPPING JULIO
 - [ ] kHI9iThMLXk · 21 min · 4700 visitas · Learn to Deal with Problems and Stress I #28 Speaking Badly and Quickly
