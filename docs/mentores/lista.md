@@ -515,11 +515,11 @@
 - [ ] wFCZ7CSWHM4 · 26 min · 18000 visitas · The DEFINITIVE List of Mistakes That Prevent You from Selling with Dropshipping
 - [ ] mfU8UTSPPe0 · 12 min · 15000 visitas · Top 5 Best Products to Start Dropshipping in Latin America 2025
 - [ ] i8-coBWF_Ho · 12 min · 19000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS JANUARY 2025
-- [ ] Kc8Vh_WC0XM · 22 min · 9000 visitas · Made $81,000 with Organic Dropshipping, Overcoming Many Challenges | Christian Case Study
+- [x] Kc8Vh_WC0XM · 22 min · 9000 visitas · Made $81,000 with Organic Dropshipping, Overcoming Many Challenges | Christian Case Study
 - [ ] RiEPNfgLcgc · 53 min · 20000 visitas · MY UNTOLD STORY | 100,000 SUBSCRIBERS SPECIAL
 - [ ] RJxn39tzp_E · 12 min · 13000 visitas · Is it possible to do dropshipping in Latin America in 2026 and make money?
 - [ ] jlaz6MvGU2A · 20 min · 8800 visitas · If You Have Questions About Dropshipping, This Video Is What You Need
-- [ ] DhKBFzFLB8g · 31 min · 13000 visitas · $220,000 in Less than 2 Months with Organic Dropshipping
+- [x] DhKBFzFLB8g · 31 min · 13000 visitas · $220,000 in Less than 2 Months with Organic Dropshipping
 - [ ] gCBmX-u-dW0 · 18 min · 39000 visitas · If I Had to Start Dropshipping Today This I Would Look for Products
 - [ ] SIduPiM_7BI · 21 min · 16000 visitas · How to Find Winning Dropshipping Products for Latin America
 - [ ] svITIHRkmNY · 22 min · 21000 visitas · The Only Apps You Need to Do Shopify Dropshipping in 2026

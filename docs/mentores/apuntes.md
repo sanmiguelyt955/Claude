@@ -292,3 +292,7 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, orgánico 28 (1 video: org028)
 **Katy, Costa Rica (VrWlPVmNd-U).** 38.000 $ en 10 meses vendiendo en español (México y luego EE. UU.); viral al 7.º video; graba 1 hora al día; puso plazos de envío claros (15-60 días) y aceptaron; un solo cambio que recomendó el mentor: abrir mostrando lo que la clienta siente (embarazada acariciando su barriga) y se viralizó; cuando los videos se van a países donde no compran, baja la venta. ***Útil: abrir con la situación que el comprador reconoce en su propio cuerpo o familia; vender en español funciona; una sola tienda para juntar correos.*** *Cifras sin comprobar; promoción del curso.*
+
+# Marc Verdú, orgánico 29 (2 videos: org029)
+**Cristian, Canarias (Kc8Vh_WC0XM).** Unos 81.000 $ con un peluche de marca; tres tiendas: pagos retenidos y una multa por vender marca ajena. *No copiar: nada de marcas o personajes ajenos.* *Cifras sin comprobar.*
+**Guillem y Jordi (DhKBFzFLB8g).** 220.000 en unos dos meses tras 11 productos; también tuvieron pagos retenidos por el tipo de producto; siguen buscando videos distintos con el mismo producto; envíos de 10-14 días. ***Útil: cuando un video pegue, sacar versiones con ideas nuevas, no repetir el mismo.*** *Cifras sin comprobar.*
