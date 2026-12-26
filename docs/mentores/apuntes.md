@@ -1340,3 +1340,19 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **ChatGPT (sb9GQhDiPQc).** Ideas de nombre, descripción y colores. Propone reseñas escritas por IA: no hacerlo.
 **Su historia (qrGEihAhuJw), preguntas (qC5jqtpkNiU) y productos (sceZmxmo-go).** Unos 50 EUR para empezar; desde 400.000-500.000 vistas el video pasa de España a Latinoamérica.
 ***Nitorelo: los videos de polémica traen vistas; los centrados en el producto venden más (lo dice él, sin medirlo aparte).***
+
+# Marc Verdú, final 2 (5 videos: fin2)
+**Rico con 100 EUR (E2oyC7K3-1c) y dinero en casa (MV_zYU2Ra-U).** Promoción; cifras de tiendas ajenas sin comprobar; gastos de unos 50-100 EUR.
+**Desde cero (emC4hLbIuBs).** Precio 10-20 EUR en España; 2-3 videos al día. Propone traducir reseñas de Amazon y ponerles nombre: no hacerlo.
+**10 errores (Hhim8Z76FAY).** Decir el plazo en días hábiles con margen; no usar dinero de vivir; no reinvertir todo; probar muchos productos.
+**29,99 a 1.473 (pPHpGdfetR8).** Un viral de 2 millones en EE. UU.; subía 3-4 videos al día probando ángulos (cifras suyas).
+***Nitorelo: 60 USD queda muy por encima de su rango de 10-20 EUR.***
+
+# Marc Verdú, final 3 (3 videos recuperados: fin3)
+**Estrategia de virales (OkUYdEgcQ1s).** Antes de grabar, saber para quién es y dónde lo usaría; grabar en ese lugar; mostrar solo lo que el comprador quiere saber (cómo funciona, si cabe, dudas), nada de abrir la caja sin más; leer comentarios con más "me gusta" de videos del nicho y usarlos de gancho; texto de 2-3 líneas en la zona central; gancho en 1,5-2 s (imagen, texto y canción); palabras clave en el texto de las cuentas nuevas; probar tres enfoques: utilidad, problema y curiosidad.
+**Fases (NwFJCjWFN1E).** Si el video se queda en unas 300 vistas, fallan los primeros 2 segundos; en unas 2.000, los segundos 3 y 4; y así. Probar dos arranques muy distintos. No pedir préstamos para cursos.
+**Mentalidad (Flx3SykMI3c).** Corregir un error cada día sin culpar a fuera.
+***Nitorelo: guion = persona concreta (hijo o hija que regala), lugar donde se usa, duda real (¿aguanta?, ¿cuánto pesa?, ¿se abre fácil?) y tres enfoques a probar.***
+
+# Sin transcripción (4 videos, no leídos)
+aRdGcATeVSg, 3BqDioRxT9U, A6ufA3sdPwI, ujIFcMBWkJ4.
