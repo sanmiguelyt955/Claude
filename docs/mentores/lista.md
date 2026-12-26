@@ -617,12 +617,12 @@
 - [x] b7Qm-wnqNkM · 20 min · 4300 visitas · Be Careful How You Talk to Yourself | #16 Hablando Mal y Pronto The Podcast
 - [x] T1GO9zP4kCY · 17 min · 66000 visitas · How to Connect a Domain to My Shopify Store?
 - [x] OlmAR8iBe8Y · 12 min · 12000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS FOR APRIL
-- [ ] BnHlqTGlGIw · 20 min · 5200 visitas · Stop Being a F*cking Victim | #15 Speaking Badly and Soon The Podcast
+- [x] BnHlqTGlGIw · 20 min · 5200 visitas · Stop Being a F*cking Victim | #15 Speaking Badly and Soon The Podcast
 - [x] O34yk8e03Ao · 10 min · 101000 visitas · Use These Payment Gateways for Your Shopify Store
 - [x] 4E_4Gb2swhA · 8 min · 8800 visitas · The Importance of Organic Marketing in E-Commerce
-- [ ] 0BBInwghDyc · 15 min · 4000 visitas · Forcing it won't make it happen any faster | #14 Speaking frankly and simply The Podcast
+- [x] 0BBInwghDyc · 15 min · 4000 visitas · Forcing it won't make it happen any faster | #14 Speaking frankly and simply The Podcast
 - [x] KgXgarFgLPw · 8 min · 4900 visitas · 🚨TikTok Banned in the US? This Is How Dropshipping Will Be Affected in 2025
-- [ ] 2tCrIamUUUo · 21 min · 4200 visitas · The Importance of Knowing What You Don't Want | #13 Speaking Badly and Soon The Podcast
+- [x] 2tCrIamUUUo · 21 min · 4200 visitas · The Importance of Knowing What You Don't Want | #13 Speaking Badly and Soon The Podcast
 - [x] Am28kdyzadU · 10 min · 63000 visitas · How to Add a Link to Your Store on TikTok Without 1000 Followers
 - [x] Fo-_d9rm_6o · 13 min · 210000 visitas · Are you only getting 200-300 views on TikTok? Try this now!
 - [ ] A-T65kbSDyk · 22 min · 5700 visitas · Mi Mayor Desafío a la Hora de Emprender I #12 Hablando Mal y Pronto El Podcast

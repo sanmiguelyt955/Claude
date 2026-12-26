@@ -1200,3 +1200,6 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Productos en 25 minutos (CeOXj1txWfY).** Cuenta nueva entrenada con productos; señal de venta en comentarios: «lo necesito», «dónde», «precio» (emojis y «wow» no bastan); mirar si la cuenta es de un solo producto y rastrear la tienda.
 **Productos de abril (OlmAR8iBe8Y).** Lista vieja: se graba igual un producto que ya vende, sin descargar su video; marcas pueden dar problemas con la pasarela de pago.
 ***Nitorelo: en los comentarios de nuestros videos contar aparte las preguntas de precio y de dónde se compra; son la señal que vale.***
+
+# Marc Verdú, resto 151 (3 videos: resto151)
+**No ser víctima (BnHlqTGlGIw), no forzar (0BBInwghDyc), saber lo que no quieres (2tCrIamUUUo).** Motivación. Dato útil suelto: no dejar el trabajo ni endeudarse antes de ganar; aprender, aplicar y corregir.
