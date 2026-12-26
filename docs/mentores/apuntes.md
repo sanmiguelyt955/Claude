@@ -1264,3 +1264,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Dropshipping digital (b7ADueBrWJ8).** Vender ebooks. Propone copiar el de otro y cambiarle la portada: es infringir derechos de autor, no hacerlo. Para anuncios, personas hablando.
 **Si me quedara sin dinero (9h7Xpzc5kzw).** Especializarse en una sola cosa; el orgánico depende solo de uno.
 **5 estrategias de producto (6LOGm_1EYmw).** TikTok por temporada en inglés (p. ej. "Winter" y ordenar por más gustados), inicio de AliExpress, CJ.
+
+# Marc Verdú, resto 164 (5 videos: resto164)
+**4 preguntas antes de elegir producto (0S9j4SVlXpc).** Efecto sorpresa para el público joven; tener el video pensado antes de comprar; poder grabarlo en casa; que cada video no tome más de 10 minutos. Si el video depende solo del texto, se vende menos.
+**Octubre y preguntas (SPCXEwqZ9Zs, Vzy7uE4nzSU).** Envío gratis incluido en el precio; dos opciones de envío si la rápida cuesta poco más; empezar en el propio país antes que en EE. UU.
+**Mudanza a Portugal (1b651r44eLk, uUDgNG9vRn8).** Sin contenido aplicable.
+***Nitorelo: el video debe entenderse sin texto (ya es regla nuestra: prueba muda).***
