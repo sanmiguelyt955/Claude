@@ -571,3 +571,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Colombia (vxGYFSixHeo).** Contrarreembolso, WhatsApp y pago por Nequi; con pocos seguidores se vende mejor por chat (más confianza).
 **Entrevista a Steven (5pl7H8Pw6BI).** Un solo producto que entiende; manda al cliente a WhatsApp antes de cobrar; dice 15.000 $. Cifras sin comprobar.
 **Engaños (TCekVpwFx-Q).** Rechaza videos de IA que dan lástima (enfermedad, soldado herido, abuela al asilo, perro que van a sacrificar) y tiendas que no envían. ***Confirma nuestro límite: nada de abuelos en desgracia inventada para vender el bastón.***
+
+# Marc Verdú, resto 19 (2 videos: resto019)
+**Entrevista a Luis Manuel (NN95_wMvmSc).** Orgánico; la regla que se puso fue subir al menos un video diario pase lo que pase. Cifras sin comprobar.
+**Ángulos (8eo_7E1fiSA).** Lo que se satura es el enfoque, no el producto: el mismo objeto para otro público le llega como nuevo; vender la sensación y la situación (horas de pie, piernas cansadas), no el defecto; espía anuncios activos como señal (TrendTrack, promoción con código). ***Nitorelo: un ángulo por situación (fila, parada, desfile, museo, mercado) y por quién regala.***

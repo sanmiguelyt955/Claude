@@ -237,8 +237,8 @@
 - [x] 5pl7H8Pw6BI · 23 min · 29000 visitas · I Thought I'd Make Money in 1 Month with Dropshipping and Ended Up Making $15,000
 - [x] TCekVpwFx-Q · 12 min · 31000 visitas · This type of people DISGUSTS me... Dropshipping is NOT THIS
 - [x] 9UGrhUq2IBc · 20 min · 158000 visitas · How to Build a Dropshipping Store in 5 Minutes with Claude
-- [ ] NN95_wMvmSc · 30 min · 23000 visitas · They Couldn't Afford Rent and Now They Make $100,000 with Dropshipping
-- [ ] 8eo_7E1fiSA · 31 min · 32000 visitas · The Secret to Making $10,000/Month With Dropshipping That No One Uses
+- [x] NN95_wMvmSc · 30 min · 23000 visitas · They Couldn't Afford Rent and Now They Make $100,000 with Dropshipping
+- [x] 8eo_7E1fiSA · 31 min · 32000 visitas · The Secret to Making $10,000/Month With Dropshipping That No One Uses
 - [ ] 01rYgelVNz0 · 16 min · 59000 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS SEPTEMBER
 - [ ] 8lzoWVqgvhI · 38 min · 19000 visitas · They Started Out Skeptical and Ended Up Making $20,000 from Colombia
 - [ ] tGPFM_UN2N0 · 37 min · 86000 visitas · How to Sell Your First Dropshipping Product Without Paid Ads
