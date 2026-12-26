@@ -738,9 +738,9 @@
 - [x] fLRpZnTP2lg · 13 min · 3400 visitas · ¿TU PRODUCTO de DROPSHIPPING No Funciona? Aprende a Detectarlo a Tiempo
 - [x] o3d_B8wwAHI · 13 min · 3300 visitas · Start Your Dropshipping Store with These Winning Products
 - [x] kMkHQW90Zt0 · 12 min · 10000 visitas · Las 3 Claves del ÉXITO para NO Fracasar con DROPSHIPPING
-- [ ] 2VKu-TCzqp0 · 25 min · 6000 visitas · 10 Habits That Will Make You Rich
-- [ ] RAr4S5O7oEE · 14 min · 3700 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS IN SPANISH
-- [ ] auaCsc4xb7w · 34 min · 4000 visitas · Qué Tipo de E-COMMERCE es Mejor Para EMPEZAR en 2023?
+- [x] 2VKu-TCzqp0 · 25 min · 6000 visitas · 10 Habits That Will Make You Rich
+- [x] RAr4S5O7oEE · 14 min · 3700 visitas · TOP 5 WINNING DROPSHIPPING PRODUCTS IN SPANISH
+- [x] auaCsc4xb7w · 34 min · 4000 visitas · Qué Tipo de E-COMMERCE es Mejor Para EMPEZAR en 2023?
 - [x] N5RkoooUp6A · 13 min · 8600 visitas · Sell ​​with Dropshipping Using My Neuromarketing Strategy
 - [ ] AyrFb7cFFiQ · 13 min · 3900 visitas · WINNING PRODUCTS to Get Started with DROPSHIPPING in Spanish
 - [ ] 9wWCAk6iLto · 13 min · 7000 visitas · Cuánto DINERO puedes GANAR al Mes con DROPSHIPPING? I Preguntas y Respuestas

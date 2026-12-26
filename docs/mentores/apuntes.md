@@ -1310,3 +1310,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Claves del éxito (kMkHQW90Zt0) y preguntas (yo0ngxLQjW4).** Probar varios productos pronto, no analizar 20 días; nadie puede garantizar ganancias; en España llegó a tener millones de vistas casi sin ventas.
 **Listas de productos (FYc_8zPbJ2c, fEjgd73W0fg).** Viejas.
 ***Nitorelo: regla de parada medible. Anotar visitas a la web por país y cambiar una cosa cada 100-200 visitas sin venta.***
+
+# Marc Verdú, resto 171 (3 videos: resto171)
+**10 hábitos (2VKu-TCzqp0).** Disciplina y "equivócate rápido y barato". Propone vender sin tener el producto y cancelar con la excusa de alta demanda: no hacerlo.
+**5 productos (RAr4S5O7oEE).** Lista vieja.
+**Tipos de comercio (auaCsc4xb7w).** Dropshipping orgánico para empezar sin capital; en contra: plazos de 2-3 semanas bajan la conversión y la calidad la controla el proveedor. Contra reembolso: más confianza, pero se paga ida y vuelta si no recogen.
+***Nitorelo: con envío largo, decir el plazo claro y probar la unidad antes de vender.***
