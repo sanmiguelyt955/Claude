@@ -750,3 +750,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 
 # Marc Verdú, resto 63 (1 video: resto063)
 **Taxista, ~55.000 € (VI2hS853hKA).** Turnos de 12 h; montaba videos en huecos de 5-10 minutos; vendió con el primer producto; margen 55-70 % según él; antes pagó ~2.750 € por un curso desactualizado.
+
+# Marc Verdú, resto 64 (1 video: resto064)
+**Dropshipping en 2026 (JU3s3RgTrB0).** Imágenes y videos con IA mal hechos generan rechazo («vago»); si no quedan perfectos, mejor reales. Tienda de un solo producto que parezca marca. Importa más el ángulo y cómo se graba que el producto.
+***Para Nitorelo (importante): videos y fotos de IA con fallos visibles restan ventas; con la muestra, grabar algo real ayudaría.***
