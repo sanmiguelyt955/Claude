@@ -204,3 +204,6 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, orgánico 4 (1 video: org004)
 **Entrevista a Ángel, marca Bengala (R121hqARolE).** Negocio que no puede anunciarse y creció con orgánico; dedicar una hora al día a construir marca propia; resolver el problema de hoy antes que el de después. *Sin técnica de video; nada que cambiar ahora.*
+
+# Marc Verdú, orgánico 5 (1 video: org005)
+**Visita a Bengala (jkw0SCg3xYE).** Sin poder anunciarse: entretener en vez de vender, contar una historia de origen, poner la marca en todo y campañas con las piezas con defecto (venta por partes). *Útil: contenido que entretiene, con una historia cierta. Poco más que aplicar.*
