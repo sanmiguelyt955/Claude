@@ -474,9 +474,9 @@
 - [x] 7pZ3WGIX2aw · 23 min · 19000 visitas · The Day Has Arrived... I Got It! | Dropshipping Around the World
 - [x] unFU9BcEu3o · 24 min · 14000 visitas · I've Had to Take Drastic Measures | Dropshipping Around the World
 - [x] vuZFJRD4zOk · 19 min · 16000 visitas · I Made a Mistake That Could Ruin Everything | Dropshipping Around the World
-- [ ] 8tHlOSwNPH0 · 19 min · 18000 visitas · Llegamos a México con estos 3 Productos | Dropshipping por el Mundo
-- [ ] 3fLFMI_Lbb0 · 2 min · 7800 visitas · Dropshipping Around the World | Mexico Trailer
-- [ ] xjCpNUiG3p8 · 26 min · 18000 visitas · Ha Ganado 80.000€ haciendo Dropshipping DIGITAL con 16 Años
+- [x] 8tHlOSwNPH0 · 19 min · 18000 visitas · Llegamos a México con estos 3 Productos | Dropshipping por el Mundo
+- [x] 3fLFMI_Lbb0 · 2 min · 7800 visitas · Dropshipping Around the World | Mexico Trailer
+- [x] xjCpNUiG3p8 · 26 min · 18000 visitas · Ha Ganado 80.000€ haciendo Dropshipping DIGITAL con 16 Años
 - [ ] TEQCE1gKTLA · 29 min · 69000 visitas · I Tried Dropshipping with META ADS and Made $865,000
 - [x] 8GlRNw00dxo · 14 min · 15000 visitas · Instagram is Dethroning TikTok in Organic Dropshipping
 - [ ] vc0YN_ROMYg · 47 min · 18000 visitas · From Beginner to $22,000 with Dropshipping from Chile

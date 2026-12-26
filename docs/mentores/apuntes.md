@@ -973,3 +973,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 110 (3 videos: resto110)
 **Reto en México, días 3 a 5 (LFeAosCpJrc, 7pZ3WGIX2aw, unFU9BcEu3o).** Dos días sin despegar con videos que a él le parecían buenos: el público decide. Buscó virales de ese producto en Latinoamérica, repitió su estructura, y el que pasó de 11.000 vistas lo repitió: 335.000 y cinco ventas en un día. Sin enlace, el que busca la tienda compra más (2,7 %, con muy pocas visitas); con enlace llegan curiosos: 700 visitas y cero ventas. Un video con pocos comentarios se frena. Lleva tres productos y al funcionar uno deja los otros. Pedir a conocidos que miren y comenten estropea los números. No medir el avance solo en dinero.
 ***Nitorelo: si varios videos no pasan de unas cientos de vistas, no insistir con nuestra idea: tomar un viral que ya funcionó en Latinoamérica y copiar solo la estructura. Que la familia de Sanmi no infle las visitas.***
+
+# Marc Verdú, resto 111 (3 videos: resto111)
+**Reto en México, día 1 y tráiler (8tHlOSwNPH0, 3fLFMI_Lbb0).** Tres productos, tres cuentas nuevas. Primer video: 700 vistas. En vez de publicar los otros dos ya grabados, los rehízo ese mismo día. Dice que en México y España el ritmo debe ser más tranquilo que en EE. UU. *Observación suya, sin comprobar.*
+***Nitorelo: si el primer video de un formato falla, no publicar otros iguales solo porque ya están hechos. Vigilar que nuestro montaje de 5-6 cortes no sea demasiado rápido para personas de 35-55 años.***
+**Alumno Samuel, 17 años, 80.000 € con productos digitales (xjCpNUiG3p8).** Antes de publicar, repasa siempre lo básico: texto en zona segura, posición, canción a tiempo. No contarlo a quien se va a burlar. *Le cerraron varias tiendas por el enfoque; no se dice qué vendía.*
+***Nitorelo: zona segura en nuestra lista final (texto del 9 al 17 %, nada debajo de los botones de la derecha ni de la descripción).***
