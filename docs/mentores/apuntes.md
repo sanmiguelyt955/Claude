@@ -284,3 +284,8 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, orgánico 26 (1 video: org026)
 **Aarón, Barcelona (-7ZirasefPg).** 23.000 € en dos meses con esferas personalizadas, 40-55% de ganancia; unas 400.000 visitas a la tienda y solo 0,15% compró: producto caro para lo que es y visitas de países donde pesa más el precio; mejoró la conversión al bajar precio y ofrecer extras; hacer la tienda antes de viralizar. ***Útil: medir cuántos de los que entran a la tienda compran, no solo las vistas; la tienda de Nitorelo ya está lista antes del video viral.*** *Cifras sin comprobar; promoción de su curso.*
+
+# Marc Verdú, orgánico 27 (3 videos: org027)
+**Adri, marca de ropa (xbzRQZx4G48).** Unos 30.000 € (35-50%); vender primero sin existencias (impresión bajo demanda), diferenciarse con una historia y un grupo concreto; facturación no es ganancia. ***Útil: Nitorelo habla a un grupo concreto (hijos de personas mayores).*** *Cifras sin comprobar.*
+**¿Prohíben TikTok en EE. UU.? (2ogLclyyUPc).** No depender de una sola red. *Video viejo; nuestras 4 redes ya lo cubren.*
+**Crear videos virales, parte 1 (xvd1jbF24ag).** Se decide en 1-2 segundos; gancho visual y de texto; información nueva cada 1,5-2 s y nada repetido; la música cambia lo que se siente (para abuelos, canción emotiva); calidad antes que cantidad; escenario donde de verdad se usa; importa la retención, no los "me gusta"; más de 6 segundos. ***Útil: es la base de nuestro montaje rápido (cortes de 1-2,5 s sin repetir); revisar que cada corte aporte algo nuevo.*** *Sus porcentajes y la regla de los 6 s son opinión suya.*
