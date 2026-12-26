@@ -324,8 +324,8 @@
 - [x] k-RU3yDREHI · 31 min · 21000 visitas · Meet the 45-Year-Old Butcher Who Earns €80,000 with Dropshipping
 - [x] C8EN-oERhNY · 23 min · 9400 visitas · The real scam isn't dropshipping... it's the people.
 - [x] 61xg28H52o8 · 30 min · 20000 visitas · Free Dropshipping Order and Returns Management Course
-- [ ] Cp4GF4Z8Now · 23 min · 14000 visitas · How He Went From Working at McDonald's to Making $200,000 with Dropshipping
-- [ ] FgAhmDvgtzk · 31 min · 46000 visitas · Everything You Need to Know Before Starting Dropshipping
+- [x] Cp4GF4Z8Now · 23 min · 14000 visitas · How He Went From Working at McDonald's to Making $200,000 with Dropshipping
+- [x] FgAhmDvgtzk · 31 min · 46000 visitas · Everything You Need to Know Before Starting Dropshipping
 - [ ] NQhISBodoC0 · 50 min · 41000 visitas · Free Course on Finding Winning Products for Dropshipping
 - [ ] efAVpvzz_64 · 29 min · 25000 visitas · I spent a day with an 18-year-old boy who makes €20,000 with dropshipping
 - [x] esAvmMyqmqo · 26 min · 18000 visitas · When to Change or Leave a Product in Organic Dropshipping?

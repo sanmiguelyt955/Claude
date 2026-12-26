@@ -724,3 +724,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 56 (2 videos: resto056)
 **«La estafa es la gente» (C8EN-oERhNY).** Decir plazos reales, devolver cuando toca, atender correos, no anunciar funciones que no existen ni cambiar variantes sin avisar. ***Coincide con nuestras reglas.***
 **Gestión de pedidos y devoluciones (61xg28H52o8).** En AliExpress se paga cada pedido con dinero propio antes de recibir el cobro (la pasarela tarda 3-7 días); copiar la dirección y revisarla dos veces; pedir muestra para ver en qué bolsa llega; para reclamar, foto o video del daño; si el cliente solo se arrepiente, el costo suele quedar en el vendedor. ***Para Nitorelo: tener dinero para surtir los primeros pedidos.***
+
+# Marc Verdú, resto 57 (3 videos: resto057)
+**De McDonald's a 200.000 $ (Cp4GF4Z8Now).** Un video de 26 M de visitas y luego los mismos videos virales originales como anuncios (~30 % de margen en anuncios, ~45 % orgánico, según él). Un video suyo de 50 M vendió cero. No empezar con anuncios.
+**Antes de empezar (FgAhmDvgtzk).** Pedir el producto antes de venderlo; no resubir videos ajenos; no hace falta mostrar la cara; 1-2 h al día. Impuestos: dice registrarse cuando haya ingresos: ***preguntar a un gestor.***
