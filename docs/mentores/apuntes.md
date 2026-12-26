@@ -259,3 +259,6 @@ Canal: 583 videos largos (unas 238 h) y 427 Shorts. Muchos son entrevistas, tops
 
 # Marc Verdú, orgánico 19 (1 video: org019)
 **Jordi y Guillem, parte 2 (D7MtbLDNNNU).** 310.000 $ con un proyector-consola, 50-55% de ganancia. Sus primeros videos se quedaron en 200 vistas por el fondo oscuro y feo: con manta nueva y luces, el primero pasó de 1,5 millones. Su video que más vendió copió un gesto visto en un producto distinto. Perdieron cuentas y pasarela de pago (juegos con marca). Lema: hacer bien lo básico. ***Útil: fondo y luz cuidados antes de culpar al guion; buscar gestos en videos de otros tipos de producto; evitar productos con marcas ajenas.*** *Cifras sin comprobar.*
+
+# Marc Verdú, orgánico 20 (1 video: org020)
+**Ismael, Granada (LSv4tpNC9wk).** Unos 23.000 € en mes y medio con su cuarto producto, mitad de ganancia; 80 paquetes devueltos por aduana (producto con resistencia eléctrica mal declarado), reembolsó los atrasados; pide llevar los pedidos en una hoja ordenada; graba hasta dentro de un armario. ***Útil: hoja de pedidos con número de seguimiento desde la primera venta; Nitorelo no lleva batería, mejor para aduana.*** *Cifras sin comprobar.*
