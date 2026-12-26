@@ -1328,3 +1328,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Preguntas (pekeNtQg_2I).** Calentar la cuenta 24-48 h, unas 3 h entre videos, nada reutilizado; en Facebook hay público mayor que en TikTok; si 200-300 visitas no compran, cambiar; otras 200-300 sin venta, dejar o cambiar más.
 **Listas de productos (NSPrA4q0tp0, ZzE851PUKiE, E5IBNCJWLwQ).** Viejas. Se pueden ofrecer dos envíos: gratis normal y rápido de pago.
 ***Nitorelo: el mentor mismo dice que Facebook tiene público mayor: publicar ahí y medirlo aparte.***
+
+# Marc Verdú, resto 174 (4 videos: resto174)
+**AliExpress 2025 (UTbYt7RaeH0).** Tienda con más de un año y 93-94 %; comparar reseñas del mismo producto en Amazon EE. UU.; pagar el envío rápido. Aconseja excusa de "alta demanda" para retrasos: no hacerlo.
+**Desde cero 2026 (xndsMiCyylQ).** Tarjeta tarda 3-4 días hábiles; quitar PayPal si el envío pasa de 15-20 días; devoluciones: reembolsar pronto si llega roto, con foto o video. Poner trabas si ya abrieron el paquete: no hacerlo.
+**Listas de productos (qN_xwsaYV_o, oZwv3Mv8saI).** Viejas.
+***Nitorelo: con envío largo, PayPal puede retener dinero; revisarlo antes de activarlo.***
