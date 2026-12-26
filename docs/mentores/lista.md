@@ -531,7 +531,7 @@
 - [x] VFHrWEYkPHQ · 25 min · 35000 visitas · I Made $25,000 with Organic Dropshipping in 30 Days without Recording Videos
 - [x] kHn4UUtiGMk · 21 min · 17000 visitas · TOP 10 PRODUCTOS GANADORES DROPSHIPPING DICIEMBRE
 - [x] yyHlSV0t3Ks · 31 min · 23000 visitas · How to Add Order Tracking to Your Shopify Dropshipping Store | Step by Step
-- [ ] C_u1zjbTlKE · 62 min · 14000 visitas · Everything You Need to Know About Dropshipping Taxes | A Talk with Tax Advisors
+- [x] C_u1zjbTlKE · 62 min · 14000 visitas · Everything You Need to Know About Dropshipping Taxes | A Talk with Tax Advisors
 - [ ] 0xh3NHp9N8Y · 33 min · 48000 visitas · How to Do Dropshipping with Zendrop (Complete Guide)
 - [x] i7rt2MeGYSk · 22 min · 9300 visitas · Sell More Using Pricing Psychology for Your Dropshipping Store
 - [x] JWC4tpffrdw · 19 min · 65000 visitas · Cómo Analizar y Viralizar Vídeos en TikTok con mi Estrategia de las Fases

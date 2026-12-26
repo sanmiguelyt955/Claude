@@ -1075,3 +1075,12 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 ***Nitorelo: si llega mucho tráfico de Colombia, valorar contra entrega solo si Dropi tiene un bastón igual y comprobado. No es prioridad.***
 **10 productos de diciembre (kHn4UUtiGMk).** Lista vieja, varios de marca (Hello Kitty «sin decirlo»: no copiar). Útil: los productos emocionales de aniversario o abuelos aguantan 50-60 USD porque el regalo justifica el precio.
 ***Nitorelo: 60 USD se defienden mejor como regalo para papá o mamá que como «un bastón».***
+
+# Marc Verdú, resto 128 (1 video: resto128)
+**Impuestos, charla con dos asesores fiscales de España (C_u1zjbTlKE, noviembre de 2024).** *Hablan de España y son proveedores de Marc; no vale tal cual para México ni para Sanmi. Confirmar con un contador del país donde vive.*
+- Según ellos: empezar sin alta de autónomo y darse de alta cuando los ingresos sean recurrentes (cerca del salario mínimo mensual). *Es su opinión; hay que confirmarla.*
+- Se tributa por el beneficio, no por la facturación. El IVA se paga en el país donde se vende: en Europa hay ventanilla única; en EE. UU. depende del estado y de cuánto se venda allí.
+- No existe el «0 % de impuestos» viviendo en un país: una LLC o un banco extranjero no lo evita, y bancos y pasarelas informan a Hacienda. Los bancos también bloquean cuentas sin papeles en regla.
+- Menor de 18 años: las pasarelas de pago piden un mayor de edad como titular.
+- Pagos a proveedor por DDP: guardar factura y prueba de que el IVA se pagó de verdad.
+***Nitorelo: guardar desde el primer pedido una hoja con ventas, comisiones, costo, país y factura del proveedor. Cuando haya ventas repetidas, hablar con un contador local antes de crecer.***
