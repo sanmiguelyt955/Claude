@@ -725,10 +725,10 @@
 - [x] 9oPwkN-wiqo · 16 min · 3900 visitas · ¿Recuperaré el Dinero Si Compro tu Curso de Dropshipping? | Preguntas y Respuestas
 - [x] 5pDWqlheBe0 · 14 min · 37000 visitas · Descubre Las Mejores Apps Indispensables Dropshipping para Shopify
 - [x] zuEMVRmFfJU · 13 min · 4100 visitas · DROPSHIPPING With CHATGPT | Find the Perfect Name for Your Store
-- [ ] HKnPUAZ7TkI · 48 min · 345000 visitas · How to do dropshipping with no money from scratch by 2026
+- [x] HKnPUAZ7TkI · 48 min · 345000 visitas · How to do dropshipping with no money from scratch by 2026
 - [x] zooquHfROI4 · 8 min · 53000 visitas · Stop Going CRAZY with SHOPIFY PAYMENTS I Dropshipping in English
-- [ ] kepVZqtbcBg · 11 min · 2800 visitas · MAKE MONEY with These 5 DROPSHIPPING PRODUCTS
-- [ ] VeiNPaMBRGU · 13 min · 27000 visitas · La CRUDA REALIDAD Sobre los PROVEEDORES de DROPSHIPPING
+- [x] kepVZqtbcBg · 11 min · 2800 visitas · MAKE MONEY with These 5 DROPSHIPPING PRODUCTS
+- [x] VeiNPaMBRGU · 13 min · 27000 visitas · La CRUDA REALIDAD Sobre los PROVEEDORES de DROPSHIPPING
 - [ ] cpz6AdNQbzY · 12 min · 5400 visitas · ❌ DO NOT Use ALIEXPRESS To Do DROPSHIPPING Without Knowing This
 - [ ] FYc_8zPbJ2c · 11 min · 4100 visitas · 5 Productos TOP Para Hacer DINERO con DROPSHIPPING
 - [x] lLr8GIV69UM · 13 min · 3700 visitas · ERRORES Imperdonables en tu TIENDA de DROPSHIPPING que te Hacen PERDER DINERO

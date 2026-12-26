@@ -1298,3 +1298,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Pistola de agua (FCLhkldSxBc).** Mismo video: cuenta en español, 60 millones de vistas y 2 ventas; en EE. UU., 819 pedidos (datos de un rastreador, sin comprobar).
 **Qué es, productos y preguntas (EUUeHqYeVek, sQjHoQQjmp4, 9oPwkN-wiqo).** No darse "me gusta" entre cuentas propias; empezar en el propio país.
 ***Nitorelo: las vistas en español pueden no dar ventas; medir por país de las visitas y probar también a hispanos de EE. UU.***
+
+# Marc Verdú, resto 169 (3 videos: resto169)
+**Curso desde cero 2026 (HKnPUAZ7TkI).** Precio máximo que sugiere: España 35, Latinoamérica bajo; web tras 150.000-200.000 vistas. Cuentas con correo, sin "tienda" en el nombre, calentadas 24-48 h; en TikTok sin enlace hasta 1.000 seguidores, usar el de Instagram. Aconseja poner trabas a quien quiere devolver: no hacerlo, es contra la ley en la UE.
+**5 productos (kepVZqtbcBg).** Lista vieja.
+**Proveedores (VeiNPaMBRGU).** AliExpress o CJ; CJ cobra un solo envío por dos unidades (permite oferta de dos).
