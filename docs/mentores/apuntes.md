@@ -827,3 +827,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 83 (2 videos: resto083)
 **Buscar productos en AliExpress (8gkoSG7hGOY).** Entrenar la cuenta dando "me gusta" y mirar similares y lo más vendido de buenas tiendas; validar primero que el problema tenga búsqueda y luego el producto; una variante distinta evita la saturación; producto ≥4,5 con 10+ reseñas, tienda 93-98 %; precio al doble y ajustar según ventas.
 **No rendirse (l2a_JBvQig8).** Solo motivación, sin nada aplicable.
+
+# Marc Verdú, resto 84 (2 videos: resto084)
+**Latinoamérica con Dropi (h4ZahGGp_LI).** Según él: México y Chile funcionan con pago anticipado y envío desde China; Colombia, Perú, Ecuador, Panamá y Paraguay venden más con pago contra entrega (hay que confirmar cada pedido por WhatsApp o llamada antes de enviar); el algoritmo mezcla toda Latinoamérica; una tienda por país y un enlace que las reúna.
+**Alumno Mingo, 45 años, carnicero, ~42.800 (XAavFlSkVb8).** Correa doble para perros; el primer video viral salió en el 5.º-6.º intento; ~500 videos después cuesta más viralizar; horarios fijos para buscar, grabar y editar; otros le copian los videos.
+***Nitorelo: empezar por México y España con pago anticipado; contra entrega solo si el producto está en un proveedor local y hay visitas que no compran.***
