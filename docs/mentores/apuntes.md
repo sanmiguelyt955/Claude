@@ -1118,3 +1118,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Proveedor en España (Y1DmxT1KKJs).** Dropi España y Portugal: existencias locales, envío rápido y contra entrega. *Dice que no le pagan.* 
 **Qué proveedor (K5IPVEBeRyc, en inglés).** AliExpress para empezar; CJ como último recurso; Zendrop tiene cuota; USAdrop mal. Dropi España: envío en 24 h con contra entrega.
 ***Nitorelo: preguntar si Dropi España tiene un bastón-asiento igual. Con envío en España en 1-2 días y pago contra entrega, los 60 USD asustarían menos a un comprador mayor. Comprobar costo y calidad con una muestra.***
+
+# Marc Verdú, resto 136 (2 videos: resto136)
+**Productos de septiembre (6w5XsR6BYJ8).** Lista vieja, varios de marca (*pide esconder las marcas a Shopify: no hacerlo*). Idea: un producto caro quita competencia, pero exige manual, empaque y garantía bien hechos.
+**Vacaciones en Colombia (i2IPe86nsfY).** Video personal; sin enseñanzas aplicables. Anuncia una comunidad de 20 al mes.
+***Nitorelo: a 60 USD conviene tener instrucciones de uso claras en español y la garantía explicada en la tarjeta del paquete (cuando haya ventas).***
