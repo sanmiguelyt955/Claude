@@ -648,3 +648,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 39 (2 videos: resto039)
 **«El coste de no actuar» (4zxJIq3QjeY).** Motivación con insultos; nada práctico.
 **Entrevista a Gilberto, México (kgo_CalVM3k).** Primero videos y después tienda (él la crea con ~100.000 visitas, Marc con ~10.000: color, logo, foto, oferta, descripción corta); al bajar el ritmo de videos bajan las ventas; margen que dice 45-50 %. Cifras sin comprobar.
+
+# Marc Verdú, resto 40 (2 videos: resto040)
+**Entrevista a Paula (QbOCLdRuW5o).** Producto digital; subir de 9,99 a 25 € mejoró; el video vende más que el carrusel. Cifras sin comprobar.
+**Guía para principiantes 2026 (-5U7E20GXL8).** Primero videos, tienda al llegar a 5.000-7.000 visitas; 1 a 3 al día en cuenta nueva solo del producto; escoger productos que se entiendan (cita «cuidar personas mayores»); dominio fácil; muestra para grabar; margen que dice: orgánico 50-60 % frente a ~20 % con anuncios. Sugiere copiar reseñas del proveedor o de Amazon: ***no, es engañar al comprador.***

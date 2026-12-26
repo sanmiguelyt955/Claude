@@ -279,8 +279,8 @@
 - [x] kgo_CalVM3k · 25 min · 11000 visitas · I Spent a Day with a Mexican Who Makes $31,000 USD with Dropshipping
 - [x] SQFnF0cgRwk · 13 min · 109000 visitas · Probé el Dropshipping Orgánico con IA Durante 1 Semana (Resultados Reales)
 - [x] wMtgJ8Rcqfs · 21 min · 12000 visitas · I Lived in a Garage Until Organic Dropshipping Changed Everything (My Story)
-- [ ] QbOCLdRuW5o · 34 min · 16000 visitas · How This Girl Lives Off Dropshipping Without Selling a Physical Product
-- [ ] -5U7E20GXL8 · 34 min · 162000 visitas · The Easiest Way to Start Dropshipping in 2026 for Beginners
+- [x] QbOCLdRuW5o · 34 min · 16000 visitas · How This Girl Lives Off Dropshipping Without Selling a Physical Product
+- [x] -5U7E20GXL8 · 34 min · 162000 visitas · The Easiest Way to Start Dropshipping in 2026 for Beginners
 - [ ] FSy2VOJQWNA · 11 min · 16000 visitas · The Truth About How Much You Can Make With Dropshipping (No Lies)
 - [ ] GypyQwLVnfs · 27 min · 22000 visitas · I Spent a Day with a 20-Year-Old Who Makes $156,000 with Dropshipping
 - [ ] 8LligxNYoa0 · 18 min · 37000 visitas · The EASY Method for Finding Winning Dropshipping Products
