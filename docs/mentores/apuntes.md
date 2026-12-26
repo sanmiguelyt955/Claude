@@ -807,3 +807,7 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 # Marc Verdú, resto 78 (2 videos: resto078)
 **Alumna Nadia, ~62.500 (OAu9cStSht4).** Tiene restaurante; meses sin vender; un producto guardado viralizó en una semana (350 pedidos en 3 días según ella); 45-50 % de margen; envíos 6-15 días; proveedor privado para despachar; revisó el producto antes porque traía reseñas de llegar dañado.
 **Lección de $3M (_atPs9zzNGY).** Sin nada nuevo: seguir aprendiendo y pedir ayuda cuando se estanca.
+
+# Marc Verdú, resto 79 (1 video: resto079)
+**Alumno Ekain, 22 años, ~45.000-50.000 $ (4MgYmbiCcHY).** Muchos productos; uno viral con 20 M de vistas casi no vendía (vistas no son ventas). Lo que funcionó: dejar de inventar conceptos y copiar la estructura probada antes de cambiar algo; el primer video bien hecho del último producto trajo más de la mitad del beneficio; ~55 % de margen, ~1 % devoluciones, seguimiento de pedido y responder correos cada día.
+***Nitorelo: seguir la estructura probada y cambiar un solo pilar, como ya está en las reglas.***
