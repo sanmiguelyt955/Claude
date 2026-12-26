@@ -444,7 +444,7 @@
 - [x] Vj2ldoxJ24E · 16 min · 15000 visitas · How I Started an Online Business from Home with Only €50 (No Experience)
 - [x] pkaEwjNFrys · 37 min · 24000 visitas · With $40 he has invoiced $3,000,000 with his Dropshipping Brand
 - [x] mvbu1kfh4fs · 30 min · 25000 visitas · How to Find $1,000/Day Dropshipping Products in 10 Minutes
-- [ ] WZeHvcvBwxI · 21 min · 9000 visitas · You're doing Facebook ads but NOT selling... this is the problem
+- [x] WZeHvcvBwxI · 21 min · 9000 visitas · You're doing Facebook ads but NOT selling... this is the problem
 - [x] 1lYkDwph_tU · 47 min · 194000 visitas · I set up a dropshipping store with $13 and recorded EVERYTHING
 - [ ] yhqYNz6MInQ · 57 min · 15000 visitas · From Giving Up to Billing €14,000: Your Second Chance at Dropshipping
 - [x] f2fqHOj3874 · 33 min · 83000 visitas · How to Create Viral Videos to Sell Products on TikTok and Instagram Reels
