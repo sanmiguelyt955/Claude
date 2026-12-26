@@ -693,3 +693,8 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **Tienda en 1 día (ARBTKT5aIr0).** Videos con IA desde la foto del proveedor y plantilla gratis de Zendrop. Dato propio suyo: un video con ~771.000 visitas dio 5 pedidos (~117 $). ***Las visitas solas no venden.*** Si se quita Zendrop sin borrar sus productos, cobra.
 **Empaques (PLiwTMSbhPI).** Preguntar al proveedor: bolsa sin letras chinas (unos céntimos), etiqueta en inglés, tarjeta de agradecimiento. ***Sirve para el pedido del bastón.***
 **Visita a Andrés (XcZcd-ACcFs).** ~50.000 $ según él, margen 35-60 %; graba en lotes; la cuenta crece al mantener el formato que funciona.
+
+# Marc Verdú, resto 50 (3 videos: resto050)
+**Anuncios nativos (McpVGmtiKvU).** Foto + texto largo en Facebook pagado; en México vendió un producto de 40 $ a mayores de 55 (~18.650 $ en el mes según él). Su modelo usa historias en primera persona de «doctor» o «maestra»: ***no, es testimonio falso.*** ***Útil: el comprador mayor está en Facebook y lee texto largo; se puede probar una descripción larga y cierta.***
+**Dos amigos, ~100.000 $ (dpKr4AiVMKs).** Una cuenta con millones de visitas vendió cero; 2 videos al día sin fallar.
+**Fórmula de Hormozi (00OxOSz1GU4).** Resultado deseado y prueba de que se logra, arriba; tiempo y esfuerzo, abajo; garantía. ***Para Nitorelo: papá se sienta cuando quiere, sin buscar silla, prueba con la muestra real y garantía de 90 días; sin urgencia ni escasez falsas.***

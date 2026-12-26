@@ -309,9 +309,9 @@
 - [x] PLiwTMSbhPI · 7 min · 18000 visitas · If you send packages like that… forget about making money with dropshipping
 - [x] XcZcd-ACcFs · 33 min · 14000 visitas · I spent a day with a guy who earns $50,000 with dropshipping
 - [x] mhmdgy9mKmo · 14 min · 90000 visitas · I tried organic dropshipping with AI videos… and this happened
-- [ ] McpVGmtiKvU · 11 min · 115000 visitas · I made $18,000 in 30 days with dropshipping using only photos and ChatGPT
-- [ ] dpKr4AiVMKs · 19 min · 10000 visitas · I interviewed 2 friends who have made $100,000 with dropshipping
-- [ ] 00OxOSz1GU4 · 18 min · 15000 visitas · I used Alex Hormozi's formula to make money with dropshipping
+- [x] McpVGmtiKvU · 11 min · 115000 visitas · I made $18,000 in 30 days with dropshipping using only photos and ChatGPT
+- [x] dpKr4AiVMKs · 19 min · 10000 visitas · I interviewed 2 friends who have made $100,000 with dropshipping
+- [x] 00OxOSz1GU4 · 18 min · 15000 visitas · I used Alex Hormozi's formula to make money with dropshipping
 - [x] R121hqARolE · 44 min · 5100 visitas · The Story Behind the Owner of the World's Top 5 Hookah Empire
 - [ ] fphodfOslkY · 35 min · 12000 visitas · I spent a day with two brothers who make $130,000 with dropshipping
 - [x] jkw0SCg3xYE · 43 min · 8900 visitas · This is how a multi-million dollar hookah business works from the inside
