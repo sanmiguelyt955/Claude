@@ -1101,3 +1101,9 @@ Diagnóstico por vistas (distinto del de otros videos suyos, tomarlo como guía)
 **María, seguidora (DLzrmhc2IKw).** Solo con el canal gratis. Unos 4.000, 40.000 (hucha) y 5.000 de facturación; beneficio cerca del 50 %; venta en España y Europa. Siguió un solo método sin mezclar. Cuando bajan las ventas, bajan las ganas y se graba peor: probar otro producto, no parar.
 **Filtros de producto ganador (o6R8FNd-Hms).** 1) algo que sorprenda; 2) que el precio parezca justo a quien lo ve; 3) buena ganancia por pedido; 4) que se pueda grabar con lo que se tiene (personas y lugar); 5) que no se rompa en el envío; 6) que resuelva un problema o dé ganas de tenerlo; 7) que no tarde horas en grabarse.
 ***Nitorelo: pasa 3, 5 y 6. Riesgos: el 1 (un bastón solo no sorprende; el «se abre en asiento» es lo que hay que enseñar) y el 4 (hace falta una persona mayor creíble y calle o fila).***
+
+# Marc Verdú, resto 133 (3 videos: resto133)
+**«El dropshipping ya no funciona» (oekmQDoi6u0).** Defensa del modelo; devoluciones 1-2 %; si un producto da quejas, parar y volver a probar la muestra. *Vuelve a decir que se venda aunque la gente no lea el plazo: no usarlo.*
+**Aleix, alumno (zGHvNE6TEqc).** Segundo producto, 25.000 € en 3 meses (50-55 % de beneficio según él), peluche que respira a 24,95 con costo 11; TikTok/Instagram desde España y 40 % de las ventas en EE. UU.; 1.080 pedidos y 20-30 con problemas; 3-4 horas al día.
+**Productos de octubre (ts_sK7-zyts).** Lista vieja. Idea: una variante nueva de algo que ya vendió tiene más probabilidad.
+***Nitorelo: contar 3-4 horas diarias cuando haya pedidos (videos y correos) y preparar respuestas guardadas para plazo, devolución y medidas.***
