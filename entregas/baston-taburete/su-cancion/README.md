@@ -33,3 +33,5 @@ Montaje: `montar.py` -> `Su canción - Nitorelo.mp4` (12,25 s, 6 cortes).
 
 ## Versión 2 del montaje (27 dic 2026, gratis)
 Sanmi: «¿dónde está la dopamina?» y la pantalla del celular estaba fuera de contexto. 11,3 s, 10 tramos cortados en los golpes de «La Bamba» (152 bpm), adelanto del asiento abriéndose en el segundo 0, canción apagada hasta que el asiento queda abierto, sin celular. Sustituye a la versión de 12,25 s.
+
+Ajuste: los dos tramos del inicio ya no cortan la cabeza (plano abierto, imagen bajada 150 px).
