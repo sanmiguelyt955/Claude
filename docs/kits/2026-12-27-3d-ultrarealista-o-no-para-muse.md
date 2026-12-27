@@ -23,7 +23,8 @@ En el nuevo Muse calco la animacion; en el anterior puso su propio movimiento. S
 ## Metodo nuevo a probar
 1. Capsulas de colores para camara, posiciones y tiempos (y la caja y el ladrillo con su fisica). 2. Fotos realistas de los momentos clave. 3. El prompt cuenta la accion como una persona, sin palabras de 3D. 4. Si hace falta un movimiento exacto: video de una persona real, no animacion.
 
-## Probado el mismo dia: funciona (un clip)
+## Probado el mismo dia: Sanmi lo RECHAZO («Esta muy feo»)
+Ver `2026-12-27-como-lo-hacen-los-que-salen-reales.md`. Lo que sigue es la medicion, no una aprobacion.
 Con capsulas y prompt sin palabras de 3D, el clip 1 v3 se ve grabado: 11,2 % de diferencia con el 3D y velocidades 0,10. Cambiaron dos cosas a la vez (guia y prompt): no se sabe cual peso mas.
 La guia NO debe llevar pista de audio en silencio: Muse la copio y el clip salio mudo.
 

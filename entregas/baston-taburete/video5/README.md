@@ -38,3 +38,5 @@ Archivos en `clip-caja-v2/`: `clip.mp4` (original) y `clip-listo.mp4` (3,3 s: si
 - **Mejor:** piel, ropa y gestos reales; el papa da un paso para equilibrarse; la hija gira y camina; la caja queda del mismo lado en los dos planos.
 - **Fallos corregidos gratis:** la hija miraba ~0,5 s fuera de su papa (cuadros 71-83 quitados, con acercamiento 1,25 para tapar el corte). Salio mudo porque la guia llevaba una pista de silencio (NO repetir): sonido tomado de la v2.
 - **Quedan:** el papa solo toca la caja, no llega a sentarse; la caja caida no tiene la misma posicion en los dos planos.
+
+- **Sanmi rechazo la v3** («Esta muy feo»). Metodo nuevo propuesto: `docs/kits/2026-12-27-como-lo-hacen-los-que-salen-reales.md`.
