@@ -4,3 +4,5 @@
 - **Fallo:** el joven tenia dos objetos negros en las manos. Borrado gratis (`quitar.py`); `foto-original.png` es la de antes.
 - Debil: la cara del papa queda de perfil. La emocion la llevan los hombros y la hija.
 - Gastado en este video: 0,735. Clip pendiente del si (0,48). Prompt listo.
+
+**Correccion de Sanmi:** el primer borrado dejaba una mancha. Rehecho rellenando solo con la banca (`quitar.py`, `comparacion.jpg`): sin mancha. Dos opciones: `foto.png` (un celular) o `foto-original.png` (dos). Falta que elija.
