@@ -29,6 +29,7 @@
 ## Cada error o deficiencia: investigar a fondo ese tema (Sanmi, 26 dic 2026)
 
 - Cuando Claude vea una deficiencia suya en un tema, o Sanmi diga que algo salio mal, SIEMPRE decirlo y preguntarle si investiga ese tema mucho mas a fondo: el error puede venir de no conocerlo bien.
+- **Investigar y aplicar a TODO lo relacionado, no solo a la tarea del momento** (Sanmi, 27 dic 2026: «siempre que algo este relacionado con eso, INFLUYE»). Al terminar una investigacion, repasar donde mas influye (video, musica, perfil, comentarios, tienda, precio, pago, entrega, recompra y otros productos), investigar tambien esos huecos y dejarlo escrito. Ejemplo: `docs/kits/2026-12-27-psicologia-de-compra-en-todo-el-camino.md`. Investigar es libre; cambiar la tienda o gastar sigue necesitando su si.
 - Al investigar, no parar cuando «ya alcanza», sino cuando la informacion nueva se repite o ya no hay mas que agregar. Decir que hilos quedaron agotados y cuales no.
 
 ## Cómo pensar (pedido de Sanmi)
