@@ -1,5 +1,5 @@
 # 5 guiones, pensamiento por pensamiento (v2, 27 dic 2026) · NADA GENERADO, falta el si de Sanmi
-Metodo: `personas/que-piensa-quien-mira.md`. Los pensamientos son hipotesis. Comun: 3 escenas de 4 s, montaje de unos 11 s, camara fija, nadie habla ni mira a camara, texto arriba centrado, un detalle del pais. Costo por video 1,695 (tope 1,8). Cancion: se busca y mide al aprobar, antes de generar.
+Metodo: `docs/psicologia/metodo-general.md`; cliente: `personas/que-piensa-quien-mira.md`. Los pensamientos son hipotesis. Comun: 3 escenas de 4 s, montaje de unos 11 s, camara fija, nadie habla ni mira a camara, texto arriba centrado, un detalle del pais. Costo por video 1,695 (tope 1,8). Cancion: se busca y mide al aprobar, antes de generar.
 Solo tomas que ya salieron bien: abrir el baston de pie, estar sentado, gestos pequeños.
 
 ## 1. «Vayan ustedes» · hijas e hijos · objecion: «no lo va a querer»

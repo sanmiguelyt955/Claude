@@ -29,7 +29,7 @@ El orden y la duracion tambien pueden cambiar: un producto de deseo puede empeza
 
 ## Preguntas que valen para todos
 1. ¿Esta escrito que piensa en cada plano y como lleva al siguiente? 2. ¿Quiere el producto, o solo le interesa la historia? 3. Sin el producto, ¿la historia funciona igual? 4. ¿La objecion se contesta donde aparece? 5. ¿Algo promete lo que no se puede comprobar? 6. ¿Se entiende sin sonido? 7. ¿Que hace despues de verlo?
-**Todo lo demas sale del cliente de ese producto.** Ejemplo: «nada de villanos» se decidio por un guion del baston; en otro producto se vuelve a pensar.
+**Todo lo demas sale del cliente de ese producto.** Las reglas de tono de un producto anterior se vuelven a pensar.
 
 ## Lo que dicen los estudios y que cambia en el guion
 1. **El arranque pesa.** La actividad del cerebro al empezar el video (mas en la zona de la ilusion, menos en la de la incomodidad) predijo cuanto se veria en YouTube (Tong, PNAS 2020) [L]. → Abrir con algo agradable de reconocer, no con angustia.
