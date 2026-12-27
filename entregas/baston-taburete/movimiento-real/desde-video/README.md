@@ -1,5 +1,5 @@
 # Movimiento de un video real pasado al 3D, manos incluidas (27 dic 2026)
-**Estado: a Sanmi le gustó («quedó bien el 3D») salvo el brazo derecho; corregido en la v2 y aprobado. Falta su sí a los brazos nuevos y a sentarse.** Video: `abrir-y-sentarse.mp4` Gratis, sin créditos.
+**Estado: a Sanmi le gustó («quedó bien el 3D») salvo el brazo derecho; corregido en la v2 y aprobado, igual que los brazos y sentarse.** Video: `abrir-apoyar-sentarse.mp4` Gratis, sin créditos.
 
 **Video de origen:** demostración «How To Use» de Ta-Da Chair Series 2 (step2gold.com), un bastón-taburete de tres patas de otro fabricante. Persona real, cuerpo entero, cámara fija, 1,5 s. El video NO se sube ni se publica: solo se toman las posiciones.
 
@@ -25,4 +25,11 @@ La base de `parametric-human` trae antebrazos delgados en los 4 personajes: de 2
 ## Sentarse (`grab84.js 85 0 60 1 salida`)
 Mismo video de origen, 18,3-19,9 s. Real: ritmo de bajada, apertura de piernas, balanceo. Calculado: inclinación extra del tronco por la edad (hasta 36°), mano al muslo, cabeza. 1,55 veces más lento.
 Medido (60 cuadros): baja en 1,3 s; pies sin deslizar; mano fija en el mango (9,9 cm); codos de 43° o más; mano derecha con 2 mm de temblor como máximo.
-**Pendiente:** apoyar el bastón en el piso y el cajón.
+
+
+## Bastón que atravesaba la pierna (27 dic 2026, lo vio Sanmi)
+En sentarse, el tubo del mango entraba 5,4 cm en el muslo. No se midió porque `libre()` solo estaba en el clip de abrir. Arreglo: bastón recto entre las piernas (`ry` 0) y rodillas más abiertas (`an` .25, `ab` .35): 6,1 cm de holgura mínima. **En todo clip nuevo: medir cada tubo contra cada muslo y pantorrilla.**
+
+## Apoyar el bastón (`grab84.js 84 0 92 1 salida`, misma toma que abrir)
+Ritmo de la mano y del tronco: hombre real de Ta-Da Series 1, 10,2-11,5 s. Calculado: giro del bastón hasta quedar sobre sus tres patas y bajada de la otra mano. Medido (92 cuadros): mano 0,72 m/s como máximo, holgura 2,2 cm o más, patas a 0 cm del piso al final, sin atravesarlo.
+Fallo corregido: al dibujar por tandas, cada una calculaba su propio arranque y la mano saltaba. Ahora el arranque se fija siempre en T1.
