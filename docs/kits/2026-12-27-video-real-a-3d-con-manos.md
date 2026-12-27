@@ -23,6 +23,7 @@ MediaPipe (Google, Apache 2.0) en CPU + largo real de los huesos para la profund
 3. Filtrar el temblor antes de pasar al 3D.
 4. El objeto manda en la distancia entre manos; el video manda en su recorrido.
 5. Buscar la posición midiendo muchas combinaciones sin dibujar y luego MIRAR la imagen.
+6. Comparar el recorrido del codo con el de la persona real, cuadro por cuadro. Ángulo y temblor pueden salir bien con el codo entrando y saliendo.
 
 ## Fuentes de video real
 Páginas de fabricantes (Ta-Da Chair / step2gold.com) y Bilibili se descargan. YouTube, no. Google/fabricantes chinos: Bilibili av977350998 (producto parecido, plano cortado).
