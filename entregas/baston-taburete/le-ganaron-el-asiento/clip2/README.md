@@ -5,3 +5,9 @@
 - **Falla la intencion:** los dos parecen examinar un objeto, el mismo problema del cajon.
 - v2 propuesta: banca entera y llena detras (senora y joven), el papa seguro y con media sonrisa, un poco mas cerca; la hija mira la banca llena. El arranque sigue con el baston cerrado (como en `estilo-celular/`, donde abrio bien).
 - Costo del video: 0,085. Con v2 y sin repetir nada mas: 1,78 (tope 1,8).
+
+## v2 (27 dic 2026, 0,085, task_01MATZNG2YR5B4QWS6YX58E8W0): PASA
+- Banca completa y llena; el papa seguro, con media sonrisa; la hija mira la banca. Sin texto se lee: «no hay lugar, pero el trae algo».
+- Baston: un mango, tres tubos, tres puntas, tela con su correa. Manos correctas. Arriba, espacio libre para el texto.
+- Menor: la cara de la senora sale algo gris y sus manos poco definidas (pequena, al fondo).
+- Gastado en este video: 0,17. Prompt del clip listo y validado sin gastar. Clip pendiente del si (0,48).
