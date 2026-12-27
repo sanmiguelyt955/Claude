@@ -15,3 +15,9 @@
 Clip 1 aceptado por Sanmi. Mamá sostiene el bastón cerrado en el aire, a punto de abrirlo. Gastado: 0,65.
 - Bien: bastón cerrado fiel (mango, correa, aro, tubos), manos correctas, mismas personas y lugar.
 - Al montar: su cabeza queda a ~12 %; bajar la imagen para que el texto de arriba no la toque.
+
+## Clip 2 (27 dic 2026, 0,48, task_01MAVVK8X1PE06X45ACMRAY5W4)
+96 cuadros revisados. Gastado: 1,13.
+- Muy bien: abre de pie, sin cortes; correa, tela, tres patas, un aro, un mango; se apoya y queda quieto. Mejor apertura lograda hasta ahora con Muse.
+- Menor: la hija mira con media sonrisa, sin sorpresa clara.
+- Al montar: NO bajar la imagen (los regatones quedan pegados al borde de abajo); achicar y rellenar arriba, o poner el texto sin tocar el cabello.
