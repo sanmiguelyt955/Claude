@@ -74,7 +74,8 @@ Muse falla en choques, objetos que caen y varios cuerpos tocándose. Es un lími
 Guía completa y plantilla: `docs/kits/2026-12-27-experto-muse-video-2-de-principio-a-fin.md`.
 
 ## Lo tomado de otras skills (27 dic 2026)
-Ideas de `ai-ugc-realism-skill`, `muse-realism-studio`, `universal-video-skills` y `muse-ugc-skills` (MIT) y de `ugc-ad-producer`. Son consejos de otros. Primera prueba nuestra: `video5/clip-caja-v5` (27 dic 2026), sin patada ni objeto que se mueva solo. Es un solo clip.
+Ideas de `ai-ugc-realism-skill`, `muse-realism-studio`, `universal-video-skills` y `muse-ugc-skills` (MIT) y de `ugc-ad-producer`. Son consejos de otros. Primera prueba nuestra: `video5/clip-caja-v5` (27 dic 2026), física bien, pero rechazado: no se entendía qué quería la persona.
+- **Primero la intención, luego la física:** en la foto, sin textos, tiene que verse qué QUIERE la persona (aquí: sentarse, porque está cansada). Si hay que explicarlo con un texto, se cambia la escena antes de gastar.
 - **Nota a la foto antes de animar, 1 punto cada una:** piel con textura; color neutro; manos; forma del bastón; tres patas plateadas; luz con origen visible; fondo creíble; misma persona y ropa. Con menos de 8 no se gasta en el clip.
 - **Nadie actúa para la cámara.** La persona hace lo suyo; no enseña el producto ni sonríe al lente.
 - **Quién graba y por qué**, antes que la acción. Con cámara fija: celular apoyado, encuadre un poco torcido.
