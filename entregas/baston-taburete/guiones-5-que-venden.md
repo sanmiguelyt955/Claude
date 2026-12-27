@@ -7,15 +7,18 @@ Comun: 3 escenas de 4 s, unos 11 s, camara fija, nadie habla ni mira a camara, t
 **De → a:** hueco en el pecho → sorpresa → ternura con risa. **Fotograma que recordara:** la misma foto, ahora con mama en medio, sentada en su baston.
 | Seg | Imagen (hacia donde miran) | Texto | SIENTE | PIENSA |
 |---|---|---|---|---|
-| 0-1,8 | Puerta de casa. Mama, 70, arreglada, sonrie y hace «vayan ustedes» con la mano (a su hija) | ¿Tu mamá también dice / «vayan ustedes»? | ternura | «la mia» |
-| 1,8-3 | Cerca: su hija ya se dio la vuelta. A mama se le va borrando la sonrisa, mirandola irse (a la hija) | (sin texto, baja la musica) | nudo en la garganta | «si queria ir» |
-| 3-4,2 | FOTO fija: dos hermanas y un hermano, adultos, sonrien en un parque; en medio, un hueco. Clic de camara | Y en la foto / falta ella | vacio | «asi estan las mias» |
-| 4,2-6,5 | GOLPE de la cancion. Ese parque: manos de mama abren el baston, de cerca y completo, tres patas al piso (al baston) | Su bastón / se abre en asiento | sorpresa | «¿que? ¿es una silla?» |
-| 6,5-9,3 | MISMO encuadre de la foto: mama en el hueco, sentada, mango delante, sus hijos la abrazan y a ella le gana la risa (entre ellos) | Ahora sí, / todos | se le eriza la piel, sonrie | «quiero esa foto con mi mama» |
-| 9,3-11 | Clic: se congela en foto, baston completo a la vista | Su lugar va con ella / Más info en mi perfil 🔗 | ganas de hacerlo ya | «¿donde lo compro?» |
+| 0-1,5 | Puerta de casa. Mama, 70, arreglada, sonrie y hace «vayan ustedes» con la mano (a su hija) | ¿Tu mamá también dice / «vayan ustedes»? | ternura | «la mia» |
+| 1,5-3,8 | Mismo plano: su hija ya va saliendo. A mama se le borra la sonrisa DESPACIO, junta los labios y suelta el aire, sin dejar de mirarla (a la hija) | (sin texto, baja la musica) | nudo en la garganta | «si queria ir» |
+| 3,8-4,8 | FOTO fija: dos hermanas y un hermano, adultos, sonrien en un parque; en medio, un hueco. Clic de camara | Y en la foto / falta ella | vacio | «asi estan las mias» |
+| 4,8-7 | SILENCIO breve y GOLPE de la cancion. Ese parque: manos de mama abren el baston, de cerca y completo, tres patas al piso (al baston) | Su bastón / se abre en asiento | sorpresa | «¿que? ¿es una silla?» |
+| 7-9,8 | MISMO encuadre de la foto: mama en el hueco, sentada, mango delante, sus hijos la abrazan y a ella le gana la risa (entre ellos) | Ahora sí, / todos | se le eriza la piel, sonrie | «quiero esa foto con mi mama» |
+| 9,8-11,5 | Clic: se congela en foto, baston completo a la vista | Su lugar va con ella / Más info en mi perfil 🔗 | ganas de hacerlo ya | «¿donde lo compro?» |
 **Intencion de compra:** no compra un baston, compra esa foto; y la foto solo existe porque se abre el baston. **Objecion:** lo abre ella y se rie: si lo quiere.
 **Costo:** 3 fotos + foto con el hueco + 3 clips = 1,78 de 1,8. No queda margen para repetir.
 **Cuidados:** el abrazo ya empezado en la foto de arranque (Muse no hace bien varios cuerpos juntandose). La foto con el hueco sale de la foto del grupo, para que coincidan. Mama aparece viva y sonriente ANTES del hueco: si no, parece que murio.
+**Clip 1, por que cambio el tiempo:** en Muse un cambio de expresion tarda unos 2 s en verse; la v3 le daba 1,2. La foto de arranque lleva a mama YA sonriendo, con la mano en el aire. Un solo plano de media figura, para que se vean mano y cara.
+**Prompt del clip 1:** plantilla de `docs/kits/2026-12-27-actuacion-y-gestos-en-video-ia.md`: quiere que se vayan tranquilos y esconde que queria ir.
+**Lo mas delicado al revisar:** las risas del final. Una sonrisa que parece de IA pierde su efecto.
 **Detalle:** globero al fondo, lejos y quieto.
 
 ## 2. «Uno espera afuera» · parejas · «hoy no lo necesita»

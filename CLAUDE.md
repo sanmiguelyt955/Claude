@@ -28,7 +28,7 @@
 
 ## Cada error o deficiencia: investigar a fondo ese tema (Sanmi, 26 dic 2026)
 
-- Cuando Claude vea una deficiencia suya en un tema, o Sanmi diga que algo salio mal, SIEMPRE decirlo y preguntarle si investiga ese tema mucho mas a fondo: el error puede venir de no conocerlo bien.
+- **Cuello de botella = investigar sin que lo pida** (Sanmi, 27 dic 2026; sustituye a «preguntarle si investiga»): cuando Claude note una deficiencia o un cuello de botella en un area, o Sanmi diga que algo salio mal, lo dice en una linea y lo investiga en todo internet hasta que la informacion se repita o no haya mas. Se piensa y se respalda con **logica**: separar lo comprobado de lo supuesto, buscar tambien lo que contradice la idea y descartar lo que no se sostiene. Si solo se resuelve probando, decirlo. Al terminar, guardar SIEMPRE todo en Obsidian y en el repo, y aplicarlo. Gastar creditos, publicar o cambiar la tienda sigue necesitando su si.
 - **Investigar y aplicar a TODO lo relacionado, no solo a la tarea del momento** (Sanmi, 27 dic 2026: «siempre que algo este relacionado con eso, INFLUYE»). Al terminar una investigacion, repasar donde mas influye (video, musica, perfil, comentarios, tienda, precio, pago, entrega y recompra), investigar tambien esos huecos y dejarlo escrito. Ejemplo: `docs/psicologia/camino-de-compra.md`. Investigar es libre; cambiar la tienda o gastar sigue necesitando su si.
 - Al investigar, no parar cuando «ya alcanza», sino cuando la informacion nueva se repite o ya no hay mas que agregar. Decir que hilos quedaron agotados y cuales no.
 
