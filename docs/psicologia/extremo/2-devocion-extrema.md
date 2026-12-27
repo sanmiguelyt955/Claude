@@ -17,11 +17,11 @@
 | **BTS** [S] | 562.280 respuestas en el censo de fans de 2022 | Debut en 2013, agencia en apuros, volantes en la calle | «I Need U», 29 abr 2015: jóvenes frágiles en vez de pose dura | Videos, letras traducidas, fans que explican a otros |
 | **Taylor Swift** [S] | Más de 2 millones de entradas en un día (15 nov 2022) | Proyectos de fans para que ella los viera «nunca funcionaron» | Nov 2022: dos fans proponen cambiar pulseras, por un verso de una canción | Todos tenían algo que hacer y regalar |
 | **Argentina 2022** [S] | 4-5 millones en la calle; un estudio pasó de unas 50 a más de 300 consultas de tatuaje al día | 36 años sin Mundial y finales perdidas | Último penal, 18 dic. Himno escrito por un catequista en 15 minutos (jul 2021); estalló cuando lo cantaron los jugadores y Messi lo nombró su favorito | Letra que nombra el dolor: «las finales que perdimos, cuántos años las lloré» |
-| **Camino de Santiago** [S] | 499.180 peregrinos en 2024 | Unos 2.500 al año a mediados de los 80 | 1984: un cura pinta flechas amarillas | Una señal simple que quita la duda. Causa no probada: hubo promoción y años santos |
+| **Camino de Santiago** [S] | 499.180 peregrinos en 2024 | Unos 2.500 hacia 1986 (una fuente suma ahí 1985 y 1986) | 1984: un cura pinta flechas amarillas | Una señal simple que quita la duda. Causa no probada: hubo promoción y años santos |
 | **Star Wars** [S] | 54 millones de dólares en 8 semanas | Estreno en 32 salas; el estudio confiaba en otra película | Primer plano: nave pequeña y, detrás, una gigantesca | Repetir y llevar a otros |
 | **Stardew Valley** [S] | Unas 425.000 copias en 2 semanas; fans tatuados | Un solo autor, más de 4 años de trabajo | 26 feb 2016, con streamers que ya sumaban cientos de horas | Acompañó malos momentos |
 
-**Marcas tatuadas** [S]: los entrevistados hablan de lealtad, identidad y vínculos como «amigo de siempre», «familia» o «compañero de equipo». Uno pensó su tatuaje dos años. Muestras pequeñas. Se tatúan una etapa propia, no un logo. [I]
+**Marcas tatuadas** [S]: los entrevistados hablan de lealtad, identidad y vínculos como «amigo de siempre», «familia» o «compañero de equipo». Uno llevaba dos años pensando si tatuarse otro logo. Muestras pequeñas. Se tatúan una etapa propia, no un logo. [I]
 
 ### Lo que sintieron
 - «No sé por qué grito. Es porque son los Beatles» (13 años).
@@ -40,7 +40,7 @@
 | BTS | ToppDogg: mismo año, estilo parecido, agencia pequeña con problemas | Según un pódcast: mala gestión, sin identidad ni estrenos |
 | Star Wars | *Sorcerer*, 1977, director famoso | Según su director, «lugar y momento equivocados» |
 
-Dato que frena el entusiasmo: de 1.182 grupos de K-pop (1996-2025), solo el **3,55 %** vendió 300.000 copias de un álbum. [S] Copiar los ingredientes no garantiza nada.
+Dato que frena el entusiasmo: de 1.182 grupos de K-pop (1996-2025), solo el **3,55 %** vendió 300.000 copias de un álbum. [S]
 
 ## Qué pasa en el momento cumbre
 
@@ -57,7 +57,7 @@ Dato que frena el entusiasmo: de 1.182 grupos de K-pop (1996-2025), solo el **3,
 |---|---|---|
 | Flechazo | Serie SKAM (47 entrevistas): la mayoría, fascinación inmediata; «vi la temporada en una noche» | Segundos a una noche |
 | Flechazo y hundimiento | Fan de BTS: «todo pasó en un mes» | 1 mes |
-| Tardío | Vio a BTS en directo y le gustó; se hizo fan después, sola en el confinamiento, con un video que hablaba de lo que vivía | Meses o años |
+| Tardío | Vio a BTS en directo y le gustó; se hizo fan después, en el confinamiento, con el video «Spring Day»: «me faltaban buenos amigos» | No consta; meses o más [I] |
 | Dormido | iCarly: 2 años casual; una escena repetida y un foro la engancharon | 2 años |
 | Heredado | 57 % de 375 hinchas griegos empezó antes de los 13; el padre influye mucho | Infancia |
 
@@ -73,8 +73,8 @@ Dato que frena el entusiasmo: de 1.182 grupos de K-pop (1996-2025), solo el **3,
 ## Lo que contradice
 
 - **Supervivientes:** casi todo son ganadores contados después. Los casos de «lo mismo, antes y después» ayudan, pero tampoco aíslan la causa: cambiaron muchas cosas a la vez.
-- **Sincronía:** cuando los investigadores no sabían qué grupo observaban, su efecto en la generosidad fue casi nulo.
-- **Ver acompañado:** 5 estudios hallaron más emoción; otros 8 experimentos, ninguna diferencia.
+- **Sincronía:** cuando los investigadores no sabían qué grupo observaban, su efecto en la generosidad fue casi nulo. [S]
+- **Ver acompañado:** 5 estudios hallaron más emoción; otros 8 experimentos, ninguna diferencia. [S]
 - **Nada aquí prueba ventas.** Entradas, tatuajes y visitas no predicen que un desconocido compre a una marca nueva.
 
 ## No usar, y su equivalente honesto
@@ -105,7 +105,7 @@ Orden por efecto esperado en un video de 12 s: **hipótesis [I]**, para probar u
 
 ## Hilos
 
-**Agotados** (se repetía lo mismo): Beatles, BTS, Swift, llanto de alegría, escalofríos. **Abiertos:** tiempo de conversión medido en vivo y no recordado; escalofríos en videos de menos de 15 s; Harley y su comunidad; relación entre emoción extrema y compra. Los tres primeros piden estudios; el último, probar.
+**Agotados** (se repetía lo mismo): Beatles, BTS, Swift, llanto de alegría, escalofríos. **Abiertos:** tiempo de conversión medido en vivo y no recordado; escalofríos en videos de menos de 15 s; Harley y su comunidad; relación entre emoción extrema y compra.
 
 ## Fuentes
 
