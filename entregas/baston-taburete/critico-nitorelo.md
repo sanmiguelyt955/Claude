@@ -10,6 +10,8 @@ Aplicar a todo lo de Nitorelo antes de entregarlo: borrador sin mostrar, ataque,
 - Marca: verde #4F772D, crema #F0EAD6, letra Quicksand.
 - Compra el hijo o la hija; usa su papa o mama. Angulo: «vuelvan a salir juntos». Mercado: Mexico e hispanohablantes.
 
+**Guiones: pasar antes `personas/filtro-intencion-de-compra.md`.** Un NO en las eliminatorias = DESCARTAR.
+
 ## Atacar como 4 personas
 1. Hijo desconfiado: ¿aguanta a mi papa? ¿por que 60 USD?
 2. Papa orgulloso: ¿me hace ver viejo o inutil?

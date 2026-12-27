@@ -1,4 +1,5 @@
 # Le ganaron el asiento · para publicar (sin publicar aun)
+**EN PAUSA (Sanmi, 27 dic 2026): no publicar.** El tema acaba siendo el muchacho maleducado y no el baston.
 10,2 s, 1080x1920. Cancion: «Celebra la vida», Axel. Gastado: 1,78 creditos.
 
 **Titulo:** Le ganaron el asiento, pero él ya traía el suyo 😄
