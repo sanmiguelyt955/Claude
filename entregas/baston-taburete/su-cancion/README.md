@@ -10,3 +10,8 @@
 - Bien: bastón cerrado, quieto y entero; cámara fija; nadie mira a cámara; bocas cerradas; mamá voltea hacia la banda (desde ~2,8 s) y la hija la sigue.
 - Fallos: no inclina la cabeza hacia la salida; a ~1,7 s cierra los ojos con media sonrisa (se lee contenta, no cansada); al voltear queda de espaldas y no se ven los labios apretados.
 - Decisión: se propone usarlo con el texto y no repetir (repetir pasaría el tope de 1,8).
+
+## Foto 2 (27 dic 2026, 0,085, task_01MAVV93CV5B9AHXWQ17604JYM)
+Clip 1 aceptado por Sanmi. Mamá sostiene el bastón cerrado en el aire, a punto de abrirlo. Gastado: 0,65.
+- Bien: bastón cerrado fiel (mango, correa, aro, tubos), manos correctas, mismas personas y lugar.
+- Al montar: su cabeza queda a ~12 %; bajar la imagen para que el texto de arriba no la toque.
