@@ -26,3 +26,7 @@ Clip 1 aceptado por Sanmi. Mamá sostiene el bastón cerrado en el aire, a punto
 Mamá ya sentada, mango delante, mira hacia la banda; hija con la mano en su hombro. Gastado: 1,215.
 - Bien: apoyada en el asiento, pies en el suelo, mango delante, tres tubos; el regatón izquierdo lo tapa su pie.
 - Al montar: la cabeza de la hija llega a ~9 %; achicar un poco y alargar el cielo negro arriba para el texto.
+
+## Clip 3 (27 dic 2026, 0,48, task_01MAVVXGJZF7E8PDB1SBXREB1D) y montaje
+Muy bueno: reconoce la canción, cierra los ojos, sonríe y la hija la mira. Total del video: 1,695 créditos.
+Montaje: `montar.py` -> `Su canción - Nitorelo.mp4` (12,25 s, 6 cortes).
