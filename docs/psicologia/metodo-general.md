@@ -27,6 +27,17 @@ El orden y la duracion tambien pueden cambiar: un producto de deseo puede empeza
 
 **Sensacion de «lo necesito»:** crece con la distancia entre como estoy y como quiero estar. Se baja lo actual (ver un problema al que se acostumbro) o se sube lo ideal (algo mejor que no conocia).
 
+## La emocion: que lo sienta, no solo que lo entienda (Sanmi, 27 dic 2026)
+**Curva obligatoria:** algo falta o duele un instante → sorpresa mejor de lo esperado → momento mas fuerte → un paso facil. Si todo el video esta en el mismo tono, no se recuerda.
+1. **La emocion puede durar aunque se olvide que la causo** (Feinstein 2010, pacientes con amnesia, con tristeza y con alegria) [L]. Pero la emocion tambien refuerza el recuerdo de lo que esta en el CENTRO del momento y a veces borra lo de alrededor (Kensinger 2009; Burke 1992) [S]. → **El producto va en el centro del momento fuerte**, o recordaran la escena y no que se vendia.
+2. **Dopamina no es «alegria»:** responde a lo que sale MEJOR de lo esperado y a la anticipacion (Schultz 1998; Iigaya 2020) [S]. Lo que se ve justo en esa sorpresa buena se recuerda mas (Jang 2019) [L]. → Crear una expectativa y romperla para bien justo cuando aparece el producto.
+3. **Conmover = acercamiento repentino entre personas.** Sube y baja con la cercania, segundo a segundo, y es distinto de la alegria y de la tristeza (Schubert 2018, seis videos cortos) [L]. → Hace falta una distancia antes de la union. Sirve si el producto une a alguien; si no, buscar otra emocion (orgullo, alivio, poder, deseo).
+4. **Para vender, el producto antes del momento fuerte y como su causa.** En 82 anuncios y 275 personas, entretener despues de mostrar la marca subio la intencion de compra; entretener antes, sin relacion con ella, podia bajarla; demasiado tambien (Teixeira 2013) [L, resumen automatico de 6 de 42 paginas].
+5. **Pico y final** pesan en el recuerdo, pero la regla no se cumplio en experiencias complejas (Strijbosch 2019) [S]. No darla por segura.
+**Matiz:** un segundo de dolor que se resuelve no es un video triste. Lo que se evita es quedarse ahi, culpar o usar la muerte o el miedo.
+**Preguntas:** ¿que siente al segundo 2 y que siente al 8? ¿Cual es EL fotograma que recordara? ¿Esta el producto en el? Sin el producto, ¿ocurre ese momento? ¿Que sale mejor de lo que esperaba?
+Fuentes: https://pubmed.ncbi.nlm.nih.gov/20385824/ · https://pmc.ncbi.nlm.nih.gov/articles/PMC2676782/ · https://pubmed.ncbi.nlm.nih.gov/1508053/ · https://pubmed.ncbi.nlm.nih.gov/9658025/ · https://pmc.ncbi.nlm.nih.gov/articles/PMC7304967/ · https://pubmed.ncbi.nlm.nih.gov/31061490/ · https://pubmed.ncbi.nlm.nih.gov/28024440/ · https://www.affectiva.com/wp-content/uploads/2017/03/Why-When-and-How-Much-to-Entertain-Consumers-in-Advertisements.pdf · https://pmc.ncbi.nlm.nih.gov/articles/PMC6668632/
+
 ## Preguntas que valen para todos
 1. ¿Esta escrito que piensa en cada plano y como lleva al siguiente? 2. ¿Quiere el producto, o solo le interesa la historia? 3. Sin el producto, ¿la historia funciona igual? 4. ¿La objecion se contesta donde aparece? 5. ¿Algo promete lo que no se puede comprobar? 6. ¿Se entiende sin sonido? 7. ¿Que hace despues de verlo?
 **Todo lo demas sale del cliente de ese producto.** Las reglas de tono de un producto anterior se vuelven a pensar.
