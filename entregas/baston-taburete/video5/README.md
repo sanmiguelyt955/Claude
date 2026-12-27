@@ -23,3 +23,9 @@ Pedido de Sanmi: las manos flotaban y al final parecian robots. Carpeta `clip-ca
 - **Ladrillo de canto** (10 cm de alto): la caja queda mas alta y se entiende que ceda.
 - **Descartado:** caja mas cerca. La cadera la sujetaba y caia sola medio segundo despues.
 - **Flojo:** el ultimo segundo del papa es casi quieto y no llega a mirar la caja; en el montaje se corta hacia 1,9 s. Las manos van a 2 m/s en el susto, mas que el limite de 0,8 m/s de la tabla (que es para gestos tranquilos).
+
+## Clip 1 v2 en Muse (27 dic 2026): 0,565 creditos (foto 0,085 + clip 0,48). Video 5: 1,13 de 1,8
+Archivos en `clip-caja-v2/`: `clip.mp4` (original) y `clip-listo.mp4` (3,3 s: sin el tramo quieto 1,92-2,58, con nitidez y grano leve).
+- **Bien:** siguio el 3D casi cuadro por cuadro: manos al borde, caja que cede y rueda bajo el empuje, susto con ojos abiertos, manos a los muslos, hija que gira y da un paso. La caja ya no reaparece parada. Nadie mira a la camara.
+- **Fallos:** piel algo lisa por culpa mia (suavice la foto con nlmeans antes de subirla: NO repetir; suavizar solo la pared con mascara). La caja queda a la derecha del papa en el plano 1 y a la izquierda en el 2. El papa del fondo apenas se mueve.
+- Sonido: dos golpes de la caja hacia 1,1 y 1,4-1,6 s.
