@@ -50,7 +50,7 @@
 32. ¿Tiene un motivo para mandarselo a su hermana o hermano?
 33. Quien lo reciba, ¿vera lo mismo que vio en el video?
 
-**Nota:** todas las de A en SI, y al menos 4 de 5 en cada bloque B, C y D (o todas menos una). Un video rompe 1 o 2 objeciones, no todas: 10 segundos no alcanzan. Las 11 se reparten entre cinco guiones, tienda y comentario fijado.
+**Medida:** A completa sin fallos, y todas menos una en B, C y D. Un video rompe 1 o 2 objeciones, no todas: 10 segundos no alcanzan. Las 11 se reparten entre cinco guiones, tienda y comentario fijado.
 **Por que se para aqui:** cada queja leida en Amazon España, Amazon EE. UU. y tres foros cae en una de estas 11; las ultimas reseñas ya no traian ninguna nueva. Si un comentario nuestro trae otra, se agrega.
 
 ## Lo que se encontro (27 dic 2026)
