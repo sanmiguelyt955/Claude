@@ -1,5 +1,5 @@
 # Movimiento de un video real pasado al 3D, manos incluidas (27 dic 2026)
-**Estado: a Sanmi le gustó («quedó bien el 3D») salvo el brazo derecho; corregido en la v2, falta su sí.** Gratis, sin créditos.
+**Estado: a Sanmi le gustó («quedó bien el 3D») salvo el brazo derecho; corregido en la v2 y aprobado. Falta su sí a los brazos nuevos y a sentarse.** Video: `abrir-y-sentarse.mp4` Gratis, sin créditos.
 
 **Video de origen:** demostración «How To Use» de Ta-Da Chair Series 2 (step2gold.com), un bastón-taburete de tres patas de otro fabricante. Persona real, cuerpo entero, cámara fija, 1,5 s. El video NO se sube ni se publica: solo se toman las posiciones.
 
@@ -17,3 +17,12 @@ Render: `X="&f=215&st=1&z=.36&up=.085&w=.65&s=.6&u0=.085&w0=.52" node grab84.js 
 **Fallos del camino:** con todos los números bien, el codo subía sobre el hombro y la mano se volteaba. Solo se vio mirando las imágenes.
 
 **v2, codo que se metía hacia adentro (lo vio Sanmi):** entre 0,5 y 1,1 s el codo derecho entraba 8 cm y volvía; en la persona real se mueve menos de 1 cm. El calculador movía el codo para no girar la muñeca. Arreglo: `elbowFixed:true` en ese brazo (en el izquierdo empeora: no usarlo). Ahora recorre 2,5 cm de lado. **Medir siempre el recorrido del codo contra el real** con `br.py` (`T=brazo.json node grab84.js ...` y luego `br.py brazo.json`): el ángulo del codo y el temblor salían bien y no lo detectaron.
+
+## Brazos con proporción real (27 dic 2026, lo vio Sanmi: mucho bíceps y poco antebrazo)
+La base de `parametric-human` trae antebrazos delgados en los 4 personajes: de 2,3 a 3 desviaciones por debajo de ANSUR II (4.082 hombres y las mujeres del mismo estudio; son militares de EE. UU., casi todos jóvenes). Papá: brazo 30,7 cm, antebrazo 25,5; con ese brazo lo normal es 28,3.
+**Arreglo, en todas las personas:** `proportions:{upperarm:{girth:1},forearm:{girth:1.11}}` (idea de Sanmi: conservar el bíceps, no adelgazarlo). El largo ya era correcto. Efecto secundario: la muñeca engorda (unos 19 cm contra 17). Se mide con `prop.py` y `measure84.mjs`.
+
+## Sentarse (`grab84.js 85 0 60 1 salida`)
+Mismo video de origen, 18,3-19,9 s. Real: ritmo de bajada, apertura de piernas, balanceo. Calculado: inclinación extra del tronco por la edad (hasta 36°), mano al muslo, cabeza. 1,55 veces más lento.
+Medido (60 cuadros): baja en 1,3 s; pies sin deslizar; mano fija en el mango (9,9 cm); codos de 43° o más; mano derecha con 2 mm de temblor como máximo.
+**Pendiente:** apoyar el bastón en el piso y el cajón.
