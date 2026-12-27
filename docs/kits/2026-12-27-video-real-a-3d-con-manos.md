@@ -9,7 +9,7 @@ MediaPipe (Google, Apache 2.0) en CPU + largo real de los huesos para la profund
 | MediaPipe | los dos | Apache 2.0 | **Elegida**: corre aquí. Floja en profundidad |
 | rtmlib / RTMPose | los dos, 2D | código Apache; pesos según los datos de entrenamiento | alternativa, revisar pesos |
 | SAM 3D Body (Meta) | los dos | SAM License; acceso con solicitud | la más prometedora si MediaPipe no basta; sin probar |
-| GVHMR | cuerpo | licencia propia con registro; terceros aparte | sin manos |
+| GVHMR | cuerpo | licencia propia: no licencia usos comerciales como producir animación | no, y sin manos |
 | WHAM | cuerpo | código MIT; modelo corporal aparte | sin manos |
 | WiLoR | manos | CC BY-NC-ND | no: prohíbe uso comercial |
 | Dyn-HaMR, SMPLer-X | manos / cuerpo entero | no comercial | no |
