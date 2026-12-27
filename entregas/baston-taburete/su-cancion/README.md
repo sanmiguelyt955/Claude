@@ -21,3 +21,8 @@ Clip 1 aceptado por Sanmi. Mamá sostiene el bastón cerrado en el aire, a punto
 - Muy bien: abre de pie, sin cortes; correa, tela, tres patas, un aro, un mango; se apoya y queda quieto. Mejor apertura lograda hasta ahora con Muse.
 - Menor: la hija mira con media sonrisa, sin sorpresa clara.
 - Al montar: NO bajar la imagen (los regatones quedan pegados al borde de abajo); achicar y rellenar arriba, o poner el texto sin tocar el cabello.
+
+## Foto 3 (27 dic 2026, 0,085, task_01MAVVSP7MZ3B4HY3TRVY2BPSB)
+Mamá ya sentada, mango delante, mira hacia la banda; hija con la mano en su hombro. Gastado: 1,215.
+- Bien: apoyada en el asiento, pies en el suelo, mango delante, tres tubos; el regatón izquierdo lo tapa su pie.
+- Al montar: la cabeza de la hija llega a ~9 %; achicar un poco y alargar el cielo negro arriba para el texto.
