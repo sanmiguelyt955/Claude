@@ -11,3 +11,11 @@
 - Baston: un mango, tres tubos, tres puntas, tela con su correa. Manos correctas. Arriba, espacio libre para el texto.
 - Menor: la cara de la senora sale algo gris y sus manos poco definidas (pequena, al fondo).
 - Gastado en este video: 0,17. Prompt del clip listo y validado sin gastar. Clip pendiente del si (0,48).
+
+## Clip (27 dic 2026, 0,48, task_01MAV0APXVGQG1EE5TZ1NRZPZY)
+Mirados los 96 cuadros. **Falta la opinion de Sanmi.**
+- Bien: abre de pie y en el aire, un solo mango, tres patas plateadas, asiento correcto, lo apoya sin temblar. La hija pasa de preocupada a tranquila. Banca llena todo el clip. Camara fija, bocas cerradas.
+- Fallo: la correa resbala hasta las puntas (0,3-0,75 s) y desaparece en 1,58. Arreglado gratis: `clip-listo.mp4` empieza en 0,96 y `correa.py` borra la correa cuadro por cuadro. Proxima vez: no pedir la correa; foto con ella ya suelta.
+- Menor: entre 2,9 y 3,4 s la palma esta abierta bajo el mango y luego sube a apoyarse.
+- `clip-listo.mp4` dura 3,04 s (el guion pedia 3,6): el video quedaria en unos 10,0 s.
+- Gastado en este video: 0,65.
