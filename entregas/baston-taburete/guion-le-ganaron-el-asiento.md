@@ -60,3 +60,7 @@ Total 1,695 si nada se repite (tope 1,8). Cualquier repeticion pasa del tope: se
 
 **Foto 3** (con mockup y hoja de planos). The father sits on the open cane seat, handle in front between his knees, right hand resting on it, both feet flat. Beside him the old lady is on the bench and the near seat is free: the young man, headphones around his neck, stands next to it and points to it with an open hand. The daughter stands behind her father.
 **Clip 3.** The father raises his left palm in a friendly "no, thank you", smiles and gives a small shake of the head. The young man smiles. His right hand stays on the handle; the seat does not move. Still camera, no speech, no music.
+
+## Pedidos de Sanmi (27 dic 2026)
+- **Dar mas tiempo a cuando el joven se sienta** (clip 1, dura 0,7 s): hacerlo en el montaje, sin gastar, alargando ese tramo y viendo que no se note.
+- **Otro concepto para despues: en el camion (autobus) le ganan el asiento.** Ojo: no ensenar a nadie sentado en el baston con el camion en marcha: puede resbalar y seria mostrar un uso peligroso. Version segura: se lo ganan dentro, viaja de pie agarrado del tubo, baja cansado y abre su baston en la parada.
