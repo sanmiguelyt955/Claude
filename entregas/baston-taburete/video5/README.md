@@ -10,6 +10,6 @@ Rehacer: escenas en `../movimiento-real/desde-video/` (`grab84.js 101|102|84|c85
 
 ## Clip 1/3 en Muse: la caja y la hija que voltea (27 dic 2026)
 Carpeta `clip-caja/`. Gastado: 0,565 (foto 0,085 + clip 0,48). Ojo: 3D sin textos como `@Video1`, foto realista como `@Image1`, modo `referencia`.
-- **Salió bien:** aspecto real, camara fija, el papa reacciona y se levanta, la caja cae sola y queda quieta, el ladrillo no se mueve. Siguio los tiempos y el corte del 3D.
+- **Salió bien:** aspecto real, camara fija, el papa reacciona y se levanta, la caja cae sola y queda quieta, el ladrillo no se mueve. Siguio las posiciones y el corte del 3D, pero va ~0,2-0,4 s adelantado: el papa ya esta de pie en 1,4 s (en el 3D aun se levanta). Es rapido para ~74 anos; en un susto es discutible.
 - **Fallos:** (1) en el plano 2 la caja salia otra vez parada sobre el ladrillo; vino de la foto, que la enseñaba parada. Borrada con `limpiar.py`, sin tocar a las personas. (2) Desde ~3,5 s el papa sube los ojos casi hacia la camara: usar solo 2,0-3,4 s. (3) La caja caida ya no se ve en el plano 2. (4) La pared no es identica entre planos.
 - **Leccion:** la foto manda. Lo que cambia de estado durante el clip (caja parada/caida) no debe salir en la foto en el estado viejo si se ve en el plano siguiente.
