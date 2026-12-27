@@ -73,6 +73,19 @@ Muse falla en choques, objetos que caen y varios cuerpos tocándose. Es un lími
 - «Phone propped on…» da aspecto real con cámara quieta.
 Guía completa y plantilla: `docs/kits/2026-12-27-experto-muse-video-2-de-principio-a-fin.md`.
 
+## Lo tomado de otras skills (27 dic 2026)
+Ideas de `ai-ugc-realism-skill`, `muse-realism-studio`, `universal-video-skills` y `muse-ugc-skills` (MIT) y de `ugc-ad-producer`. Son consejos de otros: aún no los probamos en un video nuestro.
+- **Nota a la foto antes de animar, 1 punto cada una:** piel con textura; color neutro; manos; forma del bastón; tres patas plateadas; luz con origen visible; fondo creíble; misma persona y ropa. Con menos de 8 no se gasta en el clip.
+- **Nadie actúa para la cámara.** La persona hace lo suyo; no enseña el producto ni sonríe al lente.
+- **Quién graba y por qué**, antes que la acción. Con cámara fija: celular apoyado, encuadre un poco torcido.
+- **Balance de blancos neutro:** `neutral white balance, skin not yellow, not orange`. Un solo tipo de luz.
+- **Expresión neutra en la foto**; la emoción nace en el video. No escribir `crying` ni `disgusted`: exagera.
+- **Ficha de persona:** decir `identity only, ignore the grey backdrop and the several views`. Comprobar la edad: suele salir más joven.
+- **No usar un cuadro del video como foto nueva:** la cara cambia. Siempre desde la foto madre.
+- **Final sin terminar:** siguen con lo suyo cuando se corta; sin pose final.
+- **Los 2 últimos segundos se revisan con lupa.** Si solo falla el final, cortar antes en vez de repetir.
+Fuentes y descartes: `docs/kits/2026-12-27-skills-para-muse-y-prompts-de-video.md`.
+
 ## Reglas que más pesan
 0. **Un video = 3 escenas de 4 s, cada una con su foto** (Sanmi, 24 dic 2026), montadas en 5 o 6 clips de 1 a 2,5 s. 1,695 créditos; tope 1,8. Muse cobra 0,12 por segundo. Antes, guion con tabla de tiempos y prueba muda. Si una escena falla, se repite solo esa.
 0b. **El texto no tapa ni la cara ni el bastón.** Va arriba y centrado; con cámara en mano puede quedar sobre ropa o fondo. Se planea en el guion.
