@@ -1,5 +1,5 @@
 # Su canción · para publicar (SIN publicar)
-**No publicar hasta que el proveedor responda sobre la junta de las patas.** 12,25 s, 1080x1920. Canción: «Bésame mucho», Luis Miguel (fragmento oficial de 30 s en SoundCloud). Créditos: 1,695.
+**No publicar hasta que el proveedor responda sobre la junta de las patas.** 11,3 s, 1080x1920. Canción: «La Bamba», Los Lobos (fragmento oficial de 30 s en SoundCloud). Créditos: 1,695.
 
 **Título:** Mamá siempre se iba antes de su canción
 

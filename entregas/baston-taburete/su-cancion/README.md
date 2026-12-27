@@ -30,3 +30,6 @@ Mamá ya sentada, mango delante, mira hacia la banda; hija con la mano en su hom
 ## Clip 3 (27 dic 2026, 0,48, task_01MAVVXGJZF7E8PDB1SBXREB1D) y montaje
 Muy bueno: reconoce la canción, cierra los ojos, sonríe y la hija la mira. Total del video: 1,695 créditos.
 Montaje: `montar.py` -> `Su canción - Nitorelo.mp4` (12,25 s, 6 cortes).
+
+## Versión 2 del montaje (27 dic 2026, gratis)
+Sanmi: «¿dónde está la dopamina?» y la pantalla del celular estaba fuera de contexto. 11,3 s, 10 tramos cortados en los golpes de «La Bamba» (152 bpm), adelanto del asiento abriéndose en el segundo 0, canción apagada hasta que el asiento queda abierto, sin celular. Sustituye a la versión de 12,25 s.
