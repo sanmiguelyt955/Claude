@@ -64,6 +64,15 @@ El modelo es del 16 dic 2026: comparaciones y precios envejecen rápido. Si pas�
 ```
 Quita los bloques que no apliquen. Un video sin personas no lleva el 4; uno mudo lleva «no speech».
 
+## Antes de escribir: ¿este plano se puede hacer? (27 dic 2026)
+Muse falla en choques, objetos que caen y varios cuerpos tocándose. Es un límite del modelo: **no se repite con otras palabras, se rodea**.
+- Cuenta acciones y contactos. Más de una acción o más de un contacto por plano: pártelo en planos con cortes.
+- Un accidente se cuenta en tres: causa / reacción / resultado. El golpe queda fuera de cuadro o en el corte.
+- Prueba primero 4 s de lo más difícil. A los 3 intentos se cambia el plano, no la frase.
+- Un plano: ~100 palabras; ~40 más por cada plano extra.
+- «Phone propped on…» da aspecto real con cámara quieta.
+Guía completa y plantilla: `docs/kits/2026-12-27-experto-muse-video-2-de-principio-a-fin.md`.
+
 ## Reglas que más pesan
 0. **Un video = 3 escenas de 4 s, cada una con su foto** (Sanmi, 24 dic 2026), montadas en 5 o 6 clips de 1 a 2,5 s. 1,695 créditos; tope 1,8. Muse cobra 0,12 por segundo. Antes, guion con tabla de tiempos y prueba muda. Si una escena falla, se repite solo esa.
 0b. **El texto no tapa ni la cara ni el bastón.** Va arriba y centrado; con cámara en mano puede quedar sobre ropa o fondo. Se planea en el guion.

@@ -35,6 +35,8 @@ Si falla 1, 10 u 11, no se publica.
 | Persona posando | Dale una tarea y empieza a mitad de ella |
 | Otro producto | Revisa las fotos primero; luego la descripción pieza por pieza; prueba `referencia` en vez de solo texto |
 | Producto que se deforma | Producto quieto, movimiento más lento, clip más corto |
+| Objeto que se mueve solo, flota o es pateado | No insistir: partir en planos y dejar el contacto fuera de cuadro |
+| Un detalle sale mal dos veces | Corregir la foto de referencia, no el prompt |
 | Objeto que desaparece | Menos acción; nombra qué sostiene cada mano en cada tramo |
 | Etiqueta inventada | «It carries no text and no logo» y foto sin letras |
 | Acción atropellada | Menos tramos o más segundos |
