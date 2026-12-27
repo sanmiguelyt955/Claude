@@ -1,4 +1,5 @@
-# Filtro de intencion de compra (Sanmi, 27 dic 2026)
+# SOLO NITORELO: filtro de intencion de compra (Sanmi, 27 dic 2026)
+**No usar con otro producto:** otro cliente, otras preguntas (`docs/psicologia/plantilla-cliente.md`).
 **Se pasa SIEMPRE antes de ensenarle un guion.** Nace de «Le ganaron el asiento»: la historia se entendia, pero el tema era el muchacho maleducado, no el baston. Claude le puso PUBLICAR y se equivoco.
 
 **La pregunta madre:** ¿quien ve el video quiere el baston, o solo se alegra por el señor del video?
