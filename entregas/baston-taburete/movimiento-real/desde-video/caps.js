@@ -1,0 +1,5 @@
+const {chromium}=require('playwright'),fs=require('fs'),path=require('path'),http=require('http');(async()=>{const D=__dirname,ti={'.html':'text/html','.js':'text/javascript','.json':'application/json'};
+const sv=http.createServer((q,r)=>{const f=path.join(D,q.url.split('?')[0]);try{r.setHeader('content-type',ti[path.extname(f)]||'application/octet-stream');r.end(fs.readFileSync(f))}catch(e){r.statusCode=404;r.end()}}).listen(0);
+const b=await chromium.launch({args:['--use-gl=angle','--use-angle=swiftshader','--enable-unsafe-swiftshader']}),p=await b.newPage({viewport:{width:720,height:1280}});p.on('pageerror',e=>console.log('ERR',e.message));const t=Date.now();await p.goto(`http://localhost:${sv.address().port}/caps.html`);await p.waitForFunction('window.listo',null,{timeout:40000});
+fs.mkdirSync('fc',{recursive:true});let n=0;for(const[q,k]of[[1,58],[2,38]])for(let i=0;i<k;i++)fs.writeFileSync(`fc/${String(n++).padStart(4,'0')}.jpg`,Buffer.from((await p.evaluate(([q,i])=>cuadro(q,i),[q,i])).split(',')[1],'base64'));
+console.log(n,'cuadros en',(Date.now()-t)/1000,'s');await b.close();sv.close()})()

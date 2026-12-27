@@ -31,3 +31,10 @@ Archivos en `clip-caja-v2/`: `clip.mp4` (original) y `clip-listo.mp4` (3,3 s: si
 - Sonido: dos golpes de la caja hacia 1,1 y 1,4-1,6 s.
 
 - **Sanmi prefiere el clip anterior** (`clip-caja/`): este se ve 3D. Medido: Muse calco la animacion (3 % de diferencia). Ver `docs/kits/2026-12-27-3d-ultrarealista-o-no-para-muse.md`.
+
+## Clip 1 v3 en Muse con figuras simples (27 dic 2026): 0,48 creditos. Video 5: 1,61 de 1,8
+`clip-caja-v3/`: `guia-simple.mp4` (capsulas, 7 s en dibujarse con `desde-video/caps.js`), `prompt.txt` sin palabras de 3D, `foto.png` (original volteada, sin suavizar), `clip.mp4` y `clip-listo.mp4` (3,4 s).
+- **Medido:** 11,2 % de diferencia con el 3D de personas y velocidades 0,10 (la v2: 3,1 % y 0,91). Se movio por su cuenta.
+- **Mejor:** piel, ropa y gestos reales; el papa da un paso para equilibrarse; la hija gira y camina; la caja queda del mismo lado en los dos planos.
+- **Fallos corregidos gratis:** la hija miraba ~0,5 s fuera de su papa (cuadros 71-83 quitados, con acercamiento 1,25 para tapar el corte). Salio mudo porque la guia llevaba una pista de silencio (NO repetir): sonido tomado de la v2.
+- **Quedan:** el papa solo toca la caja, no llega a sentarse; la caja caida no tiene la misma posicion en los dos planos.

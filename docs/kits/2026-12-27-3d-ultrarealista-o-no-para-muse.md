@@ -22,3 +22,15 @@ En el nuevo Muse calco la animacion; en el anterior puso su propio movimiento. S
 
 ## Metodo nuevo a probar
 1. Capsulas de colores para camara, posiciones y tiempos (y la caja y el ladrillo con su fisica). 2. Fotos realistas de los momentos clave. 3. El prompt cuenta la accion como una persona, sin palabras de 3D. 4. Si hace falta un movimiento exacto: video de una persona real, no animacion.
+
+## Probado el mismo dia: funciona (un clip)
+Con capsulas y prompt sin palabras de 3D, el clip 1 v3 se ve grabado: 11,2 % de diferencia con el 3D y velocidades 0,10. Cambiaron dos cosas a la vez (guia y prompt): no se sabe cual peso mas.
+La guia NO debe llevar pista de audio en silencio: Muse la copio y el clip salio mudo.
+
+## Humanos ultrarrealistas que se abren en Three.js
+| Opcion | Que hace | Rapidez | Licencia | Estado |
+|---|---|---|---|---|
+| **LHM++** (aigc3d/LHM-plusplus) | Persona real y animable desde una o varias fotos; exporta PLY de gaussianas | ~1-2 s con GPU de 8 GB o mas (segun sus autores) | Apache-2.0; usar la version SMPLX-FREE (SMPL-X tiene licencia aparte) | Sin probar: espacio gratuito pide cuenta (cuota 0 sin iniciar sesion) y el conector de HF tiene apagado ejecutar espacios |
+| MetaHuman + `metahuman-to-glb` | Pasa un MetaHuman a GLB (~40 MB) para Three.js | rapido al ver, lento al crear: pide Unreal | codigo MIT; MetaHuman, licencia de Unreal | Su demo publica no cargo (404) |
+| charbaby | Persona desde fotos de referencia | GPU NVIDIA; con CPU, lento | MIT, mallas CC0 | Sus autores avisan de defectos en el pelo |
+Con los tres, Muse seguiria copiando el movimiento que le demos.
