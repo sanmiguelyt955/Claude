@@ -29,3 +29,5 @@ Archivos en `clip-caja-v2/`: `clip.mp4` (original) y `clip-listo.mp4` (3,3 s: si
 - **Bien:** siguio el 3D casi cuadro por cuadro: manos al borde, caja que cede y rueda bajo el empuje, susto con ojos abiertos, manos a los muslos, hija que gira y da un paso. La caja ya no reaparece parada. Nadie mira a la camara.
 - **Fallos:** piel algo lisa por culpa mia (suavice la foto con nlmeans antes de subirla: NO repetir; suavizar solo la pared con mascara). La caja queda a la derecha del papa en el plano 1 y a la izquierda en el 2. El papa del fondo apenas se mueve.
 - Sonido: dos golpes de la caja hacia 1,1 y 1,4-1,6 s.
+
+- **Sanmi prefiere el clip anterior** (`clip-caja/`): este se ve 3D. Medido: Muse calco la animacion (3 % de diferencia). Ver `docs/kits/2026-12-27-3d-ultrarealista-o-no-para-muse.md`.
