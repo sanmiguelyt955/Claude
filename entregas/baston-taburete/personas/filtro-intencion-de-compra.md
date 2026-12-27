@@ -4,7 +4,7 @@
 **La pregunta madre:** ¿quien ve el video quiere el baston, o solo se alegra por el señor del video?
 
 ## A. Eliminatorias (un NO tumba el guion)
-1. ¿Cual sera el comentario mas repetido? Debe ser «¿donde lo venden?» o «mi mama necesita uno». Si es una opinion sobre alguien del video, fuera.
+1. **¿Esta escrito que piensa quien mira en cada plano, y cada pensamiento lleva al siguiente hasta «lo quiero»?** Metodo: `que-piensa-quien-mira.md`. Si en algun plano piensa en el conflicto de un personaje y no en su propia mama o papa, fuera. (Sanmi, 27 dic: no importa que van a comentar, sino que piensan mientras lo ven.)
 2. ¿Hay un villano, una injusticia o una discusion? Fuera: el enojo se lleva la atencion.
 3. Si quito el baston, ¿la historia sigue funcionando? Si sigue, el baston es un extra: fuera.
 4. ¿El problema es del que mira («me pasa», «le pasa a mi mama») o solo del personaje?
@@ -44,6 +44,13 @@
 | 28 | «Hoy no lo necesita» | — | Guiones 1 y 2: no esta enferma, se cansa de estar de pie |
 | 29 | «Esta caro» | Mexico: parecidos a 259-449 MXN; el nuestro, 1.199 | Guion 5 (regalo) y **decision de precio pendiente** |
 | 30 | «¿Es de fiar? ¿Y si no llega?» | Queja de 1 estrella: el producto bien, el envio y la atencion no | Tienda, trato y comentarios |
+
+## E2. Pensamientos (27 dic 2026)
+34. En el plano donde aparece el «si, pero…», ¿la imagen lo contesta ahi mismo?
+35. ¿Que frase se dira a si mismo para justificar la compra?
+36. ¿Algun plano da culpa, tristeza o enojo? Eso hace que discuta el mensaje: suavizar.
+37. ¿Alguna frase ordena o promete? Cambiarla por pregunta o dato.
+38. ¿Funciona para quien hoy no tiene el problema, porque le enseña algo mejor?
 
 ## F. Cierre
 31. ¿Termina sabiendo que es y donde esta?
