@@ -17,3 +17,8 @@ Credito obligatorio (CC BY 4.0): Pogrzeba, L. y otros. *A Full-Body IMU-Based Mo
 4. La cabeza da un tiron al enderezarse (3,1 s en el 82).
 5. `81`: el señor queda en cuclillas casi quieto mas de 1 s antes de que la caja se vuelque; no reacciona cuando se va.
 Causa de fondo: el cuerpo es grabado, pero esa persona no abria un baston; las manos se pegaron encima con formulas. **Antes de entregar otro:** medir distancia mano-tubo (limite real 0,62) y mirar todos los cuadros en grande.
+
+### Dos fallos mas, vistos por Sanmi (27 dic)
+6. **La caja del `81` se mueve sola.** De 1,25 a 2,12 s gira 90 grados y se corre unos 24 cm mientras la cadera solo se mueve 1 cm. `tray81.json` salio de una simulacion en la que OTRO cuerpo la empujaba; despues se cambio el cuerpo por el grabado y se dejo la misma trayectoria, movida en el tiempo (`TC`). El empuje ya no existe.
+7. **Tiemblan brazos y manos** (`82` y `72`): la mano izquierda se desvia 3,6-3,9 mm de media y cambia de sentido 6 veces; la cabeza salta hasta 32 mm a 3,1 s. En el `81`, 1 mm y sin cambios de sentido. Las correcciones de `grab.html` (`acerca`, `brazo` y el agarre cada 1 cm) avanzan a escalones y se deciden cuadro por cuadro, sin mirar el anterior.
+**Reglas:** cuerpo y objeto se calculan JUNTOS; si cambia uno, se rehace el otro. Toda correccion, continua en el tiempo. Medir temblor y empuje antes de entregar.
