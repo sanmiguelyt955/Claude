@@ -4,7 +4,7 @@
 
 | Seg | Fase | Que pasa | Miran a | Texto | Emocion |
 |---|---|---|---|---|---|
-| 0-1,7 | PROBLEMA | Papa se sienta en una caja; se le va y se levanta a tiempo | caja | No hay dónde sentarse… | susto |
+| 0-1,7 | PROBLEMA | Papa va a sentarse en una caja puesta sobre un ladrillo; se voltea y el reacciona a tiempo | caja | No hay dónde sentarse… | susto |
 | 1,7-3,7 | AGITACION | Su hija, unos pasos adelante, voltea: el se quedo atras, de pie, con la mano en la cintura | ella a el; el al piso | Y el paseo / se acaba antes | «ese es mi papa» |
 | 3,7-6,6 | SOLUCION | Abre su baston y lo apoya: tres patas en el piso | baston | Su bastón / se abre y es asiento | curiosidad |
 | 6,6-7,9 | ALIVIO | Se sienta, mano en el mango | frente | igual | alivio |
