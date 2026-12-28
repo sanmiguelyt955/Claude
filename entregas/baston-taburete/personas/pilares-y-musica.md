@@ -29,3 +29,13 @@ Vivir mi vida: 48.412, 34.718 y 30.929 · Lean on Me: 31.059 · La vida es un ca
 ## La prueba que lo decide (0 creditos)
 El mejor video a las 24 h, montado igual con otras canciones: 1) festiva desde el segundo 0; 2) la misma, entrando en el 3; 3) emotiva y tranquila. Todo lo demas identico. Repetirlo con un segundo video antes de creerlo. En TikTok, repetir imagen puede penalizar: mirar Instagram, Facebook y YouTube.
 Otra, por lo de la voz: musica sola contra musica + una frase fuera de cuadro. Necesita el si de Sanmi (hoy la regla es sin voz).
+
+## Que cambia para Nitorelo tras revisar los estudios (28 dic 2026)
+General: `docs/psicologia/estudios-comprobados.md`. Lo de abajo es deduccion, sin probar.
+1. **El baston abriendose tiene que ser el momento que mas engancha,** con la cara y la sorpresa en el MISMO plano. No: risa primero y baston despues.
+2. **Las visitas no bastan.** Mirar visitas al perfil, clics, preguntas de precio y ventas.
+3. **Cinco reseñas reales** es lo mejor respaldado para la tienda. Pedirlas a los primeros compradores; nunca inventarlas.
+4. **Risa + demostracion:** el humor gusta pero resta credibilidad.
+5. **Que no parezca IA** y que el producto se vea exacto. La etiqueta sigue puesta.
+6. **Musica:** seguir con canciones que gusten y encajen, para retener. No esperar que venda sola.
+7. Nada de relojes ni «ultimas piezas»: ademas de falso, en producto util no mostro ventaja.

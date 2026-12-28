@@ -8,7 +8,7 @@ Metodo general, sin ejemplos de ningun producto.
 - TikTok (normas, sep 2026): fuera de Para Ti lo que manipula para inflar likes o seguidores; predice compartir, comentar, terminar y saltar.
 - YouTube (ayuda Shorts): cuenta si eligen verlo, cuanto ven, likes y encuestas.
 - Compartir sube con la relevancia para alguien conocido (Cosme et al. 2025, PMC11803421; efecto causal, medido en noticias, no en videos de venta).
-- Emocion activa (asombro, gracia, enojo) se comparte mas que la triste o calmada (Berger y Milkman 2011, noticias del NYT).
+- Emocion activa (asombro, gracia, enojo) se comparte mas que la triste o calmada (Berger y Milkman, noticias del NYT). Repetido en parte en Alemania; un metaanalisis de 2026 da mas peso a la positiva (0,46) que a la negativa (0,25). Que baste con «acelerar» a la persona fallo dos veces: `estudios-comprobados.md`.
 ## Por que comprar AHORA y no «guardalo» (Sanmi lo pidio; los datos lo apoyan)
 - Producto muy nuevo: decir «lo comprare» se cumple menos, y menos cada mes que pasa (Alexander, Lynch y Wang 2008, https://journals.sagepub.com/doi/10.1509/jmkr.45.3.307).
 - Lo que se deja en una lista de deseos acaba en compra menos veces (Rutgers Business Review 2021).

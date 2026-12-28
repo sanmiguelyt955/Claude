@@ -2,6 +2,8 @@
 Para CUALQUIER producto; aqui no hay ningun cliente. Pilares: `/workflowoe`. Pedido de Sanmi: primero cada uno, luego aplicado a ventas, luego combinados y dentro del area general.
 **Como se leyo:** extractos y resumenes de las fuentes, no los articulos enteros. [E] experimento · [C] datos reales, correlacion · [M] metaanalisis · [V] empresa que vende el servicio · [I] deduccion.
 
+**Revisado el 28 dic:** que estudios aguantan al repetirse, en `estudios-comprobados.md`. Manda ese archivo si se contradicen.
+
 **En una frase [I]:** la musica y el ritmo consiguen que se queden; la persona y el fondo, que se reconozcan; la informacion y la voz, que compren. Ninguno trabaja solo: gana que todos digan lo mismo a la vez.
 
 ## 1. Musica
@@ -15,6 +17,7 @@ Para CUALQUIER producto; aqui no hay ningun cliente. Pilares: `/workflowoe`. Ped
 - Encaje con historia, producto y publico: mejora actitud (η² 0,12), intencion de compra (0,06) y recuerdo (0,06) [E, 178 estudiantes]. https://journals.sagepub.com/doi/10.1177/1029864920904095
 - Que guste, tono mayor y ritmo rapido refuerzan la intencion [E, radio]. https://oro.open.ac.uk/82667/1/Music_and_Advertising_3rdRev%5BSUB%5D_%281%29.pdf
 - La familiaridad sirve mas cuando el producto importa poco; el encaje, cuando la compra se piensa [E]. https://doi.org/10.2501/ija-33-4-767-784
+- **En contra (lo mas serio):** el experimento clasico de musica y eleccion de producto (Gorn 1982) fallo al repetirse, y en una tienda en linea la musica del video no cambio la conversion. La musica retiene y agrada; que venda sola no esta demostrado. `estudios-comprobados.md`
 - **En contra:** 660 TikTok de turismo, el sonido no movio visitas ni compartidos [C]. https://doi.org/10.1007/978-3-031-25752-0_15
 - **Aviso clave:** solo musica atrajo un 51 % mas de vistas de 6 s, pero **musica + narracion convirtio el doble** (1.400 anuncios de TikTok, 2020) [V]. https://vidblog.vidmob.com/blog/12-creative-insights-for-better-performing-tiktok-ads · En TikTok Shop EE. UU. 2026 (9.285 videos): hablar a camara 1,13 veces la venta por vista media, voz fuera de cuadro 1,05, solo musica 0,90, sonido de moda 0,80 [C, V]. https://medialabs-co.com/research/ugc-voiceover-strategy
 

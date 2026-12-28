@@ -5,7 +5,7 @@ Se pasa despues del filtro de intencion de compra y antes de enseñar el guion. 
 **La pregunta madre:** en el ultimo segundo, ¿va al perfil a comprarlo ahora, o piensa «luego lo veo»?
 
 ## Eliminatorias (un NO = se corrige el guion)
-1. ¿El deseo mas fuerte lo causa el producto y llega justo antes del llamado?
+1. ¿El deseo mas fuerte lo causa el producto y llega justo antes del llamado? **En el instante que mas engancha, ¿el producto esta en pantalla y es lo que engancha?** (enganchar en una parte y enseñarlo en otra no predijo ventas: `estudios-comprobados.md`)
 2. ¿El unico llamado en pantalla lleva a comprar ahora («esta en el perfil»), se lee en 2 s y sale sobre la accion?
 3. ¿Ninguna frase invita a dejarlo para despues: «guardalo», «para su cumpleaños», «para el proximo viaje», «cuando lo necesites»?
 4. ¿Se puede escribir a quien se lo manda y que le escribe?

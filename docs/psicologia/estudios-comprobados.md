@@ -1,0 +1,66 @@
+# Estudios puestos a prueba: cuales aguantan y cuales no (28 dic 2026)
+Para CUALQUIER producto; aqui no hay ningun cliente. Pedido de Sanmi: no dar por hecho ningun estudio, buscar otros que lo respalden o lo contradigan, y fijarse en que tipo de gente se probo.
+**Como se leyo:** resumenes y extractos de las fuentes. Leido en gran parte: Yang (TikTok y ventas). Casi todo es de EE. UU., Europa o China; hispanohablantes, muy poco.
+
+## Por que desconfiar (con numeros)
+- **Marketing:** en el registro de OpenMKT, solo **5 de 45** repeticiones exactas funcionaron. No es una muestra al azar y su criterio es estricto; en una revista que publica repeticiones «parecidas» salieron 27 de 30. La verdad estara en medio, pero un estudio suelto vale poco. https://openmkt.org/research/replications-of-marketing-studies/ · https://www.frontiersin.org/journals/communication/articles/10.3389/fcomm.2022.1048896/full
+- **Psicologia:** Many Labs 2, 28 efectos, 15.305 personas, 36 paises: se repitieron 15 y el tamaño tipico bajo de 0,60 a 0,15. https://journals.sagepub.com/doi/full/10.1177/2515245918810225
+- **Los expertos tampoco adivinan:** 640 cientificos de la conducta predijeron experimentos y no superaron a reglas simples como «no tendra efecto». https://arxiv.org/abs/2208.01167 En otra prueba si ganaron al publico (81 % contra 52 %). https://pmc.ncbi.nlm.nih.gov/articles/PMC10801850/ Conclusion: la prueba propia manda.
+- **La publicidad vende menos de lo publicado:** 288 marcas en TV, efectos mucho menores que en la literatura. https://onlinelibrary.wiley.com/doi/10.3982/ECTA17674 En 663 experimentos de Facebook, subida mediana de 29 % arriba del embudo y 5 % en la parte de compra. https://pubsonline.informs.org/doi/10.1287/mksc.2022.1413
+
+## SOLIDO: varias pruebas o muestras enormes
+| Idea | Prueba | Cuidado | Uso |
+|---|---|---|---|
+| **Reseñas reales** | Conversion hasta +270 % al acumular reseñas, casi todo en las 5 primeras; caro +380 %, barato +190 % (Northwestern). Tres metaanalisis las relacionan con ventas; pesan mas en producto nuevo y con riesgo | Observacional en parte. Mejor nota 4,2-4,5, no 5,0 | Conseguir las 5 primeras de verdad |
+| **Anclaje** (la primera cifra pesa) | 6.344 personas, 4 pruebas, todas funcionaron | Son preguntas de laboratorio; cambia segun cultura | Precio anterior solo si es verdadero |
+| **Como se presenta la opcion** | Funciono en 49 paises, 102.830 personas | Es sobre riesgo, no sobre comprar | Con moderacion |
+| **Mejor contar una historia** que dar argumentos | Metaanalisis: d 0,14-0,16; en conducta, 0,15 | Ayuda poco | Historia corta con el producto |
+| **Humor** | 369 datos: gusta mas y sube intencion | **Baja la credibilidad** | Risa + demostracion |
+| **Lo que ya es tuyo vale mas** | Metaanalisis g 0,57; repetido | Con dinero sale mixto | Que se imagine teniendolo |
+| **Verlo varias veces gusta mas** | 268 curvas | Forma de U invertida: cansa | Variar escenas |
+| **Emocion y compartir** | 55 estudios, 40.924: r 0,32; positiva 0,46, negativa 0,25; comercial 0,45 | Correlacion | Alegria antes que pena |
+Fuentes: https://doi.org/10.1145/2959100.2959181 · https://doi.org/10.1509/jmr.14.0380 · https://www.tandfonline.com/doi/full/10.1080/02650487.2016.1195622 · https://doi.org/10.1002/ejsp.2924 · https://doi.org/10.31234/osf.io/4tnz2 · https://academic.oup.com/joc/article/70/4/473/5880130 · https://link.springer.com/article/10.1007/s11747-008-0096-y · https://doi.org/10.1002/ejsp.2889 · https://doi.org/10.1037/bul0000085 · https://www.tandfonline.com/doi/full/10.1080/08838151.2026.2635387
+
+## CON MATICES: hay a favor y en contra
+- **Engancha no es lo mismo que vende.** TikTok China + ventas en Taobao: likes, comentarios y compartidos sin relacion con la subida de ventas. Tampoco basto con enseñar mas el producto, ni engancharlos en una parte y enseñarlo en otra. **Lo unico que la predijo: que el producto fuera lo que engancha, en el mismo instante y lugar.** Llaman la atencion las personas, las caras alegres o tristes y lo novedoso. Limites: la prueba de ventas son 259 videos, explica el 3 %, es de 2019. https://pubsonline.informs.org/doi/full/10.1287/mksc.2021.0107
+  - **En contra:** otros 417 videos si hallaron que compartir va con vender (y los likes, solo en cuentas pequeñas); otro estudio, que los comentarios tambien. https://www.tandfonline.com/doi/full/10.1080/15252019.2023.2273253 · https://www.tandfonline.com/doi/full/10.1080/02650487.2020.1848986
+- **Escasez y prisa.** 6.700 pruebas en tiendas: «quedan pocos» +2,9 %, «otros lo compran» +2,3 %, reloj +1,5 % (medido por la empresa que lo vende, con auditoria de PwC). Metaanalisis: 416 datos, pero solo 6 de campo; en productos utiles funciona «mucha gente lo pide», no el reloj ni «quedan pocos». Y **«por tiempo limitado» puede no funcionar en internet**. Falsa, nunca. https://gwern.net/doc/economics/advertising/2017-browne.pdf · https://doi.org/10.1016/j.jretai.2022.06.003 · https://journals.sagepub.com/doi/10.1177/00222437221118856
+- **Precio .99.** 69 estudios: ventaja minima (0,13) y casi cero al corregir. Pero con precios reales de 3.500 productos si se nota. Dejarlo; no esperar milagros. https://myscp.onlinelibrary.wiley.com/doi/10.1002/jcpy.1353 · https://academic.oup.com/restud/article-abstract/90/5/2612/6931812
+- **Envio gratis.** Subio las compras en 760.395 clientes, y tambien las devoluciones; en las 6.700 pruebas, −0,2 % de media. https://journals.sagepub.com/doi/10.1177/0022243720921812
+- **Miedo a perder.** Una revision dice que pesa 1,96 veces; otra, 1,31; otra, 1,07 en pruebas equilibradas. En mensajes, 50.780 personas: perder **no** convence mas que ganar. https://www.aeaweb.org/articles?id=10.1257%2Fjel.20221698 · https://doi.org/10.1016/j.joep.2024.102740 · https://yeldad.net.technion.ac.il/files/2025/02/YZ_2025.pdf · https://academic.oup.com/anncom/article-abstract/30/1/1/7850835
+- **Lo que hacen los demas.** El caso de las toallas de hotel no gano al mensaje normal en Alemania; reuniendo los estudios, efecto pequeño pero real. https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0104086 · https://journals.sagepub.com/doi/10.1177/1938965517704371
+- **Demasiadas opciones** (las mermeladas): media de cero en 50 experimentos; aparece si elegir es dificil o no se sabe que se quiere. https://academic.oup.com/jcr/article-abstract/37/3/409/1827647 · https://doi.org/10.1016/j.jcps.2014.08.002
+- **Primera frase.** 12.448 pruebas de titulares: cada palabra negativa, +2,3 % de clics. En 8.977 pruebas gana el punto medio: ni vaga ni contarlo todo. Son noticias en EE. UU., no ventas. https://www.nature.com/articles/s41562-023-01538-4 · https://www.nature.com/articles/s41598-024-81575-9
+- **Video casero contra profesional.** No gana siempre: hay a favor, empate y en contra, casi todo con encuestas de 80-210 personas. https://sciencedirect.com/science/article/pii/S1094996813000200 · https://ideas.repec.org/a/eee/joreco/v54y2020ics096969891930863x.html
+- **Emocion o informacion.** Las dos venden; en producto barato la informacion pesa mas (2.000 anuncios de coches). Decir que hacer sube visitas y ventas al momento (1.224 anuncios de TV). https://personal.eur.nl/stremersch/artikels/Guitart%20and%20Stremersch%20JMR%202020.pdf · https://pubsonline.informs.org/doi/10.1287/mksc.2014.0899
+- **Video hecho con IA.** Experimento con 150+ videos: mas clics y mas retencion, **menos compras** (congreso, solo resumen, sin cifras). En contra: 4.633 anuncios de imagen, sin castigo, y ganan cuando **no parecen IA**. Un estudio hallo hasta 31,5 % menos eficacia al avisar. La etiqueta se mantiene igual: la compensacion es que se vea real y honesto. https://scholars.hkbu.edu.hk/en/publications/attention-without-conversion-ai-generated-versus-human-created-vi/ · https://pubsonline.informs.org/doi/abs/10.1287/mksc.2025.0547 · https://papers.ssrn.com/sol3/papers.cfm?abstract_id=5638311
+
+## La musica, revisada aparte
+- **A favor:** en 56 estudios de restaurantes y turismo, que guste (0,87) y que encaje (0,42). 16 restaurantes de Estocolmo: musica que encaja, +9,1 % de ingresos frente a la que no (hecho con la empresa que vende la musica). https://doi.org/10.1016/j.jbusres.2021.08.067 · https://hui.se/BinaryLoader.axd?Attachment=True&FileName=HUIwp121.pdf&OwnerID=3a577059-d869-4d1b-bff1-5673eefc3461&OwnerType=0&PropertyName=EmbeddedFile_9e7fafc2-82b4-434c-bf9a-06792305677f
+- **En contra:** el experimento famoso (Gorn 1982: una cancion que gusta hace elegir el producto) **fallo al repetirse**: 375 personas, efecto cero. Tres pruebas en una tienda en linea alemana: la musica del video no cambio las inscripciones (tesis; era un curso y quizas no todos la oian). https://econtent.hogrefe.com/doi/full/10.1027/1864-9335/a000182 · https://doi.org/10.46289/9pw66qq3
+- **Veredicto:** buscar que guste y encaje tiene respaldo para que la gente este a gusto y se quede. Que la cancion por si sola haga comprar, **no esta demostrado**.
+
+## NO USAR
+| Idea famosa | Que paso |
+|---|---|
+| Palabras o imagenes que «activan» la mente sin darse cuenta; pensar en dinero | No se repitieron |
+| «La fuerza de voluntad se gasta» | 23 laboratorios, casi cero |
+| Postura de poder | No cambio hormonas ni riesgo |
+| Producto señuelo para vender el otro | 91 intentos, 11 funcionaron; con fotos, al azar |
+| «Estar acelerado hace compartir» (40 personas) | Fallo dos veces; lo que aguanta es la emocion del contenido |
+| «Un pie en la puerta» | Fallo en Polonia y Ucrania en 2013 |
+| Firmar arriba hace mas honesto (Ariely, Gino) | Retirado: datos no fiables |
+| «Tamaño grande = estatus»; varios de Stapel y Smeesters | Retirados; los dos ultimos, datos inventados |
+| «La neurociencia ve el boton de compra» | 8 empresas midieron los mismos anuncios y no coincidieron; preguntar a la gente predijo mejor, y solo la resonancia añadio algo |
+| Color del boton | 0,0 % en 81 pruebas |
+Fuentes: https://forrt.org/reversals/ · https://journals.sagepub.com/doi/abs/10.1177/0956797617706161 · https://doi.org/10.1509/jmr.14.0020 · https://journals.sagepub.com/doi/10.1177/09567976241257255 · https://doi.org/10.1177/0033294119872208 · https://www.pnas.org/doi/10.1073/pnas.2115397118 · https://openmkt.org/research/retracted-marketing-articles/ · https://journalofadvertisingresearch.com/content/55/2/176 · https://web.stanford.edu/~knutson/nfc/venkatraman15.pdf
+
+## Publico hispano
+Hay poco: el español convencio mas que el ingles a hispanos en EE. UU. (1996); en Mexico, un eslogan en ingles bajo la confianza en una marca local (estudiantes). En 24,8 millones de anuncios a latinos, **enseñar el producto gano a la imagen de familia** (registros 2,7 veces), pero era para dejar de fumar. https://doi.org/10.1080/00218499.1996.12466532 · https://doi.org/10.1080/10641734.2013.754711 · https://pmc.ncbi.nlm.nih.gov/articles/PMC3510691/
+
+## Antes de usar un estudio: 7 preguntas
+1. ¿Alguien independiente lo repitio? 2. ¿Que dice el que lo contradice? 3. ¿Cuanta gente y de donde? 4. ¿Midio compras o solo «lo compraria»? 5. ¿Quien lo pago? 6. ¿Se parecen a nuestro cliente y formato? 7. ¿De que tamaño es el efecto, no solo si existe?
+**Peso:** compras reales repetidas > metaanalisis corregido > experimento grande > experimento pequeño > correlacion > dato de empresa que vende. Un solo estudio = idea para probar, nunca regla. Nuestros numeros mandan cuando hay bastantes.
+
+## Hilos
+**Agotados en lo principal:** repeticiones, retirados, escasez, .99, reseñas, miedo a perder, opciones. **Abiertos:** «todos los estudios del mundo» no se pueden leer; faltan ventas reales con videos cortos en español, mayores, regalos y musica conocida; y el articulo completo sobre video de IA y compras.
