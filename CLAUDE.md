@@ -57,6 +57,9 @@
 8. ¿Lo que doy como limite lo intente de verdad por otro camino?
 9. ¿Todo lo que ofrezco hacer «despues» es de verdad imposible ahora? Si lo puedo hacer gratis ya, se hace, no se pregunta.
 10. ¿Un experto que lea esto no encontraria un hueco evidente?
+11. **¿Busque en TODAS las fuentes a las que tengo acceso, gratis y de pago?** (Sanmi, 28 dic 2026: «TODAS SON TODAS LAS QUE PUEDAS»). Limitarse en fuentes es limitarse, aunque la informacion parezca suficiente. Repasar la lista `docs/kits/fuentes-a-revisar.md` y anotar en cada una: usada, no aplica (por que) o bloqueada (que intente).
+12. **Si algo era de pago, ¿busque la version legal gratuita?** (autor, universidad, borrador, tesis, OpenAlex, Unpaywall, CORE, Semantic Scholar). Decir «es de pago» sin haberlo intentado es un NO. No se saltan bloqueos ni se usan copias pirata; si hay que pagar, se dice cuanto y se espera el si de Sanmi.
+13. **Si «nadie lo ha medido», ¿busque lo mas parecido y propuse como medirlo nosotros?**
 En la respuesta, una linea: **«¿Me limite?»** con lo que quedo en NO y por que. En preguntas simples no aplica.
 
 Despues, revisar como un critico exigente que no la escribio: 1) borrador, sin mostrarlo; 2) ataque en seis puntos: pedido, datos sin comprobar, logica, huecos, relleno, contraargumento de un experto; 3) corregir, comprobando con herramientas lo que se pueda, y atacar otra vez; 4) entregar la version final con esta seccion:

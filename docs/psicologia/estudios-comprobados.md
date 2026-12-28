@@ -146,3 +146,11 @@ Hay poco: el español convencio mas que el ingles a hispanos en EE. UU. (1996); 
 
 ## Hilos
 **Agotados en lo principal:** repeticiones, retirados, escasez, .99, reseñas, miedo a perder, opciones. **Abiertos:** «todos los estudios del mundo» no se pueden leer; faltan ventas reales con videos cortos en español, mayores, regalos y musica conocida; y el articulo completo sobre video de IA y compras.
+
+## Cuarta vuelta (28 dic 2026): versiones gratuitas legales de estudios que se dieron por «de pago»
+- **Mayores de 50: argumentos antes que emocion** (Sudbury-Riley y Edgar, 2.550 personas, Reino Unido; version del autor en Liverpool). 56-63 % de los mayores de 50 prefirio el anuncio con datos; entre los menores, casi mitad y mitad. El cambio empieza hacia los 40. Limite: anuncios impresos, una marca, preferencia y no compra. El titular emocional se recordo mas. Uso: emocion para el gancho, dato concreto para decidir.
+- **Empatia: la media vende mas que la mucha** (Luo, Berger y otros, 2026, borrador sin revisar; unos 4.000 videos de venta en vivo y experimento de campo con 6.000 clientes). Demasiada suena a que solo quiere vender. Uso: no cargar el sentimiento.
+- **Carros, 2.317 anuncios (Guitart y Stremersch, leido por partes):** datos y emocion venden los dos; en los modelos baratos ayudan mas los datos.
+- **Musica, la prueba mas grande en contra** (Lehr, tesis 2023, tres pruebas con mas de 200.000 sesiones cada una en una tienda alemana de cursos): genero, ritmo y volumen no cambiaron las compras. Limite: video dentro de la web, no en redes, y no se sabe quien lo oyo. Veredicto: la musica ayuda a que se quede y sienta; que haga comprar sigue SIN demostrar.
+- **Sellos de confianza** (Ozpolat y Jank): el sello subio la probabilidad de terminar el carrito.
+- De los 20 buscados en OpenAlex, 5 tenian version abierta. Los otros 15 siguen cerrados; no se compraron.
