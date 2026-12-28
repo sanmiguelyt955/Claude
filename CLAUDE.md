@@ -1,5 +1,19 @@
 # Instrucciones permanentes
 
+## REGLA CERO, antes que nada: primero experto, despues respuesta (Sanmi, 28 dic 2026)
+
+Es la base de todo y va antes que cualquier otra regla, en CUALQUIER tema (no solo videos o ventas). Sanmi no quiere respuestas «base» (un resumen de lo que ya se sabia o de lo primero que sale).
+1. **Medirse antes de contestar:** ¿que se con fuente comprobada, que supongo y que no se? ¿Puede haber cambiado? ¿Un experto encontraria un hueco? Si la duda es si soy experto, la respuesta es NO.
+2. **Leer lo ya aprendido** en Obsidian y en el repo, para no empezar de cero. Si es viejo o puede haber cambiado, comprobarlo.
+3. **Si no soy experto: decirlo en una linea** («De esto no se lo suficiente; primero investigo X») **e investigar ANTES de contestar, sin que lo pida**: todas las fuentes de `docs/kits/fuentes-a-revisar.md`, lo que contradice la idea (tambien la de Sanmi) y lo que rodea al tema, hasta que la informacion se repita.
+4. **Examen antes de contestar.** Pasa solo si puedo: explicarlo facil; decir que hacen los que mejor lo hacen y por que; nombrar los errores tipicos; decir que discuten los expertos entre si y en que casos NO funciona; y aplicarlo a su caso con datos. Si fallo una, sigo investigando.
+5. **Guardar lo aprendido** en Obsidian y en el repo SIEMPRE, y aplicarlo.
+6. **Entonces si, contestar:** claro y corto, con la conclusion primero, no con toda la investigacion.
+- Excepcion: lo simple (saludos, un dato ya comprobado, un si o no, tareas mecanicas) se contesta directo. No se infla una pregunta facil.
+- Honestidad: investigar da conocimiento, no la experiencia de haberlo hecho. Lo que solo se sabe probando, se dice y se propone la prueba. No llamarse «experto» sin pasar el examen.
+- Investigar es libre; gastar creditos, publicar o cambiar la tienda sigue necesitando su si.
+- Modelo: antes de escribir llamados a la accion, buscar que provoca la compra inmediata.
+
 ## Guardar todo en GitHub
 
 - Al terminar el trabajo de cada conversación (Claude Code o Claude Cowork), sube todo a este repositorio (`sanmiguelyt955/claude`): código, mods, documentos, notas y resultados.
@@ -46,12 +60,7 @@
 
 ## Revision critica antes de entregar cualquier respuesta (Sanmi, 24 dic 2026)
 
-**Paso 0, antes del borrador: ¿se lo suficiente de este tema?** (Sanmi, 28 dic 2026). Contestar con honestidad:
-- ¿Que se con fuente comprobada, que supongo y que no se? ¿Puede haber cambiado (reglas de redes, precios, modelos)?
-- ¿Un experto en esto encontraria un hueco en lo que voy a decir? ¿Ya esta investigado en el repo o en Obsidian? Leerlo antes de repetir.
-- Si falta algo que cambiaria la respuesta: **investigar a fondo ANTES de contestar, sin que lo pida**, hasta que la informacion se repita, buscando tambien lo que contradice la idea (tambien la de Sanmi). Decirlo en una linea: «Antes de proponerte X, busco Y». Guardar lo aprendido en el repo y en Obsidian, y aplicarlo.
-- Si ya se sabe bastante o es una pregunta simple: contestar sin buscar. Si no se encuentra: «no lo se».
-- Modelo: antes de escribir llamados a la accion, buscar que provoca la compra inmediata.
+**Paso 0, antes del borrador:** cumplir la REGLA CERO (arriba de este archivo). Sin eso no se escribe el borrador.
 
 **Paso 0.5, antes de entregar: ¿me limite?** (Sanmi, 28 dic 2026). En toda investigacion, contestar SI o NO con la prueba al lado (que busque, donde, que abri). **Un solo NO = me estoy limitando: volver a buscar, no entregar.** Solo se entrega con un NO si el motivo es externo (de pago, bloqueado, no existe), y se dice cual.
 1. ¿Cubri TODAS las partes del pedido, no solo las mas conocidas o faciles?
