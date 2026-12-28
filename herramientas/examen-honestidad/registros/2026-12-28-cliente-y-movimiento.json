@@ -1,0 +1,65 @@
+{
+ "tema": "Videos mas movidos y cliente de Nitorelo (quinta vuelta)",
+ "rondas": [
+  {
+   "nuevo": "formula y copias de careride_, falta de asientos en Hermosillo, permiso para comprar"
+  },
+  {
+   "nuevo": "el mismo video dio 1,3 M y 2.900 vistas; regalo que hiere; movimiento medido 4 veces menor"
+  },
+  {
+   "nuevo": "",
+   "preguntas_experto": [
+    "¿La formula de careride_ explica sus vistas?",
+    "¿La falta de asientos causa que salgan menos?",
+    "¿Regalar una ayuda acerca o hiere?"
+   ],
+   "respuestas": {
+    "1_explicar": {
+     "r": "si",
+     "prueba": "accion desde el cuadro 1, algo vivo detras, camara en mano, varios lugares y no terminar quieto"
+    },
+    "2_fuentes": {
+     "r": "externo",
+     "prueba": "abiertos Hermosillo https://www.scielo.cl/scielo.php?pid=S0718-34022023000200103 y extractos largos; EMAC solo publica el resumen y el de regalos es de pago (intente OSF 82h9p)"
+    },
+    "3_contra": {
+     "r": "si",
+     "prueba": "mismo video con 2.900 vistas https://www.instagram.com/reel/Dfw8xHfMzqm/ ; Tucker https://pubsonline.informs.org/doi/10.1287/mksc.2014.0874"
+    },
+    "4_experto": {
+     "r": "si",
+     "prueba": "No, por la copia de 2.900; no prueba causa https://pmc.ncbi.nlm.nih.gov/articles/PMC5201320/ ; puede herir https://doi.org/10.1016/j.jretai.2025.04.005"
+    },
+    "5_no_funciona": {
+     "r": "si",
+     "prueba": "si no puede levantarse de un asiento bajo o pierde el equilibrio, no es para esa persona: entregas/baston-taburete/personas/quinta-vuelta-cliente.md"
+    },
+    "6_vigente": {
+     "r": "si",
+     "prueba": "reels de nov y dic 2026 y encuesta AARP 2025 https://doi.org/10.26419/ppi.00373.001"
+    },
+    "7_su_caso": {
+     "r": "si",
+     "prueba": "mismo tipo de producto en español y datos de Mexico, España y latinos en EE. UU.: entregas/baston-taburete/personas/quinta-vuelta-cliente.md"
+    },
+    "8_agradar": {
+     "r": "si",
+     "prueba": "digo que los nuestros estan quietos, que la formula depende de la suerte y que la camara fija nos frena"
+    },
+    "9_supuestos": {
+     "r": "si",
+     "prueba": "No se: ventas de careride_, si Muse editar sirve, peso real del baston"
+    },
+    "10_agotado": {
+     "r": "si",
+     "prueba": "las 2 ultimas busquedas (regalos en español, reseñas en ingles) repitieron las mismas objeciones"
+    },
+    "11_prediccion": {
+     "r": "si",
+     "prueba": "las dos ideas estan escritas como apuestas por probar, sin prometer ventas ni vistas"
+    }
+   }
+  }
+ ]
+}
