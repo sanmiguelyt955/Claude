@@ -1,10 +1,16 @@
 #!/usr/bin/env python3
 """Banco de frases reales. Uso: frases.py validar|contar|saturacion|muestra archivo.jsonl [mas.jsonl]"""
 import json,sys,random,re
+from urllib.parse import urlsplit,parse_qsl,urlencode
 from collections import defaultdict,Counter
 F={"empuje","atraccion","miedo","costumbre","disparador","identidad","justificacion","resultado"}
 T={"reseña","foro","comentario","pregunta","entrevista","estudio"}
-def pagina(u): return re.sub(r"^https?://(www\.)?|[?#].*$|/$","",u)
+def pagina(u):
+    # el video o el hilo pueden ir en la parte «?v=», asi que solo se quitan rastreo, orden y numero de pagina
+    p=urlsplit(u);h=re.sub(r"^(www|m)\.","",p.netloc.lower());r=p.path.rstrip("/");q=dict(parse_qsl(p.query))
+    if h=="youtube.com" and (q.get("v") or r.startswith("/shorts/")):h,r,q="youtu.be","/"+(q.get("v") or r.split("/")[2]),{}
+    q={k:x for k,x in q.items() if k in("v","t","id","f","p","fbid","story_fbid","topic","showtopic","tid")} if h!="youtu.be" else {}
+    return h+r+("?"+urlencode(sorted(q.items())) if q else "")
 def leer(fs):
     ok=[];mal=[];vis=set()
     for f in fs:
