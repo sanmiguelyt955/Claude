@@ -66,3 +66,18 @@ General: `docs/psicologia/estudios-comprobados.md`. Lo de abajo es deduccion, si
 - En productos PARECIDOS (no el nuestro) hay compradores que cuentan que la pata se rompio por la junta y se cayeron, por debajo del peso anunciado. https://es.cvs.com/shop/v6co-heavy-duty-5-in-1-multi-function-seated-cane-with-adjustable-height-walking-stick-prodid-374634-reviews
 - Pedir al proveedor: material de la junta, peso e informe de carga de los 150 kg. **Comprar una muestra y probarla** antes de vender mas.
 - Manuales de cinco parecidos: sentarse con el mango delante, tres patas en suelo firme y plano, centro del asiento. Dos avisan: no apoyarse en el mango para sentarse o levantarse, ni usarlo en vehiculos en marcha. **En los videos, nadie se impulsa con el mango.** https://www.novajoy.com/NovajoyImages/ProductDocuments/3091%20USER%20GUIDE.pdf · https://www.manualslib.com/manual/2550294/Mobiclinic-Gloria.html
+
+## Tercera vuelta (28 dic 2026; deduccion, sin probar en lo nuestro)
+General: `docs/psicologia/tercera-vuelta-pilares-y-venta.md`.
+26. **Tu idea de la musica gana respaldo:** hay ventas a favor en China y en contra en EE. UU. La prueba de musica y la de voz pesan igual; una cada vez.
+27. **Cancion alegre y rapida**, con menos de 3 s de silencio justo antes de abrir el baston.
+28. **Manos tocando el baston y el asiento**, de cerca, antes y durante la apertura.
+29. **Abrirlo paso a paso, entero.** Es el momento del video; no saltar al resultado.
+30. **El baston resuelve el problema de la escena,** no la adorna.
+31. **Dos o mas personas que se relacionan;** lugar real y cotidiano.
+32. **Texto arriba (como ya pide Sanmi),** entre el 11 y el 24 % de la imagen, nunca en el centro cuando hay movimiento.
+33. **Un video por duda real:** ¿aguanta?, ¿cuanto mide?, ¿cabe en el coche?, ¿como se cierra?
+34. **Contestar comentarios con datos concretos** («asiento a 50 cm del piso»), no con «es muy comodo».
+### Pendiente de Sanmi
+- **Etiqueta de IA:** comprobar que los 9 videos y los anteriores la llevan. Como casi todos muestran personas de IA, lo prudente es activar tambien la de la cuenta (la regla habla de «una persona de IA» y no aclara el caso de personas distintas). Instagram: editar perfil. Facebook: Editar pagina.
+- **Pagos en Mexico:** revisar si la tienda acepta algo ademas de tarjeta. Cambiarlo necesita su si.

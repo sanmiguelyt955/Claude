@@ -6,6 +6,18 @@ Para CUALQUIER producto; aqui no hay ningun cliente. Pilares: `/workflowoe`. Ped
 
 **En una frase [I]:** la musica y el ritmo consiguen que se queden; la persona y el fondo, que se reconozcan; la informacion y la voz, que compren. Ninguno trabaja solo: gana que todos digan lo mismo a la vez.
 
+## Lo nuevo por pilar (tercera vuelta, 28 dic 2026)
+Detalle, enlaces y quien lo contradice: `tercera-vuelta-pilares-y-venta.md`. **Manda sobre lo de abajo si se contradicen.**
+| Pilar | Que cambia |
+|---|---|
+| Musica | **Corregido:** si hay datos de ventas a favor (tres estudios chinos). Alegre y rapida. Silencio de menos de 3 s antes de lo importante. |
+| Texto | Tamaño medio (11-24 % de la imagen) y fuera del centro cuando hay movimiento. Palabras concretas. |
+| Informacion | Enseñar el proceso, paso a paso, no solo el resultado. Un solo mensaje. |
+| Emocion y velocidad | Las que venden son alegres; la negativa no. El producto resuelve el problema de la historia. |
+| Persona | Manos TOCANDO el producto. Varias personas que se relacionan. |
+| Fondo | Informal y real en producto corriente; formal en lujo. |
+| Juntos | Musica alegre + colores vivos, o triste + apagados; mezclarlos resta. |
+
 ## 1. Musica
 **Sola**
 - Da placer al anticipar y al llegar el momento fuerte (`dopamina-cortes-musica.md`).

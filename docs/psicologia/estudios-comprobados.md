@@ -38,7 +38,7 @@ Fuentes: https://doi.org/10.1145/2959100.2959181 · https://doi.org/10.1509/jmr.
 ## La musica, revisada aparte
 - **A favor:** en 56 estudios de restaurantes y turismo, que guste (0,87) y que encaje (0,42). 16 restaurantes de Estocolmo: musica que encaja, +9,1 % de ingresos frente a la que no (hecho con la empresa que vende la musica). https://doi.org/10.1016/j.jbusres.2021.08.067 · https://hui.se/BinaryLoader.axd?Attachment=True&FileName=HUIwp121.pdf&OwnerID=3a577059-d869-4d1b-bff1-5673eefc3461&OwnerType=0&PropertyName=EmbeddedFile_9e7fafc2-82b4-434c-bf9a-06792305677f
 - **En contra:** el experimento famoso (Gorn 1982: una cancion que gusta hace elegir el producto) **fallo al repetirse**: 375 personas, efecto cero. Tres pruebas en una tienda en linea alemana: la musica del video no cambio las inscripciones (tesis; era un curso y quizas no todos la oian). https://econtent.hogrefe.com/doi/full/10.1027/1864-9335/a000182 · https://doi.org/10.46289/9pw66qq3
-- **Veredicto:** buscar que guste y encaje tiene respaldo para que la gente este a gusto y se quede. Que la cancion por si sola haga comprar, **no esta demostrado**.
+- **Veredicto:** buscar que guste y encaje tiene respaldo para que la gente este a gusto y se quede. Que la cancion por si sola haga comprar, **no esta demostrado**, aunque hay asociaciones con ventas (`tercera-vuelta-pilares-y-venta.md`).
 
 ## NO USAR
 | Idea famosa | Que paso |
@@ -105,7 +105,7 @@ Casi todo son asociaciones: dicen que va junto, no que causa.
 - Dos experimentos (251 y 383): resena hablada mejor que musica en intencion; el primero dice que en cuentas de MARCA la demostracion con musica fue mejor. https://doi.org/10.1080/15252019.2026.2642022
 - Voz humana mejor que voz de IA; con subtitulos la diferencia baja. https://ideas.repec.org/a/eee/joreco/v81y2024ics0969698924003011.html
 - En contra: musica y narracion suben me gusta (4.027 videos); una cancion hecha para el anuncio gano a la voz (150 personas, donativos).
-- **Veredicto:** la musica retiene; que venda sola, los datos apuntan a que no. Probar una frase humana.
+- **Veredicto (corregido en la tercera vuelta):** discutido. Tres estudios con ventas chinas favorecen la musica; los datos de TikTok Shop EE. UU., la voz. Ver `tercera-vuelta-pilares-y-venta.md`.
 
 **Precio**
 - Abrir con precio u oferta: 1,47 veces la venta por vista (misma empresa, 51.843 videos seguidos, 9.285 vistos). Tienda simulada: enseñar un precio BAJO sube la demanda. https://pubsonline.informs.org/doi/10.1287/mksc.2023.0138
