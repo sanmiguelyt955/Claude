@@ -40,6 +40,7 @@ Para CUALQUIER producto; aqui no hay ningun cliente. Pilares: `/workflowoe`. Ped
 
 ## 4. Emocion y velocidad
 - **Mas cambios de escena = gustar mas y pagar mas:** fue lo que mejor lo predijo en 100 anuncios de 6 s (165 personas; tambien con datos de YouTube) [C]. https://pmc.ncbi.nlm.nih.gov/articles/PMC13754823/ En 12.842 Douyin, mas variacion visual, mas interaccion [C]. https://www.mdpi.com/0718-1876/20/2/69
+- **Matiz:** en 3.426 videos con ventas reales, saltar entre tipos de plano (producto, lugar, presentador) bajo interaccion y ventas [C]. Cortar rapido, pero sin cambiar de historia. `estudios-comprobados.md`
 - Con tope: en 2.511 videos de venta, muchos planos o imagen muy cargada baja [C]. https://www.researchgate.net/publication/386378356
 - La intensidad del sonido va mejor en el punto medio [C, mismos 12.842].
 - Rapido + contenido emocionante suma; **rapido + contenido tranquilo resta** credibilidad e intencion [E]. https://doi.org/10.1080/13527269800000003

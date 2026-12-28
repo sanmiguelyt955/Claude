@@ -39,3 +39,8 @@ General: `docs/psicologia/estudios-comprobados.md`. Lo de abajo es deduccion, si
 5. **Que no parezca IA** y que el producto se vea exacto. La etiqueta sigue puesta.
 6. **Musica:** seguir con canciones que gusten y encajen, para retener. No esperar que venda sola.
 7. Nada de relojes ni «ultimas piezas»: ademas de falso, en producto util no mostro ventaja.
+8. **Baston primero, risa despues:** la diversion que va detras del producto es la que se asocia a comprar. Se combina con el punto 1.
+9. **Regalo:** quien lo compra quiere la cara al abrirlo; quien lo recibe, que sirva. Enseñar las dos cosas seguidas.
+10. **No decir «para adultos mayores»** en pantalla: puede ofender justo a los mas jovenes de ese grupo.
+11. **Contestar TODAS las preguntas** de los comentarios, con detalle.
+12. **Prueba propuesta:** mismo video en dos montajes, baston en el segundo 1 contra baston en el 4.

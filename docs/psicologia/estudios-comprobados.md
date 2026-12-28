@@ -55,6 +55,23 @@ Fuentes: https://doi.org/10.1145/2959100.2959181 · https://doi.org/10.1509/jmr.
 | Color del boton | 0,0 % en 81 pruebas |
 Fuentes: https://forrt.org/reversals/ · https://journals.sagepub.com/doi/abs/10.1177/0956797617706161 · https://doi.org/10.1509/jmr.14.0020 · https://journals.sagepub.com/doi/10.1177/09567976241257255 · https://doi.org/10.1177/0033294119872208 · https://www.pnas.org/doi/10.1073/pnas.2115397118 · https://openmkt.org/research/retracted-marketing-articles/ · https://journalofadvertisingresearch.com/content/55/2/176 · https://web.stanford.edu/~knutson/nfc/venkatraman15.pdf
 
+## Los menos conocidos (28 dic 2026)
+Sanmi: priorizar los famosos sin quedarse en ellos. **Famoso no es comprobado:** varios de la lista «NO USAR» son de los mas citados. De estos casi no hay repeticiones: son pistas para probar.
+- **Diversion DESPUES de mostrar el producto** va con mas intencion de compra; antes, no. Y con demasiada, baja (82 anuncios, 178 personas). https://pubsonline.informs.org/doi/10.1287/mksc.2014.0854
+- **Que se ve en el cuadro, con ventas** (3.426 videos de libros en Douyin): producto en primer plano, mas interaccion y mas ventas; producto en su lugar de uso, mas ventas; presentador como centro, mas interaccion y **menos ventas**. Saltar mucho entre tipos de plano baja las dos [correlacion]. https://www.mdpi.com/0718-1876/21/7/200 Choca con «mas cambios de escena, mejor» de `seis-pilares.md`: cortes rapidos si, pero dentro de la misma historia [deduccion].
+- **Primer segundo** (9.285 videos de TikTok Shop, dato de empresa): cara + producto + texto, 1,07 de venta por vista; ninguno, 0,79. No prueba causa.
+- **Alegria que sube** retiene mas; la sorpresa pronto, tambien (28 anuncios, 50 personas). https://journals.sagepub.com/doi/10.1509/jmr.10.0207
+- **Duracion:** influye en la interaccion, no en la compra (2.321 datos de Douyin). https://aisel.aisnet.org/whiceb2026/30
+- **Video en uso:** mas añadidos al carrito en una tienda europea. Pero en Brasil, 330.200 usuarios, un video de pasarela **bajo** las ventas: enseñar sin resolver dudas puede restar. https://proceedings.emac-online.org/pdfs/A2025-125764.pdf · https://hdl.handle.net/10438/31818
+- **Contestar preguntas** en la ficha sube ventas, mas si la respuesta es detallada. https://pubsonline.informs.org/doi/10.1287/isre.2023.1233
+- **Pocos comentarios a la vista pueden restar;** sobre cierto numero, suman (experimento al azar en tienda de EE. UU.). Matiza lo de «5 reseñas». https://pubsonline.informs.org/doi/10.1287/isre.2018.0832
+- **Sello de confianza** subio la compra (9.098 sesiones, lo hizo quien vende sellos). La garantia propia da tanta confianza como la pagada. https://pubsonline.informs.org/doi/10.1287/isre.2013.0489 · https://www.jecr.org/sites/default/files/12_4_p04.pdf
+- **Regalos** (114 estudios): quien regala busca el momento de abrirlo; quien recibe valora que sirva. Poca investigacion en familia. https://onlinelibrary.wiley.com/doi/10.1002/mar.21981
+- **Nostalgia:** ayuda poco pero ayuda (r 0,19; 5.814 personas), sobre todo si toca recuerdos propios. https://doi.org/10.1080/02650487.2022.2064593
+- **Etiqueta de edad:** entre los mayores mas jovenes, «para la tercera edad» puede ofender; en producto dificil de elegir, en cambio, ayudo. https://doi.org/10.1086/209366 · https://onlinelibrary.wiley.com/doi/10.1002/mar.21698
+- **Variar la creatividad** segun lo ya visto: +13,8 % de conversiones esperadas (simulacion). https://pubsonline.informs.org/doi/10.1287/mksc.2013.0802
+- **En español** hay muestras de 20 a 512, casi todo estudiantes. En España, la musica cambio emociones y credibilidad, no la conducta (trabajo de grado, dos anuncios distintos). https://uvadoc.uva.es/handle/10324/15567
+
 ## Publico hispano
 Hay poco: el español convencio mas que el ingles a hispanos en EE. UU. (1996); en Mexico, un eslogan en ingles bajo la confianza en una marca local (estudiantes). En 24,8 millones de anuncios a latinos, **enseñar el producto gano a la imagen de familia** (registros 2,7 veces), pero era para dejar de fumar. https://doi.org/10.1080/00218499.1996.12466532 · https://doi.org/10.1080/10641734.2013.754711 · https://pmc.ncbi.nlm.nih.gov/articles/PMC3510691/
 
