@@ -1,5 +1,5 @@
 # Llamados a la accion para compartir, comentar y guardar (28 dic 2026)
-Metodo general; los ejemplos de Nitorelo van al final.
+Metodo general, sin ejemplos de ningun producto.
 
 ## Comprobado (fuente original)
 - Instagram (Mosseri, ene 2025, via Social Media Today): pesan tiempo de visualizacion, me gusta y envios; los envios pesan algo mas para llegar a quien no te sigue. No publica cifras.
@@ -17,11 +17,8 @@ Metodo general; los ejemplos de Nitorelo van al final.
 1. Primero que lo terminen: el llamado va en los ultimos 2-3 s, sobre la accion, sin pantalla de cierre aparte.
 2. Un solo llamado por video.
 3. Sin «comenta X», «etiqueta», «comparte si...» (riesgo en Facebook).
-4. Que el envio salga solo: nombrar a una persona reconocible («Todos tenemos un papa que...»).
+4. Que el envio salga solo: nombrar a una persona reconocible.
 5. Para comentarios, pregunta facil y de gusto propio.
 6. Medir envios/alcance, guardados y tiempo medio. Probar como pilar: mismo video, solo cambia el texto.
 
-## Nitorelo (ejemplos)
-Envio: «Todos tenemos un papa que dice «mejor vamonos»» · «Esa mama que jura que no necesita nada».
-Comentario: «¿Cual es la cancion de tu mama?» · «¿Donde te ha tocado esperar de pie?»
-Guardado: «Idea de regalo para cuando no sepas que darle».
+**Preguntas para revisar un guion:** `filtro-viralidad.md`.

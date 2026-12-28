@@ -61,6 +61,19 @@
 **Medida:** A completa sin fallos, y todas menos una en B, C y D. Un video rompe 1 o 2 objeciones, no todas: 10 segundos no alcanzan. Las 11 se reparten entre cinco guiones, tienda y comentario fijado.
 **Por que se para aqui:** cada queja leida en Amazon España, Amazon EE. UU. y tres foros cae en una de estas 11; las ultimas reseñas ya no traian ninguna nueva. Si un comentario nuestro trae otra, se agrega.
 
+## G. Que se comparta, se comente y llegue a quien compra (Sanmi, 28 dic 2026)
+Preguntas completas: `docs/psicologia/filtro-viralidad.md`. Aqui, las propias del baston:
+39. **¿A quien se lo manda y que le escribe?** (Eliminatoria.) Lo normal: entre hermanos, «mira, para papa»; o al grupo de la familia.
+40. **¿Hay un solo llamado claro al final?** (Eliminatoria.) Nada de «Comenta ASIENTO» ni «etiqueta a».
+41. Si se lo mandan a la mama o al papa, ¿se rie, o siente que lo llaman viejo? Si ofende, fuera. (Eliminatoria.)
+42. ¿Que incita a comentar? Escribir el comentario esperado: una frase tipica de su papa, una fila eterna, un viaje.
+43. ¿Por que lo guardaria? Cumpleaños, viaje, medidas.
+44. ¿Lo que se comparte es el baston abriendose o usandose, y no solo el perro, el desfile o la cancion?
+45. ¿El enlace del perfil funciona hoy en las cuatro redes?
+
+**Textos:** en pantalla, uno que valga para las cuatro redes sin pedir nada: «Todos tenemos un papa que dice "mejor vamonos"» · «Esa mama que jura que no necesita nada» · «¿En que fila le habria servido a tu papa?» · «Idea de regalo para cuando no sepas que darle». En Instagram y TikTok, la descripcion puede pedirlo suave y con motivo: «Mandaselo al hermano que organiza los viajes»; en Facebook, no.
+**Primer repaso (28 dic, los 9 publicados):** los 7 de la tanda fallan la 40 (cierran con «Comenta ASIENTO», error de Claude). Se compensa con el comentario fijado; el proximo ya sale corregido.
+
 ## Lo que se encontro (27 dic 2026)
 - [D] Tucker, MIT, 400 videos y 24.000 respuestas: de media, el anuncio convence **10 % menos por cada millon de vistas**. Excepcion: los que generaban muchos comentarios y en los que **nombraban el producto**; hay indicios de que atraian por humor y no por escandalo. https://papers.ssrn.com/sol3/papers.cfm?abstract_id=1952746
 - [S] Efecto vampiro: algo muy llamativo del anuncio (en los estudios, un famoso) quita atencion a la marca; ayuda que toque el producto. Aplicarlo a un «villano» es deduccion nuestra. https://ira.lib.polyu.edu.hk/bitstream/10397/109278/1/Chan_Mitigating_Vampire_Effect.pdf
