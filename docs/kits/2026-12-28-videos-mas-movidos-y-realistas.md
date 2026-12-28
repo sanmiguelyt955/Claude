@@ -24,6 +24,11 @@ Herramienta: `.claude/skills/video-claude/scripts/medir_movimiento.py`. Es compa
 - Burla y respuesta: «Deja de comprar tonterias, tienes 54» / el, comodo. @sitkick.us: 10,9 M, 3,3 M y 3,3 M (vidIQ).
 - Al reves: «No le enseñes esto a…». · Abrir caja o tela con textura. · Demostracion repetida en varios lugares, sin texto.
 
+- «Lo que creen que vendemos» (falla) -> «Vs» -> «Lo que vendemos de verdad». Reel en español (Dhdnj4TvzsX).
+- «Mandaselo a…» como texto de todo el video, y antes / futuro («2015» -> «2028»).
+
+Vistos 51 de los 52 reels; DhJatwINUg2 no se pudo abrir (Instagram lo devolvio vacio). Los ultimos confirman el patron: personas 2,34 / 5,59 / 5,90.
+
 ## De donde sale el realismo
 Las copias de @careride_ comparten poses y cortes al instante, y en una quedo un letrero con caracteres chinos: apuntan a **un video REAL al que la IA le cambio gente, ropa y fondo** (deduccion muy fuerte, no confirmada por la cuenta). El cuerpo se mueve bien porque lo hizo una persona.
 **Como hacerlo nosotros sin copiar a nadie:** grabar el producto con el celular (basta una persona, 10 s por toma) y cambiar persona y fondo con IA. Un video del proveedor sirve solo con su permiso por escrito. No usar el video de la competencia.

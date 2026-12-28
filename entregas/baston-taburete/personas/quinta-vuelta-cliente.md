@@ -51,6 +51,7 @@ Los 9 se parecen: mismo encuadre de cuerpo entero, dos personas casi quietas, un
 ## 8. Dos ideas (apuestas por probar, SIN generar)
 **A. «Tres lugares».** 12 s, 3 clips. Abre a los 0,5 s en una parada con el autobus llegando; mercado con gente cruzando; fila de farmacia. Una persona distinta en cada uno, camara en mano suave. Sin texto hasta el final: «Su baston es su asiento / Enlace en mi perfil». Prueba: movimiento.
 **B. «Ya deja de comprar cosas raras».** Texto del hijo: «Papa, ya deja de comprar cosas raras 🙄». Fila larga, todos de pie; el papa lo abre, se sienta y sonrie; al final el hijo cansado mira el asiento. Texto: «Papa: 😎». Prueba: orgullo contra verguenza. La burla es del hijo y pierde el; nadie se rie del papa.
+**C. «Lo que creen que vendemos».** «Lo que creen que vendemos: un baston» / «Vs» / «Lo que vendemos de verdad», y se abre y se sienta en la fila. Prueba: curiosidad.
 Costo de cada una: 3 fotos (0,255) + 3 clips de 4 s (1,44) = 1,695 creditos.
 
 ## Lo que NO sabemos
