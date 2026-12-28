@@ -1,0 +1,18 @@
+from api import *
+from cfg import R
+from concurrent.futures import ThreadPoolExecutor
+F='/home/user/Claude/entregas/baston-taburete/tres-lugares/'
+VID="Vertical 9:16 home video, 4 seconds, one continuous shot, no cuts. It starts exactly on @Image1 and continues it: the same person, clothes, place, light and framing. A relative films it holding the phone by hand: a small natural drift and a soft breathing sway, never a shake, no zoom; head, feet and the whole cane stay inside the frame. Real people, everyday phone look: natural colors, faint noise, light compression. @Image2 and @Image3 show the only product, only to learn its parts: three silver tubes, one round black joint, one black T handle, black triangular seat. "
+END=" Everybody behind keeps moving at a normal walking pace, nobody freezes, appears or vanishes. Nobody looks at the camera. Natural hands with five fingers. Street or room sound only, no speech, no captions, no music."
+P={'1':(F+'1b.png','producto-cerrado.png',"ACTION, one calm continuous gesture by the older man standing upright, left hand holding the tube under the T handle the whole time: 0-0.6s his right hand slips the small strap off the folded fabric. 0.6-2.0s his right hand pulls the corner of the black fabric away from the tubes; the three legs spread around the joint and the fabric stretches flat into a triangular seat with a soft click. 2.0-3.2s he lowers it in front of him, bending only a little, and the three rubber tips rest on the pavement. 3.2-4s the stool stands still, one hand stays on the handle and he smiles at it, mouth closed. He looks at his hands. Behind him the three passengers keep stepping up into the bus one after another."),
+'2':(F+'2.png','mockup-abierto.png',"ACTION, one calm movement by the older woman: 0-1.2s she finishes sitting down: her hips go straight down onto the black fabric seat, which sags a little under her weight; the stool does not slide, its three rubber tips stay on the ground. 1.2-2.4s her trunk comes upright, her left hand leaves the seat and rests over the other hand on the T handle in front of her. 2.4-4s she exhales, her shoulders drop, she raises her head and looks at the fruit stall on the viewer's left with a small relieved smile, mouth closed. Both feet stay flat on the ground. Behind her shoppers with bags walk past in both directions."),
+'3':(F+'3.png','mockup-abierto.png',"ACTION, one calm movement by the older woman, helped by nobody: 0-0.6s she leans her trunk forward over her feet, both hands pressing down on the T handle. 0.6-2.2s she pushes with her legs and hands and stands up smoothly, hips rising straight off the seat, knees extending; the stool stays in place with its three rubber tips on the floor and does not tip. 2.2-3.0s she reaches her full height, back straight, both hands still on the handle, elbows bent. 3.0-4s she stands steady and smiles, mouth closed, looking ahead at the counter. Her feet stay on the floor. The man in front walks forward one or two steps to the counter and stops; the two adults behind shift their weight.")}
+def una(k):
+    f=k+'.mp4';ph,ref,act=P[k]
+    if os.path.exists(k+'.vtask') or os.path.exists(f):return
+    pr=VID+act+END;open(F+k+'.prompt.txt','w').write(pr)
+    t=usar('crear_video',{"prompt":pr,"model":"muse-video-2-ext","modo":"mixto","image_urls":[subir(ph),subir(R+ref),subir(R+'hoja-planos.png')],"duration":4,"size":"9:16","confirmo_gasto":True})
+    m=re.search(r'task_[A-Z0-9]{10,}',t)
+    if not m:print(f,t[:500],flush=True);return
+    open(k+'.vtask','w').write(m.group(0));print(f,m.group(0),esperar(m.group(0),f,1500),flush=True)
+with ThreadPoolExecutor(3) as e:list(e.map(una,P))

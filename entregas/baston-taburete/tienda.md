@@ -82,3 +82,6 @@ Antes de volver a editar el tema: theme_bash action=rebase, la copia de trabajo 
 ## Tres patas plateadas (24 dic 2026, UTC)
 Sanmi confirmó que las tres patas son plateadas. Corregidas 9 imágenes: foto principal, galería 3 a 7, banner 4 y tarjetas 2 y 5. Se reemplazó el contenido de cada archivo con `fileUpdate` (mismo id y mismo enlace), sin tocar el tema.
 7 ediciones con gpt-image-2.6-ext (0,595 créditos) + mockup (0,085, contado aparte). En la galería 4 las etiquetas bajaron porque tapaban caras. Las versiones anteriores están en el historial de git (commit d192283).
+
+## 28 dic 2026: decision de Sanmi
+«No muevas de la tienda eso»: los 7 nombres de las tarjetas y «4,8/5 +1,000 Hijos Tranquilos» se quedan. Claude le explico el riesgo; no volver a proponerlo salvo que el lo saque. No usarlos como prueba en videos ni textos nuevos.

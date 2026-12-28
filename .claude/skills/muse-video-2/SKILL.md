@@ -208,3 +208,6 @@ keeps one single color along its whole length, above and below the joint, from f
 - **Funciono a la primera:** bloque CAMERA de `entregas/baston-taburete/estilo-celular/generar.py` (familiar grabando a 2 m, temblor constante, la camara reacciona tarde y baja a las manos, puede cortar la cabeza, nunca el producto).
 - **El mango salta de lado al abrir** si en la foto de arranque esta en el lado contrario que en el mockup. Foto y mockup con el mango en el MISMO lado del cuadro.
 - **Rasgos:** «medium olive skin» no basto y salieron facciones de Asia oriental. Describir ojos, cejas, nariz y pelo de una persona latina.
+
+## Candado: medidas del cuerpo contra el objeto (28 dic 2026)
+Antes de pedir una postura final, comprobar que la mano ALCANZA el objeto a su altura real. Si no alcanza, Muse lo despega o inventa otro. Caso: mango a 69 cm y persona erguida de 1,60 m. Escribir cuando suelta la mano. Si alguien se levanta en el clip, la foto de arranque deja libre arriba la altura que va a ganar.
