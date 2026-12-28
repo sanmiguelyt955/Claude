@@ -19,4 +19,8 @@ Aprobada por Sanmi y hecha por 0,085: `1b.png` (baston cerrado). Sustituye a `1.
 | 3/3 farmacia | FALLA desde ~2,1 s | el mango se separa del taburete y queda como otro baston; la cabeza se sale por arriba de 1,6 a 2,8 s. Sirve de 0 a 1,55 s |
 
 **Causa (error de Claude en el prompt):** pidio «de pie, espalda recta, las dos manos en el mango». Abierto, el mango esta a 69 cm: una persona de 1,60 m erguida no llega sin agacharse.
-**Para repetir:** empuja con las manos en el mango, y AL ENDEREZARSE las suelta; el mango no sube nunca de medio muslo; el baston se queda quieto detras. Foto mas abierta, con sitio arriba para la cabeza de pie. Costo: 0,48 (o 0,565 con foto nueva): pasa el tope, pedir su si.
+**Para repetir (CORREGIDO: nadie carga su peso en el mango, puede volcar):** se levanta con las piernas, manos en los muslos; el mango no sube nunca de medio muslo; el baston se queda quieto detras. Foto mas abierta, con sitio arriba para la cabeza de pie. Costo: 0,48 (o 0,565 con foto nueva): pasa el tope, pedir su si.
+
+## 28 dic, repeticion del clip 3 (aprobada: 0,565; total 2,345)
+- Foto nueva `3b.png` (0,085): salio con un tubo de mas sobre el mango; borrado a mano y encuadre recortado.
+- Clip `3b`, tarea task_01MAZH0J8SWR8Q7Q4DYVY1FM31 (0,48). **Error de Claude:** se lanzo pidiendo «both hands pressing down on the T handle», antes de releer la regla de seguridad que ya estaba en `personas/pilares-y-musica.md`. Al revisarlo: si se ve que carga su peso en el mango, ese tramo no se publica.

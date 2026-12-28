@@ -10,6 +10,7 @@ Aplicar a todo lo de Nitorelo antes de entregarlo: borrador sin mostrar, ataque,
 - Peso maximo 150 kg, siempre con «según el fabricante».
 - Tres patas plateadas, ninguna negra.
 - Postura: mango DELANTE, entre las piernas, con las manos apoyadas.
+- **SEGURIDAD: nadie carga su peso en el mango al sentarse o levantarse.** Puede volcar hacia delante (manuales de Mobiclinic Gloria y Ta-Da Chair; falta el del nuestro). Se levanta con las piernas: pies firmes, tronco adelante, manos en los muslos. Claude lo olvido el 28 dic y lo recomendo mal.
 - Marca: verde #4F772D, crema #F0EAD6, letra Quicksand.
 - (Deep research, 28 dic 2026) Dos clientes: quien lo compra para si («camino bien, pero no aguanto parado») y el hijo o la hija. No se sabe quien paga mas: probar los dos. Un video = un solo miedo: verguenza O que no aguante. Detalle: `personas/deep-research/informe.md`.
 - Angulo de siempre: compra el hijo o la hija; usa su papa o mama. Angulo: «vuelvan a salir juntos». Mercado: Mexico e hispanohablantes.

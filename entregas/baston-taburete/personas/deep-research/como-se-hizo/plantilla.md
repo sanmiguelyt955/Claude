@@ -124,7 +124,7 @@ Hay cuatro razones que salieron de las frases y son honestas:
 | Se calla el cansancio | Finge ver un escaparate | El grupo se adelanta sin darse cuenta | Lo abre y todos se paran a platicar con él |
 | No quiere estorbar | «Vayan ustedes» | La foto familiar sin ella | Va, descansa y sale en la foto |
 | No quiere verse viejo | Esconde el bastón común | Prefiere no ir | El suyo sorprende: «¿dónde lo compraste?» |
-| Miedo a que no aguante | Alguien lo prueba con la mano, con duda | Otro asiento que se tambalea | Se sienta, se queda y se levanta apoyado en el mango |
+| Miedo a que no aguante | Alguien lo prueba con la mano, con duda | Otro asiento que se tambalea | Se sienta, se queda y se levanta empujando con las piernas, manos en los muslos |
 
 ## 9. Lo que tiene que creer antes de comprar
 
@@ -158,11 +158,13 @@ Son apuestas por probar, no promesas. Cada uno sale de una frase real.
 | 5 | No es un bastón | Persona 2 | «No quería bastón. Esto sí.» | B91, B47, D41 |
 | 6 | El viaje | Persona 2 | «Le preocupaba no aguantar el viaje.» | B72, B64 |
 
-**Empieza por el 1 y el 4.** El 1 es el dolor más claro y el 4 es el hueco de la competencia. Tu video «Tres lugares» está planeado para enseñar las dos cosas: se sienta y se levanta apoyado en el mango.
+**Empieza por el 1 y el 4.** El 1 es el dolor más claro y el 4 es el hueco de la competencia. Tu video «Tres lugares» está planeado para enseñar las dos cosas: se sienta y se levanta.
+
+**Seguridad, corregido el 28 dic:** nadie se impulsa con el mango. Los manuales de Mobiclinic y Ta-Da lo prohíben porque el asiento puede volcarse hacia delante. El mango va delante y solo da equilibrio; para levantarse, pies firmes, tronco adelante y manos en los muslos. No tenemos el manual del nuestro: hay que pedirlo.
 
 ## 12. Qué cambiar en la tienda (nada se toca sin tu sí)
 1. **Quitar los nombres de las 7 tarjetas y el «4,8/5 +1,000 Hijos Tranquilos».** Los textos los escribí yo como consejos; con «Elena S.» debajo parecen reseñas de clientes que no existen. En una marca nueva es lo primero que un desconfiado busca, y puede traerte problemas legales y con las plataformas.
-2. **Contestar en la ficha:** cómo se sienta (mango delante), cómo se levanta, que con falda es incómodo y para quién no es.
+2. **Contestar en la ficha:** cómo se sienta (mango delante), cómo se levanta (con las piernas, sin cargar en el mango), que con falda es incómodo y para quién no es.
 3. **Decir quién paga la devolución** y qué pasa si llega dañado, cerca del botón.
 4. **México:** probar un precio más bajo o dar una razón visible para pagar el doble.
 5. **Un video real del producto,** aunque sea de 10 segundos con tu celular: abrir, sentarse, levantarse, cerrar.

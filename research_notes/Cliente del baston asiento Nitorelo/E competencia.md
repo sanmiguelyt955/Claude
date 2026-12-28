@@ -113,7 +113,7 @@ Comparado con `personas/anuncios-meta.md`. La biblioteca enseña días encendido
 - Cuentas atrás, precios «antes» al doble y miles de reseñas en tiendas nuevas. Perjudican: son lo que un comprador desconfiado ya reconoce.
 
 **Casi nadie lo dice (en las páginas vistas)**
-1. **Cómo levantarse.** No lo vi en ninguna. Hay anuncios de otro tipo de bastón que viven solo de eso (sección 4). Es la duda de quien lo compra para un mayor: «it's not easy to get up without help» (dicho de un banquito, [foro](https://community.ricksteves.com/travel-forum/general-europe/portable-seats-cane-chairs)). Una reseña de [Drive](https://www.amazon.com/dp/B00845APDK) da la respuesta: empujar con el mango, que queda delante.
+1. **Cómo levantarse.** No lo vi en ninguna. Hay anuncios de otro tipo de bastón que viven solo de eso (sección 4). Es la duda de quien lo compra para un mayor: «it's not easy to get up without help» (dicho de un banquito, [foro](https://community.ricksteves.com/travel-forum/general-europe/portable-seats-cane-chairs)). Una reseña de [Drive](https://www.amazon.com/dp/B00845APDK) dice que empuja con el mango. **NO usarlo:** los manuales de Mobiclinic y Ta-Da lo prohiben (el asiento puede volcar).
 2. **Para quién NO es.** Solo Solis y Lumiva avisan. Nitorelo, con 50 cm, puede decirlo: descansos cortos, suelo firme, persona que se levanta sola de una silla baja.
 3. **Peso real sentado delante de la cámara**, no solo «150 kg».
 4. **Quién paga la devolución**, dicho antes de comprar.
