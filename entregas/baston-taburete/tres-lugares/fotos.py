@@ -1,0 +1,18 @@
+from api import *
+from cfg import R,CANE,OP
+from concurrent.futures import ThreadPoolExecutor
+ST=" A realistic candid phone snapshot, vertical, one frame taken in the middle of a real home video, filmed by a relative holding the phone by hand about two and a half meters away, slightly imperfect framing. Nobody is posing, everybody is in the middle of a movement. Everyday smartphone look, natural colors, neutral white balance, visible pores and uneven skin texture, natural wrinkles in the clothes, slight noise, mild compression, a little motion blur on the moving people behind, unedited, not retouched. Natural hands with five fingers. The main person's head and feet fully inside the frame, with empty space above the head. Nobody looks at the camera. No readable signs, no logos, no text."
+F={
+'1':"A 72-year-old Latino man, medium brown skin, thick white hair, short white beard, lean, 1.70 m, mustard zip jacket over a white t-shirt, dark blue trousers, brown walking shoes, stands upright on the sidewalk at a city bus stop, three-quarter view, caught in the middle of opening his folding cane in the air in front of his waist: the left hand holds the T handle tube, the right hand pulls one corner of the black fabric outward, the three silver legs are already spreading around the round joint and the fabric seat is half stretched; the rubber tips are still about 25 cm above the ground. He looks at the cane with an amused half smile. Behind him a big city bus is pulling in along the curb and three adults step toward it; no bench anywhere. Bright morning."+CANE,
+'2':"A 68-year-old Mexican woman, dark tan skin, long grey braid, round face, sturdy build, 1.56 m, turquoise cotton blouse, black loose trousers, white sneakers, at a busy street market under colorful tarps, side view, caught halfway down while sitting: her knees are bent and her trunk leans forward, her hips are directly above the open cane seat and almost touching it. The stool is under her, its three rubber tips flat on the ground, and the long tube with the T handle rises in front of her belly between her knees; her right hand holds the T handle and her left hand reaches down and touches the edge of the black seat. Both feet flat on the ground, apart. She looks down at the seat. Behind her shoppers with bags walk past fruit stalls. Midday light filtered by the tarps."+OP+CANE,
+'3':"A 75-year-old Latina woman, light olive skin, short wavy silver hair, reading glasses hanging on a cord, slim, 1.60 m, cherry red cardigan over a white shirt, grey trousers, black flat shoes, inside an ordinary pharmacy queue, side three-quarter view, caught at the first moment of standing up from the open cane seat: she still sits on the seat but leans her trunk forward, both hands press on the T handle that rises in front of her between her knees, both feet flat under her knees, heels down, a satisfied smile looking ahead toward the counter. In front of her a man of about 40 is walking forward in the line, and behind her two adults stand waiting, one shifting a basket. White shelves with boxes without readable labels, cool ceiling light. No chairs in the room."+OP+CANE}
+refs=[subir(R+x) for x in('producto-cerrado.png','mockup-abierto.png','hoja-planos.png')]
+def una(k):
+    f=k+'.png'
+    if os.path.exists(f) or os.path.exists(k+'.task'):return
+    p=F[k]+ST;open(k+'.foto.txt','w').write(p)
+    t=usar('crear_imagen',{"prompt":p,"model":"gpt-image-2.6-ext","version":"sunburst","resolution":"1K","size":"9:16","image_urls":refs[1:] })
+    m=re.search(r'task_[A-Z0-9]{10,}',t)
+    if not m:print(k,t[:300]);return
+    open(k+'.task','w').write(m.group(0));print(k,m.group(0),esperar(m.group(0),f,400),flush=True)
+with ThreadPoolExecutor(3) as e:list(e.map(una,F))
