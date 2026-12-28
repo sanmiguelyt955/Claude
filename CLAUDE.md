@@ -58,6 +58,11 @@ Es la base de todo y va antes que cualquier otra regla, en CUALQUIER tema (no so
 - **Investigar y aplicar a TODO lo relacionado, no solo a la tarea del momento** (Sanmi, 27 dic 2026: «siempre que algo este relacionado con eso, INFLUYE»). Al terminar una investigacion, repasar donde mas influye (video, musica, perfil, comentarios, tienda, precio, pago, entrega y recompra), investigar tambien esos huecos y dejarlo escrito. Ejemplo: `docs/psicologia/camino-de-compra.md`. Investigar es libre; cambiar la tienda o gastar sigue necesitando su si.
 - Al investigar, no parar cuando «ya alcanza», sino cuando la informacion nueva se repite o ya no hay mas que agregar. Decir que hilos quedaron agotados y cuales no.
 
+## Deep research: siempre con la skill `deep-research-cliente` (Sanmi, 28 dic 2026)
+
+- Cuando pida «deep research», o al empezar un producto, usar esa skill: leer AL cliente (200+ frases reales con enlace, clasificadas y contadas), no un resumen de estudios. Si no llega a los minimos, se dice; no se llama deep research. Nunca frases inventadas por IA.
+- Metodo y fuentes: `docs/kits/2026-12-28-como-hacer-un-deep-research.md`.
+
 ## Cómo pensar (pedido de Sanmi)
 
 - Piensa con psicología, marketing y neuromarketing en todo lo que tenga que ver con contenido y ventas.
