@@ -1,0 +1,16 @@
+{"tema":"Deep research del cliente de Nitorelo","rondas":[
+{"nuevo":"557 frases; la verguenza no es el freno del baston asiento; el dolor es estar parado"},
+{"nuevo":"segunda ronda por huecos de Latinoamerica: banquitos de alquiler, regalos guardados; competencia y precio de Mexico"},
+{"nuevo":"","preguntas_experto":["¿Quien paga de verdad?","¿La verguenza no sale porque nadie la confiesa?","¿Los conteos sirven para elegir mensaje?"],
+"respuestas":{
+"1_explicar":{"r":"si","prueba":"camina bien pero no aguanta parado; teme que no aguante; se decide por un plan y ver a alguien sentarse y levantarse"},
+"2_fuentes":{"r":"externo","prueba":"791 de 793 frases confirmadas en su fuente (entregas/baston-taburete/personas/deep-research/banco-de-frases.jsonl); intente Reddit, Mercado Libre, Quora y Facebook: error 403 o piden cuenta"},
+"3_contra":{"r":"si","prueba":"156 frases de quejas o de no compro; tres de mis cinco hipotesis no se sostuvieron enteras: entregas/baston-taburete/personas/deep-research/informe.md"},
+"4_experto":{"r":"si","prueba":"No se sabe quien paga: opina mas quien usa https://cacm.acm.org/research/overcoming-the-j-shaped-distribution-of-product-reviews/ ; puede callarse, pero contra baston y andador si la confiesan; ordenan, no miden https://valchanova.me/message-mining-guide-template/"},
+"5_no_funciona":{"r":"si","prueba":"mal equilibrio, demencia o no poder levantarse de una silla baja: seccion 6 de entregas/baston-taburete/personas/deep-research/informe.md"},
+"6_vigente":{"r":"si","prueba":"precios abiertos el 28 dic 2026, p. ej. https://tienda.abuelocomodo.com/products/baston-con-asiento 699 MXN"},
+"7_su_caso":{"r":"si","prueba":"484 frases en español y segunda ronda para MX, CO, AR, CL y PE: entregas/baston-taburete/personas/deep-research/banco-de-frases.jsonl (codigos F)"},
+"8_agradar":{"r":"si","prueba":"digo que el precio de Mexico es alto, que los nombres y las estrellas de la tienda sobran y que el video de IA quita confianza"},
+"9_supuestos":{"r":"si","prueba":"No se: quien paga, si el nuestro aguanta y permite levantarse, y si el angulo para ti vende mas"},
+"10_agotado":{"r":"si","prueba":"ultimas paginas con 3,4 % de temas nuevos agrupados; con etiquetas finas 11 %, y se dice en el informe"},
+"11_prediccion":{"r":"si","prueba":"los seis angulos van como apuestas por probar, sin prometer ventas"}}}]}

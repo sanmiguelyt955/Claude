@@ -11,7 +11,8 @@ Aplicar a todo lo de Nitorelo antes de entregarlo: borrador sin mostrar, ataque,
 - Tres patas plateadas, ninguna negra.
 - Postura: mango DELANTE, entre las piernas, con las manos apoyadas.
 - Marca: verde #4F772D, crema #F0EAD6, letra Quicksand.
-- Compra el hijo o la hija; usa su papa o mama. Angulo: «vuelvan a salir juntos». Mercado: Mexico e hispanohablantes.
+- (Deep research, 28 dic 2026) Dos clientes: quien lo compra para si («camino bien, pero no aguanto parado») y el hijo o la hija. No se sabe quien paga mas: probar los dos. Un video = un solo miedo: verguenza O que no aguante. Detalle: `personas/deep-research/informe.md`.
+- Angulo de siempre: compra el hijo o la hija; usa su papa o mama. Angulo: «vuelvan a salir juntos». Mercado: Mexico e hispanohablantes.
 
 **Guiones: pasar antes `personas/filtro-intencion-de-compra.md` (incluida la parte G, viralidad).** Un NO en las eliminatorias = DESCARTAR.
 

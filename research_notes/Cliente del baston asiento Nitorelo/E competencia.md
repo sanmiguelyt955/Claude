@@ -87,7 +87,22 @@ De ninguna pude ver precio, garantía ni quejas. `getrestiva.com`, `veredabrand.
 ## 4. Biblioteca de anuncios de Meta: lo nuevo
 
 Comparado con `personas/anuncios-meta.md`. La biblioteca enseña días encendidos, no ventas.
-@@ADS@@
+| Anunciante | País | Días encendido | Texto o tienda |
+|---|---|---|---|
+| [La Casa de las Ofertas](https://www.facebook.com/ads/library/?id=3044720805898767) | CO | 6; **18 anuncios a la vez** desde el 23 dic | «Bastón plegable 2 en 1 con silla integrada»; cierra por WhatsApp; videos de 18-20 s |
+| [sitNstride](https://www.facebook.com/ads/library/?id=2198493184210510) | US | 34; 2 anuncios | «Get your freedom back… No more searching for benches or cutting family outings short.» [57 USD](https://www.sitnstride.com/), 30 días; [2,4 estrellas con 5 reseñas](https://shop.com/products/10761953149112/sitnstride-folding-seat-cane) |
+| [Anrdre Online](https://www.facebook.com/ads/library/?id=1845346013279093) | US | 32 | «Tired from walking but can't find a seat?»; avisa de trabarlo antes de sentarse; [79,99-81,99 USD](https://anrdre.com/products/telescopsdef) |
+| [Addison Graves](https://www.facebook.com/ads/library/?id=1632469335227304) | US | 23; 2 anuncios | «A thoughtful and practical gift for parents, grandparents» |
+| [Sydneytag-U](https://www.facebook.com/ads/library/?id=1760218088957171) | **US en español** | 16; 3 anuncios | «¿Te duele caminar y no encuentras un lugar para descansar?»; [79,99-99,99 USD](https://sydneytag.com/products/telescopicfolding2); dos versiones con menos de 1.000 impresiones. Ya estaba anotado en MX |
+| [Kibysa Merlo](https://www.facebook.com/ads/library/?id=2348018495979268) | AR | 3 | «¿Te imaginás poder hacer una pausa… sin tener que buscar dónde sentarte?»; tienda física |
+| [DallasSunny Shop](https://www.facebook.com/ads/library/?id=1225766890401463) | US en español | 2 | Lo vende como bastón de montaña; menciona a «las personas mayores» |
+| [OrtoPrime](https://www.facebook.com/ads/library/?id=4329215307391326) | ES | 51, apagado | Catálogo de ortopedia |
+| [Gffga buy](https://www.facebook.com/ads/library/?id=3611753755663208) | ES | 125, **sigue encendido** | Ya estaba anotado; sin cambios |
+
+- **Un vecino que conviene copiar en idea:** [Naxir](https://www.facebook.com/ads/library/?id=1406771518069415), 113 días encendido en EE. UU. Vende un bastón **para ayudar a levantarse**: «Your cane helps you walk. But can it help you stand up?». [Shop LC](https://www.facebook.com/ads/library/?id=2065930847448877) usa lo mismo (39 días). Indica que levantarse preocupa lo bastante como para anunciarlo, y no vi a nadie contestarlo en el bastón con asiento.
+- En México, de los anuncios activos que respondieron, ninguno era de este producto solo: una ortopedia, una liquidación local y un texto de otra cosa. Los de la nota anterior no salieron esta vez.
+- **Sin respuesta, no es «no hay»:** ES «novafolk», «bastón taburete» y «Restiva bastón»; MX «bastón plegable asiento»; CO «bastón silla»; PE «bastón con asiento»; US «restwalk» y «folding cane seat». Se repitieron dos: «novafolk» y «bastón taburete».
+- No medí el alcance por edad de los anuncios nuevos: casi todos están fuera de la UE, donde Meta no lo enseña.
 
 ## 5. Qué está gastado y qué nadie dice
 
@@ -98,7 +113,7 @@ Comparado con `personas/anuncios-meta.md`. La biblioteca enseña días encendido
 - Cuentas atrás, precios «antes» al doble y miles de reseñas en tiendas nuevas. Perjudican: son lo que un comprador desconfiado ya reconoce.
 
 **Casi nadie lo dice (en las páginas vistas)**
-1. **Cómo levantarse.** Ninguna lo enseña. Es la duda de quien lo compra para un mayor: «it's not easy to get up without help» (dicho de un banquito, [foro](https://community.ricksteves.com/travel-forum/general-europe/portable-seats-cane-chairs)). Una reseña de [Drive](https://www.amazon.com/dp/B00845APDK) da la respuesta: empujar con el mango, que queda delante.
+1. **Cómo levantarse.** No lo vi en ninguna. Hay anuncios de otro tipo de bastón que viven solo de eso (sección 4). Es la duda de quien lo compra para un mayor: «it's not easy to get up without help» (dicho de un banquito, [foro](https://community.ricksteves.com/travel-forum/general-europe/portable-seats-cane-chairs)). Una reseña de [Drive](https://www.amazon.com/dp/B00845APDK) da la respuesta: empujar con el mango, que queda delante.
 2. **Para quién NO es.** Solo Solis y Lumiva avisan. Nitorelo, con 50 cm, puede decirlo: descansos cortos, suelo firme, persona que se levanta sola de una silla baja.
 3. **Peso real sentado delante de la cámara**, no solo «150 kg».
 4. **Quién paga la devolución**, dicho antes de comprar.
@@ -111,7 +126,7 @@ Comparado con `personas/anuncios-meta.md`. La biblioteca enseña días encendido
 | Mercado | Suelo visto | Tiendas de un producto | Techo | Nitorelo |
 |---|---|---|---|---|
 | EE. UU. | 30-35 USD (Drive) | 49,99-67,99 | 129-239 | **59,99 USD**: en medio de las tiendas nuevas; casi el doble que Drive. Hay dos iguales a 59,99: [walkingcanes.com](https://walkingcanes.com/products/2-in-1-walking-cane-with-seat) y [Plogging](https://www.amazon.com/PLOGGING-Lightweight-Portable-Foldable-Adjustable/dp/B0D2DHKMJB) |
-| España | 25,90-29,70 € | 44,90-51,95 € | 94-140 € | Con el cambio actual quedaría en la zona de KMINA (59,99 €), que tiene marca y 266 reseñas |
+| España | 25,90-29,70 € | 44,90-51,95 € | 94-140 € | Con la proporción que usa Solis (54,99 USD = 51,95 €) serían unos 57 €: casi como KMINA (59,99 €), que tiene marca y 266 reseñas |
 | México | 369-399 MXN | Anuncios de 79,99-99,99 USD (nota anterior) | 699 MXN en tiendas locales | **1.199 MXN: por encima de todas las tiendas locales vistas** |
 
 Lectura mía, sin probar: 59,99 USD se sostiene si la compra nace del video y no de una búsqueda. Si la persona copia el nombre en Amazon o Coppel, pierde. En México habría que justificar el precio con algo que ellas no dan (prueba de peso, devolución clara, atención) o probar un precio menor.
