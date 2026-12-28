@@ -24,3 +24,7 @@ Aprobada por Sanmi y hecha por 0,085: `1b.png` (baston cerrado). Sustituye a `1.
 ## 28 dic, repeticion del clip 3 (aprobada: 0,565; total 2,345)
 - Foto nueva `3b.png` (0,085): salio con un tubo de mas sobre el mango; borrado a mano y encuadre recortado.
 - Clip `3b`, tarea task_01MAZH0J8SWR8Q7Q4DYVY1FM31 (0,48). **Error de Claude:** se lanzo pidiendo «both hands pressing down on the T handle», antes de releer la regla de seguridad que ya estaba en `personas/pilares-y-musica.md`. Al revisarlo: si se ve que carga su peso en el mango, ese tramo no se publica.
+- **Clip 3b recibido y montaje hecho** (`montar.py`, `alejar.py`; antes de montar, regenerar `clip1-alejado.mp4` con `python3 alejar.py clip1.mp4 clip1-alejado.mp4`). Un solo baston, mango unido, cabeza entera. De 0,7 a 1,5 s carga su peso en el mango: NO se usa; entra desde 1,83 s, casi de pie.
+- 10,1 s, 5 cortes. Fallos propios corregidos en la revision: texto sobre las caras, cabeza cortada en un acercamiento, estirado visible arriba y zapatos cortados al final.
+- Pendiente: no enseña el momento completo de levantarse. Si algun dia se repite: manos en los muslos.
+- Critico: PUBLICAR. Punto debil: son tres personas distintas y el final es tranquilo.
