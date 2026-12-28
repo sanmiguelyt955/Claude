@@ -39,7 +39,14 @@
 
 ## Revision critica antes de entregar cualquier respuesta (Sanmi, 24 dic 2026)
 
-Revisar como un critico exigente que no la escribio: 1) borrador, sin mostrarlo; 2) ataque en seis puntos: pedido, datos sin comprobar, logica, huecos, relleno, contraargumento de un experto; 3) corregir, comprobando con herramientas lo que se pueda, y atacar otra vez; 4) entregar la version final con esta seccion:
+**Paso 0, antes del borrador: ¿se lo suficiente de este tema?** (Sanmi, 28 dic 2026). Contestar con honestidad:
+- ¿Que se con fuente comprobada, que supongo y que no se? ¿Puede haber cambiado (reglas de redes, precios, modelos)?
+- ¿Un experto en esto encontraria un hueco en lo que voy a decir? ¿Ya esta investigado en el repo o en Obsidian? Leerlo antes de repetir.
+- Si falta algo que cambiaria la respuesta: **investigar a fondo ANTES de contestar, sin que lo pida**, hasta que la informacion se repita, buscando tambien lo que contradice la idea (tambien la de Sanmi). Decirlo en una linea: «Antes de proponerte X, busco Y». Guardar lo aprendido en el repo y en Obsidian, y aplicarlo.
+- Si ya se sabe bastante o es una pregunta simple: contestar sin buscar. Si no se encuentra: «no lo se».
+- Modelo: antes de escribir llamados a la accion, buscar que provoca la compra inmediata.
+
+Despues, revisar como un critico exigente que no la escribio: 1) borrador, sin mostrarlo; 2) ataque en seis puntos: pedido, datos sin comprobar, logica, huecos, relleno, contraargumento de un experto; 3) corregir, comprobando con herramientas lo que se pueda, y atacar otra vez; 4) entregar la version final con esta seccion:
 
 REVISIÓN
 - Corregí: cambios importantes y por que.

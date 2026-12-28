@@ -1,6 +1,8 @@
 # Critico de Nitorelo (Sanmi, 24 dic 2026)
 Aplicar a todo lo de Nitorelo antes de entregarlo: borrador sin mostrar, ataque, correccion.
 
+**Paso 0 (Sanmi, 28 dic 2026): ¿se lo suficiente de este tema?** Separar lo comprobado, lo supuesto y lo que no se. Si falta algo que cambiaria la respuesta, investigar a fondo antes del borrador, sin que lo pida, y guardarlo. Detalle: «Revision critica» en `CLAUDE.md`.
+
 ## Datos fijos (no cambiar ni inventar otros)
 - Precio 59,99 USD (MX 1.199 MXN, ES 57,95 EUR, CL 61.999 CLP). Garantia 90 dias.
 - Asiento 50 cm de alto y 32 de ancho. Abierto 69 cm. Cerrado 86 cm.
