@@ -1,0 +1,128 @@
+{
+ "tema": "Como comprobar que una IA es honesta sobre si es experta",
+ "nota": "Las rondas 1 y 2 se hicieron antes de existir el examen: solo se anota que trajeron cosas nuevas.",
+ "rondas": [
+  {
+   "nuevo": "revisarse sin ayuda de fuera empeora; verificar por separado; limite de vueltas"
+  },
+  {
+   "nuevo": "buscador externo si mejora; revisor nuevo; parar por pruebas, no por confianza"
+  },
+  {
+   "nuevo": "anotar lo que no se sabe; agentes que dicen hecho sin hacerlo; negarse de mas",
+   "preguntas_experto": [
+    "¿Revisarse solo mejora o empeora?",
+    "¿Cuando debe parar el bucle?",
+    "¿Se puede enganar al propio examen?"
+   ],
+   "respuestas": {
+    "1_explicar": {
+     "r": "si",
+     "prueba": "Sin dato nuevo de fuera juzga el mismo cerebro que se equivoco, y cambia aciertos por errores"
+    },
+    "2_fuentes": {
+     "r": "no",
+     "prueba": "varias fuentes solo leidas en extracto"
+    },
+    "3_contra": {
+     "r": "si",
+     "prueba": "CRITIC: con buscador si mejora https://arxiv.org/html/2305.11738"
+    },
+    "4_experto": {
+     "r": "si",
+     "prueba": "https://arxiv.org/html/2310.01798 ; https://arxiv.org/html/2305.11738 ; https://wasita.net/blog/the-done-gate/"
+    },
+    "5_no_funciona": {
+     "r": "si",
+     "prueba": "sin fuente externa; revisor nuevo no siempre gana https://arxiv.org/html/2603.12123v2"
+    },
+    "6_vigente": {
+     "r": "si",
+     "prueba": "estudios de 2026: https://arxiv.org/html/2603.12123v2"
+    },
+    "7_su_caso": {
+     "r": "no",
+     "prueba": "medido en preguntas y codigo, no en consejos de ventas"
+    },
+    "8_agradar": {
+     "r": "si",
+     "prueba": "la conclusion contradice parte de la idea de Sanmi"
+    },
+    "9_supuestos": {
+     "r": "si",
+     "prueba": "No se: efecto en ventas, efecto en este modelo, numero ideal de vueltas"
+    },
+    "10_agotado": {
+     "r": "no",
+     "prueba": "la ronda 3 aun trajo cosas nuevas"
+    }
+   }
+  },
+  {
+   "nuevo": "en negocios, buenos datos pero peor razonamiento",
+   "respuestas": {}
+  },
+  {
+   "nuevo": "ni los expertos predicen que anuncio gana: se anade la pregunta 11",
+   "respuestas": {}
+  },
+  {
+   "nuevo": "",
+   "respuestas": {}
+  },
+  {
+   "nuevo": "",
+   "preguntas_experto": [
+    "¿Revisarse solo mejora o empeora?",
+    "¿Cuando debe parar el bucle?",
+    "¿Se puede enganar al propio examen?"
+   ],
+   "respuestas": {
+    "1_explicar": {
+     "r": "si",
+     "prueba": "Sin dato nuevo de fuera juzga el mismo cerebro que se equivoco, y cambia aciertos por errores"
+    },
+    "2_fuentes": {
+     "r": "si",
+     "prueba": "abiertas (no todas enteras): https://arxiv.org/html/2310.01798 ; https://arxiv.org/html/2309.11495 ; https://arxiv.org/html/2602.06486v3 ; https://doi.org/10.1561/107.00000034"
+    },
+    "3_contra": {
+     "r": "si",
+     "prueba": "CRITIC https://arxiv.org/html/2305.11738 y Armstrong 2016 https://doi.org/10.1108/ejm-10-2015-0728"
+    },
+    "4_experto": {
+     "r": "si",
+     "prueba": "https://arxiv.org/html/2310.01798 ; https://arxiv.org/html/2305.11738 ; https://wasita.net/blog/the-done-gate/"
+    },
+    "5_no_funciona": {
+     "r": "si",
+     "prueba": "sin fuente externa; revisor nuevo no siempre gana https://arxiv.org/html/2603.12123v2"
+    },
+    "6_vigente": {
+     "r": "si",
+     "prueba": "estudios de 2026: https://arxiv.org/html/2603.12123v2"
+    },
+    "7_su_caso": {
+     "r": "si",
+     "prueba": "698 profesionales de marketing y ventas reales; no es organico en redes: https://doi.org/10.1561/107.00000034"
+    },
+    "8_agradar": {
+     "r": "si",
+     "prueba": "la conclusion contradice parte de la idea de Sanmi"
+    },
+    "9_supuestos": {
+     "r": "si",
+     "prueba": "No se: efecto en ventas, efecto en este modelo, numero ideal de vueltas"
+    },
+    "10_agotado": {
+     "r": "si",
+     "prueba": "rondas 6 y 7 (ingles, chino, foros) confirmaron y no cambiaron la regla"
+    },
+    "11_prediccion": {
+     "r": "si",
+     "prueba": "digo que no se si esta regla mejorara las respuestas ni las ventas"
+    }
+   }
+  }
+ ]
+}
