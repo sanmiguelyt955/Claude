@@ -9,6 +9,7 @@ Se recorre entera. En cada una: usada / no aplica (por que) / bloqueada (que int
 | Instagram y TikTok | videos del nicho, comentarios, descripciones | vidIQ (varias cuentas), Apify |
 | YouTube | videos, comentarios, transcripciones, momentos mas repetidos | YTAPI, vidIQ |
 | Facebook | paginas, grupos publicos, biblioteca de anuncios de Meta | Firecrawl, Apify, Playwright |
+| **Biblioteca de anuncios de Meta (obligatoria)** | mismo producto en MX, ES, US, CO, AR y mas | `herramientas/biblioteca-anuncios/` |
 | X, Reddit, Pinterest, Quora, foros | opiniones y quejas | vidIQ, Exa, Firecrawl |
 | Tiendas | reseñas y FOTOS de compradores: Amazon, AliExpress, Walmart, Mercado Libre | AliExpress, Firecrawl |
 | Fotos | fotos de compradores y de anuncios, miradas en grande | Read de imagenes |

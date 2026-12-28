@@ -26,6 +26,13 @@
 - Abrir la fuente original antes de recomendar (licencia, uso comercial, precio, fecha) y separar lo comprobado de lo que dice un vendedor. No instalar codigo desconocido sin revisarlo y sin su si.
 - Guardar lo encontrado en `docs/kits/` y en Obsidian. En preguntas simples no hace falta buscar.
 
+## Biblioteca de anuncios de Meta: SIEMPRE como fuente (Sanmi, 28 dic 2026)
+
+- En cada producto, y sobre todo en el paso 1 (`/priorizar-productos`), antes de los guiones y al revisar la competencia: buscar el MISMO producto en la biblioteca con `herramientas/biblioteca-anuncios/` (gratis, sin cuenta). Leer su README.
+- Buscar con varios nombres y en varios paises. **Siempre un pais de la UE (España) con `todos`**: solo ahi se ven anuncios apagados del ultimo año y el alcance por edad y sexo.
+- Señales de posible ganador: dias encendido, muchas versiones, alcance y varias tiendas con lo mismo. **La biblioteca NO enseña ventas ni gasto**: decir «posible ganador», nunca «ganador».
+- «Sin respuesta» no es «no hay». Ver los videos, no solo el texto. Se aprende la idea, no se copia el anuncio ni sus promesas falsas.
+
 ## Cada error o deficiencia: investigar a fondo ese tema (Sanmi, 26 dic 2026)
 
 - **Cuello de botella = investigar sin que lo pida** (Sanmi, 27 dic 2026; sustituye a «preguntarle si investiga»): cuando Claude note una deficiencia o un cuello de botella en un area, o Sanmi diga que algo salio mal, lo dice en una linea y lo investiga en todo internet hasta que la informacion se repita o no haya mas. Se piensa y se respalda con **logica**: separar lo comprobado de lo supuesto, buscar tambien lo que contradice la idea y descartar lo que no se sostiene. Si solo se resuelve probando, decirlo. Al terminar, guardar SIEMPRE todo en Obsidian y en el repo, y aplicarlo. Gastar creditos, publicar o cambiar la tienda sigue necesitando su si.
