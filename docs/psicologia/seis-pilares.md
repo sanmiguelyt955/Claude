@@ -44,18 +44,21 @@ Para CUALQUIER producto; aqui no hay ningun cliente. Pilares: `/workflowoe`. Ped
 - Con tope: en 2.511 videos de venta, muchos planos o imagen muy cargada baja [C]. https://www.researchgate.net/publication/386378356
 - La intensidad del sonido va mejor en el punto medio [C, mismos 12.842].
 - Rapido + contenido emocionante suma; **rapido + contenido tranquilo resta** credibilidad e intencion [E]. https://doi.org/10.1080/13527269800000003
+- **Ojo: solo en el producto.** En personas usandolo, la camara lenta puede parecer actuada y restar (7 estudios).
 - **Camara lenta en el gesto complejo o agradable** gusta mas y sube lo que pagarian; se siente mas lujoso [E, 12 experimentos, 27.227 personas]. https://journals.sagepub.com/doi/full/10.1177/00222437231179187 · https://doi.org/10.1177/00222437221146728
 - Una prueba con TikTok de 15 s no hallo efecto del ritmo en compra; lento se recordaba mejor lo que se afirma [E, tesis].
 
 ## 5. Persona
 - Una cara, y mas si es grande, sube la interaccion (2.754 TikTok de marcas) [C]. https://doi.org/10.1108/jcm-01-2024-6526
-- **Sonrisa: sube actitud e intencion;** a mujeres les influye mas una mujer sonriente (175.647 evaluaciones, 421 anuncios) [C]. https://ideas.repec.org/a/eee/jbrese/v99y2019icp197-205.html
+- **La cara, mirando al producto;** mirando a camara se queda la atencion.
+- **Sonrisa natural, no exagerada:** la muy amplia resta competencia. Sube actitud e intencion; a mujeres les influye mas una mujer sonriente (175.647 evaluaciones, 421 anuncios) [C]. https://ideas.repec.org/a/eee/jbrese/v99y2019icp197-205.html
 - Edad parecida a la que uno SIENTE tener, no a la del carnet [E]. https://doi.org/10.1177/205157071202700201
 - Verse representado ayuda a la minoria: identificacion 0,37, conducta 0,15 (106 articulos) [M]. https://journals.sagepub.com/doi/full/10.1177/00222429251408344
 - Varias personas mejor que una (234 campañas) [C]. https://doi.org/10.1080/02650487.2026.2682657
 - **Con IA:** avisar de que la persona es sintetica bajo la opinion de la empresa cuando eran hispanas, negras o asiaticas (5,24 → 3,64), no con blancas [E]. Se atenuo cuando la empresa pertenecia a esa comunidad. La etiqueta se mantiene; se compensa con producto real, manos reales y trato honesto [I]. https://doi.org/10.1002/jcpy.70044
 
 ## 6. Fondo
+- **Discutido:** en producto util, el fondo con escena bajo los clics 56 % en Facebook; ver `estudios-comprobados.md`.
 - Producto en una escena gana a fondo vacio: mas intencion y precio [E, 3]. https://www.tandfonline.com/doi/full/10.1080/10864415.2020.1806470
 - Complejidad **media**: mucha se lleva la mirada al fondo [E]. https://ideas.repec.org/a/eee/jbrese/v111y2020icp270-280.html
 - **Que encaje:** maleta en aeropuerto se imagina mejor que en un bosque [E]. https://proceedings.emac-online.org/pdfs/A2021-94317.pdf

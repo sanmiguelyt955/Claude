@@ -72,6 +72,31 @@ Sanmi: priorizar los famosos sin quedarse en ellos. **Famoso no es comprobado:**
 - **Variar la creatividad** segun lo ya visto: +13,8 % de conversiones esperadas (simulacion). https://pubsonline.informs.org/doi/10.1287/mksc.2013.0802
 - **En español** hay muestras de 20 a 512, casi todo estudiantes. En España, la musica cambio emociones y credibilidad, no la conducta (trabajo de grado, dos anuncios distintos). https://uvadoc.uva.es/handle/10324/15567
 
+## Texto, persona, fondo y velocidad: quien nos contradice (28 dic 2026)
+**Texto**
+- Subtitulos: suben recuerdo e intencion en TV [E, varios estudios]; en 156 estudiantes, sin efecto, y a los desconfiados les bajo la confianza; con voz que dice lo mismo, 218 adultos entendieron menos. https://link.springer.com/article/10.1007/s11747-013-0358-1 · https://hdl.handle.net/2065/00070858 · https://doi.org/10.31390/gradschool_dissertations.4933
+- En celular y redes, sin sonido casi igual de eficaz: **la historia se tiene que entender con la imagen**. https://ideas.repec.org/a/spr/snbeco/v1y2021i1d10.1007_s43546-020-00030-9.html
+- **Veredicto:** poco texto, el que la imagen no dice. Que el texto venda, sin demostrar.
+
+**Persona**
+- **La cara ayuda si mira al producto;** si mira a la camara se queda la atencion para ella [E, tres estudios]. https://www.tandfonline.com/doi/full/10.2501/JAR-2018-004 · https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2014.00166/full · https://pmc.ncbi.nlm.nih.gov/articles/PMC5454066/
+- Un famoso o influencer sube la interaccion, pero esa interaccion vale menos en ventas porque distrae [C real + E, 305]. https://doi.org/10.1177/10949968221096591
+- **Sonrisa: no siempre.** Muy amplia = mas simpatico y menos competente, sobre todo en compras con riesgo; en lujo baja clics (233.301 personas), en productos normales no. https://doi.org/10.1093/jcr/ucw062 · https://onlinelibrary.wiley.com/doi/10.1002/mar.22189
+- **Edad del modelo: no concluyente.** 3.390 compradores reales, sin diferencia en ventas; la revision de 15 experimentos sale mezclada. Pesa mas que encaje con el producto. https://doi.org/10.1080/02650487.1997.11104671 · https://www.tandfonline.com/doi/full/10.1080/00913367.2022.2027300
+
+**Fondo**
+- **Contra lo que deciamos:** en Facebook (101.200 impresiones), el fondo con escena subio clics 67 % en productos de placer y **los bajo 56 % en productos utiles**. A favor: 94 % y 435 % mas conversion en dos tiendas de decoracion (reparto desigual), y sin efecto en Amazon (12.900 visitas, al azar). https://doi.org/10.1108/jrim-10-2025-0639 · https://dl.acm.org/doi/fullHtml/10.1145/3678610.3678611
+- Cinco estudios: el contexto de uso ayuda, sobre todo a mujeres. https://zenodo.org/records/17976775
+- **Veredicto:** depende. En producto util, fondo sencillo que explique el uso y no compita. Son fotos, no videos.
+
+**Velocidad**
+- Rapido sube atencion y gusto, pero la atencion se va a lo vistoso, no a lo que se dice; rapido + muy emocionante se recuerda peor. https://doi.org/10.1080/08838159909364504 · https://doi.org/10.1080/1352726032000068032
+- **A mas edad, peor recuerdo cuando va rapido,** y mas si es emocionante; en lento, igual que los jovenes [E]. Otro estudio no vio efecto del ritmo en mayores. https://econtent.hogrefe.com/doi/10.1027/1864-1105/a000130 · https://doi.org/10.1002/mar.4220080102
+- **Camara lenta: solo en el PRODUCTO.** En personas usandolo puede salir mal, porque parece actuado (7 estudios, uno en anuncios de Facebook). https://journals.sagepub.com/doi/10.1177/00222437211025054
+- **Veredicto:** rapido en lo que engancha, y un plano sin cortar para lo que hay que entender [deduccion].
+
+**Nadie lo ha comprobado (no lo encontre):** cortes, texto, cara y fondo probados JUNTOS en video corto con ventas; publico hispano mayor de 45.
+
 ## Publico hispano
 Hay poco: el español convencio mas que el ingles a hispanos en EE. UU. (1996); en Mexico, un eslogan en ingles bajo la confianza en una marca local (estudiantes). En 24,8 millones de anuncios a latinos, **enseñar el producto gano a la imagen de familia** (registros 2,7 veces), pero era para dejar de fumar. https://doi.org/10.1080/00218499.1996.12466532 · https://doi.org/10.1080/10641734.2013.754711 · https://pmc.ncbi.nlm.nih.gov/articles/PMC3510691/
 

@@ -44,3 +44,11 @@ General: `docs/psicologia/estudios-comprobados.md`. Lo de abajo es deduccion, si
 10. **No decir «para adultos mayores»** en pantalla: puede ofender justo a los mas jovenes de ese grupo.
 11. **Contestar TODAS las preguntas** de los comentarios, con detalle.
 12. **Prueba propuesta:** mismo video en dos montajes, baston en el segundo 1 contra baston en el 4.
+
+## Texto, persona, fondo y velocidad (28 dic 2026; deduccion, sin probar)
+13. **Quien reacciona mira el baston**, no la camara.
+14. **Abrirse y sentarse: un plano sin cortes**, a velocidad normal. Los cortes rapidos van antes y despues. Quien paga suele pasar de 45 y lo rapido se recuerda peor con la edad.
+15. **Camara lenta solo en el mecanismo**, nunca en la persona sentandose.
+16. **Fondo sencillo:** es producto util. Real y cotidiano, pero sin cosas que compitan con el baston.
+17. **Sonrisa natural**, no de anuncio.
+18. **Texto solo si la imagen no lo dice.**
