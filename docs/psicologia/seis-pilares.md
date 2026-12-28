@@ -50,6 +50,7 @@ Para CUALQUIER producto; aqui no hay ningun cliente. Pilares: `/workflowoe`. Ped
 
 ## 5. Persona
 - Una cara, y mas si es grande, sube la interaccion (2.754 TikTok de marcas) [C]. https://doi.org/10.1108/jcm-01-2024-6526
+- **Voz (28 dic):** los datos de venta apuntan a que solo musica vende menos por vista que una voz humana; sin probar en lo nuestro. Ver `estudios-comprobados.md`.
 - **La cara, mirando al producto;** mirando a camara se queda la atencion.
 - **Sonrisa natural, no exagerada:** la muy amplia resta competencia. Sube actitud e intencion; a mujeres les influye mas una mujer sonriente (175.647 evaluaciones, 421 anuncios) [C]. https://ideas.repec.org/a/eee/jbrese/v99y2019icp197-205.html
 - Edad parecida a la que uno SIENTE tener, no a la del carnet [E]. https://doi.org/10.1177/205157071202700201

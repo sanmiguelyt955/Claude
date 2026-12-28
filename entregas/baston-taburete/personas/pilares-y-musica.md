@@ -52,3 +52,17 @@ General: `docs/psicologia/estudios-comprobados.md`. Lo de abajo es deduccion, si
 16. **Fondo sencillo:** es producto util. Real y cotidiano, pero sin cosas que compitan con el baston.
 17. **Sonrisa natural**, no de anuncio.
 18. **Texto solo si la imagen no lo dice.**
+
+## Segunda vuelta de investigacion (28 dic 2026; sin probar en lo nuestro)
+19. **Primera prueba a hacer: una frase con voz humana.** Mejor la de una persona real grabada con celular que una de IA. Mismo video, con y sin frase.
+20. **La emocion, pegada al baston.** Si se quita el baston y la emocion sigue igual, el video se comparte pero no vende. Contenida: demasiada parece fingida.
+21. **Precio en pantalla: NO por ahora.** Hay bastones-asiento parecidos a 259-449 MXN y el nuestro cuesta 1.199. Enseñarlo invita a comparar.
+22. **Una frase corta de texto por plano**, y ninguna si la imagen lo dice.
+23. **El baston, en el momento fuerte y antes del segundo 6.**
+24. **Vergüenza del baston:** 61 mayores en grupos (incluidos hispanos) lo asocian a vejez, y algunos preferian no salir; en Hong Kong, 56 % de 391 usaba algo que no parecia medico. **Enseñarlo como asiento para salir, no como ayuda medica.** https://pmc.ncbi.nlm.nih.gov/articles/PMC2768139/ · https://pmc.ncbi.nlm.nih.gov/articles/PMC11192428/
+25. **Mirar de que pais son las vistas** antes de alegrarse por el numero.
+
+### SEGURIDAD: urgente con el proveedor
+- En productos PARECIDOS (no el nuestro) hay compradores que cuentan que la pata se rompio por la junta y se cayeron, por debajo del peso anunciado. https://es.cvs.com/shop/v6co-heavy-duty-5-in-1-multi-function-seated-cane-with-adjustable-height-walking-stick-prodid-374634-reviews
+- Pedir al proveedor: material de la junta, peso e informe de carga de los 150 kg. **Comprar una muestra y probarla** antes de vender mas.
+- Manuales de cinco parecidos: sentarse con el mango delante, tres patas en suelo firme y plano, centro del asiento. Dos avisan: no apoyarse en el mango para sentarse o levantarse, ni usarlo en vehiculos en marcha. **En los videos, nadie se impulsa con el mango.** https://www.novajoy.com/NovajoyImages/ProductDocuments/3091%20USER%20GUIDE.pdf · https://www.manualslib.com/manual/2550294/Mobiclinic-Gloria.html

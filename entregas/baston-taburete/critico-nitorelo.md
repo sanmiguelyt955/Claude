@@ -2,6 +2,7 @@
 Aplicar a todo lo de Nitorelo antes de entregarlo: borrador sin mostrar, ataque, correccion.
 
 **Paso 0 (Sanmi, 28 dic 2026): ¿se lo suficiente de este tema?** Separar lo comprobado, lo supuesto y lo que no se. Si falta algo que cambiaria la respuesta, investigar a fondo antes del borrador, sin que lo pida, y guardarlo. Detalle: «Revision critica» en `CLAUDE.md`.
+**Paso 0.5 (Sanmi, 28 dic 2026): ¿me limite?** En toda investigacion, pasar las 10 preguntas de `CLAUDE.md`. Un solo NO sin causa externa = seguir buscando, no entregar.
 
 ## Datos fijos (no cambiar ni inventar otros)
 - Precio 59,99 USD (MX 1.199 MXN, ES 57,95 EUR, CL 61.999 CLP). Garantia 90 dias.

@@ -97,6 +97,46 @@ Sanmi: priorizar los famosos sin quedarse en ellos. **Famoso no es comprobado:**
 
 **Nadie lo ha comprobado (no lo encontre):** cortes, texto, cara y fondo probados JUNTOS en video corto con ventas; publico hispano mayor de 45.
 
+## Segunda vuelta, sin limitarse (28 dic 2026): voz, precio, emocion, texto y mayores
+Casi todo son asociaciones: dicen que va junto, no que causa.
+
+**Voz contra solo musica**
+- 3.342 videos de TikTok Shop EE. UU.: hablar a camara 1,14 veces la venta por vista media, voz en off 1,05, solo musica 0,85, sonido de moda 0,76. [V: empresa de datos, ventas estimadas, sin revision, solo videos que ya venden]. https://www.coherenceltd.com/research/audio-and-tone
+- Dos experimentos (251 y 383): resena hablada mejor que musica en intencion; el primero dice que en cuentas de MARCA la demostracion con musica fue mejor. https://doi.org/10.1080/15252019.2026.2642022
+- Voz humana mejor que voz de IA; con subtitulos la diferencia baja. https://ideas.repec.org/a/eee/joreco/v81y2024ics0969698924003011.html
+- En contra: musica y narracion suben me gusta (4.027 videos); una cancion hecha para el anuncio gano a la voz (150 personas, donativos).
+- **Veredicto:** la musica retiene; que venda sola, los datos apuntan a que no. Probar una frase humana.
+
+**Precio**
+- Abrir con precio u oferta: 1,47 veces la venta por vista (misma empresa, 51.843 videos seguidos, 9.285 vistos). Tienda simulada: enseñar un precio BAJO sube la demanda. https://pubsonline.informs.org/doi/10.1287/mksc.2023.0138
+- **En contra:** en buscador, el precio bajo 21 % los clics sin cambiar la conversion, y peor si es mas caro que la competencia. Retrasarlo ayuda si la gente espera algo caro. https://doi.org/10.1093/jcr/ucaf051
+- **Veredicto:** solo si el precio sorprende para bien.
+
+**Emocion**
+- Tono emotivo: 0,50 veces la venta por vista (99 videos, misma empresa). Mucha empatia sube ventas hasta un punto y luego las baja, porque parece fingida (3.900 videos y 6.000 clientes al azar). https://doi.org/10.2139/ssrn.7530660
+- **En contra:** 2.317 anuncios de coches: emocion e informacion suben ventas; en productos baratos vende mas la informacion. https://journals.sagepub.com/doi/10.1177/0022243720962505
+- **Lo que las une:** la emocion hace compartir; vende cuando el producto es parte imprescindible de ella. https://faculty.wharton.upenn.edu/wp-content/uploads/2017/01/Valuable-Virality.pdf
+
+**Texto y fondo, con ventas reales**
+- 5.197 videos: mas texto, menos conversion; mejor una frase corta. Fondo simple y producto bien recortado; ni vacio ni cargado. https://aisel.aisnet.org/icis2026/datamgmt/datamgmt/2/
+
+**Producto pronto**
+- 12.850 videos chinos: cuanto antes sale el producto, mejor convierte; maximo entre 15 y 35 s [C, modelo; sus porcentajes se contradicen entre si, no citarlos]. https://pdf.hanspub.org/ecl_2316574.pdf
+- Primer segundo: 1,03 con producto y 0,90 sin el; pero otro modelo de la misma empresa dio lo contrario. **Discutido.**
+- Yang, leido casi entero: la atencion sube hasta el segundo 6 y luego baja. Engancha lo energico y nuevo; tristeza y alegria enganchan, sorpresa y miedo no. **Enseñar mas el producto no basta: tiene que estar en lo que engancha.**
+
+**Camara lenta** (leido el manuscrito): en Facebook, 26.972 impresiones, 1,77 % de clics contra 2,17 % a velocidad normal.
+
+**Mayores**
+- EE. UU., 63-75 años (625): 24 % decidio una compra por un anuncio en redes en 6 meses; 72 % usa Facebook a diario. **Si saben que es IA, 44 % confia menos; a 53 % no le cambia.** [V] https://www.medialogic.com/wp-content/uploads/2026/09/2026-ML-Older-Adults-Survey_FS__.pdf
+- Etiqueta de IA: una prueba real en Instagram y 600 personas no encontraron efecto claro en clics ni intencion. https://osf.io/djn7z
+- Mexico, 55+: pesan envio gratis (70 %), compra sencilla (47 %) y entrega rapida (43 %); fuente secundaria. https://www.loquequierasya.com/emprendedores/como-compran-en-linea-los-adultos-mayores-en-mexico/
+- España, 61-75: 13 % confia en influencers y 89 % en familia y amigos. https://www.iese.edu/wp-content/uploads/2025/01/El-futuro-del-eCommerce-2025.pdf
+
+**Vistas sin ventas (vendedores, anecdotas):** 1.000.000 de vistas y 0 ventas por publico de otro pais; 100.000 en TikTok = 2 ventas, 7.000 en Instagram = 69.
+
+**No pude abrir enteros (de pago):** fondos en Facebook, musica rapida (26.025 anuncios), caras mirando al producto.
+
 ## Publico hispano
 Hay poco: el español convencio mas que el ingles a hispanos en EE. UU. (1996); en Mexico, un eslogan en ingles bajo la confianza en una marca local (estudiantes). En 24,8 millones de anuncios a latinos, **enseñar el producto gano a la imagen de familia** (registros 2,7 veces), pero era para dejar de fumar. https://doi.org/10.1080/00218499.1996.12466532 · https://doi.org/10.1080/10641734.2013.754711 · https://pmc.ncbi.nlm.nih.gov/articles/PMC3510691/
 
