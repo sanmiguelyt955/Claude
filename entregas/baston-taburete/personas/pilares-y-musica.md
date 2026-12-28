@@ -81,3 +81,13 @@ General: `docs/psicologia/tercera-vuelta-pilares-y-venta.md`.
 ### Pendiente de Sanmi
 - **Etiqueta de IA:** comprobar que los 9 videos y los anteriores la llevan. Como casi todos muestran personas de IA, lo prudente es activar tambien la de la cuenta (la regla habla de «una persona de IA» y no aclara el caso de personas distintas). Instagram: editar perfil. Facebook: Editar pagina.
 - **Pagos en Mexico:** revisar si la tienda acepta algo ademas de tarjeta. Cambiarlo necesita su si.
+
+## EL CUELLO DE BOTELLA REAL (medido el 28 dic 2026): las vistas no llegan a la tienda
+- Shopify, 21 al 28 dic: 55 visitas; 48 son del 22, dia en que se montaba la tienda. Desde Linktree solo aparece **1** (26 dic, Argentina). Hoy, 0 (puede haber retraso).
+- **TikTok:** el enlace es solo texto en la biografia, no se puede tocar. TikTok pide 1.000 seguidores o cuenta de empresa VERIFICADA; hay 13. https://www.tiktok.com/support/faq_detail?id=7581821550328896012
+- **YouTube:** el enlace esta escrito en la descripcion y no se ve en la lista de enlaces del canal. Los enlaces en descripciones y comentarios de Shorts no se pueden tocar. Arreglo: YouTube Studio > Personalizacion > Perfil > Enlaces > Añadir. https://support.google.com/youtube/answer/13748639
+- El canal figura con pais **Finlandia** (FI). Efecto en el alcance: no se sabe. Corregirlo.
+- **Instagram:** la herramienta no muestra enlace, pero puede omitirlo: comprobarlo a mano.
+- Linktree funciona y lleva al producto, pero es un toque de mas. Mejor directo a la tienda.
+- Con un caso de referencia (1,5 % de vistas a visitas), 1.000 vistas darian unas 15 visitas. Es un solo caso ajeno, no una meta.
+**Antes de cambiar guiones por «no venden», arreglar esto y medir visitas otra vez.**
