@@ -16,3 +16,16 @@ Repiten las mismas tomas: no subirlos a TikTok; no usar esas tomas una tercera v
 Se rechaza si: mas de tres patas, corta cabezas, apoya su peso en el mango, tiembla, o mide menos de 16 de accion y 40 de golpe (`medir_ritmo.py`).
 Riesgo: sentarse tan rapido y girar es dificil para Muse. Si falla, separar en dos planos (abrir / sentarse).
 Acelerar los clips viejos a 1,5x no sirve: accion 5,3 / 7,9 / 2,8 contra 16.
+
+### Resultado (29 dic, 0,48): SIRVE con un corte. Primer clip a la velocidad de los reels
+`clip2-rapido.mp4` (original) y `clip2-rapido-corte.mp4` (el que se usa, 3,5 s).
+| | Clip viejo | Rapido con corte | Reels |
+|---|---|---|---|
+| Accion | (video entero 3,4) | 24 | 16 |
+| Golpes | 11 | 40 | 48 |
+| Rato quieto | 3,8 s | 0,4 s | 1,2 s |
+- Tres patas en todos los cuadros revisados, un mango, cabezas enteras, hija y fila reaccionan.
+- Fallo: de 1,5 a 1,9 s el mango gira solo al centro mientras ella se monta. Quitado con corte de salto (gratis).
+- Las manos rozan el borde izquierdo con los brazos en alto.
+- **Que funciono:** arrancar con el baston ya medio abierto y bien, decir que son tres tubos y que el del mango es una pata, acciones de medio segundo, sin «calm».
+Creditos del video: 0,96. Faltan clip 1 (abre el regalo) y clip 3 (final): 0,96 -> 1,92. Primero, su boceto 3D para que Sanmi lo apruebe.

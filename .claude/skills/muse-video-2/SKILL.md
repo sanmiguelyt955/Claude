@@ -217,4 +217,4 @@ Sustituye a toda «camara fija» de guiones y prompts anteriores. Escribir QUE h
 
 ## Candado: transformacion + camara en movimiento (28 dic 2026)
 El baston salio con CUATRO patas al pedir a la vez abrirlo, caminar hacia el y acercarse. Con la camara en movimiento, la foto de arranque enseña ya la forma correcta (tubos cruzados) y el prompt dice: «exactly three tubes and three rubber tips in total; the tube with the T handle IS one of the three legs and passes through the round joint». Contar patas y mangos ampliados en cada clip. Decir tambien hasta donde se acerca la camara para no cortar cabezas.
-
+**Comprobado el 29 dic 2026:** con esos candados y acciones de medio segundo («snaps open», «drops», «jumps back»), el siguiente intento salio con tres patas y a la velocidad de los reels. Ejemplo: `entregas/baston-taburete/pilares-regalo/clip2-rapido.prompt.txt`. Si un tramo sale mal, corte de salto antes de regenerar.
