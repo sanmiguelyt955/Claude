@@ -34,3 +34,10 @@ Decir que pregunta propia encontro algo y que se cambio. Si ninguna encontro nad
 - ¿Hay al menos un plano de cerca del producto, con manos usandolo? (4 de 6 reels de referencia lo tienen; «Fui por una silla», ninguno)
 - ¿La frase de arriba es lo que diria el cliente (queja u objecion), y el producto la contesta?
 - ¿Abri los reels de referencia ANTES del guion, o me fie de mis notas?
+
+## Añadidas el 29 dic 2026 (16 reels nuevos: «accion seguida, diferentes planos y logica que entretiene por una razon»)
+- ¿Que duda se VE en los primeros 2 segundos, y en que segundo se contesta?
+- Entre cada plano y el siguiente, ¿cabe «por eso» o «entonces»? Si solo cabe «y luego», sobra.
+- ¿Algun gesto se repite con el mismo encuadre? Se cambia el tamaño, el angulo o la accion.
+- ¿Que cambia de estado dentro de cada plano?
+- ¿El final es mayor que el principio?
