@@ -28,3 +28,9 @@
 
 ## Al terminar
 Decir que pregunta propia encontro algo y que se cambio. Si ninguna encontro nada, decirlo; no inventar fallos.
+
+## Añadidas el 29 dic 2026 (Sanmi: «mas estilo comercial, pero a la vez organico»)
+- ¿Es un anuncio con gente real, o una historia donde el producto aparece? Si se puede contar sin nombrar el producto, es historia: se reescribe.
+- ¿Hay al menos un plano de cerca del producto, con manos usandolo? (4 de 6 reels de referencia lo tienen; «Fui por una silla», ninguno)
+- ¿La frase de arriba es lo que diria el cliente (queja u objecion), y el producto la contesta?
+- ¿Abri los reels de referencia ANTES del guion, o me fie de mis notas?

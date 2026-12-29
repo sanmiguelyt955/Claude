@@ -1,3 +1,5 @@
+> **RECHAZADA por Sanmi (29 dic 2026):** quiere estilo comercial y organico a la vez. Sigue en `../ni-que-estuviera-viejo/`.
+
 # «Fui por una silla» (29 dic 2026). Historia aprobada por Sanmi; boceto 3D entregado, falta su si para generar
 Mama ~70, camina bien pero se cansa de pie; hija ~40. Fila de churros en la calle (detalle de pais: churros). ~11 s, sin voz.
 **En una frase:** la hija corre por una silla para su mama y, al volver, su mama ya esta sentada en su baston; la fila avanza, el baston se va con ella y la hija se queda cargando la silla.
