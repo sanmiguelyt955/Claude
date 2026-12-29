@@ -54,6 +54,7 @@ Entradas válidas: archivo adjunto en el chat o ruta local (modo local), `subida
 **YouTube y Vimeo bloquean casi siempre las descargas desde servidores en la nube** (piden iniciar sesión o confirmar que no eres un bot). Si sale ese error, no lo intentes esquivar: pide al usuario que **adjunte el video** (desde el celular: descargarlo y adjuntarlo en el chat) o que dé un enlace directo al archivo.
 
 ## 1b. YouTube solo con el enlace
+0. **Primero (29 dic 2026):** `ver_video.py "<enlace de YouTube>"` baja el video entero con Firecrawl (5 créditos; los fallos no se cobran) y lo ve con todos los cuadros. Ver `herramientas/descargar-youtube/README.md`. Lo de abajo es el respaldo.
 1. `ver_youtube(url)`. Si vuelve `modo="completo"`, trabaja igual que con `ver_video`.
 2. Si vuelve `modo="enlace"` (lo normal en la nube: YouTube bloquea la descarga desde servidores y **no se intenta saltar el bloqueo**), completa con el conector de Firecrawl:
    - `firecrawl_scrape` con `alexandria: {provider: "youtube-com", capability: "videos/video_details", options: {url}}` → duración, idiomas (`caption_tracks`), vistas, fecha. 5 créditos.

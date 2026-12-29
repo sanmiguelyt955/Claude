@@ -19,6 +19,7 @@ Un solo comando hace todo en paralelo:
 Uso:
   python3 -I ver_video.py VIDEO [VIDEO ...] [--salida CARPETA] [--umbral 0.05] [--modelo small] [--idioma es]
   python3 -I ver_video.py "https://drive.google.com/file/d/ID/view"     # Drive público: lo baja primero
+  python3 -I ver_video.py "https://youtu.be/ID"     # YouTube público: lo baja con Firecrawl (5 créditos)
 
 Salida por video (en CARPETA/<nombre>/): transcripcion.json y .txt, volumen.json, cambios.json, hojas/*.jpg,
 sonidos.json (qué suena cada segundo), prosodia.json (emoción/tono por frase), oido.txt, resumen.txt
@@ -31,7 +32,12 @@ import numpy as np
 
 
 def bajar(url, carpeta):
-    """Baja un archivo público de Google Drive (o una URL directa) a la carpeta."""
+    """Baja un video público de YouTube, un archivo público de Google Drive o una URL directa a la carpeta."""
+    if re.match(r'https?://([\w-]+\.)?(youtube\.com|youtu\.be)/', url):   # Firecrawl: 5 créditos por video, los fallos no se cobran
+        raiz = os.path.dirname(os.path.realpath(__file__))
+        sys.path.insert(0, os.path.join(raiz, *['..'] * 4, 'herramientas', 'descargar-youtube'))
+        from descargar import bajar_youtube
+        return bajar_youtube(url, carpeta)
     m = re.search(r'/d/([\w-]{20,})|[?&]id=([\w-]{20,})', url)
     if m:
         fid = m.group(1) or m.group(2)

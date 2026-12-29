@@ -111,7 +111,7 @@ Reglas: no inventar fallas; no decir «ya lo revise» si no se hizo; si no se sa
 - Sanmi pidio probar con el servidor de canciones de su editor. Revisado el 25 dic: el de Render enciende (tarda ~30 s), pero pide una clave secreta que Claude no tiene y su documentacion dice que YouTube tambien lo bloquea. No pedir la clave en el chat.
 - **Canciones:** hacer lo mismo que la app: leer el titulo y buscarla en SoundCloud (`yt-dlp "scsearch10:titulo artista"`).
 - **Playwright** (25 dic 2026): YouTube tambien lo bloquea (pide comprobar que no es un robot; no se salta). Instagram y TikTok si abren. Usar el CLI, no el MCP. Para ver YouTube: vidIQ (25 creditos el largo, 10 el corto; hay varias cuentas).
-- **Videos:** transcripcion (YTAPI) e imagenes publicas, y decirlo. Para verlos enteros, grabacion de pantalla de Sanmi o su «servidor de casa» (`editor-videos/servidor-canciones/casa/`) si esta encendido y conectado.
+- **Videos: ya se bajan enteros** (29 dic 2026) con Firecrawl: pasar el enlace de YouTube a `ver_video.py` (5 creditos por video; los fallos no se cobran). Detalle y respaldos: `herramientas/descargar-youtube/README.md`. Si todo falla: transcripcion (YTAPI) e imagenes publicas, y decirlo; o grabacion de pantalla de Sanmi.
 
 ## Oído (sonidos y emoción): solo modelos abiertos, NUNCA Gemini (pedido de Sanmi, 12 dic 2026)
 
