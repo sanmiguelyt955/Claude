@@ -17,7 +17,7 @@ Se rechaza si: mas de tres patas, corta cabezas, apoya su peso en el mango, tiem
 Riesgo: sentarse tan rapido y girar es dificil para Muse. Si falla, separar en dos planos (abrir / sentarse).
 Acelerar los clips viejos a 1,5x no sirve: accion 5,3 / 7,9 / 2,8 contra 16.
 
-### Resultado (29 dic, 0,48): SIRVE con un corte. Primer clip a la velocidad de los reels
+### Resultado (29 dic, 0,48): RECHAZADO por Sanmi: rapido pero sin logica (celebran que alguien abra un asiento). No usar
 `clip2-rapido.mp4` (original) y `clip2-rapido-corte.mp4` (el que se usa, 3,5 s).
 | | Clip viejo | Rapido con corte | Reels |
 |---|---|---|---|
@@ -29,3 +29,4 @@ Acelerar los clips viejos a 1,5x no sirve: accion 5,3 / 7,9 / 2,8 contra 16.
 - Las manos rozan el borde izquierdo con los brazos en alto.
 - **Que funciono:** arrancar con el baston ya medio abierto y bien, decir que son tres tubos y que el del mango es una pata, acciones de medio segundo, sin «calm».
 Creditos del video: 0,96. Faltan clip 1 (abre el regalo) y clip 3 (final): 0,96 -> 1,92. Primero, su boceto 3D para que Sanmi lo apruebe.
+**Rechazado el 29 dic:** los numeros eran buenos y el video no. El fallo estaba en el guion de Claude (brazos en alto, salto, aplausos), no en Muse. Ver `docs/psicologia/filtro-logica.md`. Nueva historia: `../fui-por-una-silla/guion.md`. No se generan los clips 1 y 3.

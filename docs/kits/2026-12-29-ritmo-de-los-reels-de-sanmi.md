@@ -1,4 +1,6 @@
 # Ritmo de los 68 reels de Sanmi: cortes, velocidad y energia (29 dic 2026). Guia GENERAL
+
+> **Antes que los numeros de aqui va `docs/psicologia/filtro-logica.md`.** Perseguir el numero hizo un clip rapido y sin sentido (29 dic 2026).
 51 de los 52 reels (uno no abre) + versiones parecidas del mismo baston + 12 de «dopamina», entre ellos el del pato. Medido en TODOS los cuadros con `.claude/skills/video-claude/scripts/medir_ritmo.py`. Mirados a ojo: los 415 cortes (antes y despues, en miniatura), 15 reels en hojas de 2,5 a 5 cuadros por segundo y 4 cuadros de cada uno de los 68. NO mirados a 30 por segundo a ojo. El detector confunde algun fogonazo con un corte.
 
 | Mediana | Reels | Nuestros 9 publicados |

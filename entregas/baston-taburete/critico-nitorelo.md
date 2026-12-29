@@ -28,3 +28,6 @@ Patas, medidas o postura mal · decir que cura, quita dolor o evita caidas · re
 
 ## Entrega
 Version corregida y despues: Corregí · Punto más débil (que podria hacer que no venda) · Sin comprobar · Veredicto: PUBLICAR, CORREGIR o DESCARTAR, con una razon. No inventar fallas; si algo esta bien, decirlo.
+
+## Eliminatorio nuevo (29 dic 2026): logica
+Si una sola de las 12 preguntas de `docs/psicologia/filtro-logica.md` sale NO, el veredicto es DESCARTAR, aunque el ritmo, la fisica y el producto esten perfectos. Contarlo en una frase a un amigo: si suena ridiculo, fuera.
