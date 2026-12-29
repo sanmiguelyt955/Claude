@@ -1,4 +1,4 @@
-# «Fui por una silla» (29 dic 2026). Propuesta, sin generar
+# «Fui por una silla» (29 dic 2026). Historia aprobada por Sanmi; boceto 3D entregado, falta su si para generar
 Mama ~70, camina bien pero se cansa de pie; hija ~40. Fila de churros en la calle (detalle de pais: churros). ~11 s, sin voz.
 **En una frase:** la hija corre por una silla para su mama y, al volver, su mama ya esta sentada en su baston; la fila avanza, el baston se va con ella y la hija se queda cargando la silla.
 
@@ -30,3 +30,8 @@ Riesgo: silla cargada entre gente (que no toque a nadie).
 - **¿Ya se rechazo algo parecido?** «Le ganaron el asiento» tenia un villano que se robaba el tema; aqui no hay.
 - **¿Choca con otra regla?** Con «¿se arregla con otra silla?»: a proposito, porque el video enseña que la silla llega tarde y no avanza.
 - **¿Como sabremos si funciono?** Visitas a 24 h contra «El regalo» y comentarios que pregunten donde se compra.
+
+## Produccion en Muse, si aprueba el boceto (sin darle el 3D)
+Clip 1/3 mama en la fila (plano A), abre y se sienta (C, E). Clip 2/3 la hija trae la silla (B, D). Clip 3/3 llega, la fila avanza, otra vez sentada (F, G, H).
+Vigilar: tres patas; nadie de la fila voltea; la silla no toca a la mama; el baston, siempre entero.
+Cancion: Bamboleo, Gipsy Kings, desde 47,03 s.
