@@ -234,6 +234,10 @@ Reglas: no inventar fallas; no decir «ya lo revise» si no se hizo; si no se sa
 
 **Labios sincronizados, solo si alguien habla en cámara** (Sanmi, 24 dic 2026; por defecto nadie habla): la voz sale de los labios visibles, con su segundo exacto. Nunca mover la voz en el montaje. Si llega a destiempo, se rehace la escena (4 s = 0,48).
 
+## Llamativo, con el producto de protagonista (Sanmi, 29 dic 2026)
+
+- Siempre pasa algo en cada segundo, tambien al final, y lo mas entretenido es EL PRODUCTO. Nunca terminar con alguien quieto. Antes de proponer un guion y antes de entregar: la lista de `docs/kits/2026-12-29-llamativo-con-el-producto-de-protagonista.md`, medido con `medir_vivo_por_segundo.py` (referencia: 38 % del cuadro en movimiento; ultimos 3 s, 44 %). Si no llega, se dice al entregar.
+
 ## Registro de videos subidos en Google Drive (Sanmi, 23 dic 2026)
 
 - Carpeta: Dropshipping > Videos > Videos hechos con IA > Videos hechos con IA (Editados) > «[Producto] - Videos Subidos» > una carpeta por día, con la fecha real al estilo de Firmo («Jueves 10 De diciembre 2026»). Antes de publicar se llama «Día N - por subir».
