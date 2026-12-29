@@ -15,10 +15,18 @@ Mama ~70, camina bien pero se cansa de pie; hija ~40. Fila de churros en la call
 | 3,4-5,8 | Mama abre el baston (0,5 s) y se sienta, mango delante | — | «¿eso era un asiento?» |
 | 5,8-6,8 | Hija, aun esquivando gente con la silla en alto | — | «ya no hace falta» (risa) |
 | 6,8-8,6 | Llega, frena, mira la silla y a su mama; la mama sonrie | Y ella ya traía / la suya 😅 | «que buena idea» |
-| 8,6-11 | La fila avanza: mama se levanta, da dos pasos con el baston y se vuelve a sentar; la hija detras con la silla a cuestas | Bastón que se abre / en asiento 👉 Perfil | «la silla estorba, eso no» |
+| 8,6-9,8 | La fila avanza: mama ya de pie da dos pasos con el baston; la hija detras, con la silla a cuestas | (igual) | «ella va mas comoda» |
+| 9,8-11 | Corte: mama ya sentada mas adelante; la hija llega cargando la silla y se rie | Bastón que se abre / en asiento 👉 Perfil | «la silla estorba, eso no» |
 
 **¿Seria raro en la vida real?** No: pedir una silla para tu mama cansada pasa, sentarse en lo que uno lleva tambien, y nadie de la fila celebra. Lo menos comun es correr con una silla entre gente: camina deprisa, no corre.
 **Filtro de logica:** 12 de 12. Duda honesta en la 11: la hija no sabia que el baston se abria; por eso no es la version del regalo.
 **¿Se arregla con otra silla?** Justo eso cuenta el video: la silla llega tarde y no avanza con la fila.
 Costo: 3 fotos (0,255) + 3 clips (1,44) = 1,695 (tope 1,8). Antes, boceto 3D gratis y su si.
-Riesgos: silla cargada entre gente (contactos: que no toque a nadie) y el ultimo tramo lleva dos acciones; si no cabe, se corta en el segundo paso.
+Riesgo: silla cargada entre gente (que no toque a nadie).
+
+## Preguntas propias (`docs/autocritica-preguntas.md`)
+- **¿Cabe en el tiempo? NO, corregido:** levantarse, dos pasos y sentarse otra vez piden unos 5 s a su edad y habia 2,4. Ahora se ve caminar y un corte la enseña ya sentada.
+- **¿Quien paga se reconoce?** Si: la hija es la protagonista de la prisa y quien mira esta en su lugar.
+- **¿Ya se rechazo algo parecido?** «Le ganaron el asiento» tenia un villano que se robaba el tema; aqui no hay.
+- **¿Choca con otra regla?** Con «¿se arregla con otra silla?»: a proposito, porque el video enseña que la silla llega tarde y no avanza.
+- **¿Como sabremos si funciono?** Visitas a 24 h contra «El regalo» y comentarios que pregunten donde se compra.
