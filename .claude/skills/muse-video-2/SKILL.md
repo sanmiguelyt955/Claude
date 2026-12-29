@@ -215,3 +215,6 @@ Antes de pedir una postura final, comprobar que la mano ALCANZA el objeto a su a
 ## Camara: se mueve, no tiembla (Sanmi, 29 dic 2026)
 Sustituye a toda «camara fija» de guiones y prompts anteriores. Escribir QUE hace la camara y por que: «the person filming walks alongside at the same pace», «steps closer as it opens», «moves around to the front». Siempre: «smooth and steady, natural walking pace, no shake, no jitter, no zoom». No usar «The phone stays completely still». Un movimiento por clip, el producto en cuadro todo el tiempo. Si tiembla, se rechaza el clip.
 
+## Candado: transformacion + camara en movimiento (28 dic 2026)
+El baston salio con CUATRO patas al pedir a la vez abrirlo, caminar hacia el y acercarse. Con la camara en movimiento, la foto de arranque enseña ya la forma correcta (tubos cruzados) y el prompt dice: «exactly three tubes and three rubber tips in total; the tube with the T handle IS one of the three legs and passes through the round joint». Contar patas y mangos ampliados en cada clip. Decir tambien hasta donde se acerca la camara para no cortar cabezas.
+
