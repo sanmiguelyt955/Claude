@@ -3,6 +3,11 @@ General, para cualquier producto. Nace de un error de Claude: por llegar a un nu
 
 **Regla:** la velocidad sale de una TAREA, un problema o el propio producto, nunca de que la gente celebre. Primero la logica; el ritmo se mide despues. Si chocan, gana la logica.
 
+## Las 2 de Sanmi, siempre primero
+A. **«¿Esa escena que quiero no es fuera de lo normal en la vida real?»**
+B. **«Si pasa esa escena en la vida real, ¿seria raro?»**
+Se contestan escena por escena y persona por persona, tambien las del fondo. Si algo es raro, se reescribe. Unica excepcion: que lo raro sea el gancho a proposito, tenga una causa visible y los demas reaccionen como gente normal.
+
 ## Las 12 preguntas (SI o NO, con la respuesta escrita; un NO = se reescribe)
 1. **¿Que quiere cada persona** en este momento, antes de que aparezca el producto?
 2. **¿Que paso justo antes** para que haga esto ahora?

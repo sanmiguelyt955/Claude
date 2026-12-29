@@ -17,6 +17,7 @@ Mama ~70, camina bien pero se cansa de pie; hija ~40. Fila de churros en la call
 | 6,8-8,6 | Llega, frena, mira la silla y a su mama; la mama sonrie | Y ella ya traía / la suya 😅 | «que buena idea» |
 | 8,6-11 | La fila avanza: mama se levanta, da dos pasos con el baston y se vuelve a sentar; la hija detras con la silla a cuestas | Bastón que se abre / en asiento 👉 Perfil | «la silla estorba, eso no» |
 
+**¿Seria raro en la vida real?** No: pedir una silla para tu mama cansada pasa, sentarse en lo que uno lleva tambien, y nadie de la fila celebra. Lo menos comun es correr con una silla entre gente: camina deprisa, no corre.
 **Filtro de logica:** 12 de 12. Duda honesta en la 11: la hija no sabia que el baston se abria; por eso no es la version del regalo.
 **¿Se arregla con otra silla?** Justo eso cuenta el video: la silla llega tarde y no avanza con la fila.
 Costo: 3 fotos (0,255) + 3 clips (1,44) = 1,695 (tope 1,8). Antes, boceto 3D gratis y su si.
