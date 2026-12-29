@@ -10,3 +10,9 @@ Repiten las mismas tomas: no subirlos a TikTok; no usar esas tomas una tercera v
 - Tambien: corta las cabezas desde ~3 s.
 - Causa probable: demasiado a la vez (transformacion + camara + acercamiento) y mi prompt no decia que el tubo del mango ES una de las tres patas.
 **Repeticion propuesta (0,48, falta su si):** arrancar de `arranque-medio-abierto.png` (cuadro 36 del clip bueno, tres tubos ya cruzados), camara que rodea sin acercarse tanto, cabezas dentro.
+
+## Clip 2/3, version RAPIDA (29 dic): propuesta, sin generar (0,48; falta el si de Sanmi)
+`clip2-rapido.prompt.txt` + `arranque-medio-abierto.png`. Sustituye a la repeticion anterior, que seguia siendo lenta. Abre en 0,4 s, medio segundo claro, se sienta en 1,2 s, brazos arriba. Es el pilar emocion/velocidad del ganador.
+Se rechaza si: mas de tres patas, corta cabezas, apoya su peso en el mango, tiembla, o mide menos de 16 de accion y 40 de golpe (`medir_ritmo.py`).
+Riesgo: sentarse tan rapido y girar es dificil para Muse. Si falla, separar en dos planos (abrir / sentarse).
+Acelerar los clips viejos a 1,5x no sirve: accion 5,3 / 7,9 / 2,8 contra 16.

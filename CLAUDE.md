@@ -238,6 +238,9 @@ Reglas: no inventar fallas; no decir «ya lo revise» si no se hizo; si no se sa
 
 - Siempre pasa algo en cada segundo, tambien al final, y lo mas entretenido es EL PRODUCTO. Nunca terminar con alguien quieto. Antes de proponer un guion y antes de entregar: la lista de `docs/kits/2026-12-29-llamativo-con-el-producto-de-protagonista.md`, medido con `medir_vivo_por_segundo.py` (referencia: 38 % del cuadro en movimiento; ultimos 3 s, 44 %). Si no llega, se dice al entregar.
 
+- **Rapido y con golpes** (Sanmi, 29 dic 2026: «aun muuuy lentos»): la velocidad es parte del pilar emocion/velocidad e incluye gesto, golpes, camara, cortes, saltos y ratos quietos. Medido en 68 reels: cortan igual que nosotros, pero la accion va casi 5 veces mas rapida. Metas: primer golpe antes de 0,3 s; accion 16 o mas y golpes de 40; nada quieto mas de 1 s; planos de 1-1,7 s o un solo plano con mucha accion. El baston se abre en ~0,5 s y se usa en ~2, sin corte en medio, y despues medio segundo claro. Nunca pedir «calm» ni «slow» en el prompt. Medir con `medir_ritmo.py` antes de entregar. Receta y lo que la contradice: `docs/kits/2026-12-29-ritmo-de-los-reels-de-sanmi.md`.
+- **Los 6 pilares, enteros:** antes de cada guion se repasa el inventario de `docs/psicologia/seis-pilares.md`; al investigar un pilar se cubren TODAS sus partes.
+
 ## Registro de videos subidos en Google Drive (Sanmi, 23 dic 2026)
 
 - Carpeta: Dropshipping > Videos > Videos hechos con IA > Videos hechos con IA (Editados) > «[Producto] - Videos Subidos» > una carpeta por día, con la fecha real al estilo de Firmo («Jueves 10 De diciembre 2026»). Antes de publicar se llama «Día N - por subir».

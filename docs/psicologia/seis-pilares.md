@@ -18,6 +18,25 @@ Detalle, enlaces y quien lo contradice: `tercera-vuelta-pilares-y-venta.md`. **M
 | Fondo | Informal y real en producto corriente; formal en lujo. |
 | Juntos | Musica alegre + colores vivos, o triste + apagados; mezclarlos resta. |
 
+## INVENTARIO COMPLETO DE CADA PILAR (Sanmi, 29 dic 2026: «sin dejar huecos vacios»)
+Hueco que lo provoco: el pilar de velocidad citaba estudios de cortes, pero no la rapidez del gesto, la camara, los golpes, los tiempos muertos ni los saltos, y no se habia medido. **Se repasa entero antes de cada guion.** Reels = 68 de Sanmi. Marca: ✔ con evidencia · ◐ discutido o solo observado · ✘ nadie lo ha medido bien (se prueba).
+
+**1. Musica (todo lo que se oye)**
+cancion y encaje ✔ · epoca y letra ◐ · tempo ◐ (reels ~123 BPM; nuestros 9, ~129) · primer segundo ◐ (−16 dB, sin silencio) · volumen ◐ (−15 dB; nosotros −14: igual) · golpe en el producto ◐ · cortes al compas ✘ (reels: igual que al azar) · silencio antes de lo importante ✔ · **sonidos del producto ◐ (nuevo):** frente a musica pop, los efectos reales subieron lo que parecia el producto y las ganas de comer (101 y 160 estudiantes; comida y coche). https://doi.org/10.17010/ijom/2020/v50/i8-9/154689 → dejar el «clac» al abrir · voz ◐ · final ✘
+**2. Texto**
+gancho ✔ · a quien le habla ✔ · palabras concretas ✔ · tamaño, sitio y lineas ✔ · tiempo de lectura ✔ · cuantos cambios ◐ (reels: un texto fijo, o tres fases; unos 20 de 68 usan «problema / Vs / solucion») · texto muy temprano ◐ (90.000 campañas: baja las vistas) https://www.emerald.com/jrim/article-abstract/20/5/633/1305103/ · emoji ◐ sin efecto claro · redundante con la imagen ✔ resta · contraste ✔ · llamado final ✔ · titulo y descripcion ◐ · **portada (nuevo) ✔:** el cuadro mas bonito y claro se elige mas (28 % contra 20 % del primer cuadro); no enseñar algo que tarda en salir. https://yyang24.github.io/papers/What_Makes_for_A_Good_Thumbnail.pdf
+**3. Informacion (lo que se cuenta sin palabras)**
+problema visible ✔ · orden ✔ · uso completo ✔ · cuando sale el producto ✔: **marca desconocida, pronto**; esconderla al final sirve a marcas conocidas (nuevo). https://journals.sagepub.com/doi/10.1509/jmr.15.0346 · cuantas razones ✔ · objecion resuelta ✔ · tamaño real ✔ · prueba ✔ · curiosidad ✔ · quien lo usa y para que ✔ · precio ◐ · muda se entiende ✔ · a donde ir ✔
+**4. Emocion y velocidad (dos mitades que van juntas)**
+*Velocidad:* rapidez del gesto ◐ · golpes y respiros ◐ · primer golpe ◐ · rato quieto mas largo ◐ · cortes por 10 s ◐ con tope · duracion de cada plano ◐ · cortes de salto ✔ a ritmo medio · variedad de planos ◐ · camara (quieta, sigue, rodea, se acerca) ◐ · entrar y salir en accion ◐ · acelerado o lento ◐ (1,25-1,5x bajo la satisfaccion en un tutorial) https://www.frontiersin.org/journals/psychology/articles/10.3389/fpsyg.2025.1664580/full · duracion total ✔ · **ojo, tamaño (nuevo) ✔:** un producto que se mueve rapido parece mas pequeño (6 estudios): bueno para plegables, y despues enseñarlo quieto junto a una persona. https://journals.sagepub.com/doi/10.1177/0022242920925054 · Datos: `docs/kits/2026-12-29-ritmo-de-los-reels-de-sanmi.md`
+*Emocion:* cual ✔ (alegria y sorpresa) · que la causa ✔ (el producto) · intensidad ✔ · **curva (nuevo) ✔: pico, respiro, pico** retiene mas; tranquilo y pico solo al final, lo peor. Sorpresa pronto. http://www.economicsofattention.com/site/assets/files/1054/emotion-induced_engagement-_teixeira_et_al-_jmr.pdf · **final (nuevo) ✔:** pesa mas que el principio para compartirlo (120 anuncios, 43.000 evaluaciones). https://doi.org/10.1016/j.intmar.2016.01.001 · bucle ✘
+**5. Persona (y todo ser vivo)**
+edad, sexo y rasgos ✔ · cuantas y relacion ✔ · cara y su tamaño ✔ · mirada ✔ · sonrisa ✔ · manos tocando ✔ · **gestos (nuevo) ✔:** los que explican lo que se dice convencen mas; mover las manos por moverlas, no (2.184 charlas + 685 personas). https://doi.org/10.1177/00222437251385922 · energia del cuerpo ◐ con tope · ropa ◐ · voz ◐ · se repite el personaje ✘ · **animales (nuevo) ✔:** mas interaccion e intencion que una persona (6 experimentos, 1.166; otro equipo lo vio en Instagram con pocas interacciones). Riesgo: que se recuerde al perro. https://onlinelibrary.wiley.com/doi/10.1002/mar.22000 · parece IA ✔ resta
+**6. Fondo (todo lo que rodea)**
+lugar y encaje ✔ · un lugar o varios ◐ · cargado o simple ✔ medio o simple · **que se mueva algo detras (nuevo) ◐:** casi todos los reels lo hacen; el producto en movimiento se lleva la atencion y el fondo influye menos. https://www.tandfonline.com/doi/abs/10.1080/00913367.2020.1789014 · luz y brillo ◐ (2.553 videos: mas brillo y sencillez, mas me gusta) https://journals.plos.org/plosone/article?id=10.1371%2Fjournal.pone.0299496 · color ◐ sin regla general · contraste con el producto ✔ · señal del pais ✘ · hora, clima y fecha ✘ · orden y objetos ✔
+
+**Que falta y no se arregla leyendo:** musica exacta, cortes al compas, bucle, señal del pais y personaje repetido. Se prueban cambiando una cosa. Voz en los reels: el detector no separa hablar de cantar, asi que no se sabe cuantos llevan narracion.
+
 ## 1. Musica
 **Sola**
 - Da placer al anticipar y al llegar el momento fuerte (`dopamina-cortes-musica.md`).
@@ -98,6 +117,7 @@ Detalle, enlaces y quien lo contradice: `tercera-vuelta-pilares-y-venta.md`. **M
 - **Tienda desconocida:** garantia propia sube la confianza en la tienda (0,59) y las reseñas, en que cumple (0,58); las dos, la intencion (0,31) [E]. https://pure.eur.nl/ws/portalfiles/portal/48159924/REPUB_103140.pdf Precio alto: convence el argumento con datos, no la frase [E]. https://www.dhi.ac.uk/san/waysofbeing/data/data-crone-kim-2009.pdf
 
 ## Preguntas de los pilares (antes de enseñar un guion)
+**Primero, el inventario completo de arriba, pilar por pilar.** Luego: 0. ¿Primer golpe antes de 0,3 s, nada quieto mas de 1 s y medio segundo claro despues del gesto?
 1. ¿La cancion encaja con la historia y es de la juventud de quien compra o de sus padres? 2. ¿Suena reconocible desde el primer segundo? 3. ¿El golpe cae en el producto? 4. ¿El texto deja libre el gesto? 5. ¿Se ve el uso, no solo el objeto? 6. ¿Una sola razon, tres como mucho? 7. ¿Ritmo y energia van a la par? 8. ¿Hay cara grande y sonrisa? 9. ¿Se reconoce por la edad que siente tener? 10. ¿Fondo que encaja y no distrae? 11. ¿Que pilar hace que se quede y cual que compre?
 
 ## Hilos

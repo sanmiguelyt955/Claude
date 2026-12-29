@@ -47,7 +47,7 @@ General: `docs/psicologia/estudios-comprobados.md`. Lo de abajo es deduccion, si
 
 ## Texto, persona, fondo y velocidad (28 dic 2026; deduccion, sin probar)
 13. **Quien reacciona mira el baston**, no la camara.
-14. **Abrirse y sentarse: un plano sin cortes**, a velocidad normal. Los cortes rapidos van antes y despues. Quien paga suele pasar de 45 y lo rapido se recuerda peor con la edad.
+14. **Abrirse y sentarse: un plano sin cortes**, RAPIDO (corregido el 29 dic: abrir ~0,5 s, abrir y sentarse ~2 s, como el reel del mismo tipo de baston; antes pediamos 1,4 s solo para abrir). Los cortes rapidos van antes y despues. Quien paga suele pasar de 45 y lo rapido se recuerda peor con la edad.
 15. **Camara lenta solo en el mecanismo**, nunca en la persona sentandose.
 16. **Fondo sencillo:** es producto util. Real y cotidiano, pero sin cosas que compitan con el baston.
 17. **Sonrisa natural**, no de anuncio.
