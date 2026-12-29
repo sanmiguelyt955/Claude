@@ -211,3 +211,7 @@ keeps one single color along its whole length, above and below the joint, from f
 
 ## Candado: medidas del cuerpo contra el objeto (28 dic 2026)
 Antes de pedir una postura final, comprobar que la mano ALCANZA el objeto a su altura real. Si no alcanza, Muse lo despega o inventa otro. Caso: mango a 69 cm y persona erguida de 1,60 m. Escribir cuando suelta la mano. Si alguien se levanta en el clip, la foto de arranque deja libre arriba la altura que va a ganar.
+
+## Camara: se mueve, no tiembla (Sanmi, 29 dic 2026)
+Sustituye a toda «camara fija» de guiones y prompts anteriores. Escribir QUE hace la camara y por que: «the person filming walks alongside at the same pace», «steps closer as it opens», «moves around to the front». Siempre: «smooth and steady, natural walking pace, no shake, no jitter, no zoom». No usar «The phone stays completely still». Un movimiento por clip, el producto en cuadro todo el tiempo. Si tiembla, se rechaza el clip.
+

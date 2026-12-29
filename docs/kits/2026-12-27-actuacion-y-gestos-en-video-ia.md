@@ -23,7 +23,7 @@ General, para cualquier producto. [L] leido en la fuente · [S] resumen · [I] d
 @Image1 is the exact first frame. [Persona] wants [que quiere que crean los demas] and hides [lo que siente].
 0-1.5s: [gesto visible que ya empezo].
 1.5-4s: [la otra persona sale de su atencion]. The smile fades slowly and unevenly, over about two seconds; lips come together; eyes stay on [a quien mira]; one slow blink; a small breath out, shoulders drop slightly. Hold.
-Restrained, everyday acting. No tears, no exaggerated sadness. Nobody speaks, mouth closed. Nobody looks at the camera. Fixed camera.
+Restrained, everyday acting. No tears, no exaggerated sadness. Nobody speaks, mouth closed. Nobody looks at the camera. The person filming moves smoothly with the action; steady, no shake.
 ```
 
 ## Hilos
