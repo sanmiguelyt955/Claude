@@ -91,3 +91,10 @@ General: `docs/psicologia/tercera-vuelta-pilares-y-venta.md`.
 - Linktree funciona y lleva al producto, pero es un toque de mas. Mejor directo a la tienda.
 - Con un caso de referencia (1,5 % de vistas a visitas), 1.000 vistas darian unas 15 visitas. Es un solo caso ajeno, no una meta.
 **Antes de cambiar guiones por «no venden», arreglar esto y medir visitas otra vez.**
+
+## De que pais son las vistas (capturas de Sanmi, 29 dic 2026)
+- **TikTok, UN video (no se ve cual):** Mexico 97,7 %, EE. UU. 0,5, Chile 0,3, Guatemala 0,3. Edad: 45-54 = 35 %, 55+ = 24 % (59 % tiene 45 o mas: es la edad de quien compra).
+- **YouTube, el canal:** Mexico 29 %, Argentina 7, Ecuador 3 (las otras no se ven). Mas vistos: Papa e hijo 48,4 mil; La silla que se rompe 34,7 mil; Los papas que ya no salen 31,0 mil.
+- **¿Fue por las señales del pais?** No probado. A favor: se publicaba con ellas y llego Mexico. En contra: los mismos videos dan 29 % en YouTube; TikTok dice que usa idioma y pais de la cuenta. No sabemos cuanto pesa cada cosa.
+- **Prueba (0,085 a 0,5 creditos segun el cambio):** mismo video con y sin la señal, en dias distintos y misma hora, mirando % de Mexico en Instagram y YouTube (en TikTok ya no puede subir mas). O una señal de España y ver si sube España.
+- Los 3 mas vistos son familia + algo que falla o duele + momento juntos. «No le compres esto a tu papa» no tiene ese momento ni detalle de pais: posible razon de «me parece bien pero a la vez no». Deduccion.
