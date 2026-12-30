@@ -11,7 +11,7 @@ V={
 'v4':('La caja',9,[('a',0,1.75,1,.5),('a',2.7,3.95,1.08,.62)]+[('b',.4,3.6,1,.5)]+par('c',0,2.0,4.0),
       ["¿Qué le regalas a quien\ndice que no necesita nada?","Espera… 😳\nse abre","Y ya no busca\ndónde sentarse","¿Se lo regalas?\nComenta ASIENTO"]),
 'v5':('El regalo envuelto',19,par('a',.3,1.9,3.4)+[('b',.6,3.8,1,.5)]+par('c',.2,2.2,4.0),
-      ["Tu mamá se va a reír\nde este regalo 😅","Hasta que\nlo abre","Y en la fila,\nsentada 😌","¿Se lo regalas?\nComenta ASIENTO"]),
+      ["Tu mamá se va a reír\nde este regalo 😅","Hasta que\nlo abre","Y en la fila,\nsentada 😌","¿Se lo regalas?\nEnlace en mi perfil"]),
 'v6':('Mejor vamonos',18,par('a',.3,1.9,3.5)+[('b',.6,3.9,1,.5)]+par('c',.3,2.2,4.0),
       ["«Mejor vámonos»\n¿Te lo ha dicho tu papá?","Pero hoy trae\nalgo distinto","Se quedó a ver\nel desfile 🎺","¿Para tu papá?\nComenta ASIENTO"]),
 'v7':('Dia 1 de viaje',9,par('a',0,1.6,3.2)+[('b',.6,3.8,1,.5)]+par('c',.2,2.0,4.0),
