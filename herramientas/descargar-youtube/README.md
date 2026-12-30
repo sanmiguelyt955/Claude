@@ -16,6 +16,7 @@ Usa Firecrawl, formato `video` de `/v2/scrape` (no esta en el conector MCP, si e
 2. Apify `coder2077/youtube-video-downloader`: skill `descargar-videos-youtube`, ~0,0017 USD por video.
 3. Atajo de iPhone «Bajar para IAs», con el internet de casa.
 - vidIQ `vidiq_video_upload` acepta enlaces de YouTube a 0 creditos, pero su norma es «solo videos propios o que se puedan reutilizar»: usarlo solo con los de Sanmi. No probado.
+- **treg y Scrapling, descartados** como respaldo (30 dic 2026): `docs/kits/2026-12-30-treg-y-scrapling-frente-a-firecrawl.md`.
 
 ## Reglas
 - Solo videos publicos y para analizarlos. Sin cookies ni contraseñas. Los videos ajenos no se suben al repo.
