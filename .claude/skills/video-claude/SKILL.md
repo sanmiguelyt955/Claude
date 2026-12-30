@@ -11,7 +11,7 @@ Una sola skill con tres capacidades. Todas usan el conector MCP **`video-nube`**
 |---|---|---|
 | **Ver / oír / analizar** un video o audio (adjunto, enlace, Drive) | `ver_video`, `escuchar_audio`, `oir`, `preguntar_audio`, `cargar_segmento` | `references/ver-y-oir.md` |
 | **Ver un video a fondo** (Drive, adjunto, archivo; «míralo a 30 fps», «escucha cada segundo») | `scripts/ver_video.py`: voz en la nube primero (Cloudflare Whisper) y local de respaldo; todos los cuadros + audio por segundo | `references/ver-y-oir.md` §0b |
-| **YouTube** solo con el link (Shorts o videos completos) | `ver_youtube` + transcripción con Firecrawl si YouTube bloquea la descarga | `references/ver-y-oir.md` §1b |
+| **YouTube** solo con el link (Shorts o videos completos) | **Siempre Apify `coder2077`** → archivo a `ver_video.py`; respaldo: Firecrawl | `references/ver-y-oir.md` §1b |
 | **Videos largos** (10 min a horas) | `processing="agentic"` y luego `detalle="equilibrado"`, tramos o `momentos` | `references/ver-y-oir.md` §1c |
 | **Qué canción le queda**, ponerle música, aprender su gusto | `recomendar_musica`, `montar_musica`, `agregar_musica`, `calificar_musica`, `aprender_de_video` | `references/musica.md` |
 | **Editar** (cortes, subtítulos, motion graphics, 9:16, marca) | scripts de `scripts/` + Remotion | `references/editar.md`, `references/remotion.md` |

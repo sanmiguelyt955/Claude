@@ -24,7 +24,7 @@ python3 -I .claude/skills/video-claude/scripts/ver_video.py "<enlace de Drive o 
    - **Voz:** Whisper large-v3-turbo de Cloudflare Workers AI, en trozos de 30 s en paralelo, con tiempos por palabra
      → frases de ≤8 s. 1 min de audio en ~5 s, mejor que el modelo local. Cuota gratis ~200 min/día.
      Credenciales: en Claude Code en la nube las pone el proxy; fuera, `CLOUDFLARE_API_TOKEN`.
-   - Para YouTube: la jerarquía de §1b (vidIQ, YTAPI, Firecrawl). Nunca saltarse bloqueos.
+   - Para YouTube: la jerarquía de §1b (Apify y, de respaldo, Firecrawl). Nunca saltarse bloqueos.
 2. **Local (respaldo):** faster-whisper en CPU si la nube falla o no hay credenciales (`--local` lo fuerza).
 - **Imagen (todos los cuadros):** se decodifica en la máquina donde corre Claude (en Claude Code en la nube, el
   contenedor de la nube): ningún servicio en la nube devuelve TODOS los cuadros; los que hay ven ~1 fps.
@@ -54,7 +54,7 @@ Entradas válidas: archivo adjunto en el chat o ruta local (modo local), `subida
 **YouTube y Vimeo bloquean casi siempre las descargas desde servidores en la nube** (piden iniciar sesión o confirmar que no eres un bot). Si sale ese error, no lo intentes esquivar: pide al usuario que **adjunte el video** (desde el celular: descargarlo y adjuntarlo en el chat) o que dé un enlace directo al archivo.
 
 ## 1b. YouTube solo con el enlace
-0. **Primero (29 dic 2026):** `ver_video.py "<enlace de YouTube>"` baja el video entero con Firecrawl (5 créditos; los fallos no se cobran) y lo ve con todos los cuadros. Ver `herramientas/descargar-youtube/README.md`. Lo de abajo es el respaldo.
+0. **Siempre primero (Sanmi, 30 dic 2026):** bajar el video con Apify `coder2077/youtube-video-downloader` y pasar el archivo a `ver_video.py`. Si falla, `ver_video.py "<enlace de YouTube>"` lo baja con Firecrawl (5 créditos; los fallos no se cobran). Pasos en `herramientas/descargar-youtube/README.md`. Lo de abajo es el último respaldo y no cuenta como «ver».
 1. `ver_youtube(url)`. Si vuelve `modo="completo"`, trabaja igual que con `ver_video`.
 2. Si vuelve `modo="enlace"` (lo normal en la nube: YouTube bloquea la descarga desde servidores y **no se intenta saltar el bloqueo**), completa con el conector de Firecrawl:
    - `firecrawl_scrape` con `alexandria: {provider: "youtube-com", capability: "videos/video_details", options: {url}}` → duración, idiomas (`caption_tracks`), vistas, fecha. 5 créditos.
