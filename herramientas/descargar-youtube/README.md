@@ -11,6 +11,8 @@ Usa Firecrawl, formato `video` de `/v2/scrape` (no esta en el conector MCP, si e
 - De 3 peticiones reales fallaron 2 (`SCRAPE_MEDIA_ACCESS_DENIED`, «temporal, reintentar») y **no se cobraron**. El script reintenta hasta 5 veces.
 - Reintentos, archivo repetido y errores: probados con un servidor falso, no con Firecrawl. No probados: Shorts, videos de mas de 16 min, privados o con limite de edad.
 
+**Comparativa con todas las plataformas (30 dic 2026): `docs/kits/2026-12-30-comparativa-ver-youtube.md`.** Apify coder2077 sale mejor en costo y cantidad; Firecrawl, en comodidad.
+
 ## Si falla, en este orden
 1. Repetir mas tarde (los fallos no cobran).
 2. Apify `coder2077/youtube-video-downloader`: skill `descargar-videos-youtube`, ~0,0017 USD por video.
