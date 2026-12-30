@@ -36,3 +36,15 @@ Video `dT6Rhxvk8AI` (16:11, 25 fps). **Regla de Sanmi: «ver» = bajar el archiv
 No probados: treg (pide cuenta), Scrapling (sin descargador, 429 el mismo dia), vidIQ `video_upload` (solo videos propios), Gemini (norma), Picsart (5 creditos, pide archivo). Otros descargadores de Apify, solo precio calculado para este video: memo23 ~0,15; thenetaji ~0,29; utils ~0,43; marielise ~0,51; dami ~0,57; streamers ~0,68; epctex ~0,73 USD.
 
 Tope real por dia: la voz con Cloudflare da ~214 min al dia (unos 13 videos como este); despues, Whisper local.
+
+## Video largo: 4 h 26 min (30 dic 2026), `rfscVS0vtbw`
+| | Apify coder2077 | Firecrawl |
+|---|---|---|
+| Costo | 0,00174 USD (igual que uno de 16 min) | 5 creditos (igual) |
+| Tiempo | 14 s + 10 s de descarga | 49 s |
+| Archivo | 720p, 30 fps, 424 MB, completo | 720p, 30 fps, 401 MB, completo |
+
+- **Los dos cobran por video, no por duracion.** Solo se comprobo la descarga; no se miro entero.
+- **Gasto de Apify del ciclo (15 dic-14 ene): 0,21 USD.** De eso, 0,19 USD son 4 intentos con OTRO descargador, `datapipe` (cobra aparte la conexion, 8 USD por GB; el del 30 dic fallo y aun asi costo 0,006). Los 8 videos con coder2077 costaron 0,014 USD. **No usar `datapipe`**, aunque la skill `descargar-videos-youtube` lo ponga de respaldo.
+- Correccion: las pruebas del 30 dic costaron 0,016 USD en Apify, no 0,007.
+- Tope real con videos largos: mirar. 16 min fueron 67 hojas; 4 h 26 min serian unas 1.100 (calculo proporcional, no medido). La voz en la nube da ~214 min al dia.
