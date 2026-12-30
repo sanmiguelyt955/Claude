@@ -263,3 +263,9 @@ Reglas: no inventar fallas; no decir «ya lo revise» si no se hizo; si no se sa
 ## Videos: enfoque actual (Sanmi, 26 dic 2026)
 
 - Por ahora, enfocarse en el **guion** y en las **fases** de `/workflowoe` (tabla de visitas a 24 h).
+
+## Instagram primero, ingles y Estados Unidos (Sanmi, 30 dic 2026; MANDA sobre las reglas de idioma, pais y red de arriba hasta que diga otra cosa)
+- Priorizar **Instagram**.
+- Videos **en ingles** y con **referencias de Estados Unidos** (un detalle por video), para ver si el video se va hacia alla.
+- Tienda **en ingles**. Cambiar solo el idioma: no mover nada sin que lo pida.
+- Desde el proximo producto: **ebook de regalo** sobre cosas utiles relacionadas con el producto, anunciado junto a la imagen principal.
