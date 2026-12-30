@@ -32,12 +32,18 @@ import numpy as np
 
 
 def bajar(url, carpeta):
-    """Baja un video público de YouTube, un archivo público de Google Drive o una URL directa a la carpeta."""
-    if re.match(r'https?://([\w-]+\.)?(youtube\.com|youtu\.be)/', url):   # Firecrawl: 5 créditos por video, los fallos no se cobran
-        raiz = os.path.dirname(os.path.realpath(__file__))
-        sys.path.insert(0, os.path.join(raiz, *['..'] * 4, 'herramientas', 'descargar-youtube'))
-        from descargar import bajar_youtube
-        return bajar_youtube(url, carpeta)
+    """Baja un video público de YouTube, TikTok, Instagram o Facebook, un archivo público de Google Drive o una URL directa a la carpeta."""
+    if re.match(r'https?://([\w-]+\.)*(youtube\.com|youtu\.be|tiktok\.com|instagram\.com|facebook\.com|fb\.watch)/', url):   # gratis, un solo intento
+        respaldo = 'Segunda opción: Apify coder2077/social-media-downloader y pasar aquí el archivo (herramientas/descargar-youtube/README.md).'
+        try:
+            r = subprocess.run(['yt-dlp', '--ignore-config', '--no-playlist', '-q', '--no-warnings', '--no-simulate', '-f', 'bv*[height<=1920]+ba/b',
+                                '--merge-output-format', 'mp4', '--print', 'after_move:filepath',
+                                '-o', os.path.join(carpeta, '%(extractor)s-%(id)s.%(ext)s'), '--', url], capture_output=True, text=True, timeout=900)
+        except (FileNotFoundError, subprocess.TimeoutExpired) as e:
+            sys.exit(f'No se pudo bajar gratis ({type(e).__name__}). {respaldo}')
+        if r.returncode or not r.stdout.strip():
+            sys.exit(f'No se pudo bajar gratis: {r.stderr.strip()[:160]}\n{respaldo}')
+        return r.stdout.strip().splitlines()[-1]
     m = re.search(r'/d/([\w-]{20,})|[?&]id=([\w-]{20,})', url)
     if m:
         fid = m.group(1) or m.group(2)

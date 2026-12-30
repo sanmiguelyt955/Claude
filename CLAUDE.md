@@ -30,7 +30,7 @@ Es la base de todo y va antes que cualquier otra regla, en CUALQUIER tema (no so
 ## Ver videos (siempre que Sanmi lo pida)
 
 - Usa la skill `video-claude`: `python3 -I .claude/skills/video-claude/scripts/ver_video.py "<Drive o ruta>"`.
-- Jerarquía: **primero la nube** (voz con Cloudflare Whisper; YouTube con Apify y, de respaldo, Firecrawl), **después local** (faster-whisper).
+- Jerarquía: **primero la nube** (voz con Cloudflare Whisper; enlaces de redes con yt-dlp y, de segunda opcion, Apify), **después local** (faster-whisper).
 - «Local» = la máquina donde corre Claude (en Claude Code en la nube, el contenedor de la nube; en la laptop, la laptop).
 - Cuota de Cloudflare: se cobra por **minutos de audio** (46,6 neuronas por minuto) de 10.000 neuronas gratis al día
   (~214 min de audio), compartidas con todo Workers AI de la cuenta (p. ej. imágenes FLUX).
@@ -111,7 +111,7 @@ Reglas: no inventar fallas; no decir «ya lo revise» si no se hizo; si no se sa
 - Sanmi pidio probar con el servidor de canciones de su editor. Revisado el 25 dic: el de Render enciende (tarda ~30 s), pero pide una clave secreta que Claude no tiene y su documentacion dice que YouTube tambien lo bloquea. No pedir la clave en el chat.
 - **Canciones:** hacer lo mismo que la app: leer el titulo y buscarla en SoundCloud (`yt-dlp "scsearch10:titulo artista"`).
 - **Playwright** (25 dic 2026): YouTube tambien lo bloquea (pide comprobar que no es un robot; no se salta). Instagram y TikTok si abren. Usar el CLI, no el MCP.
-- **Enlace de YouTube = SIEMPRE Apify** (Sanmi, 30 dic 2026): cada vez que pase un enlace de YouTube o pida ver un video de YouTube, bajarlo con Apify `coder2077/youtube-video-downloader` (`{"urls":["ENLACE"],"format":"1080p"}`, `maxTotalChargeUsd` 0.02; 0,00174 USD por video, sin preguntar), descargar `download_url` con `curl` antes de 5 minutos y pasar el archivo a `ver_video.py`. «Ver» es mirar todos sus cuadros y medir los decibelios cada 1000 ms; un resumen o una transcripcion no cuenta. Si falla: Firecrawl (enlace directo a `ver_video.py`, 5 creditos). Nunca Apify `datapipe`. Pasos: `herramientas/descargar-youtube/README.md`. Si todo falla, decirlo o pedir grabacion de pantalla.
+- **Enlaces de YouTube, TikTok, Instagram y Facebook: primero gratis, Apify de segunda opcion** (Sanmi, 30 dic 2026): cuando pase un enlace o pida ver un video, `ver_video.py "<enlace>"` lo baja gratis con yt-dlp (un solo intento). Si no deja (YouTube desde la nube casi siempre; Instagram a veces, por muchas seguidas): Apify `coder2077/social-media-downloader` (`{"urls":["ENLACE"],"youtubeFormat":"1080p"}`, `maxTotalChargeUsd` 0.02, sin preguntar), bajar `download_url` con `curl` antes de 5 minutos y pasar el archivo a `ver_video.py`. Tercera: Firecrawl (solo YouTube, 5 creditos). Nunca Apify `datapipe`. «Ver» es mirar todos sus cuadros y medir los decibelios cada 1000 ms; un resumen o una transcripcion no cuenta. Pasos y precios: `herramientas/descargar-youtube/README.md`. Si todo falla, decirlo o pedir grabacion de pantalla.
 
 ## Oído (sonidos y emoción): solo modelos abiertos, NUNCA Gemini (pedido de Sanmi, 12 dic 2026)
 
