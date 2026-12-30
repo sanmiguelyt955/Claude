@@ -25,7 +25,7 @@ Salida por video (en CARPETA/<nombre>/): transcripcion.json y .txt, volumen.json
 sonidos.json (qué suena cada segundo), prosodia.json (emoción/tono por frase), oido.txt, resumen.txt
 Solo el oído sobre videos ya procesados (no repite imagen ni Whisper):  --solo-oido
 """
-import argparse, json, os, re, subprocess, sys, urllib.request
+import argparse, json, os, re, subprocess, sys, time, urllib.request
 from concurrent.futures import ProcessPoolExecutor
 
 import numpy as np
@@ -33,12 +33,17 @@ import numpy as np
 
 def bajar(url, carpeta):
     """Baja un video público de YouTube, TikTok, Instagram o Facebook, un archivo público de Google Drive o una URL directa a la carpeta."""
-    if re.match(r'https?://([\w-]+\.)*(youtube\.com|youtu\.be|tiktok\.com|instagram\.com|facebook\.com|fb\.watch)/', url):   # gratis, un solo intento
+    if re.match(r'https?://([\w-]+\.)*(youtube\.com|youtu\.be|tiktok\.com|instagram\.com|facebook\.com|fb\.watch)/', url):   # gratis
         respaldo = 'Segunda opción: Apify coder2077/social-media-downloader y pasar aquí el archivo (herramientas/descargar-youtube/README.md).'
+        orden = ['yt-dlp', '--ignore-config', '--no-playlist', '-q', '--no-warnings', '--no-simulate', '-f', 'bv*[height<=1920]+ba/b',
+                 '--merge-output-format', 'mp4', '--print', 'after_move:filepath',
+                 '-o', os.path.join(carpeta, '%(extractor)s-%(id)s.%(ext)s'), '--', url]
         try:
-            r = subprocess.run(['yt-dlp', '--ignore-config', '--no-playlist', '-q', '--no-warnings', '--no-simulate', '-f', 'bv*[height<=1920]+ba/b',
-                                '--merge-output-format', 'mp4', '--print', 'after_move:filepath',
-                                '-o', os.path.join(carpeta, '%(extractor)s-%(id)s.%(ext)s'), '--', url], capture_output=True, text=True, timeout=900)
+            r = subprocess.run(orden, capture_output=True, text=True, timeout=900)
+            if r.returncode and re.search(r'\b429\b|too many requests|rate.?limit', r.stderr, re.I):   # demasiadas seguidas: esperar y repetir una vez
+                print('  demasiadas descargas seguidas: espero 90 s y repito', file=sys.stderr, flush=True)
+                time.sleep(90)
+                r = subprocess.run(orden, capture_output=True, text=True, timeout=900)
         except (FileNotFoundError, subprocess.TimeoutExpired) as e:
             sys.exit(f'No se pudo bajar gratis ({type(e).__name__}). {respaldo}')
         if r.returncode or not r.stdout.strip():

@@ -54,7 +54,7 @@ Entradas válidas: archivo adjunto en el chat o ruta local (modo local), `subida
 **YouTube y Vimeo bloquean casi siempre las descargas desde servidores en la nube** (piden iniciar sesión o confirmar que no eres un bot). Si sale ese error, no lo intentes esquivar: pide al usuario que **adjunte el video** (desde el celular: descargarlo y adjuntarlo en el chat) o que dé un enlace directo al archivo.
 
 ## 1b. YouTube solo con el enlace
-0. **Orden (Sanmi, 30 dic 2026), también para TikTok, Instagram y Facebook:** `ver_video.py "<enlace>"` lo intenta gratis una vez con yt-dlp; si no deja, Apify `coder2077/social-media-downloader` y el archivo a `ver_video.py`; después, Firecrawl (solo YouTube). Pasos en `herramientas/descargar-youtube/README.md`. Lo de abajo es el último respaldo y no cuenta como «ver».
+0. **Orden (Sanmi, 30 dic 2026), también para TikTok, Instagram y Facebook:** `ver_video.py "<enlace>"` lo intenta gratis con yt-dlp y, si hay error 429, espera 90 s y repite; si no deja, Apify `coder2077/social-media-downloader` y el archivo a `ver_video.py`; después, Firecrawl (solo YouTube). Pasos en `herramientas/descargar-youtube/README.md`. Lo de abajo es el último respaldo y no cuenta como «ver».
 1. `ver_youtube(url)`. Si vuelve `modo="completo"`, trabaja igual que con `ver_video`.
 2. Si vuelve `modo="enlace"` (lo normal en la nube: YouTube bloquea la descarga desde servidores y **no se intenta saltar el bloqueo**), completa con el conector de Firecrawl:
    - `firecrawl_scrape` con `alexandria: {provider: "youtube-com", capability: "videos/video_details", options: {url}}` → duración, idiomas (`caption_tracks`), vistas, fecha. 5 créditos.

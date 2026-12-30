@@ -2,7 +2,7 @@
 
 ## 1. Primero, gratis
     python3 -I .claude/skills/video-claude/scripts/ver_video.py "<enlace>" --salida <scratchpad>/vistos
-Lo baja con yt-dlp (`pip install "yt-dlp[default]"` si falta) y lo ve. Un solo intento, sin cookies.
+Lo baja con yt-dlp (`pip install "yt-dlp[default]"` si falta) y lo ve. Sin cookies. Si la red contesta «demasiadas seguidas» (error 429), espera 90 s y repite una vez (idea de Sanmi). El «no eres un robot» de YouTube no se arregla esperando: pasa directo a Apify.
 
 ## 2. Segunda opcion: Apify, solo si lo gratis no deja
 1. `call-actor` con `coder2077/social-media-downloader`, input `{"urls": ["ENLACE"], "youtubeFormat": "1080p"}`, callOptions `{"maxTotalChargeUsd": 0.02}`, waitSecs 45. Acepta varios enlaces y redes a la vez.
@@ -16,7 +16,7 @@ Precio por video, mas 0,00005 USD por ejecucion: TikTok, Instagram y Facebook 0,
 |---|---|---|
 | YouTube | 0 de 2: pide comprobar que no es un robot | 1 de 1 (Short); con `coder2077/youtube-video-downloader`, tambien 16 min y 4 h 26 min |
 | TikTok | 3 de 3 enlaces | 1 de 1 |
-| Instagram | 2 de 3; el tercero dio error 429 (demasiadas seguidas) | 2 de 2, incluido el que fallo gratis |
+| Instagram | 2 de 3; el tercero dio error 429 y bajo tras esperar 90 s (en otra tanda, 2 de 3 bajaron tras la espera; el otro, Instagram no lo mostro sin sesion) | 2 de 2, incluido el que fallo gratis |
 | Facebook | 4 de 4 enlaces | 1 de 1 |
 
 `ver_video.py` completo (cuadros, dB por segundo y voz) con un video de TikTok, Instagram y Facebook. Gratis dio 1080p en Instagram y Facebook; Apify, 720p. No probados: privados, historias y enlaces cortos de compartir.
