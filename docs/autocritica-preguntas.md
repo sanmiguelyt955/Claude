@@ -41,3 +41,5 @@ Decir que pregunta propia encontro algo y que se cambio. Si ninguna encontro nad
 - ¿Algun gesto se repite con el mismo encuadre? Se cambia el tamaño, el angulo o la accion.
 - ¿Que cambia de estado dentro de cada plano?
 - ¿El final es mayor que el principio?
+
+- ¿Vi el video completo bajandolo (yt-dlp; si no, Apify), no solo transcripcion o imagenes sueltas? (30 dic 2026: me quede en transcripcion y 4 imagenes)

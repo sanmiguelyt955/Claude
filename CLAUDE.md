@@ -39,6 +39,11 @@ Es la base de todo y va antes que cualquier otra regla, en CUALQUIER tema (no so
 - Separa lo que se ve, lo que se dice y lo que suena. YouTube: jerarquía de la skill, sin saltarse bloqueos.
 - Para buscar herramientas nuevas: ver «Buscar en los Sommeliers y en todo internet».
 
+## Ver videos por enlace: bajarlos SIEMPRE (Sanmi, 30 dic 2026; en TODAS las conversaciones)
+
+- Con cualquier enlace: bajar el archivo y ver todos sus cuadros con audio. Primero gratis (`ver_video.py` / yt-dlp; si sale 429, esperar 90 s). **Si no deja, y en YouTube casi siempre, Apify `coder2077/social-media-downloader`** (input `{"urls":["ENLACE"],"youtubeFormat":"1080p"}`, `maxTotalChargeUsd` 0.02; bajar el `download_url` antes de 5 min). Nota: Obsidian `memoria/Ver videos de YouTube siempre con Apify (regla de Sanmi).md`.
+- **Pregunta del autocritico antes de contestar:** «¿Vi el video completo (archivo, todos los cuadros y audio) y no solo transcripcion o 3 imagenes?». Un NO sin haber probado yt-dlp y Apify = volver y verlo.
+
 ## Buscar en los Sommeliers y en TODO internet, siempre (Sanmi, 25 dic 2026)
 
 - Cuando haga falta hacer, buscar o saber algo para lo que se esta trabajando, buscar en los dos sitios: los tres Sommeliers (RepoSommelier, MCPSommelier, SkillSommelier; `--no-judge`, sin Gemini) **y todo internet** (webs oficiales, documentacion, blogs, foros, videos, bibliotecas de recursos). «Usa los repos» significa las dos cosas.
