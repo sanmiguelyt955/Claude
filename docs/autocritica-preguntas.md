@@ -43,3 +43,4 @@ Decir que pregunta propia encontro algo y que se cambio. Si ninguna encontro nad
 - ¿El final es mayor que el principio?
 
 - ¿Vi el video completo bajandolo (yt-dlp; si no, Apify), no solo transcripcion o imagenes sueltas? (30 dic 2026: me quede en transcripcion y 4 imagenes)
+- (31 dic 2026) ¿Hay una vuelta: alguien rechaza o duda del producto al inicio y lo quiere al final, con una pregunta abierta hasta entonces? ¿Comprobe como se hizo la referencia (IA, codigo o camara) antes de copiarla?
