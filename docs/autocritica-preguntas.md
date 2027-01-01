@@ -44,3 +44,4 @@ Decir que pregunta propia encontro algo y que se cambio. Si ninguna encontro nad
 
 - ¿Vi el video completo bajandolo (yt-dlp; si no, Apify), no solo transcripcion o imagenes sueltas? (30 dic 2026: me quede en transcripcion y 4 imagenes)
 - (31 dic 2026) ¿Hay una vuelta: alguien rechaza o duda del producto al inicio y lo quiere al final, con una pregunta abierta hasta entonces? ¿Comprobe como se hizo la referencia (IA, codigo o camara) antes de copiarla?
+- **1 ene 2027 (guion, primer plano):** ¿se describe con tres verbos en cadena (hace algo → falla → corrige) en una sola toma de 2,5-3,5 s? Si se describe con «esta» (de pie, cansado, esperando), es un estado y se reescribe. ¿Se ve en el cuadro LA CAUSA del fallo? ¿Hay en el fondo algo que lo resuelva gratis (una banca)?
