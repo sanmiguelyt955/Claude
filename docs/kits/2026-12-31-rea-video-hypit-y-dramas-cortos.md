@@ -31,6 +31,7 @@
 injusticia o rechazo que se ve (0-2 s) -> algo que el publico sabe y el personaje no -> el producto da la vuelta (antes del segundo 4-5) -> quien dudaba ahora lo quiere -> cortar ahi. El «malo» es la situacion o la duda, no una persona.
 
 # Los 96 reels de Sanmi: que formulas repiten (1 ene 2027)
+**Corregido despues de mirar los 680 planos:** 35 / 28 / 12 / 6 / 2 / 13. Ficha de cada uno: `2027-01-01-fichas-96-reels-como-estan-hechos.md`. El «84 % IA» de rea-video no vale como prueba: fallo el control (8 de 23).
 Clasificados a ojo por Claude; los numeros, con las herramientas. Son los que Sanmi eligio, no una muestra al azar: dicen que se usa, no que venda.
 | Formula | Cuantos | Ejemplo |
 |---|---|---|
