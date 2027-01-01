@@ -1,5 +1,5 @@
 # rea-video, hypit y como enganchan los dramas cortos (31 dic 2026). Guia GENERAL
-**Que se vio:** tutorial coreano 9mngM958lx0 (transcripcion completa + 78 cuadros); reels DgoAHxFO36o y DhWA1ksuX0q (2,4 cuadros/s); DramaWave 16:41 y DramaBox 24:49 (primer minuto cada 2 s, resto cada 17 s, y parte de la transcripcion). NO se miraron todas las hojas a 30 fps. De los repos solo se leyo README y licencia; no se instalo ni se ejecuto nada.
+**Que se vio (ampliado el 1 ene 2027):** las 444 hojas de los 5 videos nuevos en tamaño compacto (tutorial 46, reels 8, DramaWave 182, DramaBox 208) y su voz; 96 de los 97 reels que Sanmi ha mandado, 12 cuadros de cada uno, medidos con rea-video y medir_ritmo. Uno (DhbMFn8yTT7) no se deja bajar. Codigo de rea-video revisado antes de instalarlo (commit 52d2e0a): solo usa la red para bajar modelos; aislado, sin Gemini. hypit: solo documentacion.
 ## Repos
 | | rea-video (JuneYaooo) | hypit (hypit-ai) |
 |---|---|---|
@@ -29,3 +29,25 @@
 **Supuesto:** que eso sea lo que retiene. No se midio retencion ni ventas.
 ## Como se pasa a un video de 12 s
 injusticia o rechazo que se ve (0-2 s) -> algo que el publico sabe y el personaje no -> el producto da la vuelta (antes del segundo 4-5) -> quien dudaba ahora lo quiere -> cortar ahi. El «malo» es la situacion o la duda, no una persona.
+
+# Los 96 reels de Sanmi: que formulas repiten (1 ene 2027)
+Clasificados a ojo por Claude; los numeros, con las herramientas. Son los que Sanmi eligio, no una muestra al azar: dicen que se usa, no que venda.
+| Formula | Cuantos | Ejemplo |
+|---|---|---|
+| **«The problem / Vs / The solution»** (o concepto, idea, 2015 contra 2026) | 33 | GramStep DhbFxzfpg24, silla DfNkZayyote |
+| **Llamar a un grupo** («Every sports mom needs this», «Don't show this to a...», «Send this to...») | 26 | DhCg94Chs2z |
+| **El regalo perfecto / la mejor compra** | 11 | DhbHKFAtUBc |
+| **Alguien se burla o duda, y el producto lo calla** | 6 | «My brother-in-law laughed» DhbwJKNAf2c; «Stop buying stupid stuff, you're 54» Df-s_1EuC3n |
+| Otras | 20 | reaccion, POV, mascota |
+## Medidas (mediana de los 96)
+13,9 s · 7 planos · primer plano 3,2 s · los demas ~1,8 s · velocidad 15 · pico 47 · camara casi quieta (1,7) · 6 son un solo plano. Musica en casi todos; 48 de 95 piden comentar una palabra (texto leido por la maquina, puede faltar alguno).
+- rea-video cree que el 84 % de los 672 planos son IA. **Sin confirmar:** sin modelo de vision su confianza es limitada, y Claude solo miro 12 cuadros por reel.
+- **Corrige lo anterior:** no se mueven siempre mas que los nuestros. Lo que tienen es UN golpe fuerte y claro.
+## Como se hacen (deduccion)
+Un clip corto por plano, cada uno desde su foto; distinta gente y lugar entre planos sin problema; una sola accion por clip; el arreglo casero ridiculo primero; caja del producto en el «Vs»; texto arriba de 2 a 5 palabras que cambia con cada parte.
+## Con quien competimos mas de cerca
+Df-s_1EuC3n (asiento que se lleva puesto, hombre de 54), DfhhiXJOzsY (baston-asiento), De-jTWbMigs (ayuda para caminar), GramStep. Mirarlos antes de cada guion del baston; la psicologia va en su carpeta.
+## Nuestros datos
+En la tanda del 28 dic, los de mas visitas fueron regalo (38.726), idea contra producto (12.735) y autobus (9.144) a ~22 h. Coincide con estas formulas; con 9 videos no es prueba.
+## Error de Claude y como no repetirlo
+`medir_ritmo.py` pide PRIMERO el json de salida y luego los videos; al reves, escribe encima del video.
