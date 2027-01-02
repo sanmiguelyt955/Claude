@@ -124,3 +124,7 @@ Start exactly on the first frame. [Sujeto] stays exactly as it is: same face, sh
 Only this changes: [un movimiento]. Camera: [fija / avance muy lento]. Sound: [uno o dos]. No speech, no music.
 ```
 Para fotos de personas reales, solo con su permiso.
+
+## 11. Anuncio completo en un solo prompt (estructura de Amir, 2 ene 2027; por probar con nosotros)
+Una generacion de 14-15 s, 6 escenas con corte seco, fotos solo de identidad, sin foto de arranque. Plantilla: `docs/mentores/amir-muse-video-2/plantilla.txt`. Analisis y fallos: su README.
+Usarla cuando la historia sea «la solucion casera falla -> el producto pasa la misma prueba». Candado propio: «[objeto que cae] stays visible until the cut, it never disappears» (en su video el carton se esfumo).

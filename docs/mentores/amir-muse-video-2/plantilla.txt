@@ -1,0 +1,21 @@
+[TIPO DE VIDEO], authentic amateur footage, [EMOCION 1]-then-[EMOCION 2] tone, natural ambient sound only, no music, no voiceover.
+
+Reference images: image 1 = the product ([NOMBRE]); image 2 = [PERSONA]; image 3 = [OTRO]. Use images 2 and 3 ONLY for identity, face, hair, body and clothing — completely ignore their backgrounds ([LO QUE SE VE EN ESAS FOTOS]); the setting is only the one described below. Image 1 was shot on a studio backdrop: copy only the product, never the backdrop.
+
+Subject: [PRODUCTO PIEZA POR PIEZA: color, material, cantidad exacta, como se sujeta y como funciona]. Never [CONFUSIONES PROBABLES].
+
+Prop for Scene 1 only: [LA SOLUCION CASERA O BARATA QUE FALLA]. It has NO [PIEZAS DEL PRODUCTO REAL].
+
+Characters: [EDAD, PELO, CARA, ROPA EXACTA]. Same identity and outfit in every scene.
+
+Setting: the same [LUGAR] in every scene, [HORA]. [MEDIDAS QUE LA FISICA NECESITA]. [5-7 OBJETOS]. [LUZ].
+
+[N]-scene sequence, hard cuts only, no transitions, strict continuity of people, product and place:
+Scene 1 (35-40 % of the video): [CAMARA FIJA Y ABIERTA]. 0-Xs: [intento con confianza]. X-Ys: [falla: CAUSA primero, EFECTO despues; nadie sale herido]. Y-Zs: [reaccion del tamaño del hecho]. Sound of [3-4 SONIDOS].
+Scene 2 (1.5s): HARD CUT to handheld smartphone footage from now on. [Entra el producto real.] Sound of [..].
+Scene 3 (1.5s): Close-up. [LA PIEZA QUE EXPLICA POR QUE ESTE SI FUNCIONA, en accion.] Sound of [..].
+Scene 4 (2.5s): [La misma prueba del principio, ahora funciona.]
+Scene 5 (2s): [La vida que se gana.]
+Scene 6 (2s): [Detalle que se queda en la memoria.]
+
+Restrictions: same people, clothes, product and place in every scene. HARD RULE for Scene 1: [..]. HARD RULE for Scene 3: [..]. HARD RULE for the product: [..]. No on-screen text, captions, logos, watermarks or graphics.
