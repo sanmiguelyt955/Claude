@@ -38,6 +38,6 @@ Base: 791 frases reales (`deep-research/`). Metodo: skill `guion-cliente-ideal`.
 3. **The idea: bring a chair (boceto 3D ya hecho), version cliente.** Misma imagen; cambia el primer texto: «She can walk. She just can't stand in line.» (0-2,6) y luego «The idea: bring a chair 🪑». Sale de C91. Es un pilar (informacion) y no cuesta nada mas.
 
 ## Biografia propuesta (la cambia Sanmi)
-Easy to walk. Hard to stand in line?
+Walking is easy. Standing in line isn't.
 The cane that opens into a seat
 Get yours 👇
