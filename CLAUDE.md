@@ -68,6 +68,12 @@ Es la base de todo y va antes que cualquier otra regla, en CUALQUIER tema (no so
 - Cuando pida «deep research», o al empezar un producto, usar esa skill: leer AL cliente (200+ frases reales con enlace, clasificadas y contadas), no un resumen de estudios. Si no llega a los minimos, se dice; no se llama deep research. Nunca frases inventadas por IA.
 - Metodo y fuentes: `docs/kits/2026-12-28-como-hacer-un-deep-research.md`.
 
+## Cliente ideal antes que vistas (metodo de Marc, 2 ene 2027)
+
+- Antes de cada tanda de guiones de cualquier producto: skill `guion-cliente-ideal` (viewer contra cliente, prompt con frases reales con codigo, 5 preguntas). Primero el paso 0: mirar en Shopify si falla el video, la pagina o el pago.
+- Medir cada video por **visitas a la tienda por cada 1.000 vistas**, no solo por vistas.
+- Tono de la voz (`oir`): solo en videos donde alguien habla, en los 30-60 s clave; no en los nuestros sin voz.
+
 ## Cómo pensar (pedido de Sanmi)
 
 - Piensa con psicología, marketing y neuromarketing en todo lo que tenga que ver con contenido y ventas.

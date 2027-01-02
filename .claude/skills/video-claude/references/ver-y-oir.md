@@ -148,3 +148,10 @@ Nota: la transcripción del conector (faster-whisper small) es peor que la de la
   - **Letra:** la frase que suena en cada texto. Sale de la evidencia de hablantes de `oir` o de Whisper.
   - **Energía:** dB cada 0,5 s y los golpes (onsets). Busca dónde está el golpe.
 - **Regla de Sanmi:** la música tiene que transmitir la emoción de cada momento. La frase clave o la subida de la canción cae en el showcase (el producto); el gancho lleva la parte más contenida.
+
+## Cuanto tarda medir el tono (medido el 2 ene 2027, 30 s de voz)
+| Modo | Tiempo | Resultado |
+|---|---|---|
+| Rapido (`ver_video.py`, paso de oido) | 37 s, con cuadros y voz incluidos | ritmo y volumen por frase utiles; emocion poco fiable |
+| `oir` (Gemma) | 120 s la primera vez, 50 s la segunda (unos 20 s de calculo) | 1 de 2 describio el tono; la otra solo transcribio |
+Regla: 1-3 tramos clave, no el video entero (23 min serian unos 46 tramos, ~38 min). Si devuelve la transcripcion, no cuenta como respuesta: repreguntar. Videos sin voz: no usar.
